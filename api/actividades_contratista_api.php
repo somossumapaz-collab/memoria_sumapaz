@@ -13,35 +13,37 @@ header('X-Frame-Options: SAMEORIGIN');
 header('X-XSS-Protection: 1; mode=block');
 header('Referrer-Policy: strict-origin-when-cross-origin');
 
-// Rate limiting básico en sesión / archivo por IP para mitigar ataques de denegación de servicio o fuerza bruta
-if (session_status() === PHP_SESSION_NONE) {
-    session_start();
-}
-$clientIp = $_SERVER['HTTP_X_FORWARDED_FOR'] ?? $_SERVER['REMOTE_ADDR'] ?? 'unknown';
-$clientIp = trim(explode(',', $clientIp)[0]);
-$rateKey = 'rate_' . md5($clientIp);
-$currentTime = time();
-
-if (!isset($_SESSION[$rateKey])) {
-    $_SESSION[$rateKey] = ['count' => 1, 'time' => $currentTime];
-} else {
-    if ($currentTime - $_SESSION[$rateKey]['time'] < 60) {
-        $_SESSION[$rateKey]['count']++;
-        if ($_SESSION[$rateKey]['count'] > 60) {
-            http_response_code(429);
-            echo json_encode([
-                'success' => false,
-                'message' => 'Demasiadas solicitudes en un corto periodo de tiempo. Por favor espere un momento antes de reintentar.'
-            ], JSON_UNESCAPED_UNICODE);
-            exit;
-        }
-    } else {
-        $_SESSION[$rateKey] = ['count' => 1, 'time' => $currentTime];
-    }
-}
-
 $action = trim($_GET['action'] ?? '');
 $method = $_SERVER['REQUEST_METHOD'] ?? 'GET';
+
+// Rate limiting básico en sesión por IP (excluir streaming de firmas y evidencias para evitar bloqueos y 429 en actas con múltiples asistentes)
+if (!in_array($action, ['ver_firma', 'ver_evidencia'], true)) {
+    if (session_status() === PHP_SESSION_NONE) {
+        session_start();
+    }
+    $clientIp = $_SERVER['HTTP_X_FORWARDED_FOR'] ?? $_SERVER['REMOTE_ADDR'] ?? 'unknown';
+    $clientIp = trim(explode(',', $clientIp)[0]);
+    $rateKey = 'rate_' . md5($clientIp);
+    $currentTime = time();
+
+    if (!isset($_SESSION[$rateKey])) {
+        $_SESSION[$rateKey] = ['count' => 1, 'time' => $currentTime];
+    } else {
+        if ($currentTime - $_SESSION[$rateKey]['time'] < 60) {
+            $_SESSION[$rateKey]['count']++;
+            if ($_SESSION[$rateKey]['count'] > 60) {
+                http_response_code(429);
+                echo json_encode([
+                    'success' => false,
+                    'message' => 'Demasiadas solicitudes en un corto periodo de tiempo. Por favor espere un momento antes de reintentar.'
+                ], JSON_UNESCAPED_UNICODE);
+                exit;
+            }
+        } else {
+            $_SESSION[$rateKey] = ['count' => 1, 'time' => $currentTime];
+        }
+    }
+}
 
 // Helper para responder JSON de forma estandarizada
 function jsonResponse($data, int $code = 200): void {
@@ -146,22 +148,45 @@ function saveSecureBase64Image(string $base64Data, string $folder = 'firmas', in
         }
     }
 
+    // Persistir también en disco como respaldo si el directorio es escribible,
+    // pero devolver siempre el Data URI optimizado para garantizar persistencia en BD
+    // aunque la carpeta uploads/ se limpie o no se sincronice entre despliegues.
     $uploadDir = __DIR__ . '/../uploads/' . $folder . '/';
     if (!is_dir($uploadDir)) {
         @mkdir($uploadDir, 0777, true);
     }
-    @chmod($uploadDir, 0777);
-
-    // Nombre de archivo criptográficamente seguro
-    $safeName = $folder . '_' . bin2hex(random_bytes(16)) . '.' . $ext;
-    $targetPath = $uploadDir . $safeName;
-
-    if (@file_put_contents($targetPath, $data) !== false) {
-        @chmod($targetPath, 0666);
-        return 'uploads/' . $folder . '/' . $safeName;
+    if (is_dir($uploadDir)) {
+        @chmod($uploadDir, 0777);
+        $safeName = $folder . '_' . bin2hex(random_bytes(16)) . '.' . $ext;
+        @file_put_contents($uploadDir . $safeName, $data);
+        @chmod($uploadDir . $safeName, 0666);
     }
 
-    return null;
+    $outMime = ($ext === 'jpg') ? 'image/jpeg' : ('image/' . $ext);
+    return 'data:' . $outMime . ';base64,' . base64_encode($data);
+}
+
+// Garantiza que archivo_url en actividades_contratista_evidencias sea LONGTEXT para almacenar Data URIs de imágenes sin truncamiento
+function ensureEvidenciaLongtext(PDO $pdo): void {
+    static $checked = false;
+    if ($checked) return;
+    $checked = true;
+    try {
+        $stmt = $pdo->query("
+            SELECT DATA_TYPE 
+            FROM INFORMATION_SCHEMA.COLUMNS 
+            WHERE TABLE_SCHEMA = DATABASE() 
+              AND TABLE_NAME = 'actividades_contratista_evidencias' 
+              AND COLUMN_NAME = 'archivo_url' 
+            LIMIT 1
+        ");
+        $type = strtolower((string)$stmt->fetchColumn());
+        if ($type !== '' && $type !== 'longtext') {
+            $pdo->exec("ALTER TABLE `actividades_contratista_evidencias` MODIFY COLUMN `archivo_url` LONGTEXT NOT NULL");
+        }
+    } catch (\Exception $e) {
+        // Ignorar si no hay privilegios ALTER; el sistema continuará normalmente
+    }
 }
 
 // Helper seguro para almacenar archivos PDF en base64 con validación de cabecera
@@ -579,7 +604,8 @@ try {
 
             // Evidencias fotográficas y anexos PDF
             $evidencias = $input['evidencias'] ?? [];
-            if (is_array($evidencias)) {
+            if (is_array($evidencias) && !empty($evidencias)) {
+                ensureEvidenciaLongtext($pdo);
                 $stmtEvid = $pdo->prepare("
                     INSERT INTO actividades_contratista_evidencias
                     (reporte_id, archivo_url, descripcion)
@@ -808,9 +834,20 @@ try {
 
             $firmaData = null;
             if ($tipo === 'participante') {
-                $stmtF = $pdo->prepare("SELECT firma_digital FROM actividades_contratista_participantes WHERE id = ?");
+                $stmtF = $pdo->prepare("SELECT firma_digital, numero_documento FROM actividades_contratista_participantes WHERE id = ?");
                 $stmtF->execute([$id]);
-                $firmaData = $stmtF->fetchColumn();
+                $pRow = $stmtF->fetch();
+                $firmaData = $pRow['firma_digital'] ?? null;
+
+                // Respaldo: si el archivo en disco no existe, buscar la firma vigente en actividades_contratistas por documento
+                if ((!$firmaData || (strpos($firmaData, 'data:image') !== 0 && !file_exists(__DIR__ . '/../' . $firmaData))) && !empty($pRow['numero_documento'])) {
+                    $stmtFC = $pdo->prepare("SELECT firma_digital FROM actividades_contratistas WHERE numero_documento = ? LIMIT 1");
+                    $stmtFC->execute([$pRow['numero_documento']]);
+                    $firmaContratista = $stmtFC->fetchColumn();
+                    if ($firmaContratista && (strpos($firmaContratista, 'data:image') === 0 || file_exists(__DIR__ . '/../' . $firmaContratista))) {
+                        $firmaData = $firmaContratista;
+                    }
+                }
             } else {
                 $stmtF = $pdo->prepare("SELECT firma_digital FROM actividades_contratistas WHERE id = ?");
                 $stmtF->execute([$id]);
@@ -1043,6 +1080,7 @@ try {
                 }
             }
 
+            ensureEvidenciaLongtext($pdo);
             $stmtEvid = $pdo->prepare("
                 INSERT INTO actividades_contratista_evidencias
                 (reporte_id, archivo_url, descripcion)

@@ -107,7 +107,7 @@ try {
         CREATE TABLE IF NOT EXISTS `actividades_contratista_evidencias` (
             `id` INT AUTO_INCREMENT PRIMARY KEY,
             `reporte_id` INT NOT NULL,
-            `archivo_url` VARCHAR(255) NOT NULL,
+            `archivo_url` LONGTEXT NOT NULL,
             `descripcion` VARCHAR(255) NULL,
             `created_at` TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
             KEY `idx_act_evid_rep` (`reporte_id`)
