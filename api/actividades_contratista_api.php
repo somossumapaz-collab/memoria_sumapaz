@@ -1265,6 +1265,60 @@ try {
             jsonResponse(['success' => true, 'data' => $resultados]);
             break;
 
+        // 14. ELIMINAR UN ACTA COMPLETA (SOLO USUARIO AUTORIZADO DE DESPACHO / ADMIN)
+        case 'eliminar_acta':
+            if ($method !== 'POST') {
+                jsonResponse(['success' => false, 'message' => 'Método no permitido'], 405);
+            }
+
+            require_once __DIR__ . '/despacho_auth.php';
+            verifyDespachoSession($pdo, true);
+
+            $input = json_decode(file_get_contents('php://input'), true);
+            if (!is_array($input)) {
+                $input = $_POST;
+            }
+
+            $reporteId = (int)($input['reporte_id'] ?? ($input['id'] ?? 0));
+            if ($reporteId <= 0) {
+                jsonResponse(['success' => false, 'message' => 'Identificador de acta no válido.'], 400);
+            }
+
+            $stmtCheck = $pdo->prepare("SELECT id, codigo_acta FROM actividades_contratista_reportes WHERE id = ? LIMIT 1");
+            $stmtCheck->execute([$reporteId]);
+            $acta = $stmtCheck->fetch();
+            if (!$acta) {
+                jsonResponse(['success' => false, 'message' => 'El acta seleccionada no existe o ya fue eliminada.'], 404);
+            }
+
+            // Recopilar rutas de archivos en disco para limpiarlos después del commit
+            $stmtFiles = $pdo->prepare("SELECT archivo_url FROM actividades_contratista_evidencias WHERE reporte_id = ?");
+            $stmtFiles->execute([$reporteId]);
+            $rutasEvidencias = $stmtFiles->fetchAll(PDO::FETCH_COLUMN);
+
+            $pdo->beginTransaction();
+            $pdo->prepare("DELETE FROM actividades_contratista_participantes WHERE reporte_id = ?")->execute([$reporteId]);
+            $pdo->prepare("DELETE FROM actividades_contratista_compromisos WHERE reporte_id = ?")->execute([$reporteId]);
+            $pdo->prepare("DELETE FROM actividades_contratista_evidencias WHERE reporte_id = ?")->execute([$reporteId]);
+            $pdo->prepare("DELETE FROM actividades_contratista_reportes WHERE id = ?")->execute([$reporteId]);
+            $pdo->commit();
+
+            foreach ($rutasEvidencias as $ruta) {
+                if (is_string($ruta) && strpos($ruta, 'uploads/actividades/') === 0 && strpos($ruta, '..') === false) {
+                    $abs = __DIR__ . '/../' . $ruta;
+                    if (is_file($abs)) {
+                        @unlink($abs);
+                    }
+                }
+            }
+
+            $cod = $acta['codigo_acta'] ?: ('ACTA-' . $reporteId);
+            jsonResponse([
+                'success' => true,
+                'message' => "El acta {$cod} y todos sus registros asociados fueron eliminados definitivamente."
+            ]);
+            break;
+
         default:
             jsonResponse(['success' => false, 'message' => 'Acción no permitida.'], 400);
             break;

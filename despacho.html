@@ -986,7 +986,10 @@
                         Cargando información del acta...
                     </div>
                 </div>
-                <button type="button" class="btn btn-outline btn-sm" onclick="cerrarModalGestionarActa()">Cerrar</button>
+                <div style="display:flex; gap:0.45rem; align-items:center;">
+                    <button type="button" class="btn btn-outline btn-sm" style="color:#991B1B; border-color:#FECACA;" onclick="if(gaActaIdActual) abrirModalEliminarActa(gaActaIdActual)">Eliminar Acta</button>
+                    <button type="button" class="btn btn-outline btn-sm" onclick="cerrarModalGestionarActa()">Cerrar</button>
+                </div>
             </div>
             <div class="modal-body" style="padding: 1.15rem 1.25rem; max-height: 78vh; overflow-y: auto;">
                 <div id="ga-feedback" style="display:none; padding:0.65rem 0.9rem; border-radius:8px; font-size:0.84rem; margin-bottom:0.9rem;"></div>
@@ -1141,6 +1144,32 @@
                             </button>
                         </div>
                     </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL CONFIRMAR ELIMINACIÓN DE ACTA -->
+    <div class="modal-bg" id="modal-confirmar-eliminar-acta" onclick="if(event.target===this) cerrarModalEliminarActa()">
+        <div class="modal" style="max-width: 500px;">
+            <div class="modal-head">
+                <div>
+                    <h2 style="font-size: 1.1rem; margin: 0; color: #991B1B;">Confirmar Eliminación de Acta</h2>
+                    <div class="muted" style="font-size: 0.78rem; margin-top: 2px;" id="del-acta-codigo">ACTA</div>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" onclick="cerrarModalEliminarActa()">Cerrar</button>
+            </div>
+            <div class="modal-body" style="padding: 1.2rem;">
+                <div style="background:#FEF2F2; border:1px solid #FECACA; color:#991B1B; border-radius:8px; padding:0.85rem 1rem; font-size:0.84rem; line-height:1.45; margin-bottom:0.9rem;">
+                    <strong>Advertencia:</strong> Esta acción eliminará de forma permanente el acta seleccionada junto con todos sus participantes, compromisos, firmas y evidencias (fotografías y anexos PDF). Esta operación no se puede deshacer.
+                </div>
+                <div style="font-size:0.82rem; color:var(--text-dark); margin-bottom:1rem;" id="del-acta-detalle"></div>
+                <div id="del-acta-error" style="display:none; padding:0.6rem 0.8rem; border-radius:6px; background:#FEF2F2; border:1px solid #FECACA; color:#991B1B; font-size:0.8rem; margin-bottom:0.85rem;"></div>
+                <div style="display:flex; justify-content:flex-end; gap:0.5rem;">
+                    <button type="button" class="btn btn-outline" onclick="cerrarModalEliminarActa()">Cancelar</button>
+                    <button type="button" id="btn-confirmar-eliminar-acta" class="btn" style="background:#B91C1C; color:#FFFFFF; border-color:#B91C1C;" onclick="ejecutarEliminarActa()">
+                        Sí, eliminar acta definitivamente
+                    </button>
                 </div>
             </div>
         </div>
@@ -3416,6 +3445,9 @@
                                 <a href="ver_acta.html?id=${a.id}&download=1" target="_blank" class="btn btn-primary btn-sm">
                                     Descargar PDF
                                 </a>
+                                <button type="button" class="btn btn-outline btn-sm" style="color:#991B1B; border-color:#FECACA;" onclick="abrirModalEliminarActa(${a.id})">
+                                    Eliminar
+                                </button>
                             </div>
                         </td>
                     </tr>
@@ -3996,6 +4028,65 @@
             } finally {
                 btn.disabled = false;
                 btn.textContent = 'Anexar Evidencias al Acta';
+            }
+        }
+
+        let actaIdAEliminar = null;
+
+        function abrirModalEliminarActa(reporteId) {
+            actaIdAEliminar = reporteId;
+            const acta = (actividadesDataCache || []).find(item => Number(item.id) === Number(reporteId));
+            const cod = acta ? (acta.codigo_acta || `ACTA-${acta.id}`) : `ACTA-${reporteId}`;
+            const obj = acta ? (acta.objeto_reunion || '') : (document.getElementById('ga-objeto-acta')?.textContent || '');
+            const fecha = acta ? (acta.fecha || '') : '';
+
+            document.getElementById('del-acta-codigo').textContent = cod;
+            document.getElementById('del-acta-detalle').innerHTML = `<strong>Acta:</strong> ${escapeHtml(cod)}${fecha ? ` (${escapeHtml(fecha)})` : ''}<br><strong>Objeto:</strong> ${escapeHtml(obj || 'Sin descripción')}`;
+            const errBox = document.getElementById('del-acta-error');
+            errBox.style.display = 'none';
+            errBox.textContent = '';
+            document.getElementById('modal-confirmar-eliminar-acta').classList.add('open');
+        }
+
+        function cerrarModalEliminarActa() {
+            document.getElementById('modal-confirmar-eliminar-acta').classList.remove('open');
+            actaIdAEliminar = null;
+        }
+
+        async function ejecutarEliminarActa() {
+            if (!actaIdAEliminar) return;
+            const btn = document.getElementById('btn-confirmar-eliminar-acta');
+            const errBox = document.getElementById('del-acta-error');
+            btn.disabled = true;
+            btn.textContent = 'Eliminando...';
+            errBox.style.display = 'none';
+
+            try {
+                const res = await fetch('api/actividades_contratista_api.php?action=eliminar_acta', {
+                    method: 'POST',
+                    credentials: 'same-origin',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ reporte_id: actaIdAEliminar })
+                });
+                const json = await res.json();
+                if (!json.success) {
+                    errBox.textContent = json.message || 'No se pudo eliminar el acta.';
+                    errBox.style.display = 'block';
+                    return;
+                }
+
+                cerrarModalEliminarActa();
+                if (gaActaIdActual && Number(gaActaIdActual) === Number(actaIdAEliminar)) {
+                    cerrarModalGestionarActa();
+                }
+                cargarActividadesPanel();
+            } catch (err) {
+                console.error(err);
+                errBox.textContent = 'Error de comunicación con el servidor al intentar eliminar el acta.';
+                errBox.style.display = 'block';
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'Sí, eliminar acta definitivamente';
             }
         }
 
