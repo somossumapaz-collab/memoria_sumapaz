@@ -164,6 +164,57 @@ function saveSecureBase64Image(string $base64Data, string $folder = 'firmas', in
     return null;
 }
 
+// Helper seguro para almacenar archivos PDF en base64 con validación de cabecera
+function saveSecureBase64Pdf(string $base64Data, string $folder = 'actividades', int $maxBytes = 15728640): ?string {
+    if (empty($base64Data)) return null;
+
+    if (!preg_match('/^data:application\/pdf;base64,(.+)$/is', $base64Data, $matches)) {
+        return null;
+    }
+
+    $data = base64_decode($matches[1], true);
+    if ($data === false || strlen($data) === 0 || strlen($data) > $maxBytes) {
+        return null;
+    }
+
+    // Validar firma mágica %PDF- en los primeros bytes
+    if (strpos(substr($data, 0, 1024), '%PDF-') === false) {
+        return null;
+    }
+
+    $uploadDir = __DIR__ . '/../uploads/' . $folder . '/';
+    if (!is_dir($uploadDir)) {
+        @mkdir($uploadDir, 0777, true);
+    }
+    @chmod($uploadDir, 0777);
+
+    $safeName = $folder . '_' . bin2hex(random_bytes(16)) . '.pdf';
+    $targetPath = $uploadDir . $safeName;
+
+    if (@file_put_contents($targetPath, $data) !== false) {
+        @chmod($targetPath, 0666);
+        return 'uploads/' . $folder . '/' . $safeName;
+    }
+
+    return null;
+}
+
+// Helper unificado para guardar evidencias (imágenes o PDF)
+function saveSecureEvidence(string $raw, string $folder = 'actividades'): ?string {
+    if (empty($raw)) return null;
+
+    if (strpos($raw, 'data:image') === 0) {
+        $ruta = saveSecureBase64Image($raw, $folder, 8388608); // máx 8MB
+        return $ruta ?: $raw;
+    }
+
+    if (strpos($raw, 'data:application/pdf') === 0) {
+        return saveSecureBase64Pdf($raw, $folder, 15728640); // máx 15MB
+    }
+
+    return $raw;
+}
+
 try {
     switch ($action) {
 
@@ -526,7 +577,7 @@ try {
                 }
             }
 
-            // Evidencias fotográficas
+            // Evidencias fotográficas y anexos PDF
             $evidencias = $input['evidencias'] ?? [];
             if (is_array($evidencias)) {
                 $stmtEvid = $pdo->prepare("
@@ -535,24 +586,13 @@ try {
                     VALUES (?, ?, ?)
                 ");
                 foreach ($evidencias as $ev) {
-                    $fotoRaw = is_array($ev) ? ($ev['archivo'] ?? ($ev['url'] ?? '')) : (string)$ev;
+                    $evRaw = is_array($ev) ? ($ev['archivo'] ?? ($ev['url'] ?? '')) : (string)$ev;
                     $desc = is_array($ev) ? cleanStr($ev['descripcion'] ?? '', 200) : '';
-                    if (empty($fotoRaw)) continue;
+                    if (empty($evRaw)) continue;
 
-                    $fotoRuta = null;
-                    if (strpos($fotoRaw, 'data:image') === 0) {
-                        $fotoRuta = saveSecureBase64Image($fotoRaw, 'actividades', 8388608); // máx 8MB
-                        // Fallback garantizado: si la escritura en disco falla, se almacena el Data URI optimizado
-                        // en la columna archivo_url (LONGTEXT), garantizando cero pérdida de imágenes
-                        if (!$fotoRuta) {
-                            $fotoRuta = $fotoRaw;
-                        }
-                    } elseif (!empty($fotoRaw)) {
-                        $fotoRuta = $fotoRaw;
-                    }
-
-                    if ($fotoRuta) {
-                        $stmtEvid->execute([$reporteId, $fotoRuta, $desc]);
+                    $evRuta = saveSecureEvidence($evRaw, 'actividades');
+                    if ($evRuta) {
+                        $stmtEvid->execute([$reporteId, $evRuta, $desc]);
                     }
                 }
             }
@@ -805,7 +845,7 @@ try {
             }
             break;
 
-        // 10. OBTENER EVIDENCIA FOTOGRÁFICA ACCESIBLE (STREAMING BINARIO)
+        // 10. OBTENER EVIDENCIA FOTOGRÁFICA O PDF ACCESIBLE (STREAMING BINARIO)
         case 'ver_evidencia':
             $id = (int)($_GET['id'] ?? 0);
             if ($id <= 0) {
@@ -813,9 +853,10 @@ try {
                 exit('Identificador no válido.');
             }
 
-            $stmtEv = $pdo->prepare("SELECT archivo_url FROM actividades_contratista_evidencias WHERE id = ?");
+            $stmtEv = $pdo->prepare("SELECT archivo_url, descripcion FROM actividades_contratista_evidencias WHERE id = ?");
             $stmtEv->execute([$id]);
-            $evData = $stmtEv->fetchColumn();
+            $evRow = $stmtEv->fetch();
+            $evData = $evRow['archivo_url'] ?? null;
 
             if (!$evData) {
                 http_response_code(404);
@@ -832,10 +873,21 @@ try {
                 header('Content-Length: ' . strlen($bin));
                 echo $bin;
                 exit;
+            } elseif (strpos($evData, 'data:application/pdf') === 0 && preg_match('/^data:application\/pdf;base64,(.+)$/is', $evData, $m)) {
+                $bin = base64_decode($m[1]);
+                header('Content-Type: application/pdf');
+                header('Content-Disposition: inline; filename="evidencia_' . $id . '.pdf"');
+                header('Content-Length: ' . strlen($bin));
+                echo $bin;
+                exit;
             } elseif (file_exists(__DIR__ . '/../' . $evData)) {
                 $filePath = __DIR__ . '/../' . $evData;
-                $mime = mime_content_type($filePath) ?: 'image/jpeg';
+                $isPdfFile = strtolower(pathinfo($filePath, PATHINFO_EXTENSION)) === 'pdf';
+                $mime = $isPdfFile ? 'application/pdf' : (mime_content_type($filePath) ?: 'image/jpeg');
                 header('Content-Type: ' . $mime);
+                if ($isPdfFile) {
+                    header('Content-Disposition: inline; filename="evidencia_' . $id . '.pdf"');
+                }
                 header('Content-Length: ' . filesize($filePath));
                 readfile($filePath);
                 exit;
@@ -843,6 +895,336 @@ try {
                 http_response_code(404);
                 exit('Evidencia no encontrada.');
             }
+            break;
+
+        // 11. AGREGAR PARTICIPANTE A UN ACTA EXISTENTE (INCLUSO SI ESTÁ CERRADA)
+        case 'agregar_participante_acta':
+            if ($method !== 'POST') {
+                jsonResponse(['success' => false, 'message' => 'Método no permitido'], 405);
+            }
+
+            $input = json_decode(file_get_contents('php://input'), true);
+            if (!is_array($input)) {
+                $input = $_POST;
+            }
+
+            $reporteId = (int)($input['reporte_id'] ?? 0);
+            if ($reporteId <= 0) {
+                jsonResponse(['success' => false, 'message' => 'Identificador de acta no válido.'], 400);
+            }
+
+            $stmtCheckActa = $pdo->prepare("SELECT id, codigo_acta, estado FROM actividades_contratista_reportes WHERE id = ? LIMIT 1");
+            $stmtCheckActa->execute([$reporteId]);
+            $acta = $stmtCheckActa->fetch();
+            if (!$acta) {
+                jsonResponse(['success' => false, 'message' => 'El acta especificada no existe.'], 404);
+            }
+
+            $pDoc = cleanStr($input['numero_documento'] ?? '', 30);
+            $pNom = cleanStr($input['nombres_apellidos'] ?? '', 150);
+            if ($pDoc === '' || !preg_match('/^[A-Za-z0-9\-\.]{4,30}$/', $pDoc)) {
+                jsonResponse(['success' => false, 'message' => 'Número de documento de identificación no válido.'], 400);
+            }
+            if ($pNom === '' || mb_strlen($pNom, 'UTF-8') < 3) {
+                jsonResponse(['success' => false, 'message' => 'Los nombres y apellidos del participante son obligatorios.'], 400);
+            }
+
+            $pTipoDoc = cleanStr($input['tipo_documento'] ?? 'CC', 20);
+            $pNomId = cleanStr($input['nombre_identitario'] ?? '', 150);
+            $pEntidad = cleanStr($input['entidad_dependencia'] ?? 'Alcaldía Local de Sumapaz', 150);
+            $pCargo = cleanStr($input['cargo'] ?? 'Profesional', 50);
+            $pVinculacion = cleanStr($input['tipo_vinculacion'] ?? 'Contratista', 50);
+            $pCorreo = cleanStr($input['correo'] ?? '', 120);
+            if ($pCorreo !== '' && !filter_var($pCorreo, FILTER_VALIDATE_EMAIL)) {
+                jsonResponse(['success' => false, 'message' => 'El correo electrónico proporcionado no tiene un formato válido.'], 400);
+            }
+            $pTel = cleanStr($input['telefono'] ?? '', 50);
+
+            $pFirmaRaw = $input['firma_digital'] ?? '';
+            $pFirmaRuta = null;
+            if (strpos($pFirmaRaw, 'data:image') === 0) {
+                $pFirmaRuta = saveSecureBase64Image($pFirmaRaw, 'firmas', 2097152);
+                if (!$pFirmaRuta) {
+                    $pFirmaRuta = $pFirmaRaw;
+                }
+            } elseif (!empty($pFirmaRaw)) {
+                $pFirmaRuta = $pFirmaRaw;
+            } elseif (!empty($input['firma_ref_id']) && !empty($input['firma_ref_tipo'])) {
+                $refId = (int)$input['firma_ref_id'];
+                $refTipo = $input['firma_ref_tipo'] === 'participante' ? 'participante' : 'contratista';
+                if ($refId > 0) {
+                    $tblRef = $refTipo === 'participante' ? 'actividades_contratista_participantes' : 'actividades_contratistas';
+                    $stmtRef = $pdo->prepare("SELECT firma_digital FROM {$tblRef} WHERE id = ? LIMIT 1");
+                    $stmtRef->execute([$refId]);
+                    $refVal = $stmtRef->fetchColumn();
+                    if ($refVal) {
+                        $pFirmaRuta = $refVal;
+                    }
+                }
+            }
+
+            $stmtExistPart = $pdo->prepare("SELECT id, firma_digital FROM actividades_contratista_participantes WHERE reporte_id = ? AND numero_documento = ? LIMIT 1");
+            $stmtExistPart->execute([$reporteId, $pDoc]);
+            $existPart = $stmtExistPart->fetch();
+
+            if ($existPart) {
+                $partId = (int)$existPart['id'];
+                $firmaFinal = $pFirmaRuta ?: $existPart['firma_digital'];
+                $stmtUpdPart = $pdo->prepare("
+                    UPDATE actividades_contratista_participantes
+                    SET tipo_documento = ?, nombres_apellidos = ?, nombre_identitario = ?,
+                        entidad_dependencia = ?, cargo = ?, tipo_vinculacion = ?,
+                        correo = ?, telefono = ?, firma_digital = ?
+                    WHERE id = ?
+                ");
+                $stmtUpdPart->execute([
+                    $pTipoDoc, $pNom, $pNomId,
+                    $pEntidad, $pCargo, $pVinculacion,
+                    $pCorreo, $pTel, $firmaFinal, $partId
+                ]);
+
+                jsonResponse([
+                    'success' => true,
+                    'participante_id' => $partId,
+                    'updated' => true,
+                    'message' => 'Datos del participante actualizados exitosamente en el acta.'
+                ]);
+            } else {
+                $stmtInsPart = $pdo->prepare("
+                    INSERT INTO actividades_contratista_participantes
+                    (reporte_id, tipo_documento, numero_documento, nombres_apellidos, nombre_identitario,
+                     entidad_dependencia, cargo, tipo_vinculacion, correo, telefono, firma_digital, es_responsable)
+                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0)
+                ");
+                $stmtInsPart->execute([
+                    $reporteId, $pTipoDoc, $pDoc, $pNom, $pNomId,
+                    $pEntidad, $pCargo, $pVinculacion, $pCorreo, $pTel,
+                    $pFirmaRuta
+                ]);
+                $partId = (int)$pdo->lastInsertId();
+
+                jsonResponse([
+                    'success' => true,
+                    'participante_id' => $partId,
+                    'updated' => false,
+                    'message' => 'Participante agregado exitosamente al acta.'
+                ]);
+            }
+            break;
+
+        // 12. ANEXAR EVIDENCIAS (IMÁGENES O PDF) A UN ACTA EXISTENTE (INCLUSO SI ESTÁ CERRADA)
+        case 'agregar_evidencia_acta':
+            if ($method !== 'POST') {
+                jsonResponse(['success' => false, 'message' => 'Método no permitido'], 405);
+            }
+
+            $input = json_decode(file_get_contents('php://input'), true);
+            if (!is_array($input)) {
+                $input = $_POST;
+            }
+
+            $reporteId = (int)($input['reporte_id'] ?? 0);
+            if ($reporteId <= 0) {
+                jsonResponse(['success' => false, 'message' => 'Identificador de acta no válido.'], 400);
+            }
+
+            $stmtCheckActa = $pdo->prepare("SELECT id FROM actividades_contratista_reportes WHERE id = ? LIMIT 1");
+            $stmtCheckActa->execute([$reporteId]);
+            if (!$stmtCheckActa->fetch()) {
+                jsonResponse(['success' => false, 'message' => 'El acta especificada no existe.'], 404);
+            }
+
+            $evidencias = $input['evidencias'] ?? [];
+            if (!is_array($evidencias) || empty($evidencias)) {
+                if (!empty($input['archivo'])) {
+                    $evidencias = [['archivo' => $input['archivo'], 'descripcion' => $input['descripcion'] ?? '']];
+                } else {
+                    $evidencias = [];
+                }
+            }
+
+            $stmtEvid = $pdo->prepare("
+                INSERT INTO actividades_contratista_evidencias
+                (reporte_id, archivo_url, descripcion)
+                VALUES (?, ?, ?)
+            ");
+
+            $addedCount = 0;
+
+            // Soporte para envío JSON base64 (imágenes o PDF)
+            foreach ($evidencias as $ev) {
+                $evRaw = is_array($ev) ? ($ev['archivo'] ?? ($ev['url'] ?? '')) : (string)$ev;
+                $desc = is_array($ev) ? cleanStr($ev['descripcion'] ?? '', 200) : '';
+                if (empty($evRaw)) continue;
+
+                $evRuta = saveSecureEvidence($evRaw, 'actividades');
+                if ($evRuta) {
+                    $stmtEvid->execute([$reporteId, $evRuta, $desc]);
+                    $addedCount++;
+                }
+            }
+
+            // Soporte adicional para multipart/form-data ($_FILES['archivos'] o $_FILES['archivo'])
+            $uploadedFiles = [];
+            if (!empty($_FILES['archivos']['name'])) {
+                if (is_array($_FILES['archivos']['name'])) {
+                    $countFiles = count($_FILES['archivos']['name']);
+                    for ($i = 0; $i < $countFiles; $i++) {
+                        $uploadedFiles[] = [
+                            'name' => $_FILES['archivos']['name'][$i],
+                            'tmp_name' => $_FILES['archivos']['tmp_name'][$i],
+                            'error' => $_FILES['archivos']['error'][$i],
+                            'size' => $_FILES['archivos']['size'][$i]
+                        ];
+                    }
+                } else {
+                    $uploadedFiles[] = $_FILES['archivos'];
+                }
+            } elseif (!empty($_FILES['archivo']['name'])) {
+                $uploadedFiles[] = $_FILES['archivo'];
+            }
+
+            foreach ($uploadedFiles as $uf) {
+                if (($uf['error'] ?? UPLOAD_ERR_NO_FILE) !== UPLOAD_ERR_OK) continue;
+                $tmpPath = $uf['tmp_name'] ?? '';
+                if (!$tmpPath || !is_uploaded_file($tmpPath)) continue;
+                $rawBytes = @file_get_contents($tmpPath);
+                if ($rawBytes === false || strlen($rawBytes) === 0) continue;
+
+                $finfoMime = mime_content_type($tmpPath) ?: '';
+                $extLower = strtolower(pathinfo($uf['name'] ?? '', PATHINFO_EXTENSION));
+                $evRuta = null;
+
+                if ($finfoMime === 'application/pdf' || $extLower === 'pdf') {
+                    $b64 = 'data:application/pdf;base64,' . base64_encode($rawBytes);
+                    $evRuta = saveSecureBase64Pdf($b64, 'actividades', 15728640);
+                } elseif (strpos($finfoMime, 'image/') === 0) {
+                    $b64 = 'data:' . $finfoMime . ';base64,' . base64_encode($rawBytes);
+                    $evRuta = saveSecureEvidence($b64, 'actividades');
+                }
+
+                if ($evRuta) {
+                    $desc = cleanStr($input['descripcion'] ?? ($uf['name'] ?? 'Anexo'), 200);
+                    $stmtEvid->execute([$reporteId, $evRuta, $desc]);
+                    $addedCount++;
+                }
+            }
+
+            if ($addedCount === 0) {
+                jsonResponse(['success' => false, 'message' => 'No se pudo guardar ninguna evidencia. Verifique que el archivo sea imagen (JPG, PNG, WEBP) o PDF válido (máx. 15 MB).'], 400);
+            }
+
+            jsonResponse([
+                'success' => true,
+                'added_count' => $addedCount,
+                'message' => 'Evidencias y anexos guardados exitosamente en el acta.'
+            ]);
+            break;
+
+        // 13. BUSCAR PERSONAS (POR NOMBRE O DOCUMENTO) PARA AUTOCOMPLETAR PARTICIPANTES
+        case 'buscar_personas_acta':
+            $q = cleanStr($_GET['q'] ?? '', 100);
+            $reporteId = (int)($_GET['reporte_id'] ?? 0);
+            if (mb_strlen($q, 'UTF-8') < 2) {
+                jsonResponse(['success' => true, 'data' => []]);
+            }
+
+            $like = "%{$q}%";
+
+            // Obtener documentos ya inscritos en el acta (si se especifica reporte_id)
+            $docsEnActa = [];
+            if ($reporteId > 0) {
+                $stmtIn = $pdo->prepare("SELECT numero_documento FROM actividades_contratista_participantes WHERE reporte_id = ?");
+                $stmtIn->execute([$reporteId]);
+                foreach ($stmtIn->fetchAll() as $r) {
+                    $d = trim((string)($r['numero_documento'] ?? ''));
+                    if ($d !== '') {
+                        $docsEnActa[$d] = true;
+                    }
+                }
+            }
+
+            $resultados = [];
+            $vistos = [];
+
+            // 1. Buscar primero en contratistas inscritos
+            $stmtC = $pdo->prepare("
+                SELECT id, tipo_documento, numero_documento, nombres_apellidos, nombre_identitario,
+                       dependencia AS entidad_dependencia, cargo, tipo_vinculacion, correo, telefono,
+                       CASE WHEN firma_digital IS NOT NULL AND firma_digital != '' THEN 1 ELSE 0 END AS tiene_firma
+                FROM actividades_contratistas
+                WHERE nombres_apellidos LIKE ? OR numero_documento LIKE ?
+                ORDER BY nombres_apellidos ASC
+                LIMIT 12
+            ");
+            $stmtC->execute([$like, $like]);
+            foreach ($stmtC->fetchAll() as $row) {
+                $doc = trim((string)$row['numero_documento']);
+                if ($doc === '' || isset($vistos[$doc])) continue;
+                $vistos[$doc] = true;
+                $resultados[] = [
+                    'tipo_documento' => $row['tipo_documento'] ?: 'CC',
+                    'numero_documento' => $doc,
+                    'nombres_apellidos' => $row['nombres_apellidos'],
+                    'nombre_identitario' => $row['nombre_identitario'] ?: '',
+                    'entidad_dependencia' => $row['entidad_dependencia'] ?: 'Alcaldía Local de Sumapaz',
+                    'cargo' => $row['cargo'] ?: 'Profesional',
+                    'tipo_vinculacion' => $row['tipo_vinculacion'] ?: 'Contratista',
+                    'correo' => $row['correo'] ?: '',
+                    'telefono' => $row['telefono'] ?: '',
+                    'tiene_firma' => (bool)$row['tiene_firma'],
+                    'firma_ref_tipo' => 'contratista',
+                    'firma_ref_id' => (int)$row['id'],
+                    'ya_inscrito_en_acta' => isset($docsEnActa[$doc])
+                ];
+            }
+
+            // 2. Complementar con participantes históricos de actas anteriores
+            if (count($resultados) < 12) {
+                $stmtP = $pdo->prepare("
+                    SELECT MAX(id) AS id,
+                           MAX(tipo_documento) AS tipo_documento,
+                           numero_documento,
+                           MAX(nombres_apellidos) AS nombres_apellidos,
+                           MAX(nombre_identitario) AS nombre_identitario,
+                           MAX(entidad_dependencia) AS entidad_dependencia,
+                           MAX(cargo) AS cargo,
+                           MAX(tipo_vinculacion) AS tipo_vinculacion,
+                           MAX(correo) AS correo,
+                           MAX(telefono) AS telefono,
+                           MAX(CASE WHEN firma_digital IS NOT NULL AND firma_digital != '' THEN 1 ELSE 0 END) AS tiene_firma
+                    FROM actividades_contratista_participantes
+                    WHERE (nombres_apellidos LIKE ? OR numero_documento LIKE ?)
+                      AND numero_documento != ''
+                    GROUP BY numero_documento
+                    ORDER BY nombres_apellidos ASC
+                    LIMIT 12
+                ");
+                $stmtP->execute([$like, $like]);
+                foreach ($stmtP->fetchAll() as $row) {
+                    if (count($resultados) >= 12) break;
+                    $doc = trim((string)$row['numero_documento']);
+                    if ($doc === '' || isset($vistos[$doc])) continue;
+                    $vistos[$doc] = true;
+                    $resultados[] = [
+                        'tipo_documento' => $row['tipo_documento'] ?: 'CC',
+                        'numero_documento' => $doc,
+                        'nombres_apellidos' => $row['nombres_apellidos'],
+                        'nombre_identitario' => $row['nombre_identitario'] ?: '',
+                        'entidad_dependencia' => $row['entidad_dependencia'] ?: 'Alcaldía Local de Sumapaz',
+                        'cargo' => $row['cargo'] ?: 'Profesional',
+                        'tipo_vinculacion' => $row['tipo_vinculacion'] ?: 'Contratista',
+                        'correo' => $row['correo'] ?: '',
+                        'telefono' => $row['telefono'] ?: '',
+                        'tiene_firma' => (bool)$row['tiene_firma'],
+                        'firma_ref_tipo' => 'participante',
+                        'firma_ref_id' => (int)$row['id'],
+                        'ya_inscrito_en_acta' => isset($docsEnActa[$doc])
+                    ];
+                }
+            }
+
+            jsonResponse(['success' => true, 'data' => $resultados]);
             break;
 
         default:

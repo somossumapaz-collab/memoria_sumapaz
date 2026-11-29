@@ -729,19 +729,19 @@
                 </div>
             </section>
 
-            <!-- PASO 6: EVIDENCIAS FOTOGRÁFICAS -->
+            <!-- PASO 6: EVIDENCIAS FOTOGRÁFICAS Y ANEXOS PDF -->
             <section class="card">
                 <h3>
-                    <span>6. Registro de Evidencias Fotográficas</span>
-                    <span class="tag">Fotografías</span>
+                    <span>6. Registro de Evidencias Fotográficas y Anexos PDF</span>
+                    <span class="tag">Fotografías / PDF</span>
                 </h3>
                 <p class="muted" style="font-size: 0.85rem; margin: 0 0 0.75rem 0;">
-                    Adjunte fotografías tomadas durante la actividad o reunión (formatos JPG, PNG, WEBP):
+                    Adjunte fotografías tomadas durante la actividad o reunión (JPG, PNG, WEBP) o documentos anexos en formato PDF:
                 </p>
 
                 <div class="form-group">
-                    <input type="file" id="input-fotos" class="form-control" accept="image/png, image/jpeg, image/webp" multiple onchange="previsualizarFotos(event)">
-                    <span class="form-help">Puede seleccionar múltiples fotos al mismo tiempo (máx. 8 MB por imagen).</span>
+                    <input type="file" id="input-fotos" class="form-control" accept="image/png, image/jpeg, image/webp, application/pdf" multiple onchange="previsualizarFotos(event)">
+                    <span class="form-help">Puede seleccionar múltiples fotografías o archivos PDF al mismo tiempo (máx. 8 MB por imagen, 15 MB por PDF).</span>
                 </div>
 
                 <div class="photos-preview-grid" id="preview-fotos-grid"></div>
@@ -764,27 +764,33 @@
             </div>
 
             <form id="form-modal-participante" onsubmit="confirmarAgregarParticipante(event)">
-                <div class="form-grid">
-                    <div class="form-group">
-                        <label for="part_numero_documento">Número de Documento <span class="req">*</span></label>
-                        <input type="text" id="part_numero_documento" class="form-control" placeholder="Número de cédula" required onblur="buscarParticipantePorDoc()">
-                        <span class="form-help">Autocompleta datos y firma si ya está registrado.</span>
+                <div style="position:relative;">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="part_numero_documento">Número de Documento <span class="req">*</span></label>
+                            <input type="text" id="part_numero_documento" class="form-control" placeholder="Número de cédula" autocomplete="off" required oninput="buscarPersonasPartDebounce(this.value)" onblur="buscarParticipantePorDoc()">
+                            <span class="form-help">Autocompleta por cédula o nombre.</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="part_tipo_documento">Tipo Documento</label>
+                            <select id="part_tipo_documento" class="form-control">
+                                <option value="CC" selected>Cédula de Ciudadanía (CC)</option>
+                                <option value="CE">Cédula de Extranjería (CE)</option>
+                                <option value="TI">Tarjeta de Identidad (TI)</option>
+                                <option value="PAS">Pasaporte (PAS)</option>
+                            </select>
+                        </div>
                     </div>
 
                     <div class="form-group">
-                        <label for="part_tipo_documento">Tipo Documento</label>
-                        <select id="part_tipo_documento" class="form-control">
-                            <option value="CC" selected>Cédula de Ciudadanía (CC)</option>
-                            <option value="CE">Cédula de Extranjería (CE)</option>
-                            <option value="TI">Tarjeta de Identidad (TI)</option>
-                            <option value="PAS">Pasaporte (PAS)</option>
-                        </select>
+                        <label for="part_nombres_apellidos">Nombres y Apellidos Completos <span class="req">*</span></label>
+                        <input type="text" id="part_nombres_apellidos" class="form-control" placeholder="Escriba nombre para buscar coincidencias..." autocomplete="off" required oninput="buscarPersonasPartDebounce(this.value)">
                     </div>
+                    <div id="part_sugerencias" style="display:none; position:absolute; left:0; right:0; top:100%; z-index:50; background:#FFFFFF; border:1px solid #CBD5E1; border-radius:8px; box-shadow:0 8px 24px rgba(15,23,42,0.12); max-height:210px; overflow-y:auto; margin-top:4px;"></div>
                 </div>
-
-                <div class="form-group">
-                    <label for="part_nombres_apellidos">Nombres y Apellidos Completos <span class="req">*</span></label>
-                    <input type="text" id="part_nombres_apellidos" class="form-control" placeholder="Nombre completo" required>
+                <div id="part_ya_inscrito" style="display:none; padding:0.5rem 0.75rem; border-radius:6px; background:#FEF3C7; border:1px solid #FDE68A; color:#92400E; font-size:0.78rem; font-weight:600; margin-bottom:0.75rem;">
+                    Ya inscrito en el acta: esta persona ya está agregada en la lista de asistentes. Si guarda, se actualizarán sus datos.
                 </div>
 
                 <div class="form-grid">
@@ -1078,9 +1084,14 @@
             document.getElementById('img-part-firma-preview').style.display = 'none';
         }
 
+        let partBusquedaTimer = null;
+        let partSugerenciasCache = [];
+
         function abrirModalParticipante() {
             limpiarCanvasPart();
             document.getElementById('form-modal-participante').reset();
+            document.getElementById('part_sugerencias').style.display = 'none';
+            document.getElementById('part_ya_inscrito').style.display = 'none';
             document.getElementById('modal-participante').style.display = 'flex';
         }
 
@@ -1088,7 +1099,99 @@
             document.getElementById('modal-participante').style.display = 'none';
         }
 
+        function verificarYaInscritoPart() {
+            const doc = (document.getElementById('part_numero_documento')?.value || '').trim();
+            const banner = document.getElementById('part_ya_inscrito');
+            if (!banner) return;
+            if (!doc) {
+                banner.style.display = 'none';
+                return;
+            }
+            const yaEsta = listaParticipantes.some(p => (p.numero_documento || '').trim() === doc);
+            banner.style.display = yaEsta ? 'block' : 'none';
+        }
+
+        function buscarPersonasPartDebounce(query) {
+            verificarYaInscritoPart();
+            clearTimeout(partBusquedaTimer);
+            const q = (query || '').trim();
+            const box = document.getElementById('part_sugerencias');
+            if (q.length < 2) {
+                if (box) box.style.display = 'none';
+                return;
+            }
+            partBusquedaTimer = setTimeout(() => buscarPersonasPart(q), 240);
+        }
+
+        async function buscarPersonasPart(q) {
+            const box = document.getElementById('part_sugerencias');
+            if (!box) return;
+            try {
+                const res = await fetch(`api/actividades_contratista_api.php?action=buscar_personas_acta&q=${encodeURIComponent(q)}`);
+                const json = await res.json();
+                if (!json.success || !Array.isArray(json.data) || json.data.length === 0) {
+                    box.style.display = 'none';
+                    return;
+                }
+                partSugerenciasCache = json.data;
+                box.innerHTML = json.data.map((p, idx) => {
+                    const yaInscrito = listaParticipantes.some(ep => (ep.numero_documento || '').trim() === p.numero_documento);
+                    const badge = yaInscrito
+                        ? '<span style="font-size:0.7rem; font-weight:700; padding:2px 7px; border-radius:4px; background:#FEF3C7; color:#92400E; border:1px solid #FDE68A; white-space:nowrap;">Ya inscrito en el acta</span>'
+                        : '<span style="font-size:0.7rem; font-weight:600; padding:2px 7px; border-radius:4px; background:#F1F5F9; color:#475569; white-space:nowrap;">Seleccionar</span>';
+                    return `
+                        <div onmousedown="seleccionarPersonaPart(${idx})" style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; padding:0.55rem 0.75rem; border-bottom:1px solid #E2E8F0; cursor:pointer; font-size:0.8rem;" onmouseover="this.style.background='#F8FAFC'" onmouseout="this.style.background='#FFFFFF'">
+                            <div>
+                                <div style="font-weight:700; color:#0F172A;">${escapeHtml(p.nombres_apellidos)}</div>
+                                <div class="muted" style="font-size:0.74rem;">${escapeHtml(p.tipo_documento)} ${escapeHtml(p.numero_documento)} - ${escapeHtml(p.entidad_dependencia)} (${escapeHtml(p.cargo)})</div>
+                            </div>
+                            ${badge}
+                        </div>
+                    `;
+                }).join('');
+                box.style.display = 'block';
+            } catch (err) {
+                console.error(err);
+                box.style.display = 'none';
+            }
+        }
+
+        function seleccionarPersonaPart(idx) {
+            const p = partSugerenciasCache[idx];
+            const box = document.getElementById('part_sugerencias');
+            if (box) box.style.display = 'none';
+            if (!p) return;
+
+            document.getElementById('part_numero_documento').value = p.numero_documento || '';
+            document.getElementById('part_tipo_documento').value = p.tipo_documento || 'CC';
+            document.getElementById('part_nombres_apellidos').value = p.nombres_apellidos || '';
+            document.getElementById('part_nombre_identitario').value = p.nombre_identitario || '';
+            document.getElementById('part_entidad_dependencia').value = p.entidad_dependencia || 'Alcaldía Local de Sumapaz';
+            document.getElementById('part_cargo').value = p.cargo || 'Profesional';
+            document.getElementById('part_tipo_vinculacion').value = p.tipo_vinculacion || 'Contratista';
+            document.getElementById('part_correo').value = p.correo || '';
+            document.getElementById('part_telefono').value = p.telefono || '';
+
+            const pImg = document.getElementById('img-part-firma-preview');
+            if (p.tiene_firma && p.firma_ref_id) {
+                const firmaUrl = `api/actividades_contratista_api.php?action=ver_firma&tipo=${encodeURIComponent(p.firma_ref_tipo || 'contratista')}&id=${p.firma_ref_id}`;
+                partExistingFirmaUrl = firmaUrl;
+                pImg.src = firmaUrl;
+                pImg.style.display = 'block';
+            } else {
+                partExistingFirmaUrl = '';
+                pImg.style.display = 'none';
+            }
+
+            verificarYaInscritoPart();
+        }
+
         async function buscarParticipantePorDoc() {
+            setTimeout(() => {
+                const box = document.getElementById('part_sugerencias');
+                if (box) box.style.display = 'none';
+            }, 180);
+            verificarYaInscritoPart();
             const doc = (document.getElementById('part_numero_documento').value || '').trim();
             if (!doc || doc.length < 4) return;
 
@@ -1283,13 +1386,64 @@
             });
         }
 
-        // EVIDENCIAS FOTOGRÁFICAS PREVIEW CON OPTIMIZACIÓN ASÍNCRONA
+        function leerPdfComoDataUrl(file, maxBytes = 15728640) {
+            return new Promise((resolve, reject) => {
+                if (file.size > maxBytes) {
+                    reject(new Error(`El archivo PDF "${file.name}" supera el límite de 15 MB.`));
+                    return;
+                }
+                const reader = new FileReader();
+                reader.onerror = () => reject(new Error('No fue posible leer el archivo PDF.'));
+                reader.onload = (e) => {
+                    resolve({
+                        base64: e.target.result,
+                        nombre: file.name,
+                        sizeKb: Math.round(file.size / 1024)
+                    });
+                };
+                reader.readAsDataURL(file);
+            });
+        }
+
+        // EVIDENCIAS FOTOGRÁFICAS Y ANEXOS PDF PREVIEW CON OPTIMIZACIÓN ASÍNCRONA
         async function previsualizarFotos(e) {
             const files = Array.from(e.target.files);
             const grid = document.getElementById('preview-fotos-grid');
             if (files.length === 0) return;
 
             for (const file of files) {
+                const isPdf = file.type === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf');
+                if (isPdf) {
+                    try {
+                        const res = await leerPdfComoDataUrl(file);
+                        const base64 = res.base64;
+                        listaFotosBase64.push({ archivo: base64, descripcion: file.name });
+
+                        const card = document.createElement('div');
+                        card.className = 'photo-thumb-card';
+                        card.innerHTML = `
+                            <div style="height:105px; display:flex; flex-direction:column; align-items:center; justify-content:center; background:#F8FAFC; padding:8px; text-align:center;">
+                                <span style="display:inline-block; padding:2px 8px; border:1px solid #334155; font-size:0.72rem; font-weight:700; color:#1E293B; background:#FFFFFF; margin-bottom:6px;">PDF</span>
+                                <span style="font-size:0.72rem; color:#334155; word-break:break-word; max-height:42px; overflow:hidden;">${escapeHtml(file.name)}</span>
+                            </div>
+                            <div class="photo-thumb-info" title="${escapeHtml(file.name)}">
+                                PDF - ${res.sizeKb} KB
+                            </div>
+                            <button type="button" class="btn-remove-photo" title="Quitar anexo PDF">&times;</button>
+                        `;
+                        card.querySelector('.btn-remove-photo').onclick = function() {
+                            const idx = listaFotosBase64.findIndex(f => f.archivo === base64);
+                            if (idx >= 0) listaFotosBase64.splice(idx, 1);
+                            card.remove();
+                        };
+                        grid.appendChild(card);
+                    } catch (err) {
+                        console.error('Error al procesar PDF:', err);
+                        mostrarAviso(err.message || `No se pudo procesar el PDF "${file.name}".`, 'error');
+                    }
+                    continue;
+                }
+
                 try {
                     const res = await comprimirImagen(file, 1024, 1024, 0.72);
                     const base64 = res.base64;

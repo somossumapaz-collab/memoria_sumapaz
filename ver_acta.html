@@ -286,6 +286,44 @@
             font-style: italic;
         }
 
+        .evidencia-pdf-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 110px;
+            padding: 12px 8px;
+            background: #F8FAFC;
+            border: 1px dashed #94A3B8;
+            gap: 6px;
+        }
+
+        .evidencia-pdf-badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border: 1px solid #1E293B;
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            color: #1E293B;
+            background: #FFFFFF;
+        }
+
+        .evidencia-pdf-link {
+            display: inline-block;
+            padding: 4px 10px;
+            background: #1B5E20;
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 8.5px;
+            font-weight: 600;
+            border-radius: 3px;
+        }
+
+        .evidencia-pdf-link:hover {
+            background: #144A18;
+        }
+
         .notas-pie {
             font-size: 7.8px;
             line-height: 1.3;
@@ -465,9 +503,9 @@
             </tbody>
         </table>
 
-        <!-- EVIDENCIAS FOTOGRÁFICAS -->
+        <!-- EVIDENCIAS FOTOGRÁFICAS Y ANEXOS -->
         <div id="seccion-evidencias-wrap" style="display:none;">
-            <div class="seccion-header">EVIDENCIAS FOTOGRÁFICAS:</div>
+            <div class="seccion-header" id="titulo-seccion-evidencias">EVIDENCIAS FOTOGRÁFICAS Y ANEXOS:</div>
             <div class="evidencias-grid" id="grid-evidencias"></div>
         </div>
 
@@ -639,7 +677,7 @@
                 `).join('');
             }
 
-            // Evidencias fotográficas
+            // Evidencias fotográficas y anexos PDF
             const wrapEvidencias = document.getElementById('seccion-evidencias-wrap');
             const gridEvidencias = document.getElementById('grid-evidencias');
             const evidencias = act.evidencias || [];
@@ -649,8 +687,28 @@
                 gridEvidencias.innerHTML = evidencias.map((ev, i) => {
                     const rawEv = ev.archivo_url || '';
                     const isDataUri = rawEv.startsWith('data:');
+                    const isPdf = rawEv.toLowerCase().endsWith('.pdf') || rawEv.startsWith('data:application/pdf');
                     const fallbackEvSrc = ev.id ? `api/actividades_contratista_api.php?action=ver_evidencia&id=${ev.id}` : '';
                     const evSrc = rawEv ? (isDataUri ? rawEv : `${rawEv}?v=${Date.now()}`) : fallbackEvSrc;
+
+                    if (isPdf) {
+                        const pdfUrl = fallbackEvSrc || evSrc;
+                        return `
+                        <div class="evidencia-card">
+                            <div class="evidencia-pdf-box">
+                                <span class="evidencia-pdf-badge">DOCUMENTO PDF ANEXO</span>
+                                <div style="font-size:8.5px; font-weight:600; color:#1E293B; word-break:break-word;">
+                                    ${escapeHtml(ev.descripcion || `Anexo PDF ${i + 1}`)}
+                                </div>
+                                <a href="${pdfUrl}" target="_blank" rel="noopener" class="evidencia-pdf-link">
+                                    Abrir / Descargar PDF
+                                </a>
+                            </div>
+                            <div class="evidencia-caption">${escapeHtml(ev.descripcion || `Anexo documental PDF ${i + 1}`)}</div>
+                        </div>
+                        `;
+                    }
+
                     return `
                     <div class="evidencia-card">
                         <img src="${evSrc}" data-fallback-src="${fallbackEvSrc}" alt="Evidencia fotográfica ${i + 1}" onerror="if(this.dataset.fallbackSrc && this.src !== this.dataset.fallbackSrc){this.onerror=null; this.src=this.dataset.fallbackSrc;}">
