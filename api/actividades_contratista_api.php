@@ -207,21 +207,20 @@ function saveSecureBase64Pdf(string $base64Data, string $folder = 'actividades',
         return null;
     }
 
+    // Guardar respaldo en disco si el directorio es escribible, pero devolver
+    // siempre el Data URI para garantizar persistencia total en BD (LONGTEXT)
     $uploadDir = __DIR__ . '/../uploads/' . $folder . '/';
     if (!is_dir($uploadDir)) {
         @mkdir($uploadDir, 0777, true);
     }
-    @chmod($uploadDir, 0777);
-
-    $safeName = $folder . '_' . bin2hex(random_bytes(16)) . '.pdf';
-    $targetPath = $uploadDir . $safeName;
-
-    if (@file_put_contents($targetPath, $data) !== false) {
-        @chmod($targetPath, 0666);
-        return 'uploads/' . $folder . '/' . $safeName;
+    if (is_dir($uploadDir)) {
+        @chmod($uploadDir, 0777);
+        $safeName = $folder . '_' . bin2hex(random_bytes(16)) . '.pdf';
+        @file_put_contents($uploadDir . $safeName, $data);
+        @chmod($uploadDir . $safeName, 0666);
     }
 
-    return null;
+    return 'data:application/pdf;base64,' . base64_encode($data);
 }
 
 // Helper unificado para guardar evidencias (imágenes o PDF)
@@ -807,13 +806,37 @@ try {
             $actas = $stmt->fetchAll();
 
             $stmtPersona = $pdo->prepare("
-                SELECT nombres_apellidos, numero_documento, telefono, correo, dependencia, cargo, tipo_vinculacion 
+                SELECT id, nombres_apellidos, numero_documento, telefono, correo, dependencia, cargo, tipo_vinculacion,
+                       CASE WHEN firma_digital IS NOT NULL AND firma_digital != '' THEN 1 ELSE 0 END AS tiene_firma
                 FROM actividades_contratistas 
                 WHERE numero_documento = ?
                 LIMIT 1
             ");
             $stmtPersona->execute([$doc]);
             $persona = $stmtPersona->fetch();
+
+            if ($persona) {
+                $persona['tiene_firma'] = (bool)$persona['tiene_firma'];
+                $persona['firma_ref_tipo'] = 'contratista';
+                $persona['firma_ref_id'] = (int)$persona['id'];
+            } else {
+                $stmtPartP = $pdo->prepare("
+                    SELECT id, nombres_apellidos, numero_documento, telefono, correo,
+                           entidad_dependencia AS dependencia, cargo, tipo_vinculacion,
+                           CASE WHEN firma_digital IS NOT NULL AND firma_digital != '' THEN 1 ELSE 0 END AS tiene_firma
+                    FROM actividades_contratista_participantes
+                    WHERE numero_documento = ?
+                    ORDER BY (firma_digital IS NOT NULL AND firma_digital != '') DESC, id DESC
+                    LIMIT 1
+                ");
+                $stmtPartP->execute([$doc]);
+                $persona = $stmtPartP->fetch();
+                if ($persona) {
+                    $persona['tiene_firma'] = (bool)$persona['tiene_firma'];
+                    $persona['firma_ref_tipo'] = 'participante';
+                    $persona['firma_ref_id'] = (int)$persona['id'];
+                }
+            }
 
             jsonResponse([
                 'success' => true,
@@ -1316,6 +1339,146 @@ try {
             jsonResponse([
                 'success' => true,
                 'message' => "El acta {$cod} y todos sus registros asociados fueron eliminados definitivamente."
+            ]);
+            break;
+
+        // 15. REGISTRAR O ACTUALIZAR FIRMA POR CÉDULA (DESDE CONSULTA DE ACTAS)
+        case 'actualizar_firma_cedula':
+            if ($method !== 'POST') {
+                jsonResponse(['success' => false, 'message' => 'Método no permitido'], 405);
+            }
+
+            $input = json_decode(file_get_contents('php://input'), true);
+            if (!is_array($input)) {
+                $input = $_POST;
+            }
+
+            $doc = cleanStr($input['numero_documento'] ?? '', 30);
+            if ($doc === '' || !preg_match('/^[A-Za-z0-9\-\.]{4,30}$/', $doc)) {
+                jsonResponse(['success' => false, 'message' => 'Número de documento no válido.'], 400);
+            }
+
+            $firmaRaw = $input['firma_digital'] ?? '';
+            if (strpos($firmaRaw, 'data:image') !== 0) {
+                jsonResponse(['success' => false, 'message' => 'Debe dibujar o adjuntar una firma digital válida.'], 400);
+            }
+
+            $firmaOptimizada = saveSecureBase64Image($firmaRaw, 'firmas', 2097152);
+            if (!$firmaOptimizada) {
+                jsonResponse(['success' => false, 'message' => 'No fue posible procesar la firma digital.'], 400);
+            }
+
+            $pdo->beginTransaction();
+            $stmtUpdC = $pdo->prepare("UPDATE actividades_contratistas SET firma_digital = ?, updated_at = NOW() WHERE numero_documento = ?");
+            $stmtUpdC->execute([$firmaOptimizada, $doc]);
+            $filasC = $stmtUpdC->rowCount();
+
+            $stmtUpdP = $pdo->prepare("UPDATE actividades_contratista_participantes SET firma_digital = ? WHERE numero_documento = ?");
+            $stmtUpdP->execute([$firmaOptimizada, $doc]);
+            $filasP = $stmtUpdP->rowCount();
+            $pdo->commit();
+
+            if ($filasC === 0 && $filasP === 0) {
+                // Verificar si el documento existe pero tenía exactamente la misma firma
+                $stmtEx = $pdo->prepare("SELECT 1 FROM actividades_contratistas WHERE numero_documento = ? UNION SELECT 1 FROM actividades_contratista_participantes WHERE numero_documento = ? LIMIT 1");
+                $stmtEx->execute([$doc, $doc]);
+                if (!$stmtEx->fetchColumn()) {
+                    jsonResponse(['success' => false, 'message' => 'No se encontró ningún registro asociado a ese número de documento.'], 404);
+                }
+            }
+
+            jsonResponse([
+                'success' => true,
+                'message' => 'Firma digital guardada y actualizada exitosamente en la base de datos y en sus actas.'
+            ]);
+            break;
+
+        // 16. MIGRAR ARCHIVOS DE UPLOADS/ A BASE DE DATOS (LONGTEXT) PARA BLINDAJE TOTAL
+        case 'migrar_uploads_a_bd':
+            if ($method !== 'POST') {
+                jsonResponse(['success' => false, 'message' => 'Método no permitido'], 405);
+            }
+
+            require_once __DIR__ . '/despacho_auth.php';
+            verifyDespachoSession($pdo, true);
+            ensureEvidenciaLongtext($pdo);
+
+            $resumen = [
+                'contratistas' => ['migrados' => 0, 'faltantes' => 0],
+                'participantes' => ['migrados' => 0, 'faltantes' => 0],
+                'evidencias' => ['migrados' => 0, 'faltantes' => 0]
+            ];
+
+            // 1. Firmas de contratistas
+            $rowsC = $pdo->query("SELECT id, firma_digital FROM actividades_contratistas WHERE firma_digital LIKE 'uploads/%'")->fetchAll();
+            $stmtUpdC = $pdo->prepare("UPDATE actividades_contratistas SET firma_digital = ? WHERE id = ?");
+            foreach ($rowsC as $r) {
+                $abs = __DIR__ . '/../' . $r['firma_digital'];
+                if (!is_file($abs) || !is_readable($abs)) {
+                    $resumen['contratistas']['faltantes']++;
+                    continue;
+                }
+                $bin = @file_get_contents($abs);
+                $mime = mime_content_type($abs) ?: 'image/png';
+                if ($bin !== false && strlen($bin) > 0) {
+                    $b64 = 'data:' . $mime . ';base64,' . base64_encode($bin);
+                    $opt = saveSecureBase64Image($b64, 'firmas', 2097152) ?: $b64;
+                    $stmtUpdC->execute([$opt, $r['id']]);
+                    $resumen['contratistas']['migrados']++;
+                }
+            }
+
+            // 2. Firmas de participantes
+            $rowsP = $pdo->query("SELECT id, firma_digital FROM actividades_contratista_participantes WHERE firma_digital LIKE 'uploads/%'")->fetchAll();
+            $stmtUpdP = $pdo->prepare("UPDATE actividades_contratista_participantes SET firma_digital = ? WHERE id = ?");
+            foreach ($rowsP as $r) {
+                $abs = __DIR__ . '/../' . $r['firma_digital'];
+                if (!is_file($abs) || !is_readable($abs)) {
+                    $resumen['participantes']['faltantes']++;
+                    continue;
+                }
+                $bin = @file_get_contents($abs);
+                $mime = mime_content_type($abs) ?: 'image/png';
+                if ($bin !== false && strlen($bin) > 0) {
+                    $b64 = 'data:' . $mime . ';base64,' . base64_encode($bin);
+                    $opt = saveSecureBase64Image($b64, 'firmas', 2097152) ?: $b64;
+                    $stmtUpdP->execute([$opt, $r['id']]);
+                    $resumen['participantes']['migrados']++;
+                }
+            }
+
+            // 3. Evidencias (fotos y PDF)
+            $rowsE = $pdo->query("SELECT id, archivo_url FROM actividades_contratista_evidencias WHERE archivo_url LIKE 'uploads/%'")->fetchAll();
+            $stmtUpdE = $pdo->prepare("UPDATE actividades_contratista_evidencias SET archivo_url = ? WHERE id = ?");
+            foreach ($rowsE as $r) {
+                $abs = __DIR__ . '/../' . $r['archivo_url'];
+                if (!is_file($abs) || !is_readable($abs)) {
+                    $resumen['evidencias']['faltantes']++;
+                    continue;
+                }
+                $bin = @file_get_contents($abs);
+                if ($bin === false || strlen($bin) === 0) continue;
+                $isPdf = strtolower(pathinfo($abs, PATHINFO_EXTENSION)) === 'pdf';
+                if ($isPdf) {
+                    $dataUri = 'data:application/pdf;base64,' . base64_encode($bin);
+                } else {
+                    $mime = mime_content_type($abs) ?: 'image/jpeg';
+                    $b64 = 'data:' . $mime . ';base64,' . base64_encode($bin);
+                    $dataUri = saveSecureBase64Image($b64, 'actividades', 8388608) ?: $b64;
+                }
+                $stmtUpdE->execute([$dataUri, $r['id']]);
+                $resumen['evidencias']['migrados']++;
+            }
+
+            jsonResponse([
+                'success' => true,
+                'resumen' => $resumen,
+                'message' => sprintf(
+                    'Migración completada: %d firmas de contratistas, %d firmas de participantes y %d evidencias guardadas en la base de datos.',
+                    $resumen['contratistas']['migrados'],
+                    $resumen['participantes']['migrados'],
+                    $resumen['evidencias']['migrados']
+                )
             ]);
             break;
 

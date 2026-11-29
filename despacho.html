@@ -877,6 +877,7 @@
                     <a href="registrar_actividad.html" target="_blank" class="btn btn-primary">+ Registrar Nueva Actividad</a>
                     <a href="consultar_actas.html" target="_blank" class="btn btn-outline">Consultar por Cédula</a>
                     <button type="button" class="btn btn-outline" onclick="exportarExcelActividades()">Exportar Excel</button>
+                    <button type="button" class="btn btn-outline" id="btn-migrar-uploads" onclick="migrarUploadsABd()">Migrar Archivos a BD</button>
                     <button type="button" class="btn btn-outline" onclick="cargarActividadesPanel()">Actualizar</button>
                 </div>
             </div>
@@ -1064,6 +1065,7 @@
                                     <option value="Directivo">Directivo</option>
                                     <option value="Técnico/Tecnólogo">Técnico/Tecnólogo</option>
                                     <option value="Auxiliar">Auxiliar</option>
+                                    <option value="Bachiller">Bachiller</option>
                                     <option value="Comunidad">Comunidad / Ciudadano</option>
                                 </select>
                             </div>
@@ -1074,6 +1076,7 @@
                                 <label class="form-label" for="ga-part-vinculacion">Tipo de Vinculación *</label>
                                 <select id="ga-part-vinculacion" class="input-ctrl" required>
                                     <option value="Contratista" selected>Contratista</option>
+                                    <option value="Bachiller">Bachiller</option>
                                     <option value="Carrera">Carrera</option>
                                     <option value="Provisional">Provisional</option>
                                     <option value="Libre Nombramiento">Libre Nombramiento</option>
@@ -4087,6 +4090,36 @@
             } finally {
                 btn.disabled = false;
                 btn.textContent = 'Sí, eliminar acta definitivamente';
+            }
+        }
+
+        async function migrarUploadsABd() {
+            const btn = document.getElementById('btn-migrar-uploads');
+            if (!confirm('Este proceso copiará todas las firmas, fotografías y anexos PDF que aún estén en la carpeta uploads/ hacia la base de datos para que nunca se pierdan. ¿Desea continuar?')) {
+                return;
+            }
+            if (btn) {
+                btn.disabled = true;
+                btn.textContent = 'Migrando a BD...';
+            }
+            try {
+                const res = await fetch('api/actividades_contratista_api.php?action=migrar_uploads_a_bd', {
+                    method: 'POST',
+                    credentials: 'same-origin'
+                });
+                const json = await res.json();
+                alert(json.message || (json.success ? 'Migración completada.' : 'No se pudo completar la migración.'));
+                if (json.success) {
+                    cargarActividadesPanel();
+                }
+            } catch (err) {
+                console.error(err);
+                alert('Error de comunicación al migrar los archivos a la base de datos.');
+            } finally {
+                if (btn) {
+                    btn.disabled = false;
+                    btn.textContent = 'Migrar Archivos a BD';
+                }
             }
         }
 

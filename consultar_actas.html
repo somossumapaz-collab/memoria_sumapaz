@@ -389,6 +389,17 @@
                     <span id="p-dep">-</span>
                 </div>
             </div>
+
+            <div style="margin-top:0.85rem; padding-top:0.85rem; border-top:1px solid #EEF1F4; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem;">
+                <div style="display:flex; align-items:center; gap:0.75rem; flex-wrap:wrap;">
+                    <span style="font-size:0.8rem; font-weight:700; color:var(--text-dark);">Firma Digital:</span>
+                    <span id="p-firma-estado" class="tag tag-neutral">Sin firma registrada</span>
+                    <img id="p-firma-img" style="max-height:44px; display:none; border:1px solid #E3E6EA; border-radius:6px; background:#FFFFFF; padding:2px;" alt="Firma registrada">
+                </div>
+                <button type="button" id="btn-abrir-firma-modal" class="btn btn-outline btn-sm" onclick="abrirModalActualizarFirma()">
+                    Registrar Firma
+                </button>
+            </div>
         </section>
 
         <!-- LISTADO DE ACTAS -->
@@ -405,6 +416,34 @@
             </div>
         </section>
     </main>
+
+    <!-- MODAL REGISTRAR / ACTUALIZAR FIRMA DIGITAL -->
+    <div id="modal-actualizar-firma" style="display:none; position:fixed; inset:0; background:rgba(15,23,42,0.55); z-index:1000; align-items:center; justify-content:center; padding:1rem;" onclick="if(event.target===this) cerrarModalActualizarFirma()">
+        <div style="background:#FFFFFF; border-radius:14px; max-width:540px; width:100%; border:1px solid #E3E6EA; box-shadow:0 20px 50px rgba(15,23,42,0.22); overflow:hidden;">
+            <div style="padding:1rem 1.25rem; border-bottom:1px solid #EEF1F4; display:flex; justify-content:space-between; align-items:center;">
+                <div>
+                    <h3 style="margin:0; font-size:1.05rem; color:var(--primary-green-dark);" id="modal-firma-titulo">Registrar Firma Digital</h3>
+                    <div class="muted" style="font-size:0.78rem; margin-top:2px;" id="modal-firma-subtitulo">Documento</div>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" onclick="cerrarModalActualizarFirma()">Cerrar</button>
+            </div>
+            <div style="padding:1.25rem;">
+                <p class="muted" style="font-size:0.83rem; margin:0 0 0.75rem 0;">
+                    Dibuje su firma en el recuadro blanco. Esta firma quedará guardada de forma permanente en la base de datos y se actualizará en sus actas registradas.
+                </p>
+                <canvas id="ca-canvas-firma" style="width:100%; height:150px; border:1px dashed #94A3B8; border-radius:8px; background:#FFFFFF; touch-action:none; cursor:crosshair; display:block;"></canvas>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-top:0.5rem;">
+                    <button type="button" class="btn btn-outline btn-sm" onclick="limpiarCaFirmaCanvas()">Limpiar Trazo</button>
+                    <span class="muted" style="font-size:0.75rem;">Use el mouse o el dedo en pantalla táctil</span>
+                </div>
+                <div id="modal-firma-error" style="display:none; margin-top:0.75rem; padding:0.6rem 0.8rem; border-radius:8px; background:var(--danger-bg); border:1px solid var(--danger-border); color:var(--danger); font-size:0.8rem;"></div>
+                <div style="display:flex; justify-content:flex-end; gap:0.5rem; margin-top:1.15rem;">
+                    <button type="button" class="btn btn-outline" onclick="cerrarModalActualizarFirma()">Cancelar</button>
+                    <button type="button" id="btn-guardar-firma-cedula" class="btn btn-primary" onclick="guardarFirmaPorCedula()">Guardar Firma</button>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <script>
         document.addEventListener('DOMContentLoaded', () => {
@@ -448,12 +487,37 @@
                 // Persona
                 const cardPersona = document.getElementById('card-persona');
                 if (json.persona) {
+                    personaActualDoc = json.persona.numero_documento || doc;
+                    personaActualTieneFirma = Boolean(json.persona.tiene_firma);
                     cardPersona.style.display = 'block';
                     document.getElementById('p-nombre').textContent = json.persona.nombres_apellidos || '-';
-                    document.getElementById('p-doc').textContent = json.persona.numero_documento || doc;
+                    document.getElementById('p-doc').textContent = personaActualDoc;
                     document.getElementById('p-cargo').textContent = `${json.persona.cargo || 'Profesional'} - ${json.persona.tipo_vinculacion || 'Contratista'}`;
                     document.getElementById('p-dep').textContent = json.persona.dependencia || 'Alcaldía Local de Sumapaz';
+
+                    const firmaEstado = document.getElementById('p-firma-estado');
+                    const firmaImg = document.getElementById('p-firma-img');
+                    const btnFirma = document.getElementById('btn-abrir-firma-modal');
+                    if (personaActualTieneFirma && json.persona.firma_ref_id) {
+                        firmaEstado.className = 'tag';
+                        firmaEstado.textContent = 'Firma registrada';
+                        firmaImg.src = `api/actividades_contratista_api.php?action=ver_firma&tipo=${encodeURIComponent(json.persona.firma_ref_tipo || 'contratista')}&id=${json.persona.firma_ref_id}&v=${Date.now()}`;
+                        firmaImg.style.display = 'inline-block';
+                        firmaImg.onerror = () => {
+                            firmaImg.style.display = 'none';
+                            firmaEstado.className = 'tag tag-warn';
+                            firmaEstado.textContent = 'Firma pendiente de actualizar';
+                        };
+                        btnFirma.textContent = 'Actualizar Firma';
+                    } else {
+                        firmaEstado.className = 'tag tag-warn';
+                        firmaEstado.textContent = 'Sin firma registrada';
+                        firmaImg.style.display = 'none';
+                        btnFirma.textContent = 'Registrar Firma';
+                    }
                 } else {
+                    personaActualDoc = '';
+                    personaActualTieneFirma = false;
                     cardPersona.style.display = 'none';
                 }
 
@@ -544,6 +608,131 @@
             el.textContent = msg;
             el.style.display = 'block';
             el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        let personaActualDoc = '';
+        let personaActualTieneFirma = false;
+        let caCanvasInicializado = false;
+        let caCanvasDibujado = false;
+
+        function initCaFirmaCanvas() {
+            const canvas = document.getElementById('ca-canvas-firma');
+            if (!canvas) return;
+            const rect = canvas.getBoundingClientRect();
+            if (rect.width > 0 && (canvas.width !== Math.floor(rect.width) || !caCanvasInicializado)) {
+                canvas.width = Math.floor(rect.width);
+                canvas.height = 150;
+            }
+            if (caCanvasInicializado) return;
+            caCanvasInicializado = true;
+
+            const ctx = canvas.getContext('2d');
+            ctx.strokeStyle = '#0F172A';
+            ctx.lineWidth = 2.2;
+            ctx.lineCap = 'round';
+            ctx.lineJoin = 'round';
+
+            let dibujando = false;
+            const getPos = (ev) => {
+                const r = canvas.getBoundingClientRect();
+                const touch = ev.touches ? ev.touches[0] : ev;
+                return {
+                    x: (touch.clientX - r.left) * (canvas.width / r.width),
+                    y: (touch.clientY - r.top) * (canvas.height / r.height)
+                };
+            };
+
+            const start = (ev) => {
+                dibujando = true;
+                caCanvasDibujado = true;
+                const p = getPos(ev);
+                ctx.beginPath();
+                ctx.moveTo(p.x, p.y);
+            };
+            const move = (ev) => {
+                if (!dibujando) return;
+                ev.preventDefault();
+                const p = getPos(ev);
+                ctx.lineTo(p.x, p.y);
+                ctx.stroke();
+            };
+            const end = () => { dibujando = false; };
+
+            canvas.addEventListener('mousedown', start);
+            canvas.addEventListener('mousemove', move);
+            window.addEventListener('mouseup', end);
+            canvas.addEventListener('touchstart', start, { passive: false });
+            canvas.addEventListener('touchmove', move, { passive: false });
+            canvas.addEventListener('touchend', end);
+        }
+
+        function limpiarCaFirmaCanvas() {
+            const canvas = document.getElementById('ca-canvas-firma');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            caCanvasDibujado = false;
+        }
+
+        function abrirModalActualizarFirma() {
+            if (!personaActualDoc) return;
+            document.getElementById('modal-firma-titulo').textContent = personaActualTieneFirma ? 'Actualizar Firma Digital' : 'Registrar Firma Digital';
+            document.getElementById('modal-firma-subtitulo').textContent = `Documento: ${personaActualDoc}`;
+            document.getElementById('modal-firma-error').style.display = 'none';
+            document.getElementById('modal-actualizar-firma').style.display = 'flex';
+            setTimeout(() => {
+                initCaFirmaCanvas();
+                limpiarCaFirmaCanvas();
+            }, 50);
+        }
+
+        function cerrarModalActualizarFirma() {
+            document.getElementById('modal-actualizar-firma').style.display = 'none';
+        }
+
+        async function guardarFirmaPorCedula() {
+            const errBox = document.getElementById('modal-firma-error');
+            errBox.style.display = 'none';
+
+            if (!caCanvasDibujado) {
+                errBox.textContent = 'Por favor dibuje su firma en el recuadro antes de guardar.';
+                errBox.style.display = 'block';
+                return;
+            }
+
+            const canvas = document.getElementById('ca-canvas-firma');
+            const firmaBase64 = canvas.toDataURL('image/png');
+            const btn = document.getElementById('btn-guardar-firma-cedula');
+            btn.disabled = true;
+            btn.textContent = 'Guardando...';
+
+            try {
+                const res = await fetch('api/actividades_contratista_api.php?action=actualizar_firma_cedula', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        numero_documento: personaActualDoc,
+                        firma_digital: firmaBase64
+                    })
+                });
+                const json = await res.json();
+                if (!json.success) {
+                    errBox.textContent = json.message || 'No se pudo guardar la firma.';
+                    errBox.style.display = 'block';
+                    return;
+                }
+
+                cerrarModalActualizarFirma();
+                mostrarAviso(json.message || 'Firma actualizada exitosamente.', 'success');
+                consultarCedula(personaActualDoc);
+            } catch (err) {
+                console.error(err);
+                errBox.textContent = 'Error de comunicación con el servidor.';
+                errBox.style.display = 'block';
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'Guardar Firma';
+            }
         }
 
         function escapeHtml(str) {
