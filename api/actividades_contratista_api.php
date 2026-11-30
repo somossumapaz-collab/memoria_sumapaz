@@ -363,6 +363,9 @@ try {
                 $firmaRuta = $firmaRaw;
             }
 
+            // Ejecutar DDL de ajuste de columna ANTES de iniciar la transacción (en MySQL, ALTER TABLE hace commit implícito)
+            ensureEvidenciaLongtext($pdo);
+
             $pdo->beginTransaction();
 
             $stmtCheck = $pdo->prepare("SELECT id, firma_digital FROM actividades_contratistas WHERE numero_documento = ?");
@@ -418,7 +421,9 @@ try {
                 }
             }
 
-            $pdo->commit();
+            if ($pdo->inTransaction()) {
+                $pdo->commit();
+            }
 
             jsonResponse([
                 'success' => true,
@@ -455,6 +460,9 @@ try {
             if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $fecha)) {
                 jsonResponse(['success' => false, 'message' => 'La fecha no tiene un formato válido (AAAA-MM-DD).'], 400);
             }
+
+            // Ejecutar DDL de ajuste de columna ANTES de iniciar la transacción (en MySQL, ALTER TABLE hace commit implícito)
+            ensureEvidenciaLongtext($pdo);
 
             $pdo->beginTransaction();
 
@@ -512,11 +520,16 @@ try {
             $desarrollo = cleanStr($input['desarrollo_conclusiones'] ?? '', 10000);
             $casoHola = cleanStr($input['caso_hola'] ?? '70103', 50);
 
-            // Consecutivo único y seguro de acta
+            // Consecutivo único y seguro de acta (basado en el máximo existente para evitar colisiones si se eliminan actas)
             $anio = date('Y', strtotime($fecha));
-            $stmtCount = $pdo->prepare("SELECT COUNT(*) FROM actividades_contratista_reportes WHERE YEAR(fecha) = ?");
-            $stmtCount->execute([$anio]);
-            $numConsecutivo = (int)$stmtCount->fetchColumn() + 1;
+            $prefixAnio = 'ACTA-' . $anio . '-';
+            $stmtMax = $pdo->prepare("
+                SELECT COALESCE(MAX(CAST(SUBSTRING_INDEX(codigo_acta, '-', -1) AS UNSIGNED)), 0)
+                FROM actividades_contratista_reportes
+                WHERE codigo_acta LIKE ?
+            ");
+            $stmtMax->execute([$prefixAnio . '%']);
+            $numConsecutivo = (int)$stmtMax->fetchColumn() + 1;
             $codigoActa = sprintf('ACTA-%s-%04d', $anio, $numConsecutivo);
 
             $stmtRep = $pdo->prepare("
@@ -604,7 +617,6 @@ try {
             // Evidencias fotográficas y anexos PDF
             $evidencias = $input['evidencias'] ?? [];
             if (is_array($evidencias) && !empty($evidencias)) {
-                ensureEvidenciaLongtext($pdo);
                 $stmtEvid = $pdo->prepare("
                     INSERT INTO actividades_contratista_evidencias
                     (reporte_id, archivo_url, descripcion)
@@ -622,7 +634,9 @@ try {
                 }
             }
 
-            $pdo->commit();
+            if ($pdo->inTransaction()) {
+                $pdo->commit();
+            }
 
             jsonResponse([
                 'success' => true,
@@ -1319,12 +1333,17 @@ try {
             $stmtFiles->execute([$reporteId]);
             $rutasEvidencias = $stmtFiles->fetchAll(PDO::FETCH_COLUMN);
 
+            // Ejecutar DDL de ajuste de columna ANTES de iniciar la transacción (en MySQL, ALTER TABLE hace commit implícito)
+            ensureEvidenciaLongtext($pdo);
+
             $pdo->beginTransaction();
             $pdo->prepare("DELETE FROM actividades_contratista_participantes WHERE reporte_id = ?")->execute([$reporteId]);
             $pdo->prepare("DELETE FROM actividades_contratista_compromisos WHERE reporte_id = ?")->execute([$reporteId]);
             $pdo->prepare("DELETE FROM actividades_contratista_evidencias WHERE reporte_id = ?")->execute([$reporteId]);
             $pdo->prepare("DELETE FROM actividades_contratista_reportes WHERE id = ?")->execute([$reporteId]);
-            $pdo->commit();
+            if ($pdo->inTransaction()) {
+                $pdo->commit();
+            }
 
             foreach ($rutasEvidencias as $ruta) {
                 if (is_string($ruta) && strpos($ruta, 'uploads/actividades/') === 0 && strpos($ruta, '..') === false) {
@@ -1368,6 +1387,9 @@ try {
                 jsonResponse(['success' => false, 'message' => 'No fue posible procesar la firma digital.'], 400);
             }
 
+            // Ejecutar DDL de ajuste de columna ANTES de iniciar la transacción (en MySQL, ALTER TABLE hace commit implícito)
+            ensureEvidenciaLongtext($pdo);
+
             $pdo->beginTransaction();
             $stmtUpdC = $pdo->prepare("UPDATE actividades_contratistas SET firma_digital = ?, updated_at = NOW() WHERE numero_documento = ?");
             $stmtUpdC->execute([$firmaOptimizada, $doc]);
@@ -1376,7 +1398,9 @@ try {
             $stmtUpdP = $pdo->prepare("UPDATE actividades_contratista_participantes SET firma_digital = ? WHERE numero_documento = ?");
             $stmtUpdP->execute([$firmaOptimizada, $doc]);
             $filasP = $stmtUpdP->rowCount();
-            $pdo->commit();
+            if ($pdo->inTransaction()) {
+                $pdo->commit();
+            }
 
             if ($filasC === 0 && $filasP === 0) {
                 // Verificar si el documento existe pero tenía exactamente la misma firma
