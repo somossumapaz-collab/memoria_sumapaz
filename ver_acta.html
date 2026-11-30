@@ -8,6 +8,12 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="assets/html2pdf.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script>
+        if (window.pdfjsLib) {
+            window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+        }
+    </script>
     <style>
         * {
             box-sizing: border-box;
@@ -324,6 +330,26 @@
             background: #144A18;
         }
 
+        .anexo-pdf-bloque {
+            margin-top: 0.75rem;
+        }
+
+        .anexo-pdf-paginas {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .anexo-pdf-pagina-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border: 1px solid #000000;
+            background: #FFFFFF;
+            page-break-inside: avoid !important;
+            break-inside: avoid !important;
+        }
+
         .notas-pie {
             font-size: 7.8px;
             line-height: 1.3;
@@ -503,9 +529,9 @@
             </tbody>
         </table>
 
-        <!-- EVIDENCIAS FOTOGRÁFICAS Y ANEXOS -->
+        <!-- EVIDENCIAS FOTOGRÁFICAS (SOLO IMÁGENES) -->
         <div id="seccion-evidencias-wrap" style="display:none;">
-            <div class="seccion-header" id="titulo-seccion-evidencias">EVIDENCIAS FOTOGRÁFICAS Y ANEXOS:</div>
+            <div class="seccion-header" id="titulo-seccion-evidencias">EVIDENCIAS FOTOGRÁFICAS:</div>
             <div class="evidencias-grid" id="grid-evidencias"></div>
         </div>
 
@@ -514,10 +540,14 @@
             <div><strong>NOTA 1:</strong> En caso de ser una reunión virtual se puede anexar el reporte de asistencia generado por las plataformas de reuniones o plataformas que generen formularios.</div>
             <div><strong>NOTA 2:</strong> Agregue o elimine las filas que sean necesarias para registrar los asistentes y los compromisos de la reunión.</div>
         </div>
+
+        <!-- ANEXOS PDF PEGADOS DEBAJO DE NOTA 1 Y NOTA 2 -->
+        <div id="seccion-anexos-pdf-wrap" style="display:none; margin-top: 0.75rem;"></div>
     </main>
 
     <script>
         let actividadData = null;
+        let anexosPdfRenderPromise = Promise.resolve();
 
         document.addEventListener('DOMContentLoaded', () => {
             const params = new URLSearchParams(window.location.search);
@@ -542,6 +572,7 @@
 
                 actividadData = json.data;
                 renderActa(actividadData);
+                await anexosPdfRenderPromise;
                 if (autoDownload) {
                     setTimeout(() => {
                         descargarPDF();
@@ -677,37 +708,27 @@
                 `).join('');
             }
 
-            // Evidencias fotográficas y anexos PDF
+            // Evidencias fotográficas (en este cuadro solo van las imágenes)
             const wrapEvidencias = document.getElementById('seccion-evidencias-wrap');
             const gridEvidencias = document.getElementById('grid-evidencias');
+            const wrapAnexosPdf = document.getElementById('seccion-anexos-pdf-wrap');
             const evidencias = act.evidencias || [];
 
-            if (evidencias.length > 0) {
+            const esPdfEv = (ev) => {
+                const raw = (ev.archivo_url || '').toLowerCase();
+                return raw.endsWith('.pdf') || raw.startsWith('data:application/pdf');
+            };
+
+            const imagenesEv = evidencias.filter(ev => !esPdfEv(ev));
+            const pdfsEv = evidencias.filter(ev => esPdfEv(ev));
+
+            if (imagenesEv.length > 0) {
                 wrapEvidencias.style.display = 'block';
-                gridEvidencias.innerHTML = evidencias.map((ev, i) => {
+                gridEvidencias.innerHTML = imagenesEv.map((ev, i) => {
                     const rawEv = ev.archivo_url || '';
                     const isDataUri = rawEv.startsWith('data:');
-                    const isPdf = rawEv.toLowerCase().endsWith('.pdf') || rawEv.startsWith('data:application/pdf');
                     const fallbackEvSrc = ev.id ? `api/actividades_contratista_api.php?action=ver_evidencia&id=${ev.id}` : '';
                     const evSrc = rawEv ? (isDataUri ? rawEv : `${rawEv}?v=${Date.now()}`) : fallbackEvSrc;
-
-                    if (isPdf) {
-                        const pdfUrl = fallbackEvSrc || evSrc;
-                        return `
-                        <div class="evidencia-card">
-                            <div class="evidencia-pdf-box">
-                                <span class="evidencia-pdf-badge">DOCUMENTO PDF ANEXO</span>
-                                <div style="font-size:8.5px; font-weight:600; color:#1E293B; word-break:break-word;">
-                                    ${escapeHtml(ev.descripcion || `Anexo PDF ${i + 1}`)}
-                                </div>
-                                <a href="${pdfUrl}" target="_blank" rel="noopener" class="evidencia-pdf-link">
-                                    Abrir / Descargar PDF
-                                </a>
-                            </div>
-                            <div class="evidencia-caption">${escapeHtml(ev.descripcion || `Anexo documental PDF ${i + 1}`)}</div>
-                        </div>
-                        `;
-                    }
 
                     return `
                     <div class="evidencia-card">
@@ -715,6 +736,93 @@
                         <div class="evidencia-caption">${escapeHtml(ev.descripcion || `Evidencia fotográfica ${i + 1}`)}</div>
                     </div>
                 `}).join('');
+            } else {
+                wrapEvidencias.style.display = 'none';
+                gridEvidencias.innerHTML = '';
+            }
+
+            // Anexos PDF (debajo de NOTA 1 y NOTA 2, pegando sus páginas directamente)
+            if (pdfsEv.length > 0) {
+                wrapAnexosPdf.style.display = 'block';
+                anexosPdfRenderPromise = renderizarAnexosPdf(pdfsEv, wrapAnexosPdf);
+            } else {
+                wrapAnexosPdf.style.display = 'none';
+                wrapAnexosPdf.innerHTML = '';
+                anexosPdfRenderPromise = Promise.resolve();
+            }
+        }
+
+        async function obtenerBytesPdfEvidencia(ev) {
+            const raw = ev.archivo_url || '';
+            if (raw.startsWith('data:application/pdf;base64,')) {
+                const b64 = raw.split(',')[1] || '';
+                const binStr = atob(b64);
+                const bytes = new Uint8Array(binStr.length);
+                for (let i = 0; i < binStr.length; i++) {
+                    bytes[i] = binStr.charCodeAt(i);
+                }
+                return bytes;
+            }
+            const url = ev.id ? `api/actividades_contratista_api.php?action=ver_evidencia&id=${ev.id}` : raw;
+            const res = await fetch(url, { credentials: 'same-origin' });
+            if (!res.ok) throw new Error('No se pudo cargar el PDF anexo.');
+            const buf = await res.arrayBuffer();
+            return new Uint8Array(buf);
+        }
+
+        async function renderizarAnexosPdf(pdfsEv, container) {
+            container.innerHTML = pdfsEv.map((ev, i) => {
+                const titulo = (ev.descripcion || `Anexo ${i + 1}`).trim();
+                return `
+                    <div class="anexo-pdf-bloque">
+                        <div class="seccion-header">ANEXO: ${escapeHtml(titulo)}</div>
+                        <div class="anexo-pdf-paginas" id="anexo-pdf-paginas-${i}">
+                            <div style="font-size:8.5px; color:#64748B; padding:6px 0;">Cargando páginas del anexo PDF...</div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            if (!window.pdfjsLib) {
+                pdfsEv.forEach((ev, i) => {
+                    const box = document.getElementById(`anexo-pdf-paginas-${i}`);
+                    if (box) box.innerHTML = '<div style="font-size:8.5px; color:#991B1B;">No fue posible cargar el visor PDF en este navegador.</div>';
+                });
+                return;
+            }
+
+            for (let i = 0; i < pdfsEv.length; i++) {
+                const ev = pdfsEv[i];
+                const box = document.getElementById(`anexo-pdf-paginas-${i}`);
+                if (!box) continue;
+
+                try {
+                    const pdfBytes = await obtenerBytesPdfEvidencia(ev);
+                    const pdfDoc = await window.pdfjsLib.getDocument({ data: pdfBytes }).promise;
+                    box.innerHTML = '';
+
+                    for (let pageNum = 1; pageNum <= pdfDoc.numPages; pageNum++) {
+                        const page = await pdfDoc.getPage(pageNum);
+                        const viewport = page.getViewport({ scale: 1.75 });
+                        const canvas = document.createElement('canvas');
+                        canvas.width = viewport.width;
+                        canvas.height = viewport.height;
+                        const ctx = canvas.getContext('2d');
+                        ctx.fillStyle = '#FFFFFF';
+                        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                        await page.render({ canvasContext: ctx, viewport }).promise;
+
+                        const img = document.createElement('img');
+                        img.className = 'anexo-pdf-pagina-img';
+                        img.alt = `${ev.descripcion || 'Anexo'} - Página ${pageNum}`;
+                        img.src = canvas.toDataURL('image/jpeg', 0.92);
+                        box.appendChild(img);
+                    }
+                } catch (err) {
+                    console.error('Error al renderizar anexo PDF:', err);
+                    box.innerHTML = '<div style="font-size:8.5px; color:#991B1B; padding:4px 0;">No fue posible renderizar las páginas de este anexo PDF.</div>';
+                }
             }
         }
 
@@ -828,6 +936,7 @@
                 document.body.style.padding = '0';
                 element.classList.add('pdf-export-mode');
 
+                await anexosPdfRenderPromise;
                 await prepararImagenesParaPDF(element);
                 if (document.fonts && document.fonts.ready) {
                     await document.fonts.ready;
