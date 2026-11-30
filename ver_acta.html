@@ -331,7 +331,25 @@
         }
 
         .anexo-pdf-bloque {
-            margin-top: 0.75rem;
+            margin-top: 1.5rem;
+            padding-top: 1rem;
+            border-top: 2px dashed #94A3B8;
+            page-break-before: always !important;
+            break-before: page !important;
+        }
+
+        .acta-page.pdf-export-mode .anexo-pdf-bloque {
+            margin-top: 0;
+            padding-top: 0;
+            border-top: none;
+        }
+
+        @media print {
+            .anexo-pdf-bloque {
+                margin-top: 0;
+                padding-top: 0;
+                border-top: none;
+            }
         }
 
         .anexo-pdf-paginas {
