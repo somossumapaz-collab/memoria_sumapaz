@@ -21,6 +21,11 @@ try {
         creado_en DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
         INDEX idx_producto (producto_id)
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+    // Columnas para saber de qué productor es el producto calificado
+    $cols = $pdo->query("SHOW COLUMNS FROM ancheta_navidad_calificaciones")->fetchAll(PDO::FETCH_COLUMN);
+    if (!in_array('productor', $cols, true)) {
+        $pdo->exec("ALTER TABLE ancheta_navidad_calificaciones ADD COLUMN productor VARCHAR(80) NULL AFTER producto, ADD COLUMN emprendimiento VARCHAR(80) NULL AFTER productor");
+    }
 } catch (Exception $e) {
     http_response_code(500);
     echo json_encode(['success' => false, 'message' => 'No fue posible preparar la tabla.']);
@@ -50,22 +55,24 @@ if ($method === 'POST') {
         exit;
     }
     $nombre = mb_substr(trim(strip_tags((string)($d['nombre'] ?? $producto))), 0, 60);
+    $productor = mb_substr(trim(strip_tags((string)($d['productor'] ?? ''))), 0, 80);
+    $emprendimiento = mb_substr(trim(strip_tags((string)($d['emprendimiento'] ?? ''))), 0, 80);
     $comentario = mb_substr(trim(strip_tags((string)($d['comentario'] ?? ''))), 0, 600);
     $ipHash = hash('sha256', ($_SERVER['REMOTE_ADDR'] ?? '') . '|ancheta2026');
 
     // Evita envíos repetidos: máximo 3 calificaciones por producto desde la misma conexión en 10 minutos
     $q = $pdo->prepare("SELECT COUNT(*) FROM ancheta_navidad_calificaciones
-                        WHERE producto_id = ? AND ip_hash = ? AND creado_en > (NOW() - INTERVAL 10 MINUTE)");
-    $q->execute([$producto, $ipHash]);
+                        WHERE producto_id = ? AND COALESCE(productor,'') = ? AND ip_hash = ? AND creado_en > (NOW() - INTERVAL 10 MINUTE)");
+    $q->execute([$producto, $productor, $ipHash]);
     if ((int)$q->fetchColumn() >= 3) {
         http_response_code(429);
         echo json_encode(['success' => false, 'message' => 'Ya recibimos tu calificación. ¡Gracias!']);
         exit;
     }
 
-    $st = $pdo->prepare("INSERT INTO ancheta_navidad_calificaciones (producto_id, producto, estrellas, comentario, ip_hash)
-                         VALUES (?, ?, ?, ?, ?)");
-    $st->execute([$producto, $nombre, $estrellas, $comentario !== '' ? $comentario : null, $ipHash]);
+    $st = $pdo->prepare("INSERT INTO ancheta_navidad_calificaciones (producto_id, producto, productor, emprendimiento, estrellas, comentario, ip_hash)
+                         VALUES (?, ?, ?, ?, ?, ?, ?)");
+    $st->execute([$producto, $nombre, $productor ?: null, $emprendimiento ?: null, $estrellas, $comentario !== '' ? $comentario : null, $ipHash]);
     echo json_encode(['success' => true]);
     exit;
 }
