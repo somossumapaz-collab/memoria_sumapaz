@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1c2f25">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Navidad con sabor a Sumapaz | Somos Sumapaz</title>
+<link rel="icon" type="image/png" href="assets/logo_somossumapaz.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1c2f25;--bg2:#223a2e;--ink:#f3ecdc;--soft:#cfc6b2;--gold:#c9a964;--red:#c0464a;--cream:#fbf8f2;--dark:#23332a}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Cardo,Georgia,serif}
+body{overflow-x:hidden}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:1}
+.k{font-family:Montserrat,sans-serif;font-size:10px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold)}
+.ln{width:44px;height:1px;background:var(--gold);margin:16px auto}
+mark{background:#f6e27a;color:#3a3000;padding:0 3px;border-radius:2px}
+
+/* Intro */
+#intro{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px;background:radial-gradient(ellipse at 50% 35%,#2a4637 0%,var(--bg) 70%);transition:opacity .9s ease,transform .9s ease}
+#intro.gone{opacity:0;transform:scale(1.06);pointer-events:none}
+#intro img{width:132px;height:132px;animation:float 4s ease-in-out infinite}
+#intro h1{font-weight:400;font-size:34px;line-height:1.12;margin:18px 0 6px}
+#intro h1 em{color:var(--gold)}
+#intro p{color:var(--soft);font-size:17px;margin:4px 0 30px;max-width:300px}
+.btn{font-family:Montserrat,sans-serif;font-weight:600;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--bg);background:var(--gold);border:0;border-radius:30px;padding:15px 28px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+/* Main */
+main{position:relative;z-index:2;max-width:560px;margin:0 auto;padding:28px 0 60px}
+header{text-align:center;padding:10px 24px 0}
+header img{width:64px}
+header h2{font-weight:400;font-size:28px;margin:10px 0 0;line-height:1.15}
+header h2 em{color:var(--gold)}
+header p{color:var(--soft);font-size:16px;line-height:1.5;margin:12px auto 0;max-width:420px}
+
+/* Map */
+.mapwrap{position:relative;margin:22px 14px 0;border:1px solid rgba(201,169,100,.35);border-radius:18px;background:linear-gradient(#20372b,#1a2c22);overflow:hidden}
+#map{display:block;width:100%;height:auto}
+.vdot{fill:#5d7a66}
+.vlab{font-family:Montserrat,sans-serif;font-size:7px;fill:#8fa597;letter-spacing:.04em}
+.cuenca{font-family:Montserrat,sans-serif;font-size:8px;letter-spacing:.3em;fill:#c9a96488}
+#route{fill:none;stroke:var(--gold);stroke-width:1.6;stroke-dasharray:4 5;stroke-linecap:round;opacity:.9}
+.stop{cursor:pointer}
+.stop circle.halo{fill:#c9a96433;animation:pulse 2.6s ease-out infinite;transform-box:fill-box;transform-origin:center}
+.stop circle.core{fill:var(--gold);stroke:#fff7df;stroke-width:1.2}
+.stop text{font-family:Montserrat,sans-serif;font-size:8.5px;font-weight:600;fill:#f3ecdc}
+.stop.on circle.core{fill:#fff3c4}
+@keyframes pulse{0%{transform:scale(.6);opacity:1}100%{transform:scale(2.2);opacity:0}}
+.tour{display:flex;gap:10px;justify-content:center;padding:14px}
+.legend{font-family:Montserrat,sans-serif;font-size:11px;color:var(--soft);text-align:center;padding:0 20px 14px}
+
+/* Sheet */
+#sheet{position:fixed;left:0;right:0;bottom:0;z-index:15;max-width:560px;margin:0 auto;background:var(--cream);color:var(--dark);border-radius:22px 22px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.35);transform:translateY(105%);transition:transform .45s cubic-bezier(.2,.8,.2,1);max-height:78vh;overflow:auto;padding:10px 22px 28px}
+#sheet.open{transform:none}
+#sheet .grab{width:40px;height:4px;border-radius:2px;background:#d8cdb6;margin:4px auto 12px}
+#sheet .k{color:#a2843f}
+#sheet h3{font-weight:400;font-size:25px;margin:6px 0 2px;line-height:1.15}
+#sheet .sub{font-family:Montserrat,sans-serif;font-size:12px;color:#7a6f5c}
+#sheet p{font-size:17px;line-height:1.55;margin:12px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 6px}
+.chip{font-family:Montserrat,sans-serif;font-size:12px;border:1px solid #c9a964;color:#6b5521;border-radius:20px;padding:7px 12px;background:#fff;cursor:pointer}
+.close{position:absolute;right:14px;top:12px;border:0;background:transparent;font-size:24px;color:#9a8e78;cursor:pointer}
+
+/* Products / ratings */
+section.rate{padding:34px 16px 0}
+section.rate>h2{text-align:center;font-weight:400;font-size:26px;margin:8px 0 4px}
+section.rate>p{text-align:center;color:var(--soft);font-size:16px;margin:0 0 18px}
+.prod{background:var(--cream);color:var(--dark);border-radius:16px;padding:16px 16px 14px;margin:0 0 12px;opacity:0;transform:translateY(16px);transition:all .6s ease}
+.prod.vis{opacity:1;transform:none}
+.prod .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.prod h4{margin:0;font-weight:700;font-size:20px}
+.prod .qty{font-family:Montserrat,sans-serif;font-size:11px;color:#8a7d65;white-space:nowrap}
+.prod .who{font-size:15px;color:#5d5547;margin:4px 0 8px}
+.prod .avg{font-family:Montserrat,sans-serif;font-size:11px;color:#a2843f;min-height:14px}
+.stars{display:flex;gap:4px;margin:8px 0}
+.stars button{border:0;background:none;font-size:30px;line-height:1;color:#d8cdb6;cursor:pointer;padding:0 2px;transition:transform .15s}
+.stars button.on{color:#d4a72c}
+.stars button:active{transform:scale(1.25)}
+.prod textarea{width:100%;border:1px solid #e2d7c1;border-radius:10px;padding:10px;font-family:Cardo,serif;font-size:16px;min-height:62px;resize:vertical;background:#fff}
+.prod .row{display:flex;justify-content:space-between;align-items:center;margin-top:8px;gap:10px}
+.prod .send{font-family:Montserrat,sans-serif;font-weight:600;font-size:11px;letter-spacing:.18em;text-transform:uppercase;border:0;border-radius:22px;background:var(--bg);color:var(--ink);padding:11px 18px;cursor:pointer}
+.prod .send:disabled{opacity:.4}
+.prod .msg{font-family:Montserrat,sans-serif;font-size:12px;color:#3d7a4f}
+.prod.done{outline:2px solid #c9a964}
+footer{text-align:center;padding:36px 24px 10px;color:var(--soft)}
+footer .sg{font-style:italic;font-size:22px;color:var(--gold)}
+footer small{display:block;font-family:Montserrat,sans-serif;font-size:10px;letter-spacing:.24em;text-transform:uppercase;margin-top:8px}
+@media (prefers-reduced-motion:reduce){#intro img,.stop circle.halo{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="snow"></canvas>
+
+<div id="intro">
+  <img src="assets/sello_hecho_en_sumapaz.png" alt="Sello Hecho en Sumapaz">
+  <div class="k" style="margin-top:22px">Navidad 2026</div>
+  <h1>Una Navidad con sabor a <em>Sumapaz</em></h1>
+  <p>Detrás de cada producto de tu ancheta hay una familia, una vereda y una historia.</p>
+  <button class="btn" id="open">Abrir mi regalo</button>
+</div>
+
+<main id="main" aria-hidden="true">
+  <header>
+    <img src="assets/sello_hecho_en_sumapaz.png" alt="">
+    <div class="k" style="margin-top:12px">Del páramo a tu mesa</div>
+    <h2>El recorrido de tu <em>ancheta</em></h2>
+    <p>Sigue la línea dorada: va de vereda en vereda por las cuencas del río Blanco y del río Sumapaz. Toca cada punto para conocer quién hizo tus productos.</p>
+  </header>
+
+  <div class="mapwrap"><svg id="map" viewBox="0 0 400 690" role="img" aria-label="Mapa de veredas de Sumapaz con los productores"></svg></div>
+  <div class="tour"><button class="btn" id="play">Recorrer el camino</button></div>
+  <div class="legend" id="pending"></div>
+
+  <section class="rate" id="calificar">
+    <div class="k" style="text-align:center">Tu opinión cuenta</div>
+    <h2>Califica cada producto</h2>
+    <p>Tu calificación y tu comentario llegan directo a nuestros emprendedores.</p>
+    <div id="prods"></div>
+  </section>
+
+  <footer>
+    <div class="ln"></div>
+    <div class="sg">¡Feliz Navidad y próspero 2027!</div>
+    <small>Alcaldía Local de Sumapaz · Somos Sumapaz</small>
+  </footer>
+</main>
+
+<div id="sheet" role="dialog" aria-modal="true"><button class="close" id="closeSheet" aria-label="Cerrar">×</button><div class="grab"></div><div id="sheetBody"></div></div>
+
+<script>
+/* Las calificaciones se guardan en la base de datos del sitio (api/ancheta_navidad.php). */
+const API_URL = "api/ancheta_navidad.php";
+
+/* Veredas (centroides) */
+const VEREDAS = {
+ "SAN JOSE":[3.80972,-74.373222,"S"],"NUEVA GRANADA":[3.890317,-74.358357,"S"],"CONCEPCION":[3.919775,-74.341899,"S"],
+ "TUNAL ALTO":[3.925264,-74.307252,"S"],"LAGUNITAS":[3.965664,-74.29784,"S"],"TUNAL BAJO":[3.973746,-74.351535,"S"],
+ "LA UNION":[3.985594,-74.363598,"S"],"CHORRERAS":[3.99021,-74.283142,"S"],"SANTO DOMINGO":[4.007551,-74.345253,"S"],
+ "LAS VEGAS":[4.015872,-74.26082,"S"],"SAN JUAN":[4.026197,-74.315937,"S"],"CAPITOLIO":[4.035512,-74.344735,"S"],
+ "EL TOLDO":[4.061871,-74.296845,"S"],"LAS SOPAS":[4.08355,-74.208883,"B"],"LOS RIOS":[4.090123,-74.148196,"B"],
+ "SAN ANTONIO":[4.095611,-74.304144,"S"],"LAS PALMAS":[4.144745,-74.161038,"B"],"LAS ANIMAS":[4.147987,-74.18392,"B"],
+ "LAS AURAS":[4.17221,-74.172912,"B"],"NAZARETH":[4.172532,-74.147001,"B"],"TAQUECITOS":[4.178045,-74.219241,"B"],
+ "PEÑALIZA":[4.184562,-74.130502,"B"],"LAGUNA VERDE":[4.186069,-74.161012,"B"],"RAIZAL":[4.187735,-74.142477,"B"],
+ "SANTA ROSA":[4.200874,-74.189283,"B"],"BETANIA":[4.218452,-74.146157,"B"],"EL ITSMO":[4.231598,-74.176816,"B"],
+ "EL TABACO":[4.264411,-74.152343,"B"]
+};
+
+/* Productos de la ancheta */
+const PRODUCTOS = [
+ {id:"queso",nombre:"Queso",cant:"500 g"},
+ {id:"mantequilla",nombre:"Mantequilla",cant:"125 ml"},
+ {id:"miel",nombre:"Miel",cant:"120 ml"},
+ {id:"polen",nombre:"Polen",cant:"120 ml"},
+ {id:"arequipe",nombre:"Arequipe",cant:"200 g"},
+ {id:"yogur",nombre:"Yogur",cant:"500 ml"},
+ {id:"papa",nombre:"Papa",cant:"500 g"},
+ {id:"sabajon",nombre:"Sabajón",cant:"110 ml"},
+ {id:"chirunza",nombre:"Chirunza",cant:"100 ml"},
+ {id:"jabon",nombre:"Jabón antibacterial",cant:"500 ml"},
+ {id:"arveja",nombre:"Arveja",cant:"250 g"},
+ {id:"huevos",nombre:"Huevos",cant:"15 unidades"}
+];
+
+/* Productores. Lo resaltado en amarillo (<mark>) es lo que falta completar.
+   Si a alguien le falta la vereda, escríbela igual que en la lista VEREDAS y aparecerá en el mapa. */
+const PRODUCTORES = [
+ {nombre:"Rubén Darío Vásquez",lab:"LU",emp:"Manantial del Aseo",vereda:"EL ITSMO",prods:["jabon"],
+  historia:"En la vereda El Istmo, don Rubén Darío Vásquez elabora a mano los productos de Manantial del Aseo. Empezó hace cerca de 20 años, después de una capacitación, y desde entonces prepara en su bodega rural jabones, desengrasantes y otros productos de aseo para las familias de la localidad. Su jabón antibacterial llega hoy a tu mesa."},
+ {nombre:"Clara Bersalid González",lab:"L",emp:"Pasumalac",vereda:"BETANIA",prods:["queso","mantequilla","yogur"],
+  historia:"Aquí, a la entrada del centro poblado de Betania, vive la señora Clara Bersalid González. Con su familia creó Pasumalac: su esposo recoge la leche de productores de varias veredas y ella la transforma en queso campesino, cuajada y mantequilla artesanal de suero y nata. Su emprendimiento también le da trabajo a las familias que le venden la leche."},
+ {nombre:"William Palacios",lab:"R",emp:"William Palacios",vereda:"BETANIA",prods:["arveja"],
+  historia:"En la vereda <mark>[confirmar vereda]</mark>, William Palacios cultiva la arveja de tu ancheta. <mark>[Años sembrando arveja y qué la hace especial]</mark>."},
+ {nombre:"Isaac David Micán",lab:"RU",emp:"Papa nativa de Peñaliza",vereda:"PEÑALIZA",prods:["papa"],
+  historia:"En la vereda Peñaliza, don Isaac David Micán siembra papa nativa. Empezó con apenas una libra de semilla y hoy siembra cada quince días; los compradores de la ciudad le piden más de la que alcanza a cosechar. Abona con compost que él mismo prepara y devuelve al suelo las hojas y los tallos del cultivo."},
+ {nombre:"Cristian Morales",lab:"RD",emp:"Almacén Camp",vereda:"NAZARETH",prods:["yogur"],
+  historia:"En Nazareth, Cristian Morales sacó adelante Almacén Camp. Comenzó comprando queso campesino a los vecinos para venderlo en Bogotá; en 2021 retomó el negocio con muy poco capital y hoy atiende a las familias de Nazareth y Betania, con su propia línea de quesos y yogur, apoyado por sus hermanas."},
+ {nombre:"Diyer Prieto",lab:"LU",emp:"Apisuma · Santuario Apícola Villa María",vereda:"CAPITOLIO",prods:["miel","polen","chirunza"],
+  historia:"En la finca Villa María, vereda Capitolio, Diyer Prieto y su familia cuidan 48 colmenas repartidas en cuatro “santuarios”. Hace unos tres años empezaron con una o dos colmenas; hoy rescatan enjambres que la comunidad iba a quemar o fumigar y enseñan a niños y adultos por qué las abejas son vitales para el páramo."},
+ {nombre:"Germán Rodríguez",lab:"RD",emp:"Gallinas de la Montaña",vereda:"SAN JUAN",prods:["huevos"],
+  historia:"En la vereda San Juan, don Germán Rodríguez y su esposa crían gallinas criollas campesinas a pastoreo. Hace unos cinco años crearon Gallinas de la Montaña, con una idea clara: huevos de páramo, con bienestar animal y alimentación natural."},
+ {nombre:"Nohely Santana",lab:"R",emp:"Apisuma · Manantial de Amor",vereda:"LA UNION",prods:["miel","polen","chirunza"],
+  historia:"Desde 2009, cuando recibió sus primeras colmenas, Nohely Santana cuida abejas en la vereda La Unión. Con más de quince años de experiencia y junto a su familia, produce miel de páramo extraída a mano y polen fresco, y rescata enjambres para que nadie los elimine."},
+ {nombre:"Janeth Motavita",lab:"R",emp:"Lácteos Los Pinos",vereda:"TUNAL ALTO",prods:["mantequilla","sabajon"],
+  historia:"En la vereda Tunal Alto, la señora Janeth Motavita lleva cerca de catorce años con Lácteos Los Pinos. Su familia ordeña y ella transforma la leche en quesos, yogures, mantequilla y sabajón, con recetas tradicionales y mucha creatividad."},
+ {nombre:"Auder Molina",lab:"L",emp:"Procamsu",vereda:"LAS ANIMAS",prods:["queso","arequipe"],
+  historia:"Procamsu nació hacia 2002 con familias de la vereda Las Ánimas, que empezaron haciendo mermeladas con frutas silvestres. Con los años sumaron yogur, quesos y arequipe. Hoy reúne a cerca de 20 familias campesinas que siguen apostándole al trabajo en asociación."},
+ {nombre:"Rodrigo Díaz",emp:"Corposumavida",vereda:null,prods:["queso","mantequilla"],
+  historia:"En la vereda <mark>[vereda]</mark>, Rodrigo Díaz elabora el queso y la mantequilla de Corposumavida. <mark>[Años de experiencia e historia]</mark>."},
+ {nombre:"Viviana Runza",emp:"Apisuma",vereda:null,prods:["miel","polen","chirunza"],
+  historia:"En la vereda <mark>[vereda]</mark>, Viviana Runza hace parte de Apisuma. <mark>[Años en la apicultura e historia]</mark>."}
+];
+
+/* ===== Mapa ===== */
+const NS="http://www.w3.org/2000/svg", svg=document.getElementById('map');
+const X=lon=>20+(lon+74.39)/0.28*360, Y=lat=>20+(4.285-lat)/0.49*650;
+const el=(t,a,p=svg)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
+const title=s=>s.toLowerCase().replace(/(^|\s)\S/g,m=>m.toUpperCase()).replace('Peñaliza','Peñaliza');
+el('text',{x:300,y:40,'text-anchor':'middle',class:'cuenca'}).textContent='RÍO BLANCO';
+el('text',{x:90,y:470,'text-anchor':'middle',class:'cuenca'}).textContent='RÍO SUMAPAZ';
+const vlayer=el('g',{});
+const stops=[], seen={};
+PRODUCTORES.forEach((p,i)=>{ if(!p.vereda||!VEREDAS[p.vereda])return;
+  const [la,lo]=VEREDAS[p.vereda]; const k=p.vereda; seen[k]=(seen[k]||0)+1;
+  const off=(seen[k]-1)*12; stops.push({p,i,x:X(lo)+off,y:Y(la)-off*0.5}); });
+stops.sort((a,b)=>a.y-b.y);
+for(const [n,[la,lo]] of Object.entries(VEREDAS)){
+  const vx=X(lo),vy=Y(la); el('circle',{cx:vx,cy:vy,r:2.2,class:'vdot'},vlayer);
+  if(!stops.some(s=>Math.hypot(s.x-vx,s.y-vy)<34)) el('text',{x:vx+4,y:vy+2.5,class:'vlab'},vlayer).textContent=title(n);
+}
+const d=stops.map((s,j)=>(j?'L':'M')+s.x.toFixed(1)+','+s.y.toFixed(1)).join(' ');
+const route=el('path',{id:'route',d});
+const len=route.getTotalLength(); route.style.strokeDasharray=len; route.style.strokeDashoffset=len;
+stops.forEach((s,j)=>{
+  const g=el('g',{class:'stop',transform:`translate(${s.x},${s.y})`,tabindex:0}); s.g=g;
+  el('circle',{r:7,class:'halo'},g); el('circle',{r:5,class:'core'},g);
+  const lb=s.p.lab||'R', left=lb[0]==='L', dy=lb[1]==='U'?-9:(lb[1]==='D'?9:0);
+  const t=el('text',{x:left?-9:9,y:dy-1,'text-anchor':left?'end':'start'},g); t.textContent=s.p.nombre.split(' ')[0];
+  const t2=el('text',{x:left?-9:9,y:dy+8,'text-anchor':left?'end':'start',style:'font-weight:400;font-size:6.5px;fill:#a9bba9'},g); t2.textContent=title(s.p.vereda);
+  g.addEventListener('click',()=>openSheet(s.p,g)); g.addEventListener('keydown',e=>{if(e.key==='Enter')openSheet(s.p,g)});
+});
+const pend=PRODUCTORES.filter(p=>!p.vereda||!VEREDAS[p.vereda]);
+document.getElementById('pending').innerHTML = pend.length ? 'También hacen parte de tu ancheta: '+pend.map(p=>`<a href="#" data-i="${PRODUCTORES.indexOf(p)}" style="color:#c9a964">${p.nombre}</a>`).join(', ')+'.' : '';
+document.getElementById('pending').addEventListener('click',e=>{const i=e.target.dataset.i;if(i!==undefined){e.preventDefault();openSheet(PRODUCTORES[i])}});
+function drawRoute(ms){route.style.transition=`stroke-dashoffset ${ms}ms ease-in-out`;route.style.strokeDashoffset=0;setTimeout(()=>{route.style.strokeDasharray='4 5';route.style.transition='none';route.style.strokeDashoffset=0},ms+50)}
+
+/* ===== Hoja de productor ===== */
+const sheet=document.getElementById('sheet');
+const pname=id=>PRODUCTOS.find(x=>x.id===id).nombre;
+function openSheet(p,g){
+  document.querySelectorAll('.stop').forEach(x=>x.classList.remove('on')); if(g)g.classList.add('on');
+  const v=p.vereda?'Vereda '+title(p.vereda):'Vereda por confirmar';
+  document.getElementById('sheetBody').innerHTML=`<div class="k">${v}</div><h3>${p.nombre}</h3><div class="sub">${p.emp}</div><p>${p.historia}</p>
+   <div class="k" style="margin-top:14px">En tu ancheta</div><div class="chips">${p.prods.map(id=>`<button class="chip" data-id="${id}">${pname(id)} · calificar</button>`).join('')}</div>`;
+  sheet.classList.add('open');
+}
+document.getElementById('sheetBody').addEventListener('click',e=>{const id=e.target.dataset.id;if(!id)return;sheet.classList.remove('open');
+  const c=document.getElementById('p-'+id);c.scrollIntoView({behavior:'smooth',block:'center'});c.classList.add('done');setTimeout(()=>c.classList.remove('done'),1800)});
+document.getElementById('closeSheet').onclick=()=>sheet.classList.remove('open');
+
+/* ===== Tour animado ===== */
+let touring=false;
+document.getElementById('play').onclick=async()=>{ if(touring)return; touring=true;
+  for(const s of stops){ openSheet(s.p,s.g); await new Promise(r=>setTimeout(r,3800)); if(!touring)break; }
+  sheet.classList.remove('open'); touring=false; };
+sheet.addEventListener('touchstart',()=>{touring=false},{passive:true});
+
+/* ===== Calificaciones ===== */
+const box=document.getElementById('prods');
+const store=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+PRODUCTOS.forEach(pr=>{
+  const quien=PRODUCTORES.filter(p=>p.prods.includes(pr.id));
+  const emps=[...new Set(quien.map(p=>p.emp))].join(' · ');
+  const c=document.createElement('div'); c.className='prod'; c.id='p-'+pr.id;
+  c.innerHTML=`<div class="top"><h4>${pr.nombre}</h4><span class="qty">${pr.cant}</span></div>
+   <div class="who">${emps}</div><div class="avg" id="avg-${pr.id}"></div>
+   <div class="stars">${[1,2,3,4,5].map(n=>`<button data-n="${n}" aria-label="${n} estrellas">★</button>`).join('')}</div>
+   <textarea placeholder="Cuéntanos qué te pareció (opcional)"></textarea>
+   <div class="row"><span class="msg"></span><button class="send" disabled>Enviar</button></div>`;
+  box.appendChild(c);
+  let val=0; const btns=[...c.querySelectorAll('.stars button')], send=c.querySelector('.send'), msg=c.querySelector('.msg'), ta=c.querySelector('textarea');
+  const paint=n=>btns.forEach((b,i)=>b.classList.toggle('on',i<n));
+  btns.forEach(b=>b.onclick=()=>{val=+b.dataset.n;paint(val);send.disabled=false});
+  const prev=store('cal-'+pr.id); if(prev){paint(prev.e);ta.value=prev.c||'';msg.textContent='Ya calificaste este producto ✓'}
+  send.onclick=async()=>{ send.disabled=true; msg.textContent='Enviando…';
+    const data={producto:pr.id,nombre:pr.nombre,estrellas:val,comentario:ta.value.trim().slice(0,600)};
+    store('cal-'+pr.id,{e:val,c:data.comentario});
+    try{ const r=await fetch(API_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}); const j=await r.json();
+      if(!j.success) throw new Error(j.message||'error'); msg.textContent='¡Gracias! Tu calificación fue enviada ✓'; loadAverages(); }
+    catch(e){ msg.textContent='No se pudo enviar. Revisa tu conexión e intenta de nuevo.'; send.disabled=false; return; }
+    c.classList.add('done');
+  };
+});
+async function loadAverages(){ try{ const r=await fetch(API_URL); const j=(await r.json()).promedios||{};
+  for(const id in j){const a=document.getElementById('avg-'+id); if(a&&j[id].n)a.textContent=`★ ${j[id].prom.toFixed(1)} · ${j[id].n} calificaci${j[id].n>1?'ones':'ón'}`} }catch(e){} }
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.prod').forEach(p=>io.observe(p));
+
+/* ===== Intro y nieve ===== */
+document.getElementById('open').onclick=()=>{ document.getElementById('intro').classList.add('gone'); document.getElementById('main').setAttribute('aria-hidden','false');
+  setTimeout(()=>drawRoute(3200),500); loadAverages(); };
+(function(){const cv=document.getElementById('snow'),cx=cv.getContext('2d');if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ let W,H,f=[];const rs=()=>{W=cv.width=innerWidth*devicePixelRatio;H=cv.height=innerHeight*devicePixelRatio;cv.style.width=innerWidth+'px';cv.style.height=innerHeight+'px'};rs();addEventListener('resize',rs);
+ for(let i=0;i<42;i++)f.push({x:Math.random(),y:Math.random(),r:.6+Math.random()*1.8,s:.15+Math.random()*.35,w:Math.random()*6});
+ (function t(){cx.clearRect(0,0,W,H);for(const p of f){p.y+=p.s/H*devicePixelRatio*2.2;p.w+=.01;if(p.y>1)p.y=-.02;
+  cx.beginPath();cx.arc((p.x+Math.sin(p.w)*.01)*W,p.y*H,p.r*devicePixelRatio,0,7);cx.fillStyle='rgba(243,236,220,.55)';cx.fill()}requestAnimationFrame(t)})();})();
+</script>
+</body>
+</html>
