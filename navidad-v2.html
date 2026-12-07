@@ -1,0 +1,1385 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Una navidad con sabor a Sumapaz | N.º 1</title>
+<meta name="description" content="12 familias, 2 cuencas, un páramo. Crónica y calificación de la ancheta navideña campesina de Sumapaz, Localidad 20 de Bogotá.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Una navidad con sabor a Sumapaz">
+<meta property="og:description" content="12 familias, 2 cuencas, un páramo. Esta es la historia de lo que llegó a tu mesa.">
+<meta property="og:image" content="https://productorescampesinos.com/assets/navidad/ancheta_sumapaz.jpg">
+<link rel="preload" as="image" href="assets/navidad/v2/ancheta_sumapaz.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600&family=Instrument+Serif:ital@0;1&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F3EDE1;
+    --paper-alt: #EAE2D2;
+    --paper-input: #FAF6ED;
+    --ink: #2F4A2A;
+    --ink-soft: #435B3E;
+    --achiote: #A23B2A;
+    --ocre: #B08A3E;
+    --cream-ink: #F3EDE1;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 17px;
+    line-height: 1.48;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: inherit; }
+
+  .wrap {
+    max-width: 620px;
+    margin: 0 auto;
+    padding: 0 22px;
+  }
+  .kicker {
+    font-family: 'IBM Plex Sans Condensed', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .folio-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(47, 74, 42, 0.26);
+    margin-bottom: 18px;
+    color: var(--ink-soft);
+  }
+  .folio-num { color: var(--achiote); font-weight: 600; }
+
+  /* Subtle fade-in (200ms, no bounce) */
+  .reveal { opacity: 0; transition: opacity 200ms ease-out; }
+  .reveal.in { opacity: 1; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1; transition: none; }
+  }
+
+  /* Snow canvas only over cover & back cover */
+  #snow {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 40;
+    opacity: 0;
+    transition: opacity 200ms ease;
+  }
+  #snow.active { opacity: 1; }
+
+  /* ===== 0. PORTADA ===== */
+  #portada {
+    background: var(--ink);
+    color: var(--cream-ink);
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+  }
+  .cover-folio {
+    padding: 15px 22px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(243, 237, 225, 0.22);
+    color: rgba(243, 237, 225, 0.88);
+    max-width: 620px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  .cover-media {
+    position: relative;
+    width: 100%;
+    max-width: 620px;
+    margin: 0 auto;
+    height: 55svh;
+    min-height: 360px;
+    max-height: 520px;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(176, 138, 62, 0.45);
+  }
+  .cover-media img.hero-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 48%;
+    display: block;
+  }
+  /* Logo integrado directamente sobre el fondo verde oscuro, sin recuadro */
+  .cover-seal {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+    pointer-events: none;
+    filter: drop-shadow(0 1px 4px rgba(15, 25, 13, 0.45));
+  }
+  .cover-body {
+    max-width: 620px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 22px 22px 26px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 18px;
+  }
+  .cover-title {
+    margin: 0;
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: clamp(42px, 11.2vw, 58px);
+    line-height: 0.98;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    color: var(--cream-ink);
+    text-align: left;
+  }
+  .cover-title em { font-style: italic; color: #E8D5B0; }
+  .cover-sumario {
+    margin: 12px 0 0;
+    font-size: 17px;
+    line-height: 1.45;
+    color: rgba(243, 237, 225, 0.9);
+    text-align: left;
+    max-width: 36ch;
+  }
+  .cover-cta {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-family: 'IBM Plex Sans Condensed', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--cream-ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--achiote);
+    align-self: flex-start;
+  }
+
+  /* ===== CAPÍTULOS DE PAPEL ===== */
+  .chapter-sec {
+    padding: 16px 0 14px;
+    border-bottom: 1px solid rgba(47, 74, 42, 0.16);
+  }
+  h2.ed-h2 {
+    margin: 0 0 8px;
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: clamp(27px, 7.4vw, 36px);
+    line-height: 1.03;
+    font-weight: 400;
+    color: var(--ink);
+    text-align: left;
+  }
+  .dropcap::first-letter {
+    float: left;
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: 48px;
+    line-height: 0.82;
+    padding: 4px 10px 0 0;
+    color: var(--achiote);
+    font-weight: 400;
+  }
+  .ed-p {
+    margin: 0 0 8px;
+    text-align: left;
+    max-width: 100%;
+  }
+  .ed-sign {
+    margin: 18px 0 0;
+    font-family: 'IBM Plex Sans Condensed', sans-serif;
+    font-size: 12.5px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--achiote);
+    font-weight: 600;
+  }
+
+  /* ===== 2. LÁMINA DE ATLAS ===== */
+  .atlas-frame {
+    border: 1px solid rgba(47, 74, 42, 0.25);
+    background: var(--paper-alt);
+    padding: 12px 10px 8px;
+    margin: 14px 0 10px;
+  }
+  #map svg { width: 100%; max-height: 310px; height: auto; display: block; }
+  .cuenca {
+    font-family: 'IBM Plex Sans Condensed', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    fill: rgba(47, 74, 42, 0.65);
+    font-weight: 600;
+  }
+  .vdot { fill: rgba(47, 74, 42, 0.45); }
+  .vlab {
+    font-family: 'IBM Plex Sans Condensed', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    fill: rgba(47, 74, 42, 0.78);
+  }
+  .route {
+    fill: none;
+    stroke: var(--achiote);
+    stroke-width: 1.5;
+    stroke-dasharray: 3 4;
+    opacity: 0.72;
+  }
+  .pt-g { cursor: pointer; }
+  .pt { fill: var(--ink); stroke: var(--paper); stroke-width: 1.8; }
+  .pt-g:hover .pt, .pt-g:focus-visible .pt { fill: var(--achiote); }
+  .ptn {
+    font-family: 'IBM Plex Sans Condensed', sans-serif;
+    font-size: 11.5px;
+    font-weight: 600;
+    fill: var(--ink);
+  }
+  .atlas-caption {
+    margin: 8px 0 0;
+    font-size: 14px;
+    font-style: italic;
+    color: var(--ink-soft);
+    line-height: 1.45;
+  }
+
+  /* ===== 3. CRÓNICAS POR OFICIO ===== */
+  .fig-bleed {
+    margin: 8px -22px 10px;
+  }
+  .fig-bleed img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    max-height: 155px;
+    object-fit: cover;
+  }
+  .fig-bleed figcaption, .fig-float figcaption, .fig-diptych figcaption {
+    font-size: 12.5px;
+    font-style: italic;
+    color: var(--ink-soft);
+    margin-top: 4px;
+    padding: 0 22px;
+  }
+  .fig-float figcaption, .fig-diptych figcaption { padding: 0; }
+  .fig-float {
+    float: right;
+    width: 35%;
+    min-width: 112px;
+    max-width: 165px;
+    margin: 2px 0 8px 12px;
+  }
+  .fig-float img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border: 1px solid rgba(176, 138, 62, 0.45);
+  }
+  .fig-diptych {
+    margin: 8px 0 10px;
+  }
+  .diptych-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .diptych-grid img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    max-height: 130px;
+    object-fit: cover;
+    border: 1px solid rgba(176, 138, 62, 0.45);
+  }
+  .clearfix::after { content: ""; display: table; clear: both; }
+
+  .producer-block {
+    padding: 8px 0;
+    border-top: 1px solid rgba(47, 74, 42, 0.18);
+  }
+  .producer-block:first-of-type { border-top: 0; padding-top: 2px; }
+  .producer-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .monogram {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: 17px;
+    color: var(--achiote);
+    border: 1px solid var(--ocre);
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .producer-name {
+    margin: 0;
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: 21px;
+    line-height: 1.06;
+    font-weight: 400;
+  }
+  .producer-meta {
+    font-family: 'IBM Plex Sans Condensed', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-bottom: 5px;
+  }
+  .pull-quote {
+    margin: 8px 0;
+    padding: 6px 0;
+    border-top: 1px solid var(--ocre);
+    border-bottom: 1px solid var(--ocre);
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-style: italic;
+    font-size: 19px;
+    line-height: 1.18;
+    color: var(--achiote);
+  }
+  .cronica-foot {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(47, 74, 42, 0.22);
+    display: flex;
+    justify-content: flex-end;
+  }
+  .cronica-rate-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-family: 'IBM Plex Sans Condensed', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--achiote);
+    text-decoration: none;
+  }
+
+  /* ===== 4. RECUADRO: EL SELLO ===== */
+  .sello-sidebar {
+    background: var(--paper-alt);
+    border: 1px solid rgba(47, 74, 42, 0.28);
+    padding: 20px 18px;
+  }
+  .sello-top {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 12px;
+  }
+  /* Logo integrado directo en el papel sin fondo propio */
+  .sello-top img {
+    width: 68px;
+    height: 68px;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+  .sello-cols {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(47, 74, 42, 0.2);
+  }
+  @media (min-width: 520px) {
+    .sello-cols { grid-template-columns: 1fr 1fr; gap: 18px; }
+  }
+  .sello-col h3 {
+    margin: 0 0 6px;
+    font-family: 'IBM Plex Sans Condensed', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--achiote);
+  }
+  .sello-col ul {
+    margin: 0;
+    padding-left: 16px;
+    font-size: 15.5px;
+    line-height: 1.48;
+  }
+
+  /* ===== 5. TU TURNO: CARTAS A LAS FAMILIAS ===== */
+  .rate-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    margin: 12px 0 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(47, 74, 42, 0.24);
+  }
+  .rate-tab {
+    border: 0;
+    background: transparent;
+    padding: 8px 0;
+    min-height: 44px;
+    font-family: 'IBM Plex Sans Condensed', sans-serif;
+    font-size: 12.5px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+  }
+  .rate-tab.on {
+    color: var(--achiote);
+    font-weight: 600;
+    border-bottom-color: var(--achiote);
+  }
+  .rate-group { display: none; }
+  .rate-group.on { display: block; }
+  .rate-group-title {
+    margin: 22px 0 8px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid var(--ink);
+    font-family: 'IBM Plex Sans Condensed', sans-serif;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--achiote);
+  }
+  .rate-row {
+    padding: 12px 0 14px;
+    border-bottom: 1px solid rgba(47, 74, 42, 0.18);
+  }
+  .rate-row-head {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+  .rate-thumb {
+    width: 48px;
+    height: 60px;
+    object-fit: cover;
+    border: 1px solid rgba(176, 138, 62, 0.45);
+    flex-shrink: 0;
+  }
+  .rate-prod-name {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: 23px;
+    line-height: 1.08;
+    margin: 0;
+  }
+  .rate-prod-meta {
+    font-family: 'IBM Plex Sans Condensed', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-top: 2px;
+  }
+  .label-select {
+    width: 100%;
+    min-height: 44px;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 15.5px;
+    color: var(--ink);
+    background: var(--paper-input);
+    border: 1px solid rgba(47, 74, 42, 0.35);
+    padding: 8px 10px;
+    margin-bottom: 8px;
+  }
+  .stars-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .stars-group { display: flex; gap: 2px; }
+  .star-btn {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: rgba(47, 74, 42, 0.24);
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .star-btn.on { color: var(--achiote); }
+  .skip-btn {
+    min-height: 44px;
+    padding: 0 4px;
+    border: 0;
+    background: transparent;
+    font-family: 'IBM Plex Sans Condensed', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    cursor: pointer;
+  }
+  .skip-btn[aria-pressed="true"] {
+    color: var(--achiote);
+    font-weight: 600;
+  }
+  .row-msg {
+    margin: 4px 0 0;
+    font-size: 14px;
+    color: var(--ink-soft);
+    min-height: 18px;
+  }
+  .row-msg.err { color: var(--achiote); font-weight: 600; }
+
+  .comment-wrap { margin-top: 20px; }
+  .comment-label {
+    display: block;
+    font-family: 'IBM Plex Sans Condensed', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .comment-area {
+    width: 100%;
+    min-height: 76px;
+    padding: 10px 12px;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 16px;
+    color: var(--ink);
+    background: var(--paper-input);
+    border: 1px solid rgba(47, 74, 42, 0.35);
+    resize: vertical;
+  }
+  .send-btn {
+    margin-top: 14px;
+    width: 100%;
+    min-height: 48px;
+    border: 0;
+    background: var(--ink);
+    color: var(--cream-ink);
+    font-family: 'IBM Plex Sans Condensed', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  .send-btn:disabled {
+    background: rgba(47, 74, 42, 0.35);
+    color: rgba(243, 237, 225, 0.9);
+    cursor: default;
+  }
+  .global-status {
+    margin: 12px 0 0;
+    font-size: 15.5px;
+    min-height: 22px;
+    color: var(--ink);
+  }
+  .global-status.err { color: var(--achiote); }
+
+  /* ===== 6. CONTRAPORTADA ===== */
+  #contraportada {
+    background: var(--ink);
+    color: var(--cream-ink);
+    padding: 44px 0 56px;
+    text-align: center;
+    position: relative;
+  }
+  #contraportada h2 {
+    margin: 0 0 12px;
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: clamp(32px, 9vw, 44px);
+    line-height: 1.05;
+    font-weight: 400;
+  }
+  .back-summary {
+    margin: 0 auto 24px;
+    max-width: 34ch;
+    font-size: 16.5px;
+    color: rgba(243, 237, 225, 0.9);
+  }
+  .back-seal {
+    width: 92px;
+    height: 92px;
+    margin: 0 auto 22px;
+    object-fit: contain;
+  }
+  .colofon {
+    margin: 0 auto;
+    max-width: 38ch;
+    padding-top: 16px;
+    border-top: 1px solid rgba(243, 237, 225, 0.24);
+    font-family: 'IBM Plex Sans Condensed', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: rgba(243, 237, 225, 0.78);
+    line-height: 1.5;
+  }
+
+  /* ===== BARRA INFERIOR 48 PX ===== */
+  .bottom-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 48px;
+    background: var(--paper);
+    border-top: 1px solid rgba(47, 74, 42, 0.28);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 22px;
+    z-index: 30;
+    transform: translateY(100%);
+    transition: transform 180ms ease;
+  }
+  .bottom-bar.show { transform: translateY(0); }
+  .bottom-bar a {
+    font-family: 'IBM Plex Sans Condensed', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--achiote);
+    text-decoration: none;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .sr-only {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<!-- 0. PORTADA -->
+<header id="portada">
+  <div class="cover-folio kicker">
+    <span>N.º 1 · Navidad 2026</span>
+    <span>Sumapaz, Localidad 20</span>
+  </div>
+  <div class="cover-media">
+    <img class="hero-photo" src="assets/navidad/v2/ancheta_sumapaz.webp" width="750" height="920" alt="Ancheta campesina de Sumapaz con papas nativas, arvejas desgranadas, queso, lácteos, miel, huevos, jabón artesanal y lazo de Feliz Navidad">
+    <img class="cover-seal" src="assets/navidad/sello_crema.png" width="72" height="72" alt="Sello Hecho en Sumapaz">
+  </div>
+  <div class="cover-body">
+    <div>
+      <h1 class="cover-title">Una navidad con sabor a <em>Sumapaz</em></h1>
+      <p class="cover-sumario">12 familias, 2 cuencas, un páramo. Esta es la historia de lo que llegó a tu mesa.</p>
+    </div>
+    <a href="#carta" class="cover-cta">Empieza a leer ↓</a>
+  </div>
+</header>
+
+<main>
+  <!-- 1. CARTA DEL EDITOR -->
+  <section id="carta" class="chapter-sec reveal">
+    <div class="wrap">
+      <div class="folio-top kicker">
+        <span><span class="folio-num">Carta</span> del editor</span>
+        <span>Pág. 02</span>
+      </div>
+      <p class="ed-p dropcap">Si estás leyendo esto, ya abriste la ancheta. Cada frasco, cada bolsa y cada alimento que ves sobre la mesa viene de la Localidad 20 de Bogotá, donde el trabajo campesino convive con el páramo.</p>
+      <p class="ed-p">Este regalo reúne el oficio de doce familias y asociaciones de las cuencas del río Blanco y del río Sumapaz. En estas páginas cortas te contamos quién hizo cada producto y dejamos un espacio al final para que les cuentes cómo les fue en tu mesa.</p>
+      <p class="ed-sign">Alcaldía Local de Sumapaz</p>
+    </div>
+  </section>
+
+  <!-- 2. DEL PÁRAMO A TU MESA -->
+  <section id="mapa" class="chapter-sec reveal">
+    <div class="wrap">
+      <div class="folio-top kicker">
+        <span><span class="folio-num">Atlas</span> · Del páramo a tu mesa</span>
+        <span>Pág. 03</span>
+      </div>
+      <h2 class="ed-h2">De la vereda a tu mesa</h2>
+      <div class="atlas-frame">
+        <div id="map" role="img" aria-label="Mapa de veredas productoras de Sumapaz"></div>
+      </div>
+      <p class="atlas-caption">Localidad 20 · 2 cuencas · 12 familias. Toca un punto para ir a su crónica.</p>
+      <p class="atlas-caption" id="mapNote"></p>
+    </div>
+  </section>
+
+  <!-- 3. CRÓNICAS POR OFICIO -->
+  <div id="cronicas"></div>
+
+  <!-- 4. RECUADRO: EL SELLO -->
+  <section id="sello" class="chapter-sec reveal">
+    <div class="wrap">
+      <div class="sello-sidebar">
+        <div class="folio-top kicker" style="margin-bottom:14px;">
+          <span><span class="folio-num">Recuadro</span> · El sello</span>
+          <span>Pág. 09</span>
+        </div>
+        <div class="sello-top">
+          <img src="assets/navidad/sello_tinta.png" width="68" height="68" loading="lazy" alt="Sello Hecho en Sumapaz">
+          <div>
+            <h2 class="ed-h2" style="font-size:28px;margin-bottom:4px;" id="selloTitulo">Sello Hecho en Sumapaz</h2>
+            <div class="kicker" style="color:var(--ink-soft);">Alcaldía Local de Sumapaz</div>
+          </div>
+        </div>
+        <p class="ed-p" id="selloDesc" style="margin-bottom:0;"></p>
+        <div class="sello-cols">
+          <div class="sello-col">
+            <h3>Lo que respalda el sello</h3>
+            <ul id="selloRespaldo"></ul>
+          </div>
+          <div class="sello-col">
+            <h3>Lo que cuentan las familias</h3>
+            <ul id="selloFamilias"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. TU TURNO: CARTAS A LAS FAMILIAS -->
+  <section id="calificar" class="chapter-sec reveal">
+    <div class="wrap">
+      <div class="folio-top kicker">
+        <span><span class="folio-num">Tu turno</span> · Cartas a las familias</span>
+        <span>Pág. 10</span>
+      </div>
+      <h2 class="ed-h2">Cuéntales cómo les fue en tu mesa.</h2>
+      <p class="ed-p" style="color:var(--ink-soft);">Tus estrellas y tu nota se guardan en este celular mientras eliges, y se envían directo a las familias productoras.</p>
+
+      <div class="rate-tabs" id="rateTabs" role="tablist" aria-label="Capítulos para calificar"></div>
+      <div id="rateRows"></div>
+
+      <div class="comment-wrap">
+        <label class="comment-label" for="generalComment">Nota para las familias (opcional, se guarda una vez)</label>
+        <textarea class="comment-area" id="generalComment" maxlength="500" placeholder="Cuéntales qué te pareció la ancheta o qué producto disfrutaron más en casa."></textarea>
+      </div>
+
+      <button type="button" class="send-btn" id="sendAllBtn" disabled>Califica al menos un producto</button>
+      <p class="global-status" id="globalStatus" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<!-- 6. CONTRAPORTADA -->
+<footer id="contraportada">
+  <div class="wrap">
+    <h2>Gracias por llevar Sumapaz a tu mesa.</h2>
+    <p class="back-summary" id="finSummary">Aún puedes calificar los productos que recibiste en tu ancheta.</p>
+    <img class="back-seal" src="assets/navidad/sello_crema.png" width="92" height="92" loading="lazy" alt="Sello Hecho en Sumapaz">
+    <p class="colofon">Textos: relatos de las familias productoras. Edición: Alcaldía Local de Sumapaz. Diciembre de 2026.</p>
+  </div>
+</footer>
+
+<!-- BARRA INFERIOR 48 PX -->
+<div class="bottom-bar" id="bottomBar" aria-hidden="true">
+  <span class="kicker" style="color:var(--ink-soft);" id="barProgress">0 de 12 calificados</span>
+  <a href="#calificar">Ir a calificar →</a>
+</div>
+
+<noscript>
+  <div class="wrap" style="padding:24px 22px;border-top:1px solid #2F4A2A;">
+    <h2 class="ed-h2">Familias productoras de Sumapaz</h2>
+    <p>Activa JavaScript para ver el mapa y calificar tus productos.</p>
+    <ul>
+      <li>Clara Bersalid González — Pasumalac (Betania): queso, mantequilla, yogur</li>
+      <li>Janeth Motavita — Lácteos Los Pinos (Tunal Alto): mantequilla, sabajón</li>
+      <li>Cristian Morales — Almacén Camp (Nazareth): yogur</li>
+      <li>Auder Molina — Procamsu (Las Ánimas): queso, arequipe</li>
+      <li>Rodrigo Díaz — Corposumavida: queso, mantequilla</li>
+      <li>Diyer Prieto — Apisuma, Santuario Villa María (Capitolio): miel, polen, chirunza</li>
+      <li>Nohely Santana — Apisuma, Manantial de Amor (La Unión): miel, polen, chirunza</li>
+      <li>Viviana Runza — Apisuma: miel, polen, chirunza</li>
+      <li>Isaac David Micán — Papa nativa de Peñaliza (Peñaliza): papa nativa</li>
+      <li>William Palacios — Emprendimiento familiar: arveja</li>
+      <li>Germán Rodríguez — Gallinas de la Montaña (San Juan): huevos campesinos</li>
+      <li>Rubén Darío Vásquez — Manantial del Aseo (El Istmo): jabón antibacterial</li>
+    </ul>
+  </div>
+</noscript>
+
+<script src="assets/navidad/data.js"></script>
+<script>
+(function(){
+  const API_URL = 'api/ancheta_navidad.php';
+  const STORE_KEY = 'sumapaz_ancheta_2026_v3';
+  const NS = 'http://www.w3.org/2000/svg';
+  const X = lon => 22 + (lon + 74.39) / 0.28 * 318;
+  const Y = lat => 20 + (4.285 - lat) / 0.49 * 650;
+  const svgEl = (t, a, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; };
+  const titleVereda = s => s.toLowerCase().replace(/(^|\s)\S/g, m => m.toUpperCase()).replace('Itsmo','Istmo').replace('Animas','Ánimas').replace('Union','Unión').replace('Jose','José').replace('Concepcion','Concepción').replace('Rios','Ríos');
+  const initials = name => { const w = name.trim().split(/\s+/); return (w[0][0] + (w[w.length - 1][0] || '')).toUpperCase(); };
+  const shortName = n => { const w = n.split(' '); return w[0] + ' ' + (w.length > 3 ? w[2] : w[w.length - 1]); };
+
+  /* 1. Revelado sobrio (200 ms) */
+  const revObs = new IntersectionObserver(entries => {
+    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); revObs.unobserve(en.target); } });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.reveal').forEach(el => revObs.observe(el));
+
+  /* 2. Mapa como lámina de atlas */
+  (function buildMap(){
+    const svg = svgEl('svg', { viewBox: '0 0 400 690' }, document.getElementById('map'));
+    svgEl('text', { x: 295, y: 40, 'text-anchor': 'middle', class: 'cuenca' }, svg).textContent = 'RÍO BLANCO';
+    svgEl('text', { x: 96, y: 472, 'text-anchor': 'middle', class: 'cuenca' }, svg).textContent = 'RÍO SUMAPAZ';
+
+    const pts = [], seen = {}, sinMapa = [];
+    PRODUCTORES.forEach(p => {
+      if (!p.vereda || !VEREDAS[p.vereda]) { sinMapa.push(shortName(p.nombre)); return; }
+      const [la, lo] = VEREDAS[p.vereda];
+      seen[p.vereda] = (seen[p.vereda] || 0) + 1;
+      const o = (seen[p.vereda] - 1) * 12;
+      pts.push({ p, x: X(lo) + o, y: Y(la) - o * 0.5 });
+    });
+
+    for (const [n, [la, lo]] of Object.entries(VEREDAS)) {
+      const vx = X(lo), vy = Y(la);
+      svgEl('circle', { cx: vx, cy: vy, r: 2.3, class: 'vdot' }, svg);
+      if (!pts.some(s => Math.hypot(s.x - vx, s.y - vy) < 38)) {
+        svgEl('text', { x: vx + 6, y: vy + 4, class: 'vlab' }, svg).textContent = titleVereda(n);
+      }
+    }
+
+    const path = svgEl('path', { class: 'route', d: pts.map((s, j) => (j ? 'L' : 'M') + s.x.toFixed(1) + ',' + s.y.toFixed(1)).join(' ') }, svg);
+    const L = path.getTotalLength();
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduceMotion) {
+      path.style.strokeDasharray = L;
+      path.style.strokeDashoffset = L;
+      const io = new IntersectionObserver(e => {
+        if (e[0].isIntersecting) { path.style.transition = 'stroke-dashoffset 2.2s ease-in-out'; path.style.strokeDashoffset = 0; io.disconnect(); }
+      }, { threshold: 0.25 });
+      io.observe(svg);
+    }
+
+    pts.forEach((s, j) => {
+      const g = svgEl('g', { class: 'pt-g', tabindex: '0', role: 'button', 'aria-label': s.p.nombre }, svg);
+      g.setAttribute('transform', `translate(${s.x},${s.y})`);
+      svgEl('circle', { r: 7, class: 'pt' }, g);
+      const lb = s.p.lab || 'R', left = lb[0] === 'L', dy = lb[1] === 'U' ? -10 : (lb[1] === 'D' ? 11 : 0);
+      svgEl('text', { x: left ? -11 : 11, y: dy + 4, 'text-anchor': left ? 'end' : 'start', class: 'ptn' }, g).textContent = (j + 1) + '. ' + s.p.nombre.split(' ')[0];
+      const go = () => {
+        const el = document.getElementById('prod-' + s.p.nombre.toLowerCase().replace(/[^a-z0-9]+/g, '-'));
+        if (el) el.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+      };
+      g.addEventListener('click', go);
+      g.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); go(); } });
+    });
+
+    if (sinMapa.length) {
+      document.getElementById('mapNote').textContent = `En el mapa se ubican ${pts.length} familias por vereda. ${sinMapa.join(', ')} también hacen parte de la Localidad 20 y sus fichas aparecen en las crónicas.`;
+    }
+  })();
+
+  /* 3. Crónicas por oficio */
+  (function buildCronicas(){
+    const host = document.getElementById('cronicas');
+    CAPITULOS.forEach((cap, idx) => {
+      const sec = document.createElement('section');
+      sec.className = 'chapter-sec reveal';
+      sec.id = 'cap-' + cap.id;
+
+      const prodImgs = cap.imgs.map(id => PRODUCTOS.find(p => p.id === id)).filter(Boolean);
+      let mediaHtml = '';
+      if (cap.layout === 'bleed' && prodImgs.length) {
+        mediaHtml = `<figure class="fig-bleed">
+          <img src="${prodImgs[0].img}" width="480" height="600" loading="lazy" alt="${prodImgs[0].alt}">
+          <figcaption>${cap.pie}</figcaption>
+        </figure>`;
+      } else if (cap.layout === 'diptych' && prodImgs.length >= 2) {
+        mediaHtml = `<figure class="fig-diptych">
+          <div class="diptych-grid">
+            <img src="${prodImgs[0].img}" width="480" height="600" loading="lazy" alt="${prodImgs[0].alt}">
+            <img src="${prodImgs[1].img}" width="480" height="600" loading="lazy" alt="${prodImgs[1].alt}">
+          </div>
+          <figcaption>${cap.pie}</figcaption>
+        </figure>`;
+      }
+
+      const fams = cap.productores.map(n => PRODUCTORES.find(p => p.nombre === n)).filter(Boolean);
+      let famsHtml = '';
+      fams.forEach((p, fi) => {
+        const slug = 'prod-' + p.nombre.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+        const metaParts = [];
+        if (p.vereda) metaParts.push('Vereda ' + titleVereda(p.vereda));
+        metaParts.push(p.emp);
+        if (p.historia_pendiente) {
+          const prodsText = p.prods.map(id => PRODUCTOS.find(x => x.id === id)?.nombre).filter(Boolean).join(', ');
+          metaParts.push(prodsText);
+        }
+        const floatMedia = (cap.layout === 'float-right' && fi === 0 && prodImgs.length)
+          ? `<figure class="fig-float"><img src="${prodImgs[0].img}" width="480" height="600" loading="lazy" alt="${prodImgs[0].alt}"><figcaption>${cap.pie}</figcaption></figure>`
+          : '';
+        const quoteHtml = (fi === 0 && p.cita && !p.historia_pendiente)
+          ? `<blockquote class="pull-quote">«${p.cita}»</blockquote>`
+          : '';
+        famsHtml += `<article class="producer-block clearfix" id="${slug}">
+          ${floatMedia}
+          <div class="producer-head">
+            <span class="monogram" aria-hidden="true">${initials(p.nombre)}</span>
+            <h3 class="producer-name">${p.nombre}</h3>
+          </div>
+          <div class="producer-meta">${metaParts.join(' · ')}</div>
+          <p class="ed-p">${p.historia}</p>
+          ${quoteHtml}
+        </article>`;
+      });
+
+      sec.innerHTML = `<div class="wrap">
+        <div class="folio-top kicker">
+          <span><span class="folio-num">${cap.kicker.split('·')[0].trim()}</span> · ${cap.kicker.split('·')[1].trim()}</span>
+          <span>${cap.folio}</span>
+        </div>
+        <h2 class="ed-h2">${cap.titulo}</h2>
+        ${mediaHtml}
+        ${famsHtml}
+        <div class="cronica-foot">
+          <a href="#rate-cap-${cap.id}" class="cronica-rate-link" data-jump-cap="${cap.id}">Califica estos productos →</a>
+        </div>
+      </div>`;
+      host.appendChild(sec);
+      revObs.observe(sec);
+    });
+  })();
+
+  /* 4. Recuadro del sello */
+  (function buildSello(){
+    document.getElementById('selloTitulo').textContent = SELLO_TEXTO.titulo.split('·')[0].trim();
+    document.getElementById('selloDesc').textContent = SELLO_TEXTO.descripcion;
+    const rList = document.getElementById('selloRespaldo');
+    SELLO_TEXTO.respaldo.forEach(t => { const li = document.createElement('li'); li.textContent = t; rList.appendChild(li); });
+    const fList = document.getElementById('selloFamilias');
+    SELLO_TEXTO.familias.forEach(t => { const li = document.createElement('li'); li.textContent = t; fList.appendChild(li); });
+  })();
+
+  /* 5. Tu turno: calificación */
+  function loadState(){
+    try {
+      const raw = localStorage.getItem(STORE_KEY);
+      if (raw) return JSON.parse(raw);
+    } catch (e) {}
+    return { ratings: {}, comment: '', commentSent: false };
+  }
+  function saveState(st){
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(st)); } catch (e) {}
+  }
+
+  const state = loadState();
+  const rateTabs = document.getElementById('rateTabs');
+  const rateRows = document.getElementById('rateRows');
+  let activeRateCap = CAPITULOS[0].id;
+
+  function setRateCap(capId){
+    activeRateCap = capId;
+    rateTabs.querySelectorAll('.rate-tab').forEach(btn => {
+      const on = btn.dataset.cap === capId;
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-selected', String(on));
+    });
+    rateRows.querySelectorAll('.rate-group').forEach(grp => {
+      grp.classList.toggle('on', capId === 'all' || grp.dataset.cap === capId);
+    });
+  }
+
+  [...CAPITULOS.map(c => ({ id: c.id, label: `${c.num}. ${c.kicker.split('·')[1].trim()}` })), { id: 'all', label: 'Todos (12)' }].forEach(t => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'rate-tab';
+    btn.role = 'tab';
+    btn.dataset.cap = t.id;
+    btn.textContent = t.label;
+    btn.addEventListener('click', () => setRateCap(t.id));
+    rateTabs.appendChild(btn);
+  });
+
+  document.querySelectorAll('[data-jump-cap]').forEach(a => {
+    a.addEventListener('click', ev => {
+      ev.preventDefault();
+      setRateCap(a.dataset.jumpCap);
+      document.getElementById('calificar').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+  const generalComment = document.getElementById('generalComment');
+  const sendAllBtn = document.getElementById('sendAllBtn');
+  const globalStatus = document.getElementById('globalStatus');
+  const finSummary = document.getElementById('finSummary');
+  const barProgress = document.getElementById('barProgress');
+
+  if (state.comment) generalComment.value = state.comment;
+  generalComment.addEventListener('input', () => {
+    state.comment = generalComment.value;
+    saveState(state);
+  });
+
+  function updateCounters(){
+    const rated = PRODUCTOS.filter(p => state.ratings[p.id] && state.ratings[p.id].stars >= 1).length;
+    const sentCount = PRODUCTOS.filter(p => state.ratings[p.id] && state.ratings[p.id].sent).length;
+    const pendingSend = PRODUCTOS.filter(p => state.ratings[p.id] && state.ratings[p.id].stars >= 1 && !state.ratings[p.id].sent).length;
+
+    barProgress.textContent = `${rated} de ${PRODUCTOS.length} calificados`;
+
+    if (pendingSend > 0) {
+      sendAllBtn.disabled = false;
+      sendAllBtn.textContent = `Enviar a las familias (${pendingSend})`;
+    } else if (sentCount > 0) {
+      sendAllBtn.disabled = true;
+      sendAllBtn.textContent = 'Todas tus calificaciones están al día';
+    } else {
+      sendAllBtn.disabled = true;
+      sendAllBtn.textContent = 'Califica al menos un producto';
+    }
+
+    finSummary.textContent = sentCount > 0
+      ? `Calificaste ${sentCount} de ${PRODUCTOS.length} productos. Las familias de Sumapaz recibirán tus notas.`
+      : 'Aún puedes calificar los productos que recibiste en tu ancheta.';
+  }
+
+  CAPITULOS.forEach(cap => {
+    const groupWrap = document.createElement('div');
+    groupWrap.className = 'rate-group';
+    groupWrap.dataset.cap = cap.id;
+
+    const groupHeader = document.createElement('div');
+    groupHeader.className = 'rate-group-title';
+    groupHeader.id = 'rate-cap-' + cap.id;
+    groupHeader.textContent = `${cap.num}. ${cap.kicker.split('·')[1].trim()}`;
+    groupWrap.appendChild(groupHeader);
+
+    const prods = PRODUCTOS.filter(p => p.capitulo === cap.id);
+    prods.forEach(p => {
+      const owners = PRODUCTORES.filter(r => r.prods.includes(p.id));
+      const isMulti = owners.length > 1;
+      if (!state.ratings[p.id]) {
+        state.ratings[p.id] = {
+          stars: 0,
+          skip: false,
+          sent: false,
+          labelChoice: isMulti ? '' : owners[0].nombre,
+          productor: isMulti ? null : owners[0].nombre,
+          emp: isMulti ? '' : owners[0].emp
+        };
+      }
+      const cur = state.ratings[p.id];
+
+      const row = document.createElement('div');
+      row.className = 'rate-row';
+      row.dataset.prod = p.id;
+
+      let selectHtml = '';
+      if (isMulti) {
+        const opts = owners.map(o => `<option value="${o.nombre}">${o.emp} — ${shortName(o.nombre)}</option>`).join('');
+        selectHtml = `<select class="label-select" aria-label="Marca en etiqueta de ${p.nombre}">
+          <option value="">¿Qué marca dice tu etiqueta?</option>
+          ${opts}
+          <option value="__UNKNOWN__">No estoy seguro</option>
+        </select>`;
+      }
+
+      row.innerHTML = `<div class="rate-row-head">
+          <img class="rate-thumb" src="${p.img}" width="48" height="60" loading="lazy" alt="${p.alt}">
+          <div>
+            <h3 class="rate-prod-name">${p.nombre}</h3>
+            <div class="rate-prod-meta">${p.cant}${!isMulti ? ' · ' + owners[0].emp : ''}</div>
+          </div>
+        </div>
+        ${selectHtml}
+        <div class="stars-row">
+          <div class="stars-group" role="radiogroup" aria-label="Calificación de ${p.nombre}">
+            ${[1,2,3,4,5].map(n => `<button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="${n} de 5 estrellas" data-n="${n}">★</button>`).join('')}
+          </div>
+          <button type="button" class="skip-btn" aria-pressed="false">Aún no lo pruebo</button>
+        </div>
+        <p class="row-msg" aria-live="polite"></p>`;
+
+      const sel = row.querySelector('.label-select');
+      const starBtns = row.querySelectorAll('.star-btn');
+      const skipBtn = row.querySelector('.skip-btn');
+      const msgEl = row.querySelector('.row-msg');
+
+      if (sel) {
+        sel.value = cur.labelChoice || '';
+        sel.addEventListener('change', () => {
+          cur.labelChoice = sel.value;
+          if (sel.value === '__UNKNOWN__') {
+            cur.productor = null;
+            cur.emp = 'No especificado';
+          } else if (sel.value) {
+            const ow = owners.find(o => o.nombre === sel.value);
+            cur.productor = ow ? ow.nombre : null;
+            cur.emp = ow ? ow.emp : '';
+          } else {
+            cur.productor = null;
+            cur.emp = '';
+          }
+          cur.sent = false;
+          msgEl.classList.remove('err');
+          msgEl.textContent = '';
+          saveState(state);
+          updateCounters();
+        });
+      }
+
+      function paint(){
+        starBtns.forEach(b => {
+          const n = +b.dataset.n;
+          const active = !cur.skip && n <= cur.stars;
+          b.classList.toggle('on', active);
+          b.setAttribute('aria-checked', String(!cur.skip && n === cur.stars));
+        });
+        skipBtn.setAttribute('aria-pressed', String(!!cur.skip));
+        if (cur.sent) {
+          msgEl.classList.remove('err');
+          msgEl.textContent = 'Enviado.';
+        }
+      }
+      paint();
+
+      starBtns.forEach(b => {
+        b.addEventListener('click', () => {
+          if (isMulti && !cur.labelChoice) {
+            msgEl.classList.add('err');
+            msgEl.textContent = 'Elige primero qué marca dice tu etiqueta o "No estoy seguro".';
+            sel.focus();
+            return;
+          }
+          cur.stars = +b.dataset.n;
+          cur.skip = false;
+          cur.sent = false;
+          msgEl.classList.remove('err');
+          msgEl.textContent = '';
+          paint();
+          saveState(state);
+          updateCounters();
+        });
+      });
+
+      skipBtn.addEventListener('click', () => {
+        cur.skip = !cur.skip;
+        if (cur.skip) {
+          cur.stars = 0;
+          cur.sent = false;
+          msgEl.classList.remove('err');
+          msgEl.textContent = 'Marcado para después.';
+        } else {
+          msgEl.textContent = '';
+        }
+        paint();
+        saveState(state);
+        updateCounters();
+      });
+
+      groupWrap.appendChild(row);
+    });
+    rateRows.appendChild(groupWrap);
+  });
+  setRateCap(activeRateCap);
+
+  saveState(state);
+  updateCounters();
+
+  sendAllBtn.addEventListener('click', async () => {
+    const toSend = PRODUCTOS.filter(p => state.ratings[p.id] && state.ratings[p.id].stars >= 1 && !state.ratings[p.id].sent);
+    if (!toSend.length) return;
+
+    // Verificar atribución obligatoria en productos con varios productores
+    for (const p of toSend) {
+      const owners = PRODUCTORES.filter(r => r.prods.includes(p.id));
+      const cur = state.ratings[p.id];
+      if (owners.length > 1 && !cur.labelChoice) {
+        const row = rateRows.querySelector(`[data-prod="${p.id}"]`);
+        const msgEl = row?.querySelector('.row-msg');
+        if (msgEl) {
+          msgEl.classList.add('err');
+          msgEl.textContent = 'Elige qué marca dice tu etiqueta o "No estoy seguro" antes de enviar.';
+        }
+        row?.querySelector('.label-select')?.focus();
+        return;
+      }
+    }
+
+    sendAllBtn.disabled = true;
+    globalStatus.classList.remove('err');
+    globalStatus.textContent = 'Enviando tus notas a las familias...';
+
+    const comentario = (generalComment.value || '').trim();
+    let sentOk = 0, rateLimited = false, netError = false;
+    const recipientNames = new Set();
+
+    for (let i = 0; i < toSend.length; i++) {
+      const p = toSend[i];
+      const cur = state.ratings[p.id];
+      const row = rateRows.querySelector(`[data-prod="${p.id}"]`);
+      const msgEl = row?.querySelector('.row-msg');
+      const sendCommentNow = (!state.commentSent && i === 0 && comentario) ? comentario : '';
+
+      try {
+        const res = await fetch(API_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            producto: p.id,
+            nombre: p.nombre,
+            productor: cur.labelChoice === '__UNKNOWN__' ? null : cur.productor,
+            emprendimiento: cur.emp || null,
+            estrellas: cur.stars,
+            comentario: sendCommentNow
+          })
+        });
+        const j = await res.json().catch(() => ({}));
+        if (res.status === 429) {
+          rateLimited = true;
+          if (msgEl) { msgEl.classList.add('err'); msgEl.textContent = 'Límite temporal de red; guardado en este celular.'; }
+          continue;
+        }
+        if (!res.ok || !j.success) {
+          netError = true;
+          if (msgEl) { msgEl.classList.add('err'); msgEl.textContent = 'No se pudo enviar ahora; guardado en este celular.'; }
+          continue;
+        }
+        cur.sent = true;
+        if (sendCommentNow) state.commentSent = true;
+        sentOk++;
+        if (cur.productor) recipientNames.add(cur.productor.split(' ')[0]);
+        if (msgEl) { msgEl.classList.remove('err'); msgEl.textContent = 'Enviado.'; }
+      } catch (e) {
+        netError = true;
+        if (msgEl) { msgEl.classList.add('err'); msgEl.textContent = 'Sin señal; guardado en este celular.'; }
+      }
+    }
+
+    saveState(state);
+    updateCounters();
+
+    if (sentOk > 0 && !netError && !rateLimited) {
+      const list = Array.from(recipientNames);
+      const who = list.length ? (list.length > 1 ? list.slice(0, -1).join(', ') + ' y ' + list[list.length - 1] : list[0]) : 'Las familias de Sumapaz';
+      globalStatus.classList.remove('err');
+      globalStatus.textContent = list.length === 1 ? `Llegó. ${who} lo va a leer.` : `Llegó. ${who} lo van a leer.`;
+    } else if (rateLimited) {
+      globalStatus.classList.add('err');
+      globalStatus.textContent = 'Has enviado varias calificaciones seguidas desde esta red. Tus estrellas siguen guardadas; intenta de nuevo en unos minutos.';
+    } else if (netError) {
+      globalStatus.classList.add('err');
+      globalStatus.textContent = 'Sin señal por ahora. Guardamos tus estrellas en este celular; envíalas cuando vuelva la conexión.';
+    }
+  });
+
+  /* 6. Barra inferior 48px solo después del cap. II y oculta en #calificar / #contraportada */
+  (function setupBottomBar(){
+    const bar = document.getElementById('bottomBar');
+    const cap2 = document.getElementById('cap-abejas');
+    const cal = document.getElementById('calificar');
+    const back = document.getElementById('contraportada');
+    let pastCap2 = false, inCal = false, inBack = false;
+
+    const sync = () => {
+      const show = pastCap2 && !inCal && !inBack;
+      bar.classList.toggle('show', show);
+      bar.setAttribute('aria-hidden', String(!show));
+    };
+
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (en.target === cal) inCal = en.isIntersecting;
+        if (en.target === back) inBack = en.isIntersecting;
+      });
+      sync();
+    }, { threshold: 0.08 });
+    obs.observe(cal);
+    obs.observe(back);
+
+    window.addEventListener('scroll', () => {
+      if (!cap2) return;
+      pastCap2 = cap2.getBoundingClientRect().bottom < window.innerHeight * 0.85;
+      sync();
+    }, { passive: true });
+  })();
+
+  /* 7. Nieve solo en portada y contraportada, respetando prefers-reduced-motion */
+  (function setupSnow(){
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const cv = document.getElementById('snow');
+    const cx = cv.getContext('2d');
+    const cover = document.getElementById('portada');
+    const back = document.getElementById('contraportada');
+    let W = 0, H = 0, raf = 0, running = false;
+    let coverVis = true, backVis = false;
+
+    function resize(){ W = cv.width = innerWidth; H = cv.height = innerHeight; }
+    resize();
+    addEventListener('resize', resize);
+
+    const flakes = Array.from({ length: 28 }, () => ({
+      x: Math.random() * innerWidth,
+      y: Math.random() * innerHeight,
+      r: 0.9 + Math.random() * 1.4,
+      vy: 0.35 + Math.random() * 0.55,
+      a: 0.16 + Math.random() * 0.28
+    }));
+
+    function draw(){
+      if (!running) return;
+      cx.clearRect(0, 0, W, H);
+      for (const f of flakes) {
+        f.y += f.vy;
+        if (f.y > H) { f.y = -4; f.x = Math.random() * W; }
+        cx.beginPath();
+        cx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        cx.fillStyle = `rgba(243, 237, 225, ${f.a})`;
+        cx.fill();
+      }
+      raf = requestAnimationFrame(draw);
+    }
+
+    function syncSnow(){
+      const want = !document.hidden && (coverVis || backVis);
+      cv.classList.toggle('active', want);
+      if (want && !running) { running = true; draw(); }
+      else if (!want && running) { running = false; cancelAnimationFrame(raf); cx.clearRect(0, 0, W, H); }
+    }
+
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (en.target === cover) coverVis = en.isIntersecting;
+        if (en.target === back) backVis = en.isIntersecting;
+      });
+      syncSnow();
+    }, { threshold: 0.15 });
+    obs.observe(cover);
+    obs.observe(back);
+    document.addEventListener('visibilitychange', syncSnow);
+  })();
+})();
+</script>
+</body>
+</html>
