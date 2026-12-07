@@ -1,0 +1,1500 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "Sin nombre comercial confirmado. Cría de pollos para venta; usa descriptor «pollo gigante», sin raza/línea técnica o marca acreditadas. Lote inicial en galpón.",
+  "productora": "Clodo Poveda",
+  "vereda": "Vereda El Raizal - Sumapaz - Finca Los Cascajos",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "Sin nombre comercial confirmado. Cría de pollos para venta; usa descriptor «pollo gigante», sin raza/línea técnica o marca acreditadas. Lote inicial en galpón."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Vereda El Raizal, finca Los Cascajos, Sumapaz. Dirección, tenencia, área, coordenadas y dimensiones del galpón no informadas."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Criar y comercializar pollos en el entorno local, organizando agua, alimento, alojamiento y registros del lote para sostener la actividad y revisar costos de abastecimiento. Síntesis por validar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "Continuar con nuevos lotes después de venta y limpieza, y mejorar suministro de agua y acceso al alimento. No meta numérica de expansión, ingreso o plazo de crecimiento declarados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Iniciativa, aprendizaje y atención a animales a partir del relato; formulación por validar con Clodo. No terna de valores expresada, certificaciones o compromisos formales atribuidos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Compra de pollos por comunidad local, vecinos y familiares. Interés referido, sin perfiles, cantidades, presentación, precio o demanda directa documentados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Lote inicial de 48 pollos para venta; salida referida de 35–40 días, con edad, peso, calendario y modalidad por precisar. No producción mensual estable o venta realizada confirmadas."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "Quiere dar maíz para un sabor más campesino/natural según su percepción. No producto libre de químicos, comparación sanitaria o calidad certificada acreditados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "Agua de acueducto, galpón con cascarilla y limpieza entre lotes relatados. No compostaje, ahorro hídrico, gestión integral de residuos o huella medida."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": "Iniciativa motivada por experiencia de su suegra y orientada a venta en comunidad. Equipo de trabajo, empleo e ingreso familiar no cuantificados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": "Registrar ingreso, edades, alimento, bajas, peso, venta y costos. Caracterizar agua, galpón, cama, limpieza y logística antes de afirmar ventajas o ampliar oferta."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• Iniciativa propia apoyada en motivación de experiencia de suegra.\n• 48 pollos actuales y galpón con cama de cascarilla según relato.\n• Agua de acueducto y necesidad de automatizar suministro identificada.\n• Interés comercial local referido y planificación de nuevos lotes."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Definir bebederos tecnificados compatibles con tubería y galpón.\n• Revisar abastecimiento y transporte de alimento desde Usme.\n• Evaluar compra/ruta compartida con productores si hay interés real.\n• Registrar costos y demanda antes de fijar precio y ciclo comercial."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• Actividad recién iniciada; edad exacta, peso y calendario del lote por aclarar.\n• Bebederos actuales requieren vigilancia y relleno según productor.\n• Sin punto cercano de alimento según relato; viajes para 2–3 bultos.\n• Sin precio, costo completo, ventas o manejo de residuos documentados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• Costo y disponibilidad de transporte/insumos como condiciones por revisar.\n• Interés local no equivale a pedidos o ventas asegurados.\n• Compatibilidad de bebederos y red de agua aún sin ficha.\n• Riesgos de proceso, clima o sanidad por evaluar; no pérdidas o enfermedad declaradas. No se atribuyen mortalidad, enfermedad, daño climático o ausencia de riesgos. La localidad y el galpón requieren caracterización para valorar alcance de mejora."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "Pollos para consumo en entorno local. No se aportan requisitos directos de peso, edad, presentación, modalidad, entrega o precio."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": "Clodo señala comunidad, vecinos y familiares como compradores y que no necesita buscar restaurantes. No pedido, cantidad, anticipo o venta realizada documentados."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Entrevista 57 de Impulsos 2026. Se conserva Clodo Poveda como indica la usuaria; nombre completo documental por verificar. Lote actual de 48 pollos y referencia de 20 días; edad/fecha exacta por aclarar. Producción iniciando: no ventas, precios, ingresos o rendimiento mensual confirmados.\n\nNecesidades identificadas: Bebederos tecnificados conectados a tubería como solicitud concreta, sin tipo/cantidad; mejorar abastecimiento de alimento y transporte desde Usme. Compra cada unos 8 días, 2 o 3 bultos por viaje según relato. Ruta compartida es propuesta por evaluar, sin alianza o apoyo aprobado.\n\nLa descripción de alimento y limpieza registra prácticas relatadas, no recomendaciones, dosis, garantía de inocuidad o protocolo técnico validado.\n\nEl deseo de sabor campesino al usar maíz es percepción del productor. No se presenta como producto orgánico, libre de químicos o más seguro que otros pollos.\n\nInterés comercial no se convierte en recompra, encuesta de satisfacción, alianza con restaurante o ventas mensuales realizadas.\n\nSecuencia del relato para validación; no se prescribe maíz, cal, dosis, dieta, limpieza o periodo sanitario. No se suman edades o esperas para inventar un ciclo total.\n\n48 aves de inventario no equivalen a 48 ventas mensuales. No se calcula conversión alimenticia, rendimiento de carne o ciclos desde datos incompletos de edad, dieta y salida.\n\nPeligros potenciales por revisar en sitio; sin evaluación de presencia o nivel. P/C significa por confirmar. No accidentes o controles específicos aportados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se calcula tarifa por ave/libra/kilo, utilidad o ingreso desde 48 aves sin peso, precio, costo completo y venta real.\n\nNo convertir todo el inventario en venta cobrada ni el rango de días en calendario mensual garantizado. Conciliar edad, bajas, pesos y demanda antes de proyectar.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se presume vehículo propio, asociación o ruta compartida operativa. Seguimiento «la otra semana» no equivale a entrega o subsidio de transporte aprobados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se afirma que exista QR/plataforma o ausencia total de registros; preguntar qué utiliza y acordar un medio viable para la unidad.\n\nNo se agregan animales, galpón nuevo, sacrificio, refrigeración o punto de distribución ya aprobados. La propuesta de cercanía/ruta es opción por evaluar, no compromiso de instalar servicio.\n\nPeriodo por confirmar. No extender el lote inicial a meses anteriores ni registrar todos los pollos como venta, nueva dotación o ahorro todavía no realizados.\n\nAutomatizar agua o compartir transporte no prueba ahorro sin línea base y operación verificadas. No se asigna huella cero al alimento con maíz o venta local.\n\nRetirar cascarilla y aplicar cal no equivale a compostaje, desinfección validada o eliminación de patógenos. No se atribuyen rutas o destinos no relatados.\n\nNo se presume potabilidad, energía disponible, área protegida o cumplimiento/incumplimiento ambiental. La ausencia de datos no prueba ausencia de controles.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se afirma sequía, inundación, mortalidad, disminución de peso o seguridad de la red. Se proponen verificaciones para un lote inicial, sin resultados ambientales inventados.\n\nAnálisis preliminar por validar con Clodo Poveda: necesidades relatadas y riesgos potenciales, sin valoración cuantitativa.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Clodo Poveda, entrevista n.º 57 de Impulsos 2026, nombre indicado por usuaria. Archivo añade Emilio; presentación y tratamientos en diálogo son poco claros, por lo que nombre completo documental queda por verificar. Cédula, edad, teléfono y fecha sin dato. Autoriza expresamente grabación; profesional sin nombre informado.\n• Vereda El Raizal, finca Los Cascajos, Sumapaz. Tenencia, dirección, área, coordenadas y dimensiones de galpón no aportadas. No nombre comercial confirmado; «pollo gigante» es descriptor relatado, sin raza/línea o marca verificadas.\n• Lote actual de 48 pollos. Refiere 20 días de inicio/lote y que pollitos de Girardot llegan de 10 o 12 días en frase con error de transcripción. Conciliar fechas y edad; no sumar o concluir edad actual sin base clara. No bajas, peso o inventario original informados.\n• Motivación por experiencia de su suegra; no se afirma que ella trabaje o sea cotitular. Personas participantes, funciones, jornadas y remuneración por consultar.\n• Destino para venta a comunidad, vecinos y familiares según interés relatado; no cantidad de pedidos, venta realizada, anticipo o contrato confirmados. Se mencionan vivo/muerto en diálogo: precisar modalidad, procesamiento y entrega sin asumir sacrificio actual en finca.\n• Purina/alimento de levante y maíz desde referencia de 20 días. Producto exacto, ración, peso de bulto, origen del maíz y costo por verificar. Sabor campesino/natural es percepción deseada, no evidencia de libre de químicos o calidad superior.\n• Agua de acueducto en bebederos actuales que requiere revisar/rellenar. Frase sobre bebedero poco inteligible no acredita tratamiento químico, cloro, presión o potabilidad. Fuente/prestador, consumos, inventario de equipo y energía pendientes.\n• Solicita bebederos tecnificados conectados a tubería para mantener agua; tipo, cantidad, capacidad, presión, conexiones, ubicación y montaje por definir. No fijar nipples, copa, tanque, regulador, diámetro o accesorios sin ficha.\n• Alimento desde Bogotá/Usme pueblo, lo más cercano según productor por falta de venta local. Compra cada unos 8 días y trae 2–3 bultos por viaje; peso, precio, ración, vehículo, flete y costo completo del lote pendientes. No cantidad de ayuda aprobada.\n• Desea punto cercano de abastecimiento; entrevistadora propone posible recorrido/compra compartidos con otros productores. No asociación, ruta, participantes, ahorro, subsidio de transporte o nuevo punto aprobados.\n• Salida para venta de 35–40 días según relato, base temporal por aclarar. No peso/edad exactos de venta, ingreso mensual o calendario de ciclos. Después plantea limpieza y espera de 8–15 días antes de nueva producción.\n• Galpón con cascarilla; al cierre retira cama y aplica cal/desinfecta según plan relatado. Producto, dosis, técnica, protección, eficacia, efluentes y destinos de cama/envases no aportados. No protocolo prescrito, compostaje o eliminación de patógenos certificados.\n• No se describen clima, evento adverso, enfermedad, mortalidad o manejo sanitario completo. Tampoco agua consumida, ventilación, área, conversiones, huellas, puntajes o costos medidos; dejar por confirmar sin inferir ausencia de controles.\n• Precio, peso, presentación, modalidad, logística de entrega y cobro deben definirse con compradores. No convertir todo el inventario en venta cobrada o garantizar mercado por cercanía.\n• Equipo ofrece llamada «la otra semana» para contar resultado; fecha exacta y alcance pendientes. No mes de entrega, cantidad aprobada o financiación garantizados. Prioridades agrupadas en bebederos, abastecimiento y logística conservan su distinto grado de concreción."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "Sin nombre comercial confirmado. Cría de pollos para venta; usa descriptor «pollo gigante», sin raza/línea técnica o marca acreditadas. Lote inicial en galpón.",
+    "tipo_actividad": "",
+    "ubicacion": "Vereda El Raizal, finca Los Cascajos, Sumapaz. Dirección, tenencia, área, coordenadas y dimensiones del galpón no informadas.",
+    "coordenadas": "",
+    "producto_principal": "",
+    "estado_actual": "",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Criar y comercializar pollos en el entorno local, organizando agua, alimento, alojamiento y registros del lote para sostener la actividad y revisar costos de abastecimiento. Síntesis por validar.",
+    "vision": "Continuar con nuevos lotes después de venta y limpieza, y mejorar suministro de agua y acceso al alimento. No meta numérica de expansión, ingreso o plazo de crecimiento declarados.",
+    "valores": "Iniciativa, aprendizaje y atención a animales a partir del relato; formulación por validar con Clodo. No terna de valores expresada, certificaciones o compromisos formales atribuidos."
+  },
+  "f03": {
+    "problema": "Compra de pollos por comunidad local, vecinos y familiares. Interés referido, sin perfiles, cantidades, presentación, precio o demanda directa documentados.",
+    "solucion": "Lote inicial de 48 pollos para venta; salida referida de 35–40 días, con edad, peso, calendario y modalidad por precisar. No producción mensual estable o venta realizada confirmadas.",
+    "diferencial": "Quiere dar maíz para un sabor más campesino/natural según su percepción. No producto libre de químicos, comparación sanitaria o calidad certificada acreditados.",
+    "valor_ambiental": "Agua de acueducto, galpón con cascarilla y limpieza entre lotes relatados. No compostaje, ahorro hídrico, gestión integral de residuos o huella medida.",
+    "valor_social": "Iniciativa motivada por experiencia de su suegra y orientada a venta en comunidad. Equipo de trabajo, empleo e ingreso familiar no cuantificados.",
+    "demostracion": "Registrar ingreso, edades, alimento, bajas, peso, venta y costos. Caracterizar agua, galpón, cama, limpieza y logística antes de afirmar ventajas o ampliar oferta."
+  },
+  "f04": {
+    "fortalezas": "• Iniciativa propia apoyada en motivación de experiencia de suegra.\n• 48 pollos actuales y galpón con cama de cascarilla según relato.\n• Agua de acueducto y necesidad de automatizar suministro identificada.\n• Interés comercial local referido y planificación de nuevos lotes.",
+    "oportunidades": "• Definir bebederos tecnificados compatibles con tubería y galpón.\n• Revisar abastecimiento y transporte de alimento desde Usme.\n• Evaluar compra/ruta compartida con productores si hay interés real.\n• Registrar costos y demanda antes de fijar precio y ciclo comercial.",
+    "debilidades": "• Actividad recién iniciada; edad exacta, peso y calendario del lote por aclarar.\n• Bebederos actuales requieren vigilancia y relleno según productor.\n• Sin punto cercano de alimento según relato; viajes para 2–3 bultos.\n• Sin precio, costo completo, ventas o manejo de residuos documentados.",
+    "amenazas": "• Costo y disponibilidad de transporte/insumos como condiciones por revisar.\n• Interés local no equivale a pedidos o ventas asegurados.\n• Compatibilidad de bebederos y red de agua aún sin ficha.\n• Riesgos de proceso, clima o sanidad por evaluar; no pérdidas o enfermedad declaradas. No se atribuyen mortalidad, enfermedad, daño climático o ausencia de riesgos. La localidad y el galpón requieren caracterización para valorar alcance de mejora."
+  },
+  "f05": [
+    {
+      "actor": "Comunidad / vecinos",
+      "perfil": "Compradores interesados según productor.",
+      "ubicacion": "Entorno de El Raizal/localidad; destinos sin detalle.",
+      "necesidad": "Pollos; vivo o sacrificado y peso por precisar.",
+      "frecuencia": "Sin frecuencia o cantidad confirmadas.",
+      "criterio": "Sabor/precio/requisitos por consultar.",
+      "canal": "Venta local prevista; contacto sin describir."
+    },
+    {
+      "actor": "Familiares",
+      "perfil": "Mencionados como posibles compradores.",
+      "ubicacion": "Entorno local según relato.",
+      "necesidad": "Producto y cantidad por acordar.",
+      "frecuencia": "Sin pedidos cuantificados.",
+      "criterio": "No criterio directo aportado.",
+      "canal": "Contacto familiar, no contrato."
+    },
+    {
+      "actor": "Restaurantes / otros",
+      "perfil": "Productor dice que no necesita buscar restaurantes por interés cercano.",
+      "ubicacion": "Mercados no gestionados en relato.",
+      "necesidad": "Demanda por validar si se amplía.",
+      "frecuencia": "Sin alianza confirmada.",
+      "criterio": "Por consultar.",
+      "canal": "No canal actual acreditado."
+    }
+  ],
+  "f06": {
+    "necesidad": "Pollos para consumo en entorno local. No se aportan requisitos directos de peso, edad, presentación, modalidad, entrega o precio.",
+    "como_sabe": "Clodo señala comunidad, vecinos y familiares como compradores y que no necesita buscar restaurantes. No pedido, cantidad, anticipo o venta realizada documentados.",
+    "a_quien_afecta": "",
+    "evidencia": "",
+    "oportunidad_organicos": "",
+    "cambio": "",
+    "dificultad": ""
+  },
+  "f07": [
+    {
+      "actor": "Clodo Poveda",
+      "aporta": "Manejo del lote y decisiones; tareas por precisar.",
+      "recibe": "Ingreso esperado, sin venta cuantificada.",
+      "trabajo": "Completar datos, fichas y registros.",
+      "ambiental": "Caracterizar galpón, agua y residuos.",
+      "accion": "Validar plan con él."
+    },
+    {
+      "actor": "Suegra",
+      "aporta": "Su experiencia con pollos inspiró la iniciativa.",
+      "recibe": "No beneficio o participación laboral informados.",
+      "trabajo": "Consultar si existe apoyo real, sin atribuirlo.",
+      "ambiental": "Sin aporte ambiental confirmado.",
+      "accion": "No coejecutora o empleada supuesta."
+    },
+    {
+      "actor": "Comunidad / familiares",
+      "aporta": "Interés relatado.",
+      "recibe": "Pollos según acuerdo futuro.",
+      "trabajo": "Verificar cantidad, precio, modalidad y entrega.",
+      "ambiental": "Condiciones de traslado/proceso por revisar.",
+      "accion": "No ventas o contratos asegurados."
+    },
+    {
+      "actor": "Distribuidora de Girardot",
+      "aporta": "Suministro referido, sin nombre.",
+      "recibe": "Pago por compra.",
+      "trabajo": "Precisar edad, ficha y recepción.",
+      "ambiental": "Transporte y manejo por caracterizar.",
+      "accion": "Recopilar soportes."
+    },
+    {
+      "actor": "Proveedor Bogotá/Usme",
+      "aporta": "Alimento de levante/purina.",
+      "recibe": "Pago por compra.",
+      "trabajo": "Verificar producto, peso, consumo y precio.",
+      "ambiental": "Guarda/envases y viaje por caracterizar.",
+      "accion": "Cotizar con ficha real."
+    },
+    {
+      "actor": "Transportista / otros productores",
+      "aporta": "Flete y posible ruta compartida.",
+      "recibe": "Pago/ahorro potencial, no medido.",
+      "trabajo": "Consultar interés y plan de compras si procede.",
+      "ambiental": "Viajes/cargas por registrar.",
+      "accion": "No alianza ya creada."
+    },
+    {
+      "actor": "Equipo PMAPC / apoyo técnico",
+      "aporta": "Caracterización, posibles mejoras y seguimiento.",
+      "recibe": "Datos para evaluación.",
+      "trabajo": "Definir bebederos, alimento y logística.",
+      "ambiental": "Revisar compatibilidad y manejo.",
+      "accion": "Sin asignación o fecha de entrega aprobadas."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "",
+    "resultado_ventas": "",
+    "motivacion_ventas": "",
+    "evidencia_ventas": "",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Interés local\nCanal de cercanía\nProducto deseado\nLote inicial",
+    "quien_otro": "Comunidad, vecinos y familiares.\nProductor en entrevista.\nClodo durante explicación de alimento.\n48 pollos actuales.",
+    "resultado_otro": "Productor refiere posibles compradores.\nConsidera que no necesita buscar restaurantes.\nQuiere sabor más campesino al añadir maíz.\nUnidad recién empezando.",
+    "motivacion_otro": "Requisitos directos no consultados.\nFacilidad comercial percibida, no estudio.\nPercepción propia, no opinión medida de compradores.\nProducción disponible futura, no aceptación comercial probada.",
+    "evidencia_otro": "Relato sin pedidos o ventas cuantificados.\nSin contrato, precio o frecuencia.\nSin ensayo o certificación.\nRegistro de ciclo/venta por verificar."
+  },
+  "f09": [
+    {
+      "producto": "Pollo para venta",
+      "descripcion": "Cría en galpón; descriptor «gigante» del relato, sin línea técnica. Lote actual de 48.",
+      "unidad": "Animal; peso/edad de venta pendientes.",
+      "insumos": "Pollitos, alimento de levante, maíz, agua y cama.",
+      "almacenamiento": "Galpón con cascarilla; condiciones y dimensiones por revisar.",
+      "presentacion": "En diálogo se mencionan vivos/muertos; modalidad por precisar.",
+      "diferencial": "Sabor campesino deseado; no calidad certificada."
+    },
+    {
+      "producto": "Pollitos de ingreso",
+      "descripcion": "Origen distribuidora de Girardot; frase de 10 o 12 días al llegar por verificar.",
+      "unidad": "Animal; compra inicial sin cantidad original confirmada.",
+      "insumos": "Proveedor y transporte sin ficha.",
+      "almacenamiento": "Recepción y condiciones iniciales sin detalle.",
+      "presentacion": "Parte de proceso; venta de pollito bebé no confirmada.",
+      "diferencial": "No genética, vacunación o sanidad certificadas."
+    },
+    {
+      "producto": "Cama / cascarilla usada",
+      "descripcion": "Material retirado al cierre de lote según plan relatado.",
+      "unidad": "Sin peso o volumen.",
+      "insumos": "Cama de galpón; mezcla/composición pendiente.",
+      "almacenamiento": "Guarda/destino posterior sin dato.",
+      "presentacion": "No abono procesado o venta confirmados.",
+      "diferencial": "No compostaje acreditado."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Ingreso / inicio",
+      "unidades": "48 pollos actuales.",
+      "actividad": "1. Compra pollitos de distribuidora de Girardot. Refiere unos 20 días de inicio/lote y 10 o 12 días de llegada en frase poco clara; conciliar edades y fechas.",
+      "tiempo": "Edad y fecha exactas pendientes."
+    },
+    {
+      "bien": "Alimento",
+      "unidades": "Sin ración o peso de bulto.",
+      "actividad": "2. Alimenta con purina/alimento de levante y menciona introducir maíz desde los 20 días por sabor deseado. No dieta o resultado técnico validados.",
+      "tiempo": "Etapa de 20 días referida; base temporal por verificar."
+    },
+    {
+      "bien": "Agua / galpón",
+      "unidades": "Agua de acueducto y bebederos actuales.",
+      "actividad": "3. Vigila/rellena bebederos; solicita conectados a tubería para suministro constante. No número, presión o ficha de instalación.",
+      "tiempo": "Manejo habitual sin frecuencia medida."
+    },
+    {
+      "bien": "Salida / venta",
+      "unidades": "Sin ventas o peso registrados.",
+      "actividad": "4. Refiere salida entre 35–40 días para vender y volver a comprar. Precisar si edad total o permanencia, destino y modalidad de venta.",
+      "tiempo": "35–40 días según relato, no ciclo certificado."
+    },
+    {
+      "bien": "Limpieza entre lotes",
+      "unidades": "Cascarilla, cal y desinfección mencionadas.",
+      "actividad": "5. Tras venta plantea retirar cama, aplicar cal/desinfectar y esperar antes de ingresar lote nuevo. Producto, dosis, método y manejo por revisar.",
+      "tiempo": "Espera de 8–15 días relatada, no recomendación."
+    },
+    {
+      "bien": "Reposición / residuos",
+      "unidades": "Nuevo lote por adquirir.",
+      "actividad": "6. Reinicia después de salida/limpieza según plan. Destinos de cama, agua de limpieza, envases o mortalidades no descritos.",
+      "tiempo": "Sin calendario anual o producción mensual."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Pollitos",
+      "cantidad": "48 actuales; ingreso original y edad por confirmar.",
+      "frecuencia": "Por lote según plan.",
+      "proveedor": "Distribuidora de Girardot, sin nombre.",
+      "toxicidad": "Estado sanitario por verificar.",
+      "impacto": "Transporte, cama y manejo.",
+      "manejo": "Revisar recepción y ficha con apoyo competente."
+    },
+    {
+      "insumo": "Purina / levante",
+      "cantidad": "Compra 2–3 bultos; peso/ración/producto pendientes.",
+      "frecuencia": "Unos 8 días por viaje referido.",
+      "proveedor": "Bogotá/Usme pueblo.",
+      "toxicidad": "Según ficha.",
+      "impacto": "Sacos, guarda y remanentes.",
+      "manejo": "Verificar cantidad real por lote y presentación."
+    },
+    {
+      "insumo": "Maíz",
+      "cantidad": "Introducción desde referencia de 20 días; sin cantidad.",
+      "frecuencia": "Según manejo relatado.",
+      "proveedor": "Origen/proveedor sin dato.",
+      "toxicidad": "Por caracterizar.",
+      "impacto": "Consumo, envase y residuos.",
+      "manejo": "Revisar dieta completa con apoyo sin receta supuesta."
+    },
+    {
+      "insumo": "Agua / bebederos",
+      "cantidad": "Acueducto; equipo actual sin inventario.",
+      "frecuencia": "Agua y relleno según necesidad.",
+      "proveedor": "Prestador/fuente por identificar.",
+      "toxicidad": "Calidad no analizada.",
+      "impacto": "Consumo, pérdidas y limpieza.",
+      "manejo": "Caracterizar red y equipos antes de automatizar."
+    },
+    {
+      "insumo": "Bebederos tecnificados",
+      "cantidad": "Conectados a tubería; tipo y cantidad sin dato.",
+      "frecuencia": "Dotación propuesta.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según material.",
+      "impacto": "Mantenimiento, consumo y componentes.",
+      "manejo": "Validar presión, capacidad, conexiones y ubicación."
+    },
+    {
+      "insumo": "Cascarilla / limpieza",
+      "cantidad": "Cama actual; cal/desinfección tras lote, sin cantidad.",
+      "frecuencia": "Entre lotes según plan.",
+      "proveedor": "Proveedor sin identificar.",
+      "toxicidad": "Según ficha de productos.",
+      "impacto": "Cama usada, polvo, envases y efluentes por evaluar.",
+      "manejo": "Revisar producto, método, protección y destinos reales."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "",
+    "produccion_maxima": "",
+    "area": "",
+    "limitantes_prod": "",
+    "limitantes_amb": "",
+    "capacidad_instalada": "",
+    "capacidad_utilizada": "",
+    "misma_cantidad": "",
+    "alcanza_demanda": "",
+    "necesidad_sostenible": ""
+  },
+  "f12a": {
+    "estado_agua": "Acueducto con bebederos actuales a revisar.",
+    "limite_agua": "Sin caudal, presión o calidad.",
+    "efecto_agua": "No consumo o pérdidas medidos.",
+    "accion_agua": "Caracterizar red y demanda.",
+    "estado_fuentes": "",
+    "limite_fuentes": "",
+    "efecto_fuentes": "",
+    "accion_fuentes": "",
+    "estado_suelo": "",
+    "limite_suelo": "",
+    "efecto_suelo": "",
+    "accion_suelo": "",
+    "estado_pendiente": "",
+    "limite_pendiente": "",
+    "efecto_pendiente": "",
+    "accion_pendiente": "",
+    "estado_clima": "No describe evento o daño concreto.",
+    "limite_clima": "Sin datos del sitio o temporada.",
+    "efecto_clima": "No cuantificado.",
+    "accion_clima": "Consultar condiciones reales.",
+    "estado_bio": "",
+    "limite_bio": "",
+    "efecto_bio": "",
+    "accion_bio": "",
+    "estado_insumos": "",
+    "limite_insumos": "",
+    "efecto_insumos": "",
+    "accion_insumos": "",
+    "estado_residuos": "",
+    "limite_residuos": "",
+    "efecto_residuos": "",
+    "accion_residuos": ""
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "movimientos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Clodo / apoyo competente.",
+      "frec": "Inicial y por cambio.",
+      "evidencia": "Visita / ficha."
+    },
+    "2": {
+      "resp": "Clodo / proveedor / apoyo técnico.",
+      "frec": "Antes de cotizar/instalar.",
+      "evidencia": "Fichas / evaluación."
+    },
+    "3": {
+      "resp": "Clodo / apoyo competente.",
+      "frec": "Antes de validar manejo entre lotes.",
+      "evidencia": "Inventario / revisión."
+    },
+    "4": {
+      "resp": "Clodo / transporte / apoyo.",
+      "frec": "Por viaje y revisión.",
+      "evidencia": "Registro / acuerdos."
+    },
+    "5": {
+      "resp": "Clodo / apoyo por gestionar.",
+      "frec": "Por tarea/cambio.",
+      "evidencia": "Acuerdos / contactos."
+    },
+    "6": {
+      "resp": "",
+      "frec": "",
+      "evidencia": ""
+    },
+    "7": {
+      "resp": "",
+      "frec": "",
+      "evidencia": ""
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "P/C",
+      "detalles": "No canales adicionales descritos.",
+      "frec": "Sin dato.",
+      "resp": "Por validar."
+    },
+    "1": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "2": {
+      "aplica": "P/C",
+      "detalles": "No canales adicionales descritos.",
+      "frec": "Sin dato.",
+      "resp": "Por validar."
+    },
+    "3": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "4": {
+      "aplica": "P/C",
+      "detalles": "Dice no necesitar buscarlos por interés cercano; no alianza comercial confirmada.",
+      "frec": "Sin dato.",
+      "resp": "Por validar."
+    },
+    "5": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "6": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "7": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f14": [
+    {
+      "producto": "Pollo en pie",
+      "costo": "Sin costeo por animal.",
+      "margen": "No calculado.",
+      "pmin": "Por determinar.",
+      "pmercado": "Sin referencia monetaria.",
+      "logistica": "Venta local prevista; flete sin dato.",
+      "precio": "No informado.",
+      "justificacion": "Peso, edad, demanda y costo real por lote antes de fijar precio."
+    },
+    {
+      "producto": "Pollo sacrificado si procede",
+      "costo": "Sin proceso o costeo.",
+      "margen": "No calculado.",
+      "pmin": "Por confirmar.",
+      "pmercado": "Sin comparación.",
+      "logistica": "Sin caracterizar.",
+      "precio": "No informado.",
+      "justificacion": "Modalidad mencionada sin proceso/servicio, presentación o venta confirmados."
+    },
+    {
+      "producto": "Alimento / transporte",
+      "costo": "2–3 bultos por viaje referido, sin peso o precio.",
+      "margen": "No aplica.",
+      "pmin": "No aplica.",
+      "pmercado": "Por verificar/cotizar.",
+      "logistica": "Flete pagado según relato, sin monto.",
+      "precio": "No precio de pollo.",
+      "justificacion": "Registrar producto, consumo, carga, tarifa y costo por lote."
+    },
+    {
+      "producto": "Bebederos tecnificados",
+      "costo": "Sin tipo/cantidad o cotización.",
+      "margen": "No aplica.",
+      "pmin": "No aplica.",
+      "pmercado": "Sin oferta.",
+      "logistica": "Entrega/montaje por evaluar.",
+      "precio": "Sin presupuesto.",
+      "justificacion": "No margen, ahorro de agua o incremento de precio garantizados."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Lote inicial",
+      "cantidad": "48 aves actuales; no ventas mensuales.",
+      "precio": "Sin precio.",
+      "ingresos": "No determinados.",
+      "pago": "Sin dato.",
+      "cliente": "Comunidad/vecinos/familiares previstos."
+    },
+    {
+      "producto": "Salida referida",
+      "cantidad": "35–40 días, edad/permanencia por aclarar.",
+      "precio": "Por determinar según modalidad.",
+      "ingresos": "No proyectados.",
+      "pago": "Por acordar.",
+      "cliente": "Demanda directa por validar."
+    },
+    {
+      "producto": "Reposición",
+      "cantidad": "Después de venta, limpieza y espera relatada de 8–15 días.",
+      "precio": "Sin precio de nueva compra.",
+      "ingresos": "No ciclos o ingreso mensual calculados.",
+      "pago": "Sin dato.",
+      "cliente": "Proveedor de Girardot por confirmar."
+    },
+    {
+      "producto": "Mejora propuesta",
+      "cantidad": "Sin meta de ampliación de stock.",
+      "precio": "Según producto/mercado real.",
+      "ingresos": "Sin ventas futuras garantizadas.",
+      "pago": "Por acordar si procede.",
+      "cliente": "Canales por validar."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Consultar cantidad, modalidad, peso, precio y recogida/entrega; registrar pedido si se concreta.",
+      "med": "Contacto comunitario por precisar.",
+      "frec": "Por consulta/venta.",
+      "resp": "Clodo / comprador."
+    },
+    "1": {
+      "est": "Distinguir interés, pedido y venta; acordar condiciones sin prometer volumen no validado.",
+      "med": "Medio habitual por confirmar.",
+      "frec": "Por acuerdo.",
+      "resp": "Clodo / familia."
+    },
+    "2": {
+      "est": "Recoger comentarios de producto y precio después de venta real antes de ampliar oferta.",
+      "med": "Medios por acordar.",
+      "frec": "Durante validación comercial.",
+      "resp": "Clodo / apoyo."
+    },
+    "3": {
+      "est": "Conservar prioridades y resultado de próxima comunicación si se emite.",
+      "med": "Llamada/contacto ofrecidos.",
+      "frec": "Por gestión.",
+      "resp": "Clodo / equipo."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Alimento",
+      "canal": "Compra desde Bogotá/Usme pueblo.",
+      "tiempo": "Viaje aprox. cada 8 días.",
+      "transporte": "Flete pagado según relato; vehículo sin identificar.",
+      "condicion": "Verificar producto, peso, carga, guarda y recepción.",
+      "capacidad": "2–3 bultos por viaje referidos.",
+      "costo": "Sin monto o desglose.",
+      "resp": "Clodo / proveedor / transporte."
+    },
+    {
+      "prod": "Pollitos",
+      "canal": "Origen distribuidora de Girardot.",
+      "tiempo": "Fecha/edad de llegada por confirmar.",
+      "transporte": "Medio y ruta sin detalle.",
+      "condicion": "Revisar edad, ficha, estado y recepción.",
+      "capacidad": "48 actuales; cantidad original pendiente.",
+      "costo": "Sin valor aportado.",
+      "resp": "Clodo / distribuidora."
+    },
+    {
+      "prod": "Pollos para venta",
+      "canal": "Venta local prevista.",
+      "tiempo": "Salida de 35–40 días según relato.",
+      "transporte": "Recogida/entrega por acordar.",
+      "condicion": "Definir peso, modalidad y condiciones de recepción/proceso.",
+      "capacidad": "Sin volumen de pedidos.",
+      "costo": "Por caracterizar.",
+      "resp": "Clodo / comprador."
+    },
+    {
+      "prod": "Bebederos / red",
+      "canal": "Dotación propuesta.",
+      "tiempo": "Sin entrega o instalación garantizadas.",
+      "transporte": "Acceso y traslado por verificar.",
+      "condicion": "Ficha compatible, conexiones y montaje revisados.",
+      "capacidad": "Tipo/unidades sin definir.",
+      "costo": "Por cotizar.",
+      "resp": "Clodo / proveedor / equipo."
+    },
+    {
+      "prod": "Ruta compartida",
+      "canal": "Propuesta de entrevistadora para compra con otros productores.",
+      "tiempo": "Por evaluar si hay interés.",
+      "transporte": "Organización y transportista por definir.",
+      "condicion": "Acordar carga, compras y recepción.",
+      "capacidad": "Sin participantes o capacidad confirmados.",
+      "costo": "No ahorro calculado.",
+      "resp": "Clodo / productores por consultar."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Clodo / apoyo.",
+      "med": "Ficha; QR opcional por validar.",
+      "frec": "Inicial y cambios.",
+      "evi": "Ficha / soporte."
+    },
+    "1": {
+      "resp": "Clodo.",
+      "med": "Formato sencillo por acordar.",
+      "frec": "Por evento/movimiento.",
+      "evi": "Registro / ficha."
+    },
+    "2": {
+      "resp": "Clodo / proveedor.",
+      "med": "Registro y comprobantes.",
+      "frec": "Por compra/uso.",
+      "evi": "Soporte / registro."
+    },
+    "3": {
+      "resp": "Clodo / proveedor / apoyo.",
+      "med": "Inventario y ficha.",
+      "frec": "Inicial y por cambios.",
+      "evi": "Evaluación / registro."
+    },
+    "4": {
+      "resp": "Clodo / apoyo competente.",
+      "med": "Ficha y registro.",
+      "frec": "Por manejo/lote.",
+      "evi": "Revisión / soporte."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Conectados a tubería para mantener agua disponible.",
+      "valunit": "Por cotizar.",
+      "cant": "Número, tipo y capacidad por definir.",
+      "total": "No determinado.",
+      "req": "Inventario actual, presión, caudal, ubicación, conexiones, limpieza y mantenimiento por revisar.",
+      "fuente": "Apoyo por evaluar."
+    },
+    {
+      "desc": "Elementos que demande alternativa compatible, no detalle solicitado.",
+      "valunit": "Por evaluación.",
+      "cant": "Cantidades según ficha final.",
+      "total": "No determinado.",
+      "req": "No diámetro, manguera, tanque o regulador inventados; definir antes de cotizar.",
+      "fuente": "Sin asignación confirmada."
+    },
+    {
+      "desc": "Abastecimiento de purina/levante y maíz por revisar.",
+      "valunit": "Sin precio aportado.",
+      "cant": "Compra actual 2–3 bultos por viaje, no dotación aprobada.",
+      "total": "No determinado.",
+      "req": "Producto, peso, ración, necesidad y guarda por validar.",
+      "fuente": "Necesidad de suministro, alcance por confirmar."
+    },
+    {
+      "desc": "Viajes a Usme y posible compra/ruta compartida.",
+      "valunit": "Flete sin monto.",
+      "cant": "Frecuencia/carga real por verificar.",
+      "total": "No determinado.",
+      "req": "Proveedor, participantes, transportista y condiciones por consultar.",
+      "fuente": "No subsidio o alianza aprobados."
+    },
+    {
+      "desc": "Agua automatizada como solicitud concreta; alimento y logística como necesidades.",
+      "valunit": "Sin presupuesto integral.",
+      "cant": "Paquete no definido.",
+      "total": "No calculado.",
+      "req": "Priorizar con productor y equipo según fichas, costo y alcance.",
+      "fuente": "Próxima llamada de resultado, sin fecha de entrega o financiación comprometidas."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Distribuidora de Girardot; lote actual 48.",
+      "val": "Sin precio de adquisición.",
+      "obs": "Cantidad inicial, edad y transporte por verificar."
+    },
+    {
+      "desc": "Purina/levante y maíz según etapa relatada.",
+      "val": "Sin peso, ración o precio.",
+      "obs": "2–3 bultos por viaje no equivalen a consumo mensual completo."
+    },
+    {
+      "desc": "Viajes desde Usme/Bogotá aprox. cada 8 días.",
+      "val": "Flete sin valor.",
+      "obs": "Separar compra y traslado; no ahorro de ruta compartida medido."
+    },
+    {
+      "desc": "Acueducto, cascarilla y manejo de bebederos.",
+      "val": "Sin consumos, tarifas o costos.",
+      "obs": "Energía y mantenimiento pendientes; no gasto cero supuesto."
+    },
+    {
+      "desc": "Retiro de cama, cal y desinfección referidos.",
+      "val": "Sin producto, cantidad o valor.",
+      "obs": "Registrar manejo y destinos sin validar protocolo."
+    },
+    {
+      "desc": "Personas, jornadas, modalidad y entrega sin ficha.",
+      "val": "Sin valores.",
+      "obs": "No trabajo gratuito, empleados o procesamiento actual asumidos."
+    },
+    {
+      "desc": "Bebederos, accesorios y suministro/logística por evaluar.",
+      "val": "Por cotizar.",
+      "obs": "Separar inversión futura de operación actual."
+    },
+    {
+      "desc": "Sin peso de venta, precio o costo completo del lote.",
+      "val": "No determinados.",
+      "obs": "No margen, ahorro, ingreso mensual o rentabilidad calculados."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "Sin peso, volumen o composición.",
+      "manejo": "Retira cama al finalizar lote según plan relatado.",
+      "destino": "No informado.",
+      "resp": "Clodo / apoyo competente."
+    },
+    {
+      "cant": "Sin producto, cantidad o corrientes descritas.",
+      "manejo": "Aplicación entre lotes relatada.",
+      "destino": "Por confirmar.",
+      "resp": "Clodo / apoyo competente."
+    },
+    {
+      "cant": "Compra bultos, sin material/cantidad final de envases.",
+      "manejo": "No reuso/disposición descritos.",
+      "destino": "Por caracterizar.",
+      "resp": "Clodo / proveedor."
+    },
+    {
+      "cant": "No cantidades o bajas informadas.",
+      "manejo": "Sin procedimiento aportado.",
+      "destino": "Por confirmar.",
+      "resp": "Clodo / apoyo competente."
+    },
+    {
+      "cant": "Bebederos propuestos, actuales sin inventario.",
+      "manejo": "No recambio o residuos confirmados.",
+      "destino": "Por definir si procede.",
+      "resp": "Clodo / proveedor / apoyo."
+    },
+    {
+      "cant": "Modalidad vivo/muerto por precisar.",
+      "manejo": "No sacrificio o procesamiento actuales descritos.",
+      "destino": "Por confirmar si procede.",
+      "resp": "Clodo / apoyo competente."
+    },
+    {
+      "cant": "Sin balance de residuos.",
+      "manejo": "Información parcial de limpieza entre lotes.",
+      "destino": "Por verificar.",
+      "resp": "Clodo / apoyo."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Consultar condiciones e historial del sitio sin inventar afectación.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar disponibilidad y cambios observados por lote.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Revisar condiciones reales y medidas existentes.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "No valorado.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Documentar fase y manejo sin atribuir adaptación no declarada.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Consultar continuidad, red y almacenamiento si existe.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Definir solución según sitio sin garantizar resiliencia o ahorro.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Agua / equipos",
+      "riesgo": "Vigilancia/relleno de bebederos actuales.",
+      "causa": "Equipo convencional sin ficha/red caracterizada.",
+      "consecuencia": "Trabajo y disponibilidad por evaluar.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Inventariar y definir solución compatible.",
+      "resp": ""
+    },
+    {
+      "tipo": "Abastecimiento",
+      "riesgo": "Viajes para alimento sin punto cercano.",
+      "causa": "Usme/Bogotá, 2–3 bultos cada unos 8 días.",
+      "consecuencia": "Costo y continuidad sin cuantificar.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Registrar producto, flete y consumo.",
+      "resp": ""
+    },
+    {
+      "tipo": "Productivo / datos",
+      "riesgo": "Edades, salida y espera sin base temporal clara.",
+      "causa": "20 días; ingreso 10/12; salida 35–40; espera 8–15.",
+      "consecuencia": "Planificación o cálculo sin sustento.",
+      "nivel": "Por revisar.",
+      "prev": "Conciliar fechas y registros.",
+      "resp": ""
+    },
+    {
+      "tipo": "Comercial",
+      "riesgo": "Interés local no cuantificado.",
+      "causa": "Sin precio, pesos, pedidos o ventas documentados.",
+      "consecuencia": "Ingreso no demostrado.",
+      "nivel": "Por evaluar.",
+      "prev": "Validar demanda y modalidad.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ambiental / limpieza",
+      "riesgo": "Cama/productos sin destinos o fichas.",
+      "causa": "Retiro de cascarilla y cal/desinfección relatados.",
+      "consecuencia": "Impactos/eficacia no determinados.",
+      "nivel": "Por evaluar.",
+      "prev": "Caracterizar corrientes y método.",
+      "resp": ""
+    },
+    {
+      "tipo": "SST / tareas",
+      "riesgo": "Cargas, aves, productos y traslado.",
+      "causa": "Sin evaluación, personas o controles completos.",
+      "consecuencia": "Peligros potenciales, sin accidente declarado.",
+      "nivel": "Por valorar.",
+      "prev": "Revisar labores y montaje.",
+      "resp": ""
+    },
+    {
+      "tipo": "Proceso / modalidad",
+      "riesgo": "Oferta de vivo/muerto sin precisar alcance.",
+      "causa": "Conversación sin proceso de sacrificio descrito.",
+      "consecuencia": "Costos y requisitos por evaluar.",
+      "nivel": "Por revisar.",
+      "prev": "Confirmar modalidad antes de oferta.",
+      "resp": ""
+    },
+    {
+      "tipo": "Asignación / cooperación",
+      "riesgo": "Confundir propuesta con apoyo aprobado.",
+      "causa": "Sin equipos/cantidades/fecha ni alianza formal.",
+      "consecuencia": "Compra o ahorro sobre supuesto.",
+      "nivel": "Por revisar.",
+      "prev": "Validar fichas y decisión.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Completar identidad, fecha, contacto, personas y predio.",
+      "componente": "Caracterización.",
+      "responsable": "Clodo / equipo.",
+      "tiempo": "Por acordar.",
+      "resultado": "Datos y roles verificables."
+    },
+    {
+      "actividad": "Inventariar red/bebederos y definir tipo, cantidad y montaje compatibles.",
+      "componente": "Técnico / agua.",
+      "responsable": "Clodo / proveedor / apoyo.",
+      "tiempo": "Antes de cotizar.",
+      "resultado": "Solicitud concreta."
+    },
+    {
+      "actividad": "Conciliar edades, calendario, dieta, pesos y salida del lote.",
+      "componente": "Productivo.",
+      "responsable": "Clodo / apoyo pecuario.",
+      "tiempo": "Inicial y por lote.",
+      "resultado": "Planificación verificable."
+    },
+    {
+      "actividad": "Registrar compras/flete y consultar alternativa de abastecimiento compartido.",
+      "componente": "Logística.",
+      "responsable": "Clodo / transporte / productores.",
+      "tiempo": "Por compra y gestión.",
+      "resultado": "Opción evaluada sin alianza supuesta."
+    },
+    {
+      "actividad": "Caracterizar cama, limpieza, productos, residuos, tareas y controles.",
+      "componente": "Ambiental / SST.",
+      "responsable": "Clodo / apoyo competente.",
+      "tiempo": "Antes de cierre/cambios.",
+      "resultado": "Manejo y labores por acordar."
+    },
+    {
+      "actividad": "Validar clientes, modalidad, precio/costos y resultado de próxima llamada.",
+      "componente": "Comercial / seguimiento.",
+      "responsable": "Clodo / comprador / equipo.",
+      "tiempo": "Por venta/gestión.",
+      "resultado": "Oferta y alcance verificables."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Nombre, predio, contacto y participantes.",
+      "meta": "Mantener Clodo Poveda según solicitud y verificar nombre documental.",
+      "frecuencia": "Inicial y cambios.",
+      "fuente": "",
+      "responsable": "Clodo / equipo."
+    },
+    {
+      "indicador": "Aves, fechas, edad, peso, bajas y salida.",
+      "meta": "Verificar 48 actuales y referencias 20, 10/12, 35–40 días sin sumar un ciclo supuesto.",
+      "frecuencia": "Por evento/movimiento.",
+      "fuente": "",
+      "responsable": "Clodo / apoyo."
+    },
+    {
+      "indicador": "Red, presión, consumo y bebederos.",
+      "meta": "Definir alternativa conectada a tubería con tipo/cantidad compatibles.",
+      "frecuencia": "Antes de compra/cambios.",
+      "fuente": "",
+      "responsable": "Clodo / proveedor / apoyo."
+    },
+    {
+      "indicador": "Producto, consumo, bultos, flete y viajes.",
+      "meta": "Verificar 2–3 bultos cada unos 8 días desde Usme; cooperación si procede.",
+      "frecuencia": "Por compra/traslado.",
+      "fuente": "",
+      "responsable": "Clodo / transporte."
+    },
+    {
+      "indicador": "Cama, cal/desinfectante, espera y destinos.",
+      "meta": "Caracterizar manejo relatado de 8–15 días sin eficacia o tratamiento supuestos.",
+      "frecuencia": "Por lote/gestión.",
+      "fuente": "",
+      "responsable": "Clodo / apoyo competente."
+    },
+    {
+      "indicador": "Demanda, modalidad, peso, precio y cobro.",
+      "meta": "Registrar solo pedidos/ventas reales; sin ingreso mensual inventado.",
+      "frecuencia": "Por venta.",
+      "fuente": "",
+      "responsable": "Clodo / comprador."
+    },
+    {
+      "indicador": "Tareas, controles, sitio y eventos.",
+      "meta": "Revisar condiciones sin daño o ausencia de riesgo inferidos.",
+      "frecuencia": "Inicial y cambios.",
+      "fuente": "",
+      "responsable": "Clodo / apoyo."
+    },
+    {
+      "indicador": "Prioridades y decisión de apoyo.",
+      "meta": "Confirmar fichas, alcance y comunicación; «otra semana» es seguimiento.",
+      "frecuencia": "Por gestión.",
+      "fuente": "",
+      "responsable": "Clodo / equipo."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Entrevista 57 de Impulsos 2026. Se conserva Clodo Poveda como indica la usuaria; nombre completo documental por verificar. Lote actual de 48 pollos y referencia de 20 días; edad/fecha exacta por aclarar. Producción iniciando: no ventas, precios, ingresos o rendimiento mensual confirmados.\n\nNecesidades identificadas: Bebederos tecnificados conectados a tubería como solicitud concreta, sin tipo/cantidad; mejorar abastecimiento de alimento y transporte desde Usme. Compra cada unos 8 días, 2 o 3 bultos por viaje según relato. Ruta compartida es propuesta por evaluar, sin alianza o apoyo aprobado.\n\nLa descripción de alimento y limpieza registra prácticas relatadas, no recomendaciones, dosis, garantía de inocuidad o protocolo técnico validado.\n\nEl deseo de sabor campesino al usar maíz es percepción del productor. No se presenta como producto orgánico, libre de químicos o más seguro que otros pollos.\n\nInterés comercial no se convierte en recompra, encuesta de satisfacción, alianza con restaurante o ventas mensuales realizadas.\n\nSecuencia del relato para validación; no se prescribe maíz, cal, dosis, dieta, limpieza o periodo sanitario. No se suman edades o esperas para inventar un ciclo total.\n\n48 aves de inventario no equivalen a 48 ventas mensuales. No se calcula conversión alimenticia, rendimiento de carne o ciclos desde datos incompletos de edad, dieta y salida.\n\nPeligros potenciales por revisar en sitio; sin evaluación de presencia o nivel. P/C significa por confirmar. No accidentes o controles específicos aportados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se calcula tarifa por ave/libra/kilo, utilidad o ingreso desde 48 aves sin peso, precio, costo completo y venta real.\n\nNo convertir todo el inventario en venta cobrada ni el rango de días en calendario mensual garantizado. Conciliar edad, bajas, pesos y demanda antes de proyectar.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se presume vehículo propio, asociación o ruta compartida operativa. Seguimiento «la otra semana» no equivale a entrega o subsidio de transporte aprobados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se afirma que exista QR/plataforma o ausencia total de registros; preguntar qué utiliza y acordar un medio viable para la unidad.\n\nNo se agregan animales, galpón nuevo, sacrificio, refrigeración o punto de distribución ya aprobados. La propuesta de cercanía/ruta es opción por evaluar, no compromiso de instalar servicio.\n\nPeriodo por confirmar. No extender el lote inicial a meses anteriores ni registrar todos los pollos como venta, nueva dotación o ahorro todavía no realizados.\n\nAutomatizar agua o compartir transporte no prueba ahorro sin línea base y operación verificadas. No se asigna huella cero al alimento con maíz o venta local.\n\nRetirar cascarilla y aplicar cal no equivale a compostaje, desinfección validada o eliminación de patógenos. No se atribuyen rutas o destinos no relatados.\n\nNo se presume potabilidad, energía disponible, área protegida o cumplimiento/incumplimiento ambiental. La ausencia de datos no prueba ausencia de controles.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se afirma sequía, inundación, mortalidad, disminución de peso o seguridad de la red. Se proponen verificaciones para un lote inicial, sin resultados ambientales inventados.\n\nAnálisis preliminar por validar con Clodo Poveda: necesidades relatadas y riesgos potenciales, sin valoración cuantitativa.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Clodo Poveda, entrevista n.º 57 de Impulsos 2026, nombre indicado por usuaria. Archivo añade Emilio; presentación y tratamientos en diálogo son poco claros, por lo que nombre completo documental queda por verificar. Cédula, edad, teléfono y fecha sin dato. Autoriza expresamente grabación; profesional sin nombre informado.\n• Vereda El Raizal, finca Los Cascajos, Sumapaz. Tenencia, dirección, área, coordenadas y dimensiones de galpón no aportadas. No nombre comercial confirmado; «pollo gigante» es descriptor relatado, sin raza/línea o marca verificadas.\n• Lote actual de 48 pollos. Refiere 20 días de inicio/lote y que pollitos de Girardot llegan de 10 o 12 días en frase con error de transcripción. Conciliar fechas y edad; no sumar o concluir edad actual sin base clara. No bajas, peso o inventario original informados.\n• Motivación por experiencia de su suegra; no se afirma que ella trabaje o sea cotitular. Personas participantes, funciones, jornadas y remuneración por consultar.\n• Destino para venta a comunidad, vecinos y familiares según interés relatado; no cantidad de pedidos, venta realizada, anticipo o contrato confirmados. Se mencionan vivo/muerto en diálogo: precisar modalidad, procesamiento y entrega sin asumir sacrificio actual en finca.\n• Purina/alimento de levante y maíz desde referencia de 20 días. Producto exacto, ración, peso de bulto, origen del maíz y costo por verificar. Sabor campesino/natural es percepción deseada, no evidencia de libre de químicos o calidad superior.\n• Agua de acueducto en bebederos actuales que requiere revisar/rellenar. Frase sobre bebedero poco inteligible no acredita tratamiento químico, cloro, presión o potabilidad. Fuente/prestador, consumos, inventario de equipo y energía pendientes.\n• Solicita bebederos tecnificados conectados a tubería para mantener agua; tipo, cantidad, capacidad, presión, conexiones, ubicación y montaje por definir. No fijar nipples, copa, tanque, regulador, diámetro o accesorios sin ficha.\n• Alimento desde Bogotá/Usme pueblo, lo más cercano según productor por falta de venta local. Compra cada unos 8 días y trae 2–3 bultos por viaje; peso, precio, ración, vehículo, flete y costo completo del lote pendientes. No cantidad de ayuda aprobada.\n• Desea punto cercano de abastecimiento; entrevistadora propone posible recorrido/compra compartidos con otros productores. No asociación, ruta, participantes, ahorro, subsidio de transporte o nuevo punto aprobados.\n• Salida para venta de 35–40 días según relato, base temporal por aclarar. No peso/edad exactos de venta, ingreso mensual o calendario de ciclos. Después plantea limpieza y espera de 8–15 días antes de nueva producción.\n• Galpón con cascarilla; al cierre retira cama y aplica cal/desinfecta según plan relatado. Producto, dosis, técnica, protección, eficacia, efluentes y destinos de cama/envases no aportados. No protocolo prescrito, compostaje o eliminación de patógenos certificados.\n• No se describen clima, evento adverso, enfermedad, mortalidad o manejo sanitario completo. Tampoco agua consumida, ventilación, área, conversiones, huellas, puntajes o costos medidos; dejar por confirmar sin inferir ausencia de controles.\n• Precio, peso, presentación, modalidad, logística de entrega y cobro deben definirse con compradores. No convertir todo el inventario en venta cobrada o garantizar mercado por cercanía.\n• Equipo ofrece llamada «la otra semana» para contar resultado; fecha exacta y alcance pendientes. No mes de entrega, cantidad aprobada o financiación garantizados. Prioridades agrupadas en bebederos, abastecimiento y logística conservan su distinto grado de concreción."
+}

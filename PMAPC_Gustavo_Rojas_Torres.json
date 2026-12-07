@@ -1,0 +1,1566 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "No informa nombre comercial. Predio Media Naranja; unidad familiar de ganadería lechera y elaboración de queso.",
+  "productora": "Gustavo Rojas Torres",
+  "vereda": "Vereda Tanquecitos, Sumapaz",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "No informa nombre comercial. Predio Media Naranja; unidad familiar de ganadería lechera y elaboración de queso."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": "Tiene ganado propio, lo ordeña y transforma su leche en queso para venta. No se caracteriza venta de leche como línea comercial adicional."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Vereda Tanquecitos, predio Media Naranja, en el contexto de Sumapaz. Corregimiento, dirección, área, coordenadas y tenencia del terreno por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Producir y comercializar queso elaborado con la leche de su ganado, mediante el trabajo del productor, su esposa y su hija, atendiendo compradores locales y de paso."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "No expresa una visión formal ni metas de expansión. Se propone sostener la actividad familiar y mejorar la planificación alimentaria según necesidades verificadas del ganado."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Trabajo familiar, experiencia, responsabilidad y cuidado de los recursos. Se plantean para validación; no fueron enumerados formalmente por el productor."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Disponibilidad de queso para un comprador nombrado Alejandro Pinilla y personas de vehículos o buses de paso; cantidades, requisitos y frecuencia de compra por precisar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Transformación de leche de su ganado en queso. Refiere cinco vacas, leche diaria variable y elaboración de 3-5 libras de queso según disponibilidad."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "Casi 50 años de experiencia y proceso familiar con leche propia. No declara variedad de queso, composición, certificación o atributo técnico superior."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "Cuenta con agua de acueducto y caño; no describe prácticas de aprovechamiento de suero, estiércol o envases. No se atribuyen compostaje, producción orgánica o huellas reducidas."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": "Participan productor, esposa e hija. No se cuantifican ingresos familiares, pagos, empleos adicionales o distribución del trabajo."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": "Se proponen registros de leche, queso, ventas, alimentación, refrigeración, agua y residuos. Evidencia disponible: entrevista; soportes productivos y sanitarios no anexados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• Casi 50 años de experiencia declarada en producción de queso.\n• Trabajo del productor, su esposa y su hija; ganado propio y cinco vacas referidas.\n• Elabora queso con su leche y tiene compradores locales o de paso.\n• Dispone de nevera y de dos fuentes de agua: acueducto y caño."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Precisar palmiste y sal mineralizada con cantidades y fichas verificadas.\n• Planificar alimentación y costos con apoyo técnico pertinente.\n• Registrar producción, ventas y condiciones de refrigeración y entrega.\n• Consultar demanda de Alejandro Pinilla y compradores de paso para planear la oferta."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• No aporta costos completos, registros mensuales o margen de utilidad.\n• Cantidad de palmiste, peso de bultos y precio definitivo de sal sin precisar.\n• Proceso del queso, temperaturas, empaque, higiene y manejo de residuos no descritos.\n• Inventario de vacas en ordeño y capacidad instalada máxima sin verificar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• En mucho invierno disminuye la producción de leche según relata, sin pérdida cuantificada.\n• Frío durante las lluvias como condición de trabajo referida.\n• Variación de producción y precios puede afectar ingresos; no hay balance disponible.\n• Venta de paso y abastecimiento de insumos sin acuerdos o condiciones documentadas. No se diagnostican enfermedades del ganado, lesiones laborales o fallas de la nevera. La reducción de leche en invierno es un hecho relatado; su magnitud y causas específicas requieren evaluación."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "Queso según ventas relatadas; variedad, sabor, peso, empaque, disponibilidad y requisitos de recepción por consultar."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": "Refiere ventas a Alejandro Pinilla y personas de vehículos o buses. No se aportan pedidos, encuestas, recibos o datos de recompra."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": "Compradores actuales referidos; debe verificarse su demanda antes de ampliar la oferta. No se confirman nuevos clientes o contratos."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": "Precio informado de $8.500 o $9.000 por libra y elaboración variable de 3-5 libras al día. Producción y ventas efectivas no se igualan sin registros."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": "Leche propia y transformación familiar local. No se acreditan certificaciones, manejo regenerativo o mejoras ambientales medidas."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": "Mucho invierno reduce la leche según relato. No se cuantifican faltantes, merma, demanda insatisfecha, flete o problemas de venta."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": "No determinada técnicamente. Las cifras de la entrevista describen producción variable, sin estudio de capacidad máxima."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": "No calculable sin capacidad técnica validada y registros diarios de inventario, leche, queso y ventas."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": "No se prueba que toda la producción se venda ni se cuantifican pedidos. Ajustar compromisos a oferta real y conservación verificada."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Entrevista 22 de Impulsos 2026 según solicitud. Nombre confirmado en la transcripción: Gustavo Rojas Torres. Se conservan cantidades variables, precios relatados y datos pendientes. No se identifican entrevistador, fecha de entrevista ni autorización explícita de grabación en el fragmento disponible.\n\nNecesidades declaradas: Fortalecer la alimentación del ganado con palmiste y sal mineralizada. Se menciona concentrado de manera general, pero el productor precisa que usa palmiste mezclado con sal. Cantidades del apoyo, fichas, peso por bulto y presupuesto por definir. Tiene nevera; no solicita una nueva.\n\nLa experiencia declarada no acredita certificación, formalización o rentabilidad. No se asignan fechas de expansión, empleos o incrementos de leche y queso como compromisos ya aceptados.\n\nEl pasaje menciona “buses de contrabando”; se conserva como expresión transcrita de significado por aclarar, sin atribuir una actividad ilícita, identidad comercial o ruta no verificada.\n\nLa venta relatada demuestra un canal referido, sin acreditar venta de toda la producción, satisfacción medida, rentabilidad o cumplimiento sanitario.\n\nSe organiza lo relatado sin completar por suposición un protocolo de elaboración, ración animal, receta, tratamiento térmico o vida útil. No se calcula rendimiento leche/queso con extremos que no están emparejados por día.\n\nP/C = por confirmar. X = condición relatada, sin nivel medido. Ante la pregunta laboral responde “no señor” y menciona frío al llover; no refiere accidentes. Esta respuesta no sustituye la evaluación de tareas, peligros, EPP o controles.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nLos $8.500-$9.000 son precios de venta relatados, no utilidad ni cotización actual verificada. Calcular costos completos de ganado, alimentación, trabajo, transformación, agua, energía, conservación, empaque, transporte y pérdidas.\n\nEscenarios matemáticos, no ventas mensuales comprobadas: 3 × $8.500 × 30 = $765.000; 5 × $9.000 × 30 = $1.350.000. No se supone producción constante en invierno ni se emparejan litros y libras para obtener rendimiento.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se prescribe temperatura, vida útil o empaque ni se acredita cadena de frío solo por tener nevera. No se supone vehículo propio, ruta, reparto o costo de transporte.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se acreditan QR, plataforma, marca o registros existentes. El medio se definirá según acceso y aceptación de la familia; no se publican datos personales o comerciales sin acordar su alcance.\n\nEl bulto mensual de sal es consumo aproximado condicionado al suministro continuo. No se asigna peso estándar, ración, cantidad de meses financiados o aumento de leche garantizado; palmiste y sal no se presentan como dieta completa validada.\n\nAño y periodos por confirmar. No se repite el escenario de 30 días como ingreso real de cada mes. Registrar ventas y cobros, insumos, trabajo, servicios, inversión y saldo con soportes; no se calcula balance sin gastos completos.\n\nCinco vacas y litros de leche no bastan para calcular emisiones o huellas. No se asignan factores, metas porcentuales, reducción o neutralidad sin información y método definidos.\n\nNo se atribuye compostaje, alimentación animal con suero, vertimiento al caño o reutilización de envases. Las acciones son propuestas de caracterización; destinos actuales no fueron informados.\n\nLa experiencia, la nevera o disponer de dos fuentes de agua no equivalen a una calificación ambiental o sanitaria. No se certifica producción regenerativa con la información disponible.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se atribuye al cambio climático una tendencia demostrada con esta entrevista. Las medidas requieren evaluar el manejo y el sitio; no se garantizan aumentos de leche por entregar insumos.\n\nAnálisis preliminar: niveles por validar con probabilidad, consecuencia y controles. Se separan hechos relatados de efectos potenciales; no se atribuyen enfermedad, lesión, contaminación o pérdidas monetarias no comprobadas.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Gustavo Rojas Torres: cédula, teléfono, correo, nombre comercial y formalización no informados.\n• Entrevista n.º 22 de Impulsos 2026 según solicitud: verificar fecha, entrevistador, nivel, monto, cantidades y alcance del apoyo; no hay entrega acreditada.\n• El fragmento inicia con una referencia a grabación, pero no contiene autorización explícita; no se declara un consentimiento que no aparece en el texto.\n• Vereda Tanquecitos y predio Media Naranja: corregimiento, dirección, área, coordenadas y tenencia. El fragmento “200 tanquecitos” no se toma como dirección o dato numérico validado.\n• Trayectoria de casi 50 años según el productor: año de inicio y continuidad exactos, sin deducir fecha calendario.\n• Participan productor, esposa e hija: tareas, dedicación, remuneración y edades; no se atribuye empleo adicional o condición de menor de edad.\n• Cinco vacas referidas: inventario, número en ordeño, etapas, raza, manejo, alimentación completa y estado por verificar.\n• Leche variable: 12, 18 y hasta 20 litros diarios; queso de 3, 4 o 5 libras según disponibilidad. Registrar datos emparejados por día antes de calcular rendimiento.\n• Proceso de queso: variedad, ingredientes, método, equipos, tiempos, higiene, peso, empaque, rotulado y merma no descritos.\n• Nevera existente: capacidad, funcionamiento, temperatura, tiempo de conservación, limpieza, energía y continuidad. No se solicita una nueva nevera.\n• Alejandro Pinilla y compradores de vehículos/buses: identidad, cantidad, frecuencia, punto, modalidad, presentación, entrega y pago.\n• Expresión “buses de contrabando”: significado por aclarar sin atribuir actividad ilícita o identidad comercial no verificada.\n• Queso a $8.500 o $9.000 por libra: precio por operación, motivos de variación, fecha, peso y volumen realmente vendidos y cobrados.\n• Palmiste: etiqueta, fabricante, presentación, kg/bulto, consumo y cantidad del apoyo. $33.000-$34.000 por bulto son valores relatados, sin cotización anexa.\n• Sal mineralizada: formulación y peso; referencia de un bulto al mes si se da seguido. Aclarar menciones de $50.000, “60 y algo” y casi $70.000 antes de fijar costo.\n• Concentrado se menciona de modo general; el productor precisa palmiste con sal. No añadir producto o dieta técnica sin evaluación y acuerdo.\n• Acueducto y caño: identidad, fuente por uso, calidad, continuidad, consumo, almacenamiento, tratamiento y condiciones de acceso.\n• Mucho invierno disminuye la leche y hay frío cuando llueve: eventos, intensidad, días, efecto medido y protección o adaptación existentes.\n• Ante consulta laboral niega accidentes/dificultades y menciona frío: evaluar tareas, manejo animal, cargas, químicos, electricidad, punto de venta, EPP y controles.\n• Estiércol, suero, lavado, envases y demás residuos: cantidades y destinos. Costos completos, caja mensual, registros y seguimiento por acordar."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "No informa nombre comercial. Predio Media Naranja; unidad familiar de ganadería lechera y elaboración de queso.",
+    "tipo_actividad": "Tiene ganado propio, lo ordeña y transforma su leche en queso para venta. No se caracteriza venta de leche como línea comercial adicional.",
+    "ubicacion": "Vereda Tanquecitos, predio Media Naranja, en el contexto de Sumapaz. Corregimiento, dirección, área, coordenadas y tenencia del terreno por confirmar.",
+    "coordenadas": "",
+    "producto_principal": "",
+    "estado_actual": "",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Producir y comercializar queso elaborado con la leche de su ganado, mediante el trabajo del productor, su esposa y su hija, atendiendo compradores locales y de paso.",
+    "vision": "No expresa una visión formal ni metas de expansión. Se propone sostener la actividad familiar y mejorar la planificación alimentaria según necesidades verificadas del ganado.",
+    "valores": "Trabajo familiar, experiencia, responsabilidad y cuidado de los recursos. Se plantean para validación; no fueron enumerados formalmente por el productor."
+  },
+  "f03": {
+    "problema": "Disponibilidad de queso para un comprador nombrado Alejandro Pinilla y personas de vehículos o buses de paso; cantidades, requisitos y frecuencia de compra por precisar.",
+    "solucion": "Transformación de leche de su ganado en queso. Refiere cinco vacas, leche diaria variable y elaboración de 3-5 libras de queso según disponibilidad.",
+    "diferencial": "Casi 50 años de experiencia y proceso familiar con leche propia. No declara variedad de queso, composición, certificación o atributo técnico superior.",
+    "valor_ambiental": "Cuenta con agua de acueducto y caño; no describe prácticas de aprovechamiento de suero, estiércol o envases. No se atribuyen compostaje, producción orgánica o huellas reducidas.",
+    "valor_social": "Participan productor, esposa e hija. No se cuantifican ingresos familiares, pagos, empleos adicionales o distribución del trabajo.",
+    "demostracion": "Se proponen registros de leche, queso, ventas, alimentación, refrigeración, agua y residuos. Evidencia disponible: entrevista; soportes productivos y sanitarios no anexados."
+  },
+  "f04": {
+    "fortalezas": "• Casi 50 años de experiencia declarada en producción de queso.\n• Trabajo del productor, su esposa y su hija; ganado propio y cinco vacas referidas.\n• Elabora queso con su leche y tiene compradores locales o de paso.\n• Dispone de nevera y de dos fuentes de agua: acueducto y caño.",
+    "oportunidades": "• Precisar palmiste y sal mineralizada con cantidades y fichas verificadas.\n• Planificar alimentación y costos con apoyo técnico pertinente.\n• Registrar producción, ventas y condiciones de refrigeración y entrega.\n• Consultar demanda de Alejandro Pinilla y compradores de paso para planear la oferta.",
+    "debilidades": "• No aporta costos completos, registros mensuales o margen de utilidad.\n• Cantidad de palmiste, peso de bultos y precio definitivo de sal sin precisar.\n• Proceso del queso, temperaturas, empaque, higiene y manejo de residuos no descritos.\n• Inventario de vacas en ordeño y capacidad instalada máxima sin verificar.",
+    "amenazas": "• En mucho invierno disminuye la producción de leche según relata, sin pérdida cuantificada.\n• Frío durante las lluvias como condición de trabajo referida.\n• Variación de producción y precios puede afectar ingresos; no hay balance disponible.\n• Venta de paso y abastecimiento de insumos sin acuerdos o condiciones documentadas. No se diagnostican enfermedades del ganado, lesiones laborales o fallas de la nevera. La reducción de leche en invierno es un hecho relatado; su magnitud y causas específicas requieren evaluación."
+  },
+  "f05": [
+    {
+      "actor": "Alejandro Pinilla",
+      "perfil": "Comprador nombrado del queso; cantidad y condición del vínculo sin dato.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Queso elaborado en la unidad.",
+      "frecuencia": "No informada.",
+      "criterio": "Requisitos, presentación y pago por consultar.",
+      "canal": "Venta directa referida."
+    },
+    {
+      "actor": "Compradores en vehículos",
+      "perfil": "Personas que preguntan o compran al pasar; sin número.",
+      "ubicacion": "Vía o punto exacto por precisar.",
+      "necesidad": "Queso; cantidad por venta sin dato.",
+      "frecuencia": "Según paso; sin frecuencia medida.",
+      "criterio": "No se describen motivos de compra.",
+      "canal": "Encuentro presencial."
+    },
+    {
+      "actor": "Compradores en buses",
+      "perfil": "Menciona venta a buses; identidad y modalidad por aclarar.",
+      "ubicacion": "Ruta y destino no informados.",
+      "necesidad": "Queso; volumen por entrega sin dato.",
+      "frecuencia": "No informada.",
+      "criterio": "Condiciones por consultar.",
+      "canal": "Venta de paso referida."
+    },
+    {
+      "actor": "Consumidor final",
+      "perfil": "No se diferencia de intermediarios o compradores.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Características del queso por consultar.",
+      "frecuencia": "No medida.",
+      "criterio": "Preferencias no documentadas.",
+      "canal": "Por caracterizar."
+    },
+    {
+      "actor": "Cliente institucional / asociación",
+      "perfil": "No se reporta contrato o venta asociativa.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Por identificar si se gestiona.",
+      "frecuencia": "Por confirmar.",
+      "criterio": "Requisitos por verificar.",
+      "canal": "No documentado."
+    }
+  ],
+  "f06": {
+    "necesidad": "Queso según ventas relatadas; variedad, sabor, peso, empaque, disponibilidad y requisitos de recepción por consultar.",
+    "como_sabe": "Refiere ventas a Alejandro Pinilla y personas de vehículos o buses. No se aportan pedidos, encuestas, recibos o datos de recompra.",
+    "a_quien_afecta": "Compradores actuales referidos; debe verificarse su demanda antes de ampliar la oferta. No se confirman nuevos clientes o contratos.",
+    "evidencia": "Precio informado de $8.500 o $9.000 por libra y elaboración variable de 3-5 libras al día. Producción y ventas efectivas no se igualan sin registros.",
+    "oportunidad_organicos": "Leche propia y transformación familiar local. No se acreditan certificaciones, manejo regenerativo o mejoras ambientales medidas.",
+    "cambio": "",
+    "dificultad": "Mucho invierno reduce la leche según relato. No se cuantifican faltantes, merma, demanda insatisfecha, flete o problemas de venta."
+  },
+  "f07": [
+    {
+      "actor": "Productor, esposa e hija",
+      "aporta": "Trabajo y experiencia.",
+      "recibe": "Resultado económico sin cuantificar.",
+      "trabajo": "Funciones por precisar.",
+      "ambiental": "Manejo de agua, ganado y residuos por caracterizar.",
+      "accion": "Acordar tareas y registros."
+    },
+    {
+      "actor": "Alejandro Pinilla",
+      "aporta": "Compra de queso referida.",
+      "recibe": "Producto según acuerdo no detallado.",
+      "trabajo": "Sin contrato o pedido documentado.",
+      "ambiental": "Entrega y empaque por consultar.",
+      "accion": "Validar demanda, precio y pago."
+    },
+    {
+      "actor": "Compradores de paso",
+      "aporta": "Demanda ocasional por caracterizar.",
+      "recibe": "Queso.",
+      "trabajo": "Sin acuerdos aportados.",
+      "ambiental": "Conservación y envases por revisar.",
+      "accion": "Identificar modalidad de entrega."
+    },
+    {
+      "actor": "Proveedor de palmiste / sal",
+      "aporta": "Alimento e información comercial.",
+      "recibe": "Pago por confirmar.",
+      "trabajo": "Sin oferta o compra de apoyo acreditada.",
+      "ambiental": "Envases y almacenamiento por verificar.",
+      "accion": "Obtener etiquetas, peso y cotización."
+    },
+    {
+      "actor": "Equipo PMAPC / Alcaldía",
+      "aporta": "Revisión del plan y posible fortalecimiento.",
+      "recibe": "Información de necesidades.",
+      "trabajo": "Alcance y fecha por acordar.",
+      "ambiental": "Orientación y seguimiento por gestionar.",
+      "accion": "Precisar solicitud y recursos."
+    },
+    {
+      "actor": "Acueducto / fuente natural",
+      "aporta": "Agua para la actividad.",
+      "recibe": "Condiciones de acceso por confirmar.",
+      "trabajo": "Sin prestador o acuerdo identificado.",
+      "ambiental": "Calidad, uso y entorno por evaluar.",
+      "accion": "Identificar origen y usos."
+    },
+    {
+      "actor": "Apoyo técnico pertinente",
+      "aporta": "Evaluación de alimentación, manejo y proceso.",
+      "recibe": "Coordinación y datos por acordar.",
+      "trabajo": "Sin visita o asistencia acreditada.",
+      "ambiental": "Revisar recursos, residuos y prácticas.",
+      "accion": "Gestionar acompañamiento según necesidad."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "Alejandro Pinilla.\nPersonas de vehículos y buses.\nCompradores sin diferenciar.",
+    "resultado_ventas": "Compra de queso referida.\nRelata que preguntan y compran.\n$8.500 o $9.000 por libra.",
+    "motivacion_ventas": "No descrita.\nPor consultar.\nNo se explica variación del precio.",
+    "evidencia_ventas": "Entrevista; sin pedidos o recibos.\nSin cantidades o rutas registradas.\nDeclaración; no cotización o promedio verificado.",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Trayectoria productiva\nValidación propuesta",
+    "quien_otro": "Unidad familiar.\nCompradores actuales y posibles nuevos.",
+    "resultado_otro": "Casi 50 años de actividad según productor.\nRegistrar interés, cantidad, presentación y condiciones de conservación, entrega y pago.",
+    "motivacion_otro": "Dato de experiencia, no encuesta de satisfacción.\nPor consultar.",
+    "evidencia_otro": "Sin historial comercial anexo.\nFicha por generar con la familia."
+  },
+  "f09": [
+    {
+      "producto": "Queso",
+      "descripcion": "Elaborado con leche propia; refiere 3, 4 o 5 libras al día según leche disponible. Variedad y proceso sin detallar.",
+      "unidad": "Libra; peso efectivo por verificar.",
+      "insumos": "Leche del ganado; cuajo, sal de elaboración y otros ingredientes no informados.",
+      "almacenamiento": "Cuenta con nevera; tiempo, temperatura y manejo por verificar.",
+      "presentacion": "Venta por libra; molde, empaque y rotulado sin dato.",
+      "diferencial": "Casi 50 años de experiencia declarada; sin certificación aportada."
+    },
+    {
+      "producto": "Leche de la unidad",
+      "descripcion": "Ordeño de ganado propio; menciona 12, 18 y hasta 20 litros diarios.",
+      "unidad": "Litro.",
+      "insumos": "Agua y alimentación del ganado; manejo completo por caracterizar.",
+      "almacenamiento": "Se destina a elaborar queso; tiempos y conservación previos sin dato.",
+      "presentacion": "No describe venta separada de leche.",
+      "diferencial": "Integración de producción y transformación en la familia."
+    },
+    {
+      "producto": "Ganado lechero",
+      "descripcion": "Cinco vacas referidas; número efectivamente en ordeño, raza y estado sin detalle.",
+      "unidad": "Animal.",
+      "insumos": "Palmiste mezclado con sal mineralizada y agua; dieta completa por precisar.",
+      "almacenamiento": "Manejo y alojamiento no descritos.",
+      "presentacion": "No se caracteriza venta de animales.",
+      "diferencial": "Ganado propio según confirmación del productor."
+    },
+    {
+      "producto": "Subproductos del proceso",
+      "descripcion": "Suero y otros residuos por identificar en visita; no se describen cantidades o destinos.",
+      "unidad": "Cantidad por medir.",
+      "insumos": "Dependientes del proceso real.",
+      "almacenamiento": "Manejo no informado.",
+      "presentacion": "No se reporta comercialización.",
+      "diferencial": "No se atribuye aprovechamiento o compostaje validado."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Alimentación del ganado",
+      "unidades": "Cinco vacas referidas; consumo individual sin dato.",
+      "actividad": "1. Suministra palmiste mezclado con sal mineralizada. Dieta completa, dosis y frecuencia por verificar con apoyo técnico.",
+      "tiempo": "Un bulto de sal al mes si se da seguido; palmiste sin cantidad."
+    },
+    {
+      "bien": "Agua para la actividad",
+      "unidades": "Acueducto y caño; consumo sin medir.",
+      "actividad": "2. Dispone de ambas fuentes. No discrimina cuál usa para bebida animal, lavado o elaboración del queso, ni tratamiento.",
+      "tiempo": "Continuidad y frecuencia sin dato."
+    },
+    {
+      "bien": "Ordeño",
+      "unidades": "Leche variable: 12, 18 y hasta 20 litros por día.",
+      "actividad": "3. Ordeña su propio ganado; método, horarios, vacas en ordeño y condiciones de higiene por caracterizar.",
+      "tiempo": "Producción diaria referida."
+    },
+    {
+      "bien": "Elaboración del queso",
+      "unidades": "3-5 libras diarias referidas.",
+      "actividad": "4. Transforma su leche en queso según cantidad disponible. No describe etapas, ingredientes, equipos, tiempos o temperaturas.",
+      "tiempo": "Elaboración diaria; duración del proceso sin dato."
+    },
+    {
+      "bien": "Conservación",
+      "unidades": "Cantidad almacenada por registrar.",
+      "actividad": "5. Confirma que tiene nevera. Verificar temperatura, tiempo, recipientes, limpieza y continuidad antes de validar conservación.",
+      "tiempo": "Sin tiempos informados."
+    },
+    {
+      "bien": "Venta / entrega",
+      "unidades": "Precio $8.500 o $9.000 por libra.",
+      "actividad": "6. Vende a Alejandro Pinilla y compradores de vehículos o buses de paso. No informa reparto propio, frecuencia, empaque o forma de pago.",
+      "tiempo": "Por venta; periodicidad por precisar."
+    },
+    {
+      "bien": "Residuos / seguimiento",
+      "unidades": "Agua usada, estiércol, suero y envases por caracterizar.",
+      "actividad": "7. Se propone registrar recursos, producción, ventas y destinos de residuos; prácticas de manejo actuales no descritas.",
+      "tiempo": "Propuesta de seguimiento, por acordar."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Palmiste",
+      "cantidad": "Bultos; cantidad consumida y solicitada sin dato.",
+      "frecuencia": "Por precisar.",
+      "proveedor": "No identificado.",
+      "toxicidad": "Según ficha.",
+      "impacto": "Envases, almacenamiento y sobrantes.",
+      "manejo": "Verificar etiqueta, peso, uso y requerimiento."
+    },
+    {
+      "insumo": "Sal mineralizada",
+      "cantidad": "Aprox. un bulto al mes si se suministra seguido.",
+      "frecuencia": "Referencia mensual condicional.",
+      "proveedor": "Producto y proveedor sin identificar.",
+      "toxicidad": "Según ficha.",
+      "impacto": "Envases y manejo del producto.",
+      "manejo": "Confirmar formulación, presentación y necesidad con apoyo pertinente."
+    },
+    {
+      "insumo": "Concentrado / alimentación",
+      "cantidad": "Se plantea en general; precisa que usa palmiste y sal.",
+      "frecuencia": "Por definir si corresponde.",
+      "proveedor": "Por identificar.",
+      "toxicidad": "Según producto.",
+      "impacto": "Consumo y envases.",
+      "manejo": "Definir necesidad real y ficha antes de cotizar."
+    },
+    {
+      "insumo": "Agua",
+      "cantidad": "Acueducto y caño; litros por uso sin dato.",
+      "frecuencia": "No precisada.",
+      "proveedor": "Prestador y caño por identificar.",
+      "toxicidad": "Calidad sin soporte.",
+      "impacto": "Consumo, lavado y efluentes.",
+      "manejo": "Separar usos y verificar calidad pertinente."
+    },
+    {
+      "insumo": "Leche propia",
+      "cantidad": "12-20 litros diarios como rango orientador variable.",
+      "frecuencia": "Diaria según relato.",
+      "proveedor": "Ganado propio; cinco vacas referidas.",
+      "toxicidad": "Condición por verificar.",
+      "impacto": "Uso de agua y residuos del proceso.",
+      "manejo": "Registrar volumen y destino por día."
+    },
+    {
+      "insumo": "Elaboración / limpieza",
+      "cantidad": "Ingredientes, envases y productos no detallados.",
+      "frecuencia": "Por confirmar.",
+      "proveedor": "Por identificar.",
+      "toxicidad": "Según ficha.",
+      "impacto": "Efluentes y residuos de envases.",
+      "manejo": "Inventariar y revisar manejo."
+    },
+    {
+      "insumo": "Frío / otros recursos",
+      "cantidad": "Nevera existente; energía y dotación por inventariar.",
+      "frecuencia": "Uso sin horario informado.",
+      "proveedor": "Por verificar.",
+      "toxicidad": "Según equipo.",
+      "impacto": "Energía y mantenimiento.",
+      "manejo": "Verificar operación y consumos."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "",
+    "produccion_maxima": "No determinada técnicamente. Las cifras de la entrevista describen producción variable, sin estudio de capacidad máxima.",
+    "area": "",
+    "limitantes_prod": "",
+    "limitantes_amb": "",
+    "capacidad_instalada": "",
+    "capacidad_utilizada": "No calculable sin capacidad técnica validada y registros diarios de inventario, leche, queso y ventas.",
+    "misma_cantidad": "",
+    "alcanza_demanda": "No se prueba que toda la producción se venda ni se cuantifican pedidos. Ajustar compromisos a oferta real y conservación verificada.",
+    "necesidad_sostenible": ""
+  },
+  "f12a": {
+    "estado_agua": "Acueducto y caño.",
+    "limite_agua": "Calidad y continuidad sin soporte.",
+    "efecto_agua": "No determinado.",
+    "accion_agua": "Identificar fuentes y usos.",
+    "estado_fuentes": "",
+    "limite_fuentes": "",
+    "efecto_fuentes": "",
+    "accion_fuentes": "",
+    "estado_suelo": "No describe área o manejo.",
+    "limite_suelo": "Capacidad de carga sin evaluar.",
+    "efecto_suelo": "No calculable con cinco vacas solamente.",
+    "accion_suelo": "Verificar predio y manejo real.",
+    "estado_pendiente": "",
+    "limite_pendiente": "",
+    "efecto_pendiente": "",
+    "accion_pendiente": "",
+    "estado_clima": "",
+    "limite_clima": "",
+    "efecto_clima": "",
+    "accion_clima": "",
+    "estado_bio": "",
+    "limite_bio": "",
+    "efecto_bio": "",
+    "accion_bio": "",
+    "estado_insumos": "",
+    "limite_insumos": "",
+    "efecto_insumos": "",
+    "accion_insumos": "",
+    "estado_residuos": "No describe manejo.",
+    "limite_residuos": "Sin cantidades o destinos.",
+    "efecto_residuos": "No determinado.",
+    "accion_residuos": "Caracterizar proceso y residuos."
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No caracteriza exposición.",
+      "mejora": "Observar tareas y manejo."
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Ganado y lácteos; higiene sin evaluar.",
+      "mejora": "Evaluar prácticas por tarea."
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No refiere eventos.",
+      "mejora": "Reconocer entorno."
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Maneja cinco vacas; incidentes no relatados.",
+      "mejora": "Evaluar ordeño y manejo."
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Exposición sin dato.",
+      "mejora": "Observar labores."
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Fuentes sin identificar.",
+      "mejora": "Verificar aplicabilidad."
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Palmiste y sal; exposición sin medir.",
+      "mejora": "Caracterizar manipulación."
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No se caracteriza exposición.",
+      "mejora": "Revisar entorno real."
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Ordeño y elaboración sin evaluación.",
+      "mejora": "Observar puesto y tarea."
+    },
+    "movimientos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Frecuencia y método sin dato.",
+      "mejora": "Evaluar repetición."
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Bultos y leche; pesos por tarea sin dato.",
+      "mejora": "Evaluar manejo y ayudas."
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Pisos y accesos no descritos.",
+      "mejora": "Observar condiciones."
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Nevera existente; instalación sin revisión.",
+      "mejora": "Verificar condición del sistema."
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Venta a vehículos/buses; modalidad sin dato.",
+      "mejora": "Precisar punto y forma de venta."
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Familia / apoyo competente.",
+      "frec": "Inicial y cambios.",
+      "evidencia": "Lista de tareas."
+    },
+    "2": {
+      "resp": "Familia / apoyo competente.",
+      "frec": "Inicial y por evento.",
+      "evidencia": "Evaluación / acuerdos."
+    },
+    "3": {
+      "resp": "Familia / apoyo pertinente.",
+      "frec": "Por tarea y revisión.",
+      "evidencia": "Lista / registro."
+    },
+    "4": {
+      "resp": "Familia / apoyo competente.",
+      "frec": "Por tarea.",
+      "evidencia": "Evaluación de manejo."
+    },
+    "5": {
+      "resp": "Familia / apoyo técnico.",
+      "frec": "Inicial y antes de uso.",
+      "evidencia": "Inventario / fichas."
+    },
+    "6": {
+      "resp": "Familia / apoyo competente.",
+      "frec": "Inicial y cambios.",
+      "evidencia": "Croquis / acuerdos."
+    },
+    "7": {
+      "resp": "Familia / apoyo.",
+      "frec": "Inicial y por evento.",
+      "evidencia": "Ruta / registro."
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "P/C",
+      "detalles": "No se reporta participación específica.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "1": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "2": {
+      "aplica": "P/C",
+      "detalles": "No se informa uso comercial.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "3": {
+      "aplica": "P/C",
+      "detalles": "No se informa uso comercial.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "4": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "5": {
+      "aplica": "P/C",
+      "detalles": "Sin contratos, asociación o venta colectiva reportados.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "6": {
+      "aplica": "P/C",
+      "detalles": "Sin contratos, asociación o venta colectiva reportados.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "7": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f14": [
+    {
+      "producto": "Queso por libra",
+      "costo": "Por calcular con costo de leche propia y transformación.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "No hay comparación de mercado.",
+      "logistica": "Por confirmar.",
+      "precio": "$8.500 o $9.000 por libra según relato.",
+      "justificacion": "No explica variación por cliente, fecha o presentación. Confirmar precio efectivo y peso vendido."
+    },
+    {
+      "producto": "Leche propia",
+      "costo": "Por calcular costo de producción.",
+      "margen": "No calculado.",
+      "pmin": "Por definir si se vende.",
+      "pmercado": "No informado.",
+      "logistica": "Por confirmar si aplica.",
+      "precio": "No reporta precio de venta de leche.",
+      "justificacion": "Es insumo de elaboración; no atribuir costo cero o ingreso adicional por la misma leche."
+    },
+    {
+      "producto": "Suero / otros",
+      "costo": "Costos y destinos sin dato.",
+      "margen": "No calculado.",
+      "pmin": "No aplica sin venta confirmada.",
+      "pmercado": "No informado.",
+      "logistica": "Por confirmar.",
+      "precio": "Sin venta reportada.",
+      "justificacion": "No se asigna ingreso o ahorro por subproductos no caracterizados."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Queso: referencia diaria",
+      "cantidad": "3-5 lb/día de elaboración referida; venta diaria total sin comprobar.",
+      "precio": "$8.500-$9.000/lb relatados.",
+      "ingresos": "Referencia bruta diaria condicional: $25.500-$45.000 si se vende todo a esos precios.",
+      "pago": "No informada.",
+      "cliente": "Alejandro Pinilla y compradores de paso."
+    },
+    {
+      "producto": "Queso: escenario de 30 días",
+      "cantidad": "3-5 lb/día × 30 = 90-150 lb, solo con continuidad de producción y venta total.",
+      "precio": "Precios referidos, por validar.",
+      "ingresos": "$765.000-$1.350.000 brutos condicionales; no son utilidad o caja real.",
+      "pago": "Por confirmar.",
+      "cliente": "Cantidades por comprador no informadas."
+    },
+    {
+      "producto": "Leche para transformación",
+      "cantidad": "12-20 L/día como rango orientador; 360-600 L en 30 días solo bajo continuidad.",
+      "precio": "No se reporta venta separada.",
+      "ingresos": "Sin ingreso adicional atribuido; evitar doble conteo con el queso.",
+      "pago": "No aplica como venta acreditada.",
+      "cliente": "Uso propio para queso."
+    },
+    {
+      "producto": "Proyección validada",
+      "cantidad": "Depende de días efectivos, leche, peso, merma, inventario, pedidos y cobros reales.",
+      "precio": "Por confirmar por venta.",
+      "ingresos": "No determinado sin registros y costos completos.",
+      "pago": "Por consultar.",
+      "cliente": "Demanda y condiciones por registrar."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Consultar cantidad, presentación, precio, entrega, pago y observaciones.",
+      "med": "Contacto directo por precisar.",
+      "frec": "Por pedido y revisión.",
+      "resp": "Familia."
+    },
+    "1": {
+      "est": "Precisar punto y modalidad de venta y comunicar disponibilidad real.",
+      "med": "Conversación; contacto solo si se acuerda.",
+      "frec": "Por venta.",
+      "resp": "Familia."
+    },
+    "2": {
+      "est": "Registrar fecha, lote, peso, conservación y novedad para seguimiento.",
+      "med": "Ficha y conversación.",
+      "frec": "Cuando se presente.",
+      "resp": "Responsable por acordar."
+    },
+    "3": {
+      "est": "Validar requisitos y demanda antes de ofrecer incremento de volumen.",
+      "med": "Contacto por definir.",
+      "frec": "Antes del acuerdo.",
+      "resp": "Familia / apoyo."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Queso a Alejandro Pinilla",
+      "canal": "Venta directa referida.",
+      "tiempo": "No informado.",
+      "transporte": "Recogida o entrega propia por precisar.",
+      "condicion": "Verificar empaque, tiempo y conservación; tiene nevera.",
+      "capacidad": "Volumen por entrega sin dato.",
+      "costo": "Por confirmar.",
+      "resp": "Familia / comprador."
+    },
+    {
+      "prod": "Queso a vehículos / buses",
+      "canal": "Venta de paso; punto y modalidad por aclarar.",
+      "tiempo": "No informado.",
+      "transporte": "Vehículos/buses mencionados no acreditan flota propia.",
+      "condicion": "Condiciones hasta recepción y ruta posterior por consultar.",
+      "capacidad": "Carga por venta sin dato.",
+      "costo": "Por confirmar.",
+      "resp": "Familia / comprador."
+    },
+    {
+      "prod": "Palmiste / sal",
+      "canal": "Compra y recepción por definir.",
+      "tiempo": "Por acordar.",
+      "transporte": "Proveedor, flete y acceso sin dato.",
+      "condicion": "Confirmar ficha, envase, presentación y almacenamiento.",
+      "capacidad": "Bultos del apoyo sin definir.",
+      "costo": "Por cotizar.",
+      "resp": "Familia / proveedor."
+    },
+    {
+      "prod": "Leche interna",
+      "canal": "Ordeño a elaboración.",
+      "tiempo": "Sin dato.",
+      "transporte": "Método y recipientes no descritos.",
+      "condicion": "Caracterizar higiene, tiempos y manejo.",
+      "capacidad": "12-20 L/día variables referidos.",
+      "costo": "Por confirmar.",
+      "resp": "Roles familiares por acordar."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Productor.",
+      "med": "Ficha; QR opcional por validar.",
+      "frec": "Inicial y cambios.",
+      "evi": "Ficha validada."
+    },
+    "1": {
+      "resp": "Familia.",
+      "med": "Planilla sencilla.",
+      "frec": "Por día / cambio.",
+      "evi": "Inventario / registro."
+    },
+    "2": {
+      "resp": "Responsable por acordar.",
+      "med": "Ficha por elaboración.",
+      "frec": "Por lote.",
+      "evi": "Registro del proceso."
+    },
+    "3": {
+      "resp": "Familia / apoyo pertinente.",
+      "med": "Etiqueta y planilla.",
+      "frec": "Por compra y suministro.",
+      "evi": "Ficha / soportes."
+    },
+    "4": {
+      "resp": "Responsable por acordar.",
+      "med": "Registro de conservación.",
+      "frec": "Según proceso y venta.",
+      "evi": "Planilla / revisión."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Alimento que refiere mezclar con sal para el ganado.",
+      "valunit": "$33.000-$34.000 por bulto relatados; por cotizar.",
+      "cant": "Cantidad del apoyo y consumo sin dato.",
+      "total": "No determinado.",
+      "req": "Verificar producto, etiqueta, peso, manejo, dieta y necesidad con apoyo pertinente.",
+      "fuente": "Impulso por evaluar; sin entrega o compra acreditada."
+    },
+    {
+      "desc": "Necesidad expresada para alimentación.",
+      "valunit": "Por aclarar y cotizar: menciona $50.000, “60 y algo” y casi $70.000.",
+      "cant": "Referencia de un bulto/mes si se da seguido; no es cantidad aprobada de apoyo.",
+      "total": "No determinado.",
+      "req": "Confirmar formulación, kg/bulto, consumo y pertinencia.",
+      "fuente": "Monto, periodo y número de bultos por definir."
+    },
+    {
+      "desc": "Categoría general mencionada; el productor precisa uso de palmiste.",
+      "valunit": "Por cotizar solo si se define pertinente.",
+      "cant": "No determinada.",
+      "total": "No determinado.",
+      "req": "No sustituir o duplicar insumos sin evaluación y acuerdo.",
+      "fuente": "No se acredita compra adicional."
+    },
+    {
+      "desc": "Recurso de conservación referido.",
+      "valunit": "Valor y estado por verificar.",
+      "cant": "Una nevera mencionada; capacidad sin dato.",
+      "total": "Valor patrimonial no informado.",
+      "req": "Revisar operación, temperatura, limpieza y consumo.",
+      "fuente": "No solicita una nevera nueva."
+    },
+    {
+      "desc": "Cinco vacas y dotación por inventariar.",
+      "valunit": "Valor no informado.",
+      "cant": "No se solicitan nuevas vacas o equipos específicos.",
+      "total": "No determinado.",
+      "req": "Verificar inventario e instalaciones reales.",
+      "fuente": "No constituye compra de apoyo confirmada."
+    },
+    {
+      "desc": "Prioridad: alimentación del ganado.",
+      "valunit": "Precios y fichas por verificar.",
+      "cant": "Cerrar cantidades y periodo con el productor.",
+      "total": "Por cotizar.",
+      "req": "Incluir transporte y condiciones del suministro según propuesta real.",
+      "fuente": "Nivel, monto, aprobación y entrega no informados."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Compra referida de alimento para mezclar con sal.",
+      "val": "No calculable sin bultos/mes.",
+      "obs": "$33.000-$34.000 por bulto relatados; kg y precio actual por verificar."
+    },
+    {
+      "desc": "Aproximadamente un bulto mensual si se suministra seguido.",
+      "val": "Por aclarar.",
+      "obs": "Menciona $50.000, “60 y algo” y casi $70.000; no fijar un costo único sin soporte."
+    },
+    {
+      "desc": "Dieta completa, sanidad y manejo no detallados.",
+      "val": "Por confirmar.",
+      "obs": "No asumir que palmiste y sal agotan todos los costos del ganado."
+    },
+    {
+      "desc": "Insumo para la transformación.",
+      "val": "Costo de producción por calcular.",
+      "obs": "Evitar costo cero y doble conteo de los mismos gastos al costear leche y queso."
+    },
+    {
+      "desc": "Ingredientes, productos, equipos y recipientes por caracterizar.",
+      "val": "Por confirmar.",
+      "obs": "Cantidades y frecuencias sin informar."
+    },
+    {
+      "desc": "Acueducto, caño y nevera referidos.",
+      "val": "Por confirmar.",
+      "obs": "Consumo, tarifa, mantenimiento y continuidad sin dato."
+    },
+    {
+      "desc": "Productor, esposa e hija.",
+      "val": "Por confirmar.",
+      "obs": "Horas, roles y remuneración no informados; no asumir trabajo gratuito."
+    },
+    {
+      "desc": "Venta directa y de paso; manejo de residuos no descrito.",
+      "val": "Por confirmar.",
+      "obs": "Flete, cobros, merma y destino de subproductos sin dato."
+    },
+    {
+      "desc": "Costos completos y ventas efectivas no aportados.",
+      "val": "No determinados.",
+      "obs": "Ingreso bruto condicional de F15 no equivale a ganancia o caja."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "Por medir.",
+      "manejo": "Manejo no descrito.",
+      "destino": "Por verificar.",
+      "resp": "Familia / apoyo técnico."
+    },
+    {
+      "cant": "Generación y volumen por verificar.",
+      "manejo": "No se relata uso o disposición.",
+      "destino": "Por verificar.",
+      "resp": "Familia / apoyo pertinente."
+    },
+    {
+      "cant": "Cantidad por medir.",
+      "manejo": "Proceso y descarga sin dato.",
+      "destino": "Por verificar.",
+      "resp": "Familia / apoyo."
+    },
+    {
+      "cant": "Número y material por identificar.",
+      "manejo": "Ruta no descrita.",
+      "destino": "Por verificar.",
+      "resp": "Familia / proveedor."
+    },
+    {
+      "cant": "Tipo y cantidad sin dato.",
+      "manejo": "No descrito.",
+      "destino": "Por definir.",
+      "resp": "Familia / apoyo pertinente."
+    },
+    {
+      "cant": "Existencia y cantidades por verificar.",
+      "manejo": "No informa productos veterinarios o químicos.",
+      "destino": "Por verificar si aplica.",
+      "resp": "Familia / apoyo."
+    },
+    {
+      "cant": "Estado e inventario por verificar.",
+      "manejo": "Nevera existente; sin reemplazo solicitado.",
+      "destino": "Por definir si aplica.",
+      "resp": "Familia / técnico."
+    },
+    {
+      "cant": "No hay balance de residuos aportado.",
+      "manejo": "Aprovechamiento no acreditado.",
+      "destino": "Por definir.",
+      "resp": "Familia / equipo de apoyo."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar eventos y condiciones observadas.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "No cuantificado.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Relacionar clima, litros, peso de queso y manejo por día.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Caracterizar prácticas existentes y evaluar alternativas pertinentes.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Evaluar necesidades con apoyo técnico sin prescribir ración.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Verificar continuidad y necesidad real.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Precisar consumo, fichas y recursos; validar respuesta para épocas de invierno.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Climático / productivo",
+      "riesgo": "Leche disminuye en mucho invierno.",
+      "causa": "Condición relatada, sin cuantificar.",
+      "consecuencia": "Menor oferta potencial de queso.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Registrar clima, leche y manejo.",
+      "resp": ""
+    },
+    {
+      "tipo": "Alimentación",
+      "riesgo": "Solicitud o dieta imprecisas.",
+      "causa": "Palmiste y sal sin ficha completa.",
+      "consecuencia": "Compra inadecuada potencial.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Verificar producto, consumo y necesidad.",
+      "resp": ""
+    },
+    {
+      "tipo": "Proceso / conservación",
+      "riesgo": "Condiciones sin verificar.",
+      "causa": "Elaboración y nevera sin registros.",
+      "consecuencia": "Calidad afectada potencialmente.",
+      "nivel": "Por confirmar.",
+      "prev": "Caracterizar proceso y frío.",
+      "resp": ""
+    },
+    {
+      "tipo": "Comercial",
+      "riesgo": "Oferta variable y venta de paso.",
+      "causa": "Volúmenes por cliente sin datos.",
+      "consecuencia": "Venta incierta potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Consultar demanda y registrar pedidos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Financiero",
+      "riesgo": "Bruto confundido con utilidad.",
+      "causa": "Costos incompletos; sal imprecisa.",
+      "consecuencia": "Decisión económica errónea potencial.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Registrar precios, costos y cobros.",
+      "resp": ""
+    },
+    {
+      "tipo": "Hídrico",
+      "riesgo": "Uso y calidad sin caracterizar.",
+      "causa": "Acueducto y caño sin datos por uso.",
+      "consecuencia": "Manejo inadecuado potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Verificar fuentes y usos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Residuos",
+      "riesgo": "Destinos desconocidos.",
+      "causa": "Estiércol, suero y lavado sin detalle.",
+      "consecuencia": "Impacto potencial sin comprobar.",
+      "nivel": "Por confirmar.",
+      "prev": "Caracterizar cantidades y rutas.",
+      "resp": ""
+    },
+    {
+      "tipo": "SST",
+      "riesgo": "Frío y tareas sin evaluar.",
+      "causa": "Lluvia, ganado, cargas y proceso.",
+      "consecuencia": "Afectación potencial; no refiere accidente.",
+      "nivel": "Por confirmar.",
+      "prev": "Evaluar tareas y protección.",
+      "resp": ""
+    },
+    {
+      "tipo": "Vial / logística",
+      "riesgo": "Entrega de paso sin caracterizar.",
+      "causa": "Venta a vehículos y buses.",
+      "consecuencia": "Incidente potencial sin evento relatado.",
+      "nivel": "Por confirmar.",
+      "prev": "Precisar punto y modalidad.",
+      "resp": ""
+    },
+    {
+      "tipo": "Organizativo / digital",
+      "riesgo": "Datos sin respaldo aportado.",
+      "causa": "Roles y registros por precisar.",
+      "consecuencia": "Pérdida de información potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Acordar planilla y copia.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Validar documento, contacto, ubicación y roles familiares.",
+      "componente": "Estratégico / territorial.",
+      "responsable": "Productor / equipo PMAPC.",
+      "tiempo": "Inicial.",
+      "resultado": "Identidad y tareas verificadas."
+    },
+    {
+      "actividad": "Verificar ganado en ordeño y registrar leche y queso.",
+      "componente": "Productivo.",
+      "responsable": "Familia / apoyo técnico.",
+      "tiempo": "Diario y por cambio.",
+      "resultado": "Producción real conocida."
+    },
+    {
+      "actividad": "Precisar palmiste, sal, kg/bulto, consumo y cantidad del apoyo.",
+      "componente": "Alimentación / insumos.",
+      "responsable": "Familia / proveedor / apoyo.",
+      "tiempo": "Antes de cotizar.",
+      "resultado": "Solicitud definida."
+    },
+    {
+      "actividad": "Aclarar precio de sal y cotizar cantidades validadas.",
+      "componente": "Financiero.",
+      "responsable": "Familia / equipo de apoyo.",
+      "tiempo": "Antes de compra.",
+      "resultado": "Presupuesto sustentado."
+    },
+    {
+      "actividad": "Caracterizar proceso, nevera, compradores y entrega.",
+      "componente": "Comercial / calidad.",
+      "responsable": "Familia / apoyo pertinente.",
+      "tiempo": "Inicial y seguimiento.",
+      "resultado": "Condiciones verificadas."
+    },
+    {
+      "actividad": "Evaluar agua, residuos, frío laboral y tareas.",
+      "componente": "Ambiental / SST.",
+      "responsable": "Familia / apoyo competente.",
+      "tiempo": "Inicial y por evento.",
+      "resultado": "Acciones acordadas."
+    },
+    {
+      "actividad": "Registrar costos, ventas, cobros e invierno; acordar seguimiento.",
+      "componente": "Integral.",
+      "responsable": "Productor / equipo PMAPC.",
+      "tiempo": "Por operación / revisión.",
+      "resultado": "Resultado y alcance conocidos."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Inventario, vacas en ordeño, litros y queso.",
+      "meta": "Verificar cinco vacas y registrar variación diaria; no fijar 20 L o 5 lb como constantes.",
+      "frecuencia": "Diaria y por cambio.",
+      "fuente": "",
+      "responsable": "Familia / apoyo."
+    },
+    {
+      "indicador": "Producto, kg y consumo por periodo.",
+      "meta": "Definir palmiste y sal con ficha; aclarar bulto mensual condicional y necesidad del apoyo.",
+      "frecuencia": "Por compra / suministro.",
+      "fuente": "",
+      "responsable": "Familia / apoyo técnico."
+    },
+    {
+      "indicador": "Libra vendida, precio, comprador y cobro.",
+      "meta": "Registrar ventas efectivas a $8.500 o $9.000 según cada operación y condiciones verificadas.",
+      "frecuencia": "Por venta.",
+      "fuente": "",
+      "responsable": "Familia."
+    },
+    {
+      "indicador": "Costo completo y resultado.",
+      "meta": "Aclarar sal, cantidad de palmiste y demás costos antes de calcular utilidad; separar escenario y caja real.",
+      "frecuencia": "Por operación / periodo.",
+      "fuente": "",
+      "responsable": "Familia / apoyo."
+    },
+    {
+      "indicador": "Proceso, tiempos, frío y entrega.",
+      "meta": "Caracterizar elaboración y verificar nevera y conservación con apoyo pertinente.",
+      "frecuencia": "Por lote / revisión.",
+      "fuente": "",
+      "responsable": "Familia / apoyo."
+    },
+    {
+      "indicador": "Agua, residuos y producción en invierno.",
+      "meta": "Crear línea base por fuente y destino y registrar eventos y cambios de leche sin huellas supuestas.",
+      "frecuencia": "Por periodo / evento.",
+      "fuente": "",
+      "responsable": "Familia / apoyo técnico."
+    },
+    {
+      "indicador": "Exposición, tareas e incidentes.",
+      "meta": "Evaluar frío, ganado, cargas y venta de paso; no asumir ausencia de peligros porque no refiere accidentes.",
+      "frecuencia": "Por tarea y novedad.",
+      "fuente": "",
+      "responsable": "Familia / apoyo competente."
+    },
+    {
+      "indicador": "Datos verificados y respaldo.",
+      "meta": "Acordar seguimiento y registro sencillo; QR solo si resulta viable y aceptado.",
+      "frecuencia": "Por gestión / actualización.",
+      "fuente": "",
+      "responsable": "Responsable por acordar."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Entrevista 22 de Impulsos 2026 según solicitud. Nombre confirmado en la transcripción: Gustavo Rojas Torres. Se conservan cantidades variables, precios relatados y datos pendientes. No se identifican entrevistador, fecha de entrevista ni autorización explícita de grabación en el fragmento disponible.\n\nNecesidades declaradas: Fortalecer la alimentación del ganado con palmiste y sal mineralizada. Se menciona concentrado de manera general, pero el productor precisa que usa palmiste mezclado con sal. Cantidades del apoyo, fichas, peso por bulto y presupuesto por definir. Tiene nevera; no solicita una nueva.\n\nLa experiencia declarada no acredita certificación, formalización o rentabilidad. No se asignan fechas de expansión, empleos o incrementos de leche y queso como compromisos ya aceptados.\n\nEl pasaje menciona “buses de contrabando”; se conserva como expresión transcrita de significado por aclarar, sin atribuir una actividad ilícita, identidad comercial o ruta no verificada.\n\nLa venta relatada demuestra un canal referido, sin acreditar venta de toda la producción, satisfacción medida, rentabilidad o cumplimiento sanitario.\n\nSe organiza lo relatado sin completar por suposición un protocolo de elaboración, ración animal, receta, tratamiento térmico o vida útil. No se calcula rendimiento leche/queso con extremos que no están emparejados por día.\n\nP/C = por confirmar. X = condición relatada, sin nivel medido. Ante la pregunta laboral responde “no señor” y menciona frío al llover; no refiere accidentes. Esta respuesta no sustituye la evaluación de tareas, peligros, EPP o controles.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nLos $8.500-$9.000 son precios de venta relatados, no utilidad ni cotización actual verificada. Calcular costos completos de ganado, alimentación, trabajo, transformación, agua, energía, conservación, empaque, transporte y pérdidas.\n\nEscenarios matemáticos, no ventas mensuales comprobadas: 3 × $8.500 × 30 = $765.000; 5 × $9.000 × 30 = $1.350.000. No se supone producción constante en invierno ni se emparejan litros y libras para obtener rendimiento.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se prescribe temperatura, vida útil o empaque ni se acredita cadena de frío solo por tener nevera. No se supone vehículo propio, ruta, reparto o costo de transporte.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se acreditan QR, plataforma, marca o registros existentes. El medio se definirá según acceso y aceptación de la familia; no se publican datos personales o comerciales sin acordar su alcance.\n\nEl bulto mensual de sal es consumo aproximado condicionado al suministro continuo. No se asigna peso estándar, ración, cantidad de meses financiados o aumento de leche garantizado; palmiste y sal no se presentan como dieta completa validada.\n\nAño y periodos por confirmar. No se repite el escenario de 30 días como ingreso real de cada mes. Registrar ventas y cobros, insumos, trabajo, servicios, inversión y saldo con soportes; no se calcula balance sin gastos completos.\n\nCinco vacas y litros de leche no bastan para calcular emisiones o huellas. No se asignan factores, metas porcentuales, reducción o neutralidad sin información y método definidos.\n\nNo se atribuye compostaje, alimentación animal con suero, vertimiento al caño o reutilización de envases. Las acciones son propuestas de caracterización; destinos actuales no fueron informados.\n\nLa experiencia, la nevera o disponer de dos fuentes de agua no equivalen a una calificación ambiental o sanitaria. No se certifica producción regenerativa con la información disponible.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se atribuye al cambio climático una tendencia demostrada con esta entrevista. Las medidas requieren evaluar el manejo y el sitio; no se garantizan aumentos de leche por entregar insumos.\n\nAnálisis preliminar: niveles por validar con probabilidad, consecuencia y controles. Se separan hechos relatados de efectos potenciales; no se atribuyen enfermedad, lesión, contaminación o pérdidas monetarias no comprobadas.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Gustavo Rojas Torres: cédula, teléfono, correo, nombre comercial y formalización no informados.\n• Entrevista n.º 22 de Impulsos 2026 según solicitud: verificar fecha, entrevistador, nivel, monto, cantidades y alcance del apoyo; no hay entrega acreditada.\n• El fragmento inicia con una referencia a grabación, pero no contiene autorización explícita; no se declara un consentimiento que no aparece en el texto.\n• Vereda Tanquecitos y predio Media Naranja: corregimiento, dirección, área, coordenadas y tenencia. El fragmento “200 tanquecitos” no se toma como dirección o dato numérico validado.\n• Trayectoria de casi 50 años según el productor: año de inicio y continuidad exactos, sin deducir fecha calendario.\n• Participan productor, esposa e hija: tareas, dedicación, remuneración y edades; no se atribuye empleo adicional o condición de menor de edad.\n• Cinco vacas referidas: inventario, número en ordeño, etapas, raza, manejo, alimentación completa y estado por verificar.\n• Leche variable: 12, 18 y hasta 20 litros diarios; queso de 3, 4 o 5 libras según disponibilidad. Registrar datos emparejados por día antes de calcular rendimiento.\n• Proceso de queso: variedad, ingredientes, método, equipos, tiempos, higiene, peso, empaque, rotulado y merma no descritos.\n• Nevera existente: capacidad, funcionamiento, temperatura, tiempo de conservación, limpieza, energía y continuidad. No se solicita una nueva nevera.\n• Alejandro Pinilla y compradores de vehículos/buses: identidad, cantidad, frecuencia, punto, modalidad, presentación, entrega y pago.\n• Expresión “buses de contrabando”: significado por aclarar sin atribuir actividad ilícita o identidad comercial no verificada.\n• Queso a $8.500 o $9.000 por libra: precio por operación, motivos de variación, fecha, peso y volumen realmente vendidos y cobrados.\n• Palmiste: etiqueta, fabricante, presentación, kg/bulto, consumo y cantidad del apoyo. $33.000-$34.000 por bulto son valores relatados, sin cotización anexa.\n• Sal mineralizada: formulación y peso; referencia de un bulto al mes si se da seguido. Aclarar menciones de $50.000, “60 y algo” y casi $70.000 antes de fijar costo.\n• Concentrado se menciona de modo general; el productor precisa palmiste con sal. No añadir producto o dieta técnica sin evaluación y acuerdo.\n• Acueducto y caño: identidad, fuente por uso, calidad, continuidad, consumo, almacenamiento, tratamiento y condiciones de acceso.\n• Mucho invierno disminuye la leche y hay frío cuando llueve: eventos, intensidad, días, efecto medido y protección o adaptación existentes.\n• Ante consulta laboral niega accidentes/dificultades y menciona frío: evaluar tareas, manejo animal, cargas, químicos, electricidad, punto de venta, EPP y controles.\n• Estiércol, suero, lavado, envases y demás residuos: cantidades y destinos. Costos completos, caja mensual, registros y seguimiento por acordar."
+}

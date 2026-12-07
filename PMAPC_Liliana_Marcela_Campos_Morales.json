@@ -1,0 +1,1601 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "No informa nombre comercial. Finca La Primavera; emprendimiento de gallinas ponedoras para producción y venta de huevos.",
+  "productora": "Liliana Marcela Campos Morales",
+  "vereda": "",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "No informa nombre comercial. Finca La Primavera; emprendimiento de gallinas ponedoras para producción y venta de huevos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": "Avicultura de postura. Compró aves próximas a poner; no describe incubación, reproducción propia o venta habitual de carne."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Santa Rosa Baja, vereda Santa Rosa, corregimiento de Nazaret, Sumapaz; finca La Primavera. Ubicación administrativa exacta, dirección, área, coordenadas y tenencia por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": "Vendió las gallinas tras bajar la postura y dejó descansar el galpón. No se acredita reposición del lote ni producción actual de huevos.\nDesea mejorar dotación y galpón antes de reiniciar. Solicita comederos, bebederos, plástico lateral y alimento; propone arreglo de piso a largo plazo. No hay reinicio o compra aprobados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Producir y comercializar huevos mediante trabajo de la productora y su esposo, con manejo y dotación pertinentes para atender compradores locales."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "No plantea visión o meta de expansión formal. Se propone preparar un reinicio con dotación y condiciones del galpón revisadas, conforme al interés en mejorar la unidad."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Trabajo en pareja, responsabilidad en el manejo, cuidado de los recursos y compromiso con la mejora. No fueron enumerados como valores formales por la productora."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Suministro de huevos a compradores de la comunidad, restaurante en Nazaret y comprador llamado “procanzo”. Demanda vigente y requisitos por consultar antes del reinicio."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Producción de huevos con lote de 60 ponedoras adquirido cerca de iniciar postura. Actualmente el lote fue vendido y el galpón está en descanso."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "Refiere postura alta durante gran parte del ciclo y compradores locales. No declara raza, categoría de huevo, certificación o atributo técnico superior."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "Acumulaban gallinaza/material de cama y lo regaban en parte del potrero como abono. Proceso, cantidades y condiciones no verificados; no se acredita compostaje controlado."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": "Trabajo de ella y su esposo. No informa empleos adicionales o ingreso cuantificado; el efecto económico requiere registros de ventas y costos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": "Se proponen registros del ciclo anterior y del eventual reinicio: aves, huevos, alimento, agua, humedad, ventas y residuos. Evidencia actual: entrevista, sin soportes anexos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• Experiencia desde 2024 y trabajo de la productora y su esposo.\n• Lote anterior de 60 aves, con 50-55 huevos diarios en plena postura según relato.\n• Compradores locales identificados de forma general durante el ciclo anterior.\n• Techo de teja y malla existentes; agua de acueducto veredal referida."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Definir cuatro comederos, tres bebederos y plástico lateral según inventario e instalación.\n• Revisar filtración del piso y condiciones del galpón antes de reponer aves.\n• Verificar producto alimenticio y 10-15 bultos de inicio, sin asignar peso supuesto.\n• Retomar contacto con compradores y registrar costos, producción y demanda real."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• Unidad en pausa, sin lote repuesto o producción actual acreditados.\n• No informa precios, costos monetarios o cantidad de huevos vendidos por cliente.\n• Humedad del piso moja la cascarilla y exige cambios frecuentes, sin periodicidad medida.\n• Cantidad de plástico y propuesta de obra sin medición o ficha técnica final."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• Lluvias intensas agravan humedad según relato; zanjas no resolvieron la filtración.\n• Postura disminuyó en los últimos dos meses del lote; le dijeron que era por edad, sin evaluación aportada.\n• Reinicio sin resolver condiciones físicas podría mantener dificultades de manejo.\n• Disponibilidad de aves, recursos y continuidad de compradores aún por validar. No se diagnostica enfermedad, mortalidad o causa clínica de la baja de postura. El sobrepiso es una idea de la familia; no se presenta como diseño recomendado o solución garantizada a la humedad."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "Huevos para comunidad y restaurante según ventas anteriores. Cantidad, tamaño, clasificación, empaque, precio y requisitos por consultar."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": "Refiere que vendía en comunidad, restaurante y a “procanzo”. No aporta encuestas, pedidos, frecuencia o registros de recompra."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": "Compradores anteriores por contactar antes de un reinicio. No se confirman pedidos vigentes ni nuevo canal comercial."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": "Producción histórica de 50-55 huevos diarios en plena postura. No informa precios, ingresos, costo por huevo o margen."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": "Producción local y uso de gallinaza/cama como abono relatados. No acredita certificación orgánica, manejo regenerativo validado o ahorro medido."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": "Actualmente no tiene lote activo; vendió las aves y dejó descansar el galpón. Humedad y filtración del piso requieren evaluación."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": "No determinada técnicamente. El lote histórico y la producción de plena postura no acreditan capacidad instalada máxima o futura."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": "Humedad y filtración por piso, cascarilla mojada y zanjas sin resultado según relato. No se identifica daño del techo como causa."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": "Galpón con teja, malla, cama y dotación existente por inventariar. Área útil, dimensiones y capacidad técnica sin verificar."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": "No calculable sin capacidad técnica validada y reinicio efectivo. No se presenta 50-55 huevos diarios como producción actual."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": "Clientes históricos por contactar; oferta futura requiere lote, condiciones, costos y pedidos verificados antes de comprometer cantidades."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Entrevista 21 de Impulsos 2026 según la solicitud. Nombre completo tomado del encabezado de la transcripción. Autoriza grabación a Jairo Ruiz. La apertura menciona apoyo para 2027; vigencia, nivel, monto y entrega por verificar. Se separan lote y producción históricos de la situación actual: vendió las gallinas y dejó descansar el galpón.\n\nNecesidades declaradas: Cuatro comederos y tres bebederos, según cierre del intercambio; plástico para laterales y 10-15 bultos del alimento llamado “Maxihuevo con integral”, producto y peso por bulto por verificar. Teja referida como buena y malla existente. Sobrepiso con plástico inferior y cemento es idea a largo plazo, sin diseño o intervención aprobados.\n\nNo se atribuyen ingreso de sustento declarado, salario, formalización o fecha de reinicio. La solicitud de alimento no demuestra compra de nuevas aves ni garantiza continuidad de la producción histórica.\n\nLa aceptación histórica no garantiza pedidos actuales, inocuidad o rentabilidad. La pausa del galpón impide presentar 50-55 huevos diarios como oferta vigente.\n\nSe ordena el ciclo relatado sin recomendar ración, edad de reemplazo, desinfección o diseño de piso. La producción histórica y la propuesta de mejora no se presentan como operación actual.\n\nP/C = por confirmar. X = condición relatada, sin nivel evaluado. Describe humedad y cama mojada; no se preguntan ni precisan accidentes, enfermedades, EPP o controles de SST. Los riesgos de tarea requieren observación, sin diagnóstico inferido.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nNo hay base para fijar precio recomendado o utilidad. Incluir compra/reposición de aves, alimento, agua, trabajo, cama, limpieza, mantenimiento, merma y venta; separar inversión de operación y datos históricos de futuros.\n\n1.500-1.650 huevos en 30 días es cálculo condicional con la plena postura histórica, no venta mensual comprobada. No se convierten a cubetas sin unidad comercial confirmada ni se multiplican por un precio supuesto.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nNo se atribuyen vehículo, recipientes, empaque, clasificación de huevo, frío o frecuencia de reparto. La preparación del galpón y la reposición deben verificarse antes de prometer entregas.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nNo se acreditan QR, marca, plataforma o registros escritos existentes. Separar el ciclo vendido del eventual nuevo lote; no reutilizar cifras históricas como datos vigentes.\n\nLos 16 m² no se convierten automáticamente en 32 m² por la expresión “por dos”; no se fija área del galpón a partir de ese fragmento. No se asignan 40 kg por bulto, fecha de reinicio o solución constructiva por suposición.\n\nAño y periodos por confirmar. La pausa no permite inferir todos los movimientos de caja. No se distribuyen 50-55 huevos diarios históricos como ventas actuales ni se calculan ingresos sin precio; registrar cierre y eventual reinicio por separado.\n\nNo se estiman huellas con el lote vendido o producción histórica como actividad vigente. Aplicar cama en potrero no acredita tratamiento, ahorro o reducción de emisiones medidos.\n\nAcumular y regar material de cama no acredita compostaje controlado, madurez o inocuidad. No se prescribe aplicación al potrero ni se supone manejo de aves muertas, envases o efluentes que no fue descrito.\n\nNo se asigna calificación integral por contar con acueducto, dejar descansar el galpón o usar abono. La filtración, dotación, manejo y recursos deben verificarse en sitio.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nConclusión: adaptación no determinada. No se presenta el sobrepiso como solución garantizada ni se prescribe obra, impermeabilización o dimensiones por la entrevista; falta evaluación del sitio y del manejo.\n\nAnálisis preliminar: niveles por validar con probabilidad, consecuencia y controles. Se distinguen hechos relatados de efectos potenciales; no se atribuyen enfermedad, lesión, mortalidad o pérdidas monetarias no comprobadas.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Nombre completo en transcripción: Liliana Marcela Campos Morales. Cédula, teléfono, correo y formalización no informados.\n• Entrevista n.º 21 de Impulsos 2026 según solicitud; apertura menciona apoyo para 2027. Verificar vigencia, nivel, monto, alcance y entrega.\n• Autoriza grabación a Jairo Ruiz. Inicio desde 2024 según la productora; fecha de entrevista y comienzo exacto por confirmar.\n• Santa Rosa Baja, vereda Santa Rosa, corregimiento de Nazaret, finca La Primavera: ubicación administrativa exacta, dirección, área, coordenadas y tenencia.\n• Participan productora y esposo: roles, dedicación, remuneración y distribución de tareas.\n• Lote anterior de 60 gallinas vendido y galpón en descanso: fecha, cantidad efectivamente vendida, comprador y recursos para eventual reposición.\n• Producción histórica de 50-55 huevos diarios en plena postura, comienzo de 20-30 y descenso final: fechas, pesajes/clasificación y registros por periodo.\n• Le dijeron que la baja de los últimos dos meses era por edad; validar edad documentada y manejo sin inferir diagnóstico o causa climática.\n• Aves compradas a una semana aproximadamente de iniciar postura: proveedor, edad y línea genética, sin atribuir cría desde pollito o incubación.\n• Compradores locales, restaurante de Nazaret y nombre “procanzo”: identidad, demanda vigente, cantidad, presentación, precio y condiciones de pago/entrega.\n• Alimento llamado “Maxihuevo con integral”: etiqueta, fabricante, presentación, kg por bulto y consumo. Solicitud inicial de 10-15 bultos, sin cantidad cerrada.\n• Cuatro comederos y tres bebederos: inventario actual, estado, material, capacidad, conexión y compatibilidad con lote futuro.\n• Plástico lateral: medidas 4 × 4 o 3 × 3, referencia de 16 m² y “por dos”; medir perímetro y altura antes de fijar cantidad, color, espesor e instalación.\n• Techo con teja referido bueno y malla existente: verificar estado; no se registran tejas, malla o plástico superior como compras solicitadas.\n• Filtración por piso, zona húmeda, lluvias y cascarilla mojada: origen, magnitud, eventos y frecuencia de recambio; zanjas no resolvieron según relato.\n• Idea futura de picar placa, plástico inferior y más cemento/sobrepiso: diagnóstico, alternativa, diseño, alcance y financiación antes de cualquier intervención.\n• Cascarilla de arroz y gallinaza: cantidades, acumulación y aplicación en parte del potrero. No se acredita compostaje controlado o tratamiento.\n• Agua de acueducto veredal: prestador, continuidad, calidad, consumos y manejo; energía, lavado y demás residuos no descritos.\n• Seguridad y salud: tareas, humedad, cargas, productos, EPP y controles sin evaluación; no se aportan accidentes o enfermedades.\n• Precios, costos, ventas y cobros del ciclo anterior, pausa y reinicio. Posible visita anunciada: fecha, responsables y ejecución por acordar."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "No informa nombre comercial. Finca La Primavera; emprendimiento de gallinas ponedoras para producción y venta de huevos.",
+    "tipo_actividad": "Avicultura de postura. Compró aves próximas a poner; no describe incubación, reproducción propia o venta habitual de carne.",
+    "ubicacion": "Santa Rosa Baja, vereda Santa Rosa, corregimiento de Nazaret, Sumapaz; finca La Primavera. Ubicación administrativa exacta, dirección, área, coordenadas y tenencia por confirmar.",
+    "coordenadas": "",
+    "producto_principal": "",
+    "estado_actual": "Vendió las gallinas tras bajar la postura y dejó descansar el galpón. No se acredita reposición del lote ni producción actual de huevos.\nDesea mejorar dotación y galpón antes de reiniciar. Solicita comederos, bebederos, plástico lateral y alimento; propone arreglo de piso a largo plazo. No hay reinicio o compra aprobados.",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Producir y comercializar huevos mediante trabajo de la productora y su esposo, con manejo y dotación pertinentes para atender compradores locales.",
+    "vision": "No plantea visión o meta de expansión formal. Se propone preparar un reinicio con dotación y condiciones del galpón revisadas, conforme al interés en mejorar la unidad.",
+    "valores": "Trabajo en pareja, responsabilidad en el manejo, cuidado de los recursos y compromiso con la mejora. No fueron enumerados como valores formales por la productora."
+  },
+  "f03": {
+    "problema": "Suministro de huevos a compradores de la comunidad, restaurante en Nazaret y comprador llamado “procanzo”. Demanda vigente y requisitos por consultar antes del reinicio.",
+    "solucion": "Producción de huevos con lote de 60 ponedoras adquirido cerca de iniciar postura. Actualmente el lote fue vendido y el galpón está en descanso.",
+    "diferencial": "Refiere postura alta durante gran parte del ciclo y compradores locales. No declara raza, categoría de huevo, certificación o atributo técnico superior.",
+    "valor_ambiental": "Acumulaban gallinaza/material de cama y lo regaban en parte del potrero como abono. Proceso, cantidades y condiciones no verificados; no se acredita compostaje controlado.",
+    "valor_social": "Trabajo de ella y su esposo. No informa empleos adicionales o ingreso cuantificado; el efecto económico requiere registros de ventas y costos.",
+    "demostracion": "Se proponen registros del ciclo anterior y del eventual reinicio: aves, huevos, alimento, agua, humedad, ventas y residuos. Evidencia actual: entrevista, sin soportes anexos."
+  },
+  "f04": {
+    "fortalezas": "• Experiencia desde 2024 y trabajo de la productora y su esposo.\n• Lote anterior de 60 aves, con 50-55 huevos diarios en plena postura según relato.\n• Compradores locales identificados de forma general durante el ciclo anterior.\n• Techo de teja y malla existentes; agua de acueducto veredal referida.",
+    "oportunidades": "• Definir cuatro comederos, tres bebederos y plástico lateral según inventario e instalación.\n• Revisar filtración del piso y condiciones del galpón antes de reponer aves.\n• Verificar producto alimenticio y 10-15 bultos de inicio, sin asignar peso supuesto.\n• Retomar contacto con compradores y registrar costos, producción y demanda real.",
+    "debilidades": "• Unidad en pausa, sin lote repuesto o producción actual acreditados.\n• No informa precios, costos monetarios o cantidad de huevos vendidos por cliente.\n• Humedad del piso moja la cascarilla y exige cambios frecuentes, sin periodicidad medida.\n• Cantidad de plástico y propuesta de obra sin medición o ficha técnica final.",
+    "amenazas": "• Lluvias intensas agravan humedad según relato; zanjas no resolvieron la filtración.\n• Postura disminuyó en los últimos dos meses del lote; le dijeron que era por edad, sin evaluación aportada.\n• Reinicio sin resolver condiciones físicas podría mantener dificultades de manejo.\n• Disponibilidad de aves, recursos y continuidad de compradores aún por validar. No se diagnostica enfermedad, mortalidad o causa clínica de la baja de postura. El sobrepiso es una idea de la familia; no se presenta como diseño recomendado o solución garantizada a la humedad."
+  },
+  "f05": [
+    {
+      "actor": "Comunidad local",
+      "perfil": "Personas que compraban huevos durante el lote anterior; sin número.",
+      "ubicacion": "Localidad / comunidad.",
+      "necesidad": "Huevos; tamaño y presentación por consultar.",
+      "frecuencia": "No informada.",
+      "criterio": "Precio y requisitos no informados.",
+      "canal": "Venta local histórica."
+    },
+    {
+      "actor": "Restaurante",
+      "perfil": "Restaurante en Nazaret; nombre y cantidad por pedido sin dato.",
+      "ubicacion": "Nazaret.",
+      "necesidad": "Abastecimiento de huevos según relato.",
+      "frecuencia": "No informada.",
+      "criterio": "Condiciones de recepción por consultar.",
+      "canal": "Suministro anterior referido."
+    },
+    {
+      "actor": "Comprador “procanzo”",
+      "perfil": "Nombre transcrito así; entidad o persona por identificar.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Huevos según relato.",
+      "frecuencia": "No informada.",
+      "criterio": "Por consultar.",
+      "canal": "Compra histórica; no se atribuye asociación."
+    },
+    {
+      "actor": "Comprador del lote vendido",
+      "perfil": "Vendió las gallinas al finalizar el ciclo; comprador sin dato.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Aves al cierre del lote; destino por aclarar.",
+      "frecuencia": "Venta de cierre, no canal recurrente definido.",
+      "criterio": "Precio y condición sin informar.",
+      "canal": "No se presume venta de carne."
+    },
+    {
+      "actor": "Comprador institucional",
+      "perfil": "No se reportan contratos con entidades.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Por identificar.",
+      "frecuencia": "Por confirmar.",
+      "criterio": "Requisitos por verificar si se gestiona.",
+      "canal": "No documentado."
+    },
+    {
+      "actor": "Consumidor final / hogar",
+      "perfil": "No caracteriza consumidor ni informa autoconsumo.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Por consultar.",
+      "frecuencia": "No medida.",
+      "criterio": "No informado.",
+      "canal": "No se agrega consumo propio como dato confirmado."
+    }
+  ],
+  "f06": {
+    "necesidad": "Huevos para comunidad y restaurante según ventas anteriores. Cantidad, tamaño, clasificación, empaque, precio y requisitos por consultar.",
+    "como_sabe": "Refiere que vendía en comunidad, restaurante y a “procanzo”. No aporta encuestas, pedidos, frecuencia o registros de recompra.",
+    "a_quien_afecta": "Compradores anteriores por contactar antes de un reinicio. No se confirman pedidos vigentes ni nuevo canal comercial.",
+    "evidencia": "Producción histórica de 50-55 huevos diarios en plena postura. No informa precios, ingresos, costo por huevo o margen.",
+    "oportunidad_organicos": "Producción local y uso de gallinaza/cama como abono relatados. No acredita certificación orgánica, manejo regenerativo validado o ahorro medido.",
+    "cambio": "",
+    "dificultad": "Actualmente no tiene lote activo; vendió las aves y dejó descansar el galpón. Humedad y filtración del piso requieren evaluación."
+  },
+  "f07": [
+    {
+      "actor": "Productora y esposo",
+      "aporta": "Trabajo y decisiones de manejo.",
+      "recibe": "Resultado económico sin medir.",
+      "trabajo": "Roles y dedicación por precisar.",
+      "ambiental": "Manejo de cama, agua y humedad.",
+      "accion": "Acordar tareas y registros."
+    },
+    {
+      "actor": "Comunidad",
+      "aporta": "Demanda local referida.",
+      "recibe": "Huevos durante ciclo anterior.",
+      "trabajo": "Sin pedidos actuales confirmados.",
+      "ambiental": "Empaques y entrega por conocer.",
+      "accion": "Consultar demanda antes de reinicio."
+    },
+    {
+      "actor": "Restaurante de Nazaret",
+      "aporta": "Compra de huevos referida.",
+      "recibe": "Suministro histórico.",
+      "trabajo": "Frecuencia y cantidad sin dato.",
+      "ambiental": "Recepción y residuos por evaluar.",
+      "accion": "Confirmar requisitos y condiciones."
+    },
+    {
+      "actor": "“procanzo”",
+      "aporta": "Compra anterior referida.",
+      "recibe": "Huevos.",
+      "trabajo": "Identidad y vínculo por aclarar.",
+      "ambiental": "Sin aporte ambiental declarado.",
+      "accion": "Identificar sin atribuir afiliación."
+    },
+    {
+      "actor": "Equipo PMAPC / Alcaldía",
+      "aporta": "Evaluación de necesidades y posible visita.",
+      "recibe": "Información de la unidad.",
+      "trabajo": "Visita futura sin fecha o ejecución.",
+      "ambiental": "Revisar humedad, agua y residuos.",
+      "accion": "Acordar seguimiento y alcance."
+    },
+    {
+      "actor": "Proveedor de aves / alimento",
+      "aporta": "Aves próximas a postura y recomendación de alimento referidas.",
+      "recibe": "Pago o acuerdo por verificar.",
+      "trabajo": "No hay reposición contratada acreditada.",
+      "ambiental": "Envases y manejo por revisar.",
+      "accion": "Confirmar producto y recursos para reinicio."
+    },
+    {
+      "actor": "Proveedores de dotación",
+      "aporta": "Comederos, bebederos y plástico por definir.",
+      "recibe": "Pago o acuerdo por establecer.",
+      "trabajo": "Sin cotizaciones aportadas.",
+      "ambiental": "Materiales, limpieza y final de uso.",
+      "accion": "Cotizar fichas y cantidades verificadas."
+    },
+    {
+      "actor": "Acueducto / apoyo técnico",
+      "aporta": "Agua y evaluación del galpón.",
+      "recibe": "Condiciones por confirmar.",
+      "trabajo": "No se acredita diagnóstico de filtración.",
+      "ambiental": "Caracterizar suministro, suelo y manejo.",
+      "accion": "Validar acompañamiento pertinente."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "Personas de la comunidad.",
+    "resultado_ventas": "Compra de huevos referida durante el lote anterior.",
+    "motivacion_ventas": "Motivos por consultar.",
+    "evidencia_ventas": "Entrevista; sin recibos o pedidos.",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Suministro a restaurante\nOtro comprador\nExperiencia productiva\nValidación propuesta",
+    "quien_otro": "Restaurante de Nazaret.\nNombrado “procanzo”.\nLote anterior de 60 gallinas.\nCompradores anteriores y posibles nuevos.",
+    "resultado_otro": "Canal de abastecimiento anterior relatado.\nRefiere que también compraba huevos.\nRefiere postura alta gran parte del ciclo, luego disminución.\nRegistrar interés, presentación, cantidad, precio y condiciones actuales.",
+    "motivacion_otro": "Requisitos y opinión sin detalle.\nPor consultar.\nDato productivo, no prueba de demanda vendida.\nPor consultar.",
+    "evidencia_otro": "Sin frecuencia o cantidades registradas.\nIdentidad y condiciones por verificar.\nSin inventario diario o balance de ventas.\nFicha por generar antes de reiniciar."
+  },
+  "f09": [
+    {
+      "producto": "Huevo de ponedora",
+      "descripcion": "Producto del lote anterior de 60 gallinas; 50-55 diarios en plena postura. Actualmente sin lote activo referido.",
+      "unidad": "Huevo; presentación de venta por confirmar.",
+      "insumos": "Alimento transcrito “Maxihuevo con integral”, agua y manejo.",
+      "almacenamiento": "Recolección, selección, limpieza y conservación sin detalle.",
+      "presentacion": "Peso, clasificación y empaque no informados.",
+      "diferencial": "Venta local histórica; sin certificación o atributo técnico declarado."
+    },
+    {
+      "producto": "Lote de postura",
+      "descripcion": "Compró aves a una semana aproximadamente de empezar a poner. Edad y línea genética no informadas.",
+      "unidad": "Ave / lote por registrar.",
+      "insumos": "Un solo alimento mantenido durante el ciclo según relato.",
+      "almacenamiento": "Vendió aves y dejó descansar el galpón; reposición no confirmada.",
+      "presentacion": "No se describe crianza desde pollito o incubación.",
+      "diferencial": "Experiencia desde 2024."
+    },
+    {
+      "producto": "Aves al cierre del ciclo",
+      "descripcion": "Vendió el lote tras bajar la postura en los últimos dos meses, según relato.",
+      "unidad": "Ave; número vendido por registrar.",
+      "insumos": "Manejo anterior.",
+      "almacenamiento": "Destino, peso y condición de entrega sin dato.",
+      "presentacion": "No se presume carne o sacrificio en la unidad.",
+      "diferencial": "Venta de cierre; no línea recurrente caracterizada."
+    },
+    {
+      "producto": "Gallinaza / cama",
+      "descripcion": "Cascarilla y material retirado por humedad; acumulación y aplicación en potrero como abono.",
+      "unidad": "Cantidad por medir.",
+      "insumos": "Cama de arroz y residuos del galpón.",
+      "almacenamiento": "Tiempo, manejo y condición no detallados.",
+      "presentacion": "Uso en parte del potrero, sin venta declarada.",
+      "diferencial": "Aprovechamiento relatado; sin compostaje validado."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Ingreso del lote anterior",
+      "unidades": "60 gallinas históricas.",
+      "actividad": "1. Compró aves a aproximadamente una semana de empezar postura; no describe crianza desde pollitas pequeñas ni edad exacta.",
+      "tiempo": "Inicio en 2024 según relato; fecha por confirmar."
+    },
+    {
+      "bien": "Alimentación / agua",
+      "unidades": "Consumos sin cantidad.",
+      "actividad": "2. Mantuvo alimento llamado “Maxihuevo con integral”, sin cambiar marca según dice; agua del acueducto veredal. Ficha y cantidades por verificar.",
+      "tiempo": "Durante el ciclo; suministro sin frecuencia detallada."
+    },
+    {
+      "bien": "Postura / huevos",
+      "unidades": "Inicio 20-30; plena producción 50-55 diarios referidos.",
+      "actividad": "3. La postura aumentó y se mantuvo alta gran parte del ciclo. Recolección, clasificación, almacenamiento y ventas diarias no descritos.",
+      "tiempo": "Datos históricos, no oferta actual."
+    },
+    {
+      "bien": "Cama / humedad",
+      "unidades": "Cantidad de cascarilla sin dato.",
+      "actividad": "4. Usó cascarilla de arroz y la cambiaba frecuentemente porque el piso filtraba agua y se mojaba. Zanjas no resolvieron según relata.",
+      "tiempo": "Frecuencia exacta sin dato."
+    },
+    {
+      "bien": "Abono / comercialización",
+      "unidades": "Ventas por cliente y volumen de cama sin registro.",
+      "actividad": "5. Vendía huevos localmente; acumulaba material retirado y lo regaba en una parte del potrero como abono. No se valida tratamiento.",
+      "tiempo": "Sin periodicidad informada."
+    },
+    {
+      "bien": "Cierre / descanso",
+      "unidades": "Lote vendido; reposición no acreditada.",
+      "actividad": "6. Tras bajar postura al final, vendió las gallinas y dejó descansar el galpón. Le dijeron que era por edad; sin evaluación técnica aportada.",
+      "tiempo": "Últimos dos meses del lote; fechas por precisar."
+    },
+    {
+      "bien": "Eventual reinicio",
+      "unidades": "Dotación y recursos por definir.",
+      "actividad": "7. Solicita cuatro comederos, tres bebederos, plástico lateral y 10-15 bultos de alimento. Idea de sobrepiso es futura; posible visita aún no realizada.",
+      "tiempo": "Sin fecha de reinicio o obra aprobada."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Alimento de postura",
+      "cantidad": "Solicita 10-15 bultos de “Maxihuevo con integral”.",
+      "frecuencia": "Para iniciar; periodo sin dato.",
+      "proveedor": "Producto y fabricante por verificar.",
+      "toxicidad": "Según ficha.",
+      "impacto": "Envases, recursos y sobrantes.",
+      "manejo": "Confirmar etiqueta, presentación y consumo."
+    },
+    {
+      "insumo": "Agua",
+      "cantidad": "Acueducto de la vereda.",
+      "frecuencia": "Consumo y continuidad sin detalle.",
+      "proveedor": "Prestador por identificar.",
+      "toxicidad": "Calidad sin soporte.",
+      "impacto": "Consumo y lavado.",
+      "manejo": "Verificar suministro y medir usos."
+    },
+    {
+      "insumo": "Cascarilla de arroz",
+      "cantidad": "Cantidad sin dato; cambios frecuentes por humedad.",
+      "frecuencia": "Frecuencia por registrar.",
+      "proveedor": "No identificado.",
+      "toxicidad": "Según condición y manejo.",
+      "impacto": "Material de cama y residuos.",
+      "manejo": "Caracterizar entradas, humedad y destino."
+    },
+    {
+      "insumo": "Comederos",
+      "cantidad": "Cuatro solicitados.",
+      "frecuencia": "Dotación por evaluar.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según material.",
+      "impacto": "Alimento, limpieza y final de uso.",
+      "manejo": "Definir tipo, capacidad y compatibilidad con lote futuro."
+    },
+    {
+      "insumo": "Bebederos",
+      "cantidad": "Tres según cierre; inicialmente menciona dos o tres.",
+      "frecuencia": "Dotación por evaluar.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según material.",
+      "impacto": "Agua, limpieza y residuos.",
+      "manejo": "Definir tipo, capacidad y conexión."
+    },
+    {
+      "insumo": "Plástico lateral",
+      "cantidad": "Se conversa sobre 16 m², medidas variables y “por dos”.",
+      "frecuencia": "Inversión por evaluar.",
+      "proveedor": "Por cotizar tras medición.",
+      "toxicidad": "Según ficha.",
+      "impacto": "Materiales, instalación y descarte.",
+      "manejo": "Medir perímetro, altura y función antes de comprar."
+    },
+    {
+      "insumo": "Malla / techo",
+      "cantidad": "Malla existente y teja referida buena.",
+      "frecuencia": "Mantenimiento por verificar.",
+      "proveedor": "Sin proveedor identificado.",
+      "toxicidad": "Según material.",
+      "impacto": "Mantenimiento y residuos.",
+      "manejo": "Inventariar y revisar condición real."
+    },
+    {
+      "insumo": "Piso / otros recursos",
+      "cantidad": "Idea futura: picar placa, plástico inferior y más cemento.",
+      "frecuencia": "Largo plazo sin fecha.",
+      "proveedor": "Por definir si procede.",
+      "toxicidad": "Según materiales.",
+      "impacto": "Suelo, agua, escombros y obra.",
+      "manejo": "Evaluar filtración y alternativa técnica antes de intervenir."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "",
+    "produccion_maxima": "No determinada técnicamente. El lote histórico y la producción de plena postura no acreditan capacidad instalada máxima o futura.",
+    "area": "",
+    "limitantes_prod": "",
+    "limitantes_amb": "Humedad y filtración por piso, cascarilla mojada y zanjas sin resultado según relato. No se identifica daño del techo como causa.",
+    "capacidad_instalada": "Galpón con teja, malla, cama y dotación existente por inventariar. Área útil, dimensiones y capacidad técnica sin verificar.",
+    "capacidad_utilizada": "No calculable sin capacidad técnica validada y reinicio efectivo. No se presenta 50-55 huevos diarios como producción actual.",
+    "misma_cantidad": "",
+    "alcanza_demanda": "Clientes históricos por contactar; oferta futura requiere lote, condiciones, costos y pedidos verificados antes de comprometer cantidades.",
+    "necesidad_sostenible": ""
+  },
+  "f12a": {
+    "estado_agua": "Acueducto veredal referido.",
+    "limite_agua": "Calidad y continuidad sin medir.",
+    "efecto_agua": "No determinado.",
+    "accion_agua": "Identificar suministro y usos.",
+    "estado_fuentes": "",
+    "limite_fuentes": "",
+    "efecto_fuentes": "",
+    "accion_fuentes": "",
+    "estado_suelo": "",
+    "limite_suelo": "",
+    "efecto_suelo": "",
+    "accion_suelo": "",
+    "estado_pendiente": "",
+    "limite_pendiente": "",
+    "efecto_pendiente": "",
+    "accion_pendiente": "",
+    "estado_clima": "",
+    "limite_clima": "",
+    "efecto_clima": "",
+    "accion_clima": "",
+    "estado_bio": "",
+    "limite_bio": "",
+    "efecto_bio": "",
+    "accion_bio": "",
+    "estado_insumos": "",
+    "limite_insumos": "",
+    "efecto_insumos": "",
+    "accion_insumos": "",
+    "estado_residuos": "",
+    "limite_residuos": "",
+    "efecto_residuos": "",
+    "accion_residuos": ""
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Manejo avícola histórico sin evaluación.",
+      "mejora": "Caracterizar exposición y tareas."
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Aves, huevos y gallinaza; controles sin detalle.",
+      "mejora": "Evaluar higiene y manejo."
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No describe exposición o eventos.",
+      "mejora": "Reconocer entorno y controles."
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Lote anterior vendido; manejo futuro por evaluar.",
+      "mejora": "Revisar tarea y protección pertinente."
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Abrigo lateral referido; exposición personal sin dato.",
+      "mejora": "Observar condiciones reales."
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No caracteriza exposición.",
+      "mejora": "Observar tareas y entorno."
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No identifica fuente.",
+      "mejora": "Verificar aplicabilidad."
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Cascarilla y alimento; emisión sin medición.",
+      "mejora": "Caracterizar manipulación y producto."
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Cama/gallinaza sin evaluación de exposición.",
+      "mejora": "Verificar condiciones y ventilación."
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Recolección y cambios de cama sin evaluación.",
+      "mejora": "Observar tareas y puesto."
+    },
+    "movimientos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Frecuencia y método por caracterizar.",
+      "mejora": "Evaluar repetición y esfuerzo."
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Bultos y cama sin peso por tarea.",
+      "mejora": "Caracterizar manipulación y ayudas."
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": true,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Piso con filtración y cama mojada referidos.",
+      "mejora": "Evaluar superficies, accesos y controles."
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No describe instalación o equipos eléctricos.",
+      "mejora": "Verificar aplicabilidad y condición."
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Venta local histórica; logística sin dato.",
+      "mejora": "Precisar cargue y traslado."
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Pareja / apoyo competente.",
+      "frec": "Inicial y cambios.",
+      "evidencia": "Lista de tareas."
+    },
+    "2": {
+      "resp": "Pareja / apoyo técnico.",
+      "frec": "Inicial y por lluvias.",
+      "evidencia": "Informe y acuerdos."
+    },
+    "3": {
+      "resp": "Pareja / apoyo competente.",
+      "frec": "Por tarea y revisión.",
+      "evidencia": "Evaluación de tarea."
+    },
+    "4": {
+      "resp": "Pareja / apoyo competente.",
+      "frec": "Antes de reposición y cada labor.",
+      "evidencia": "Prácticas y registro."
+    },
+    "5": {
+      "resp": "Pareja / apoyo competente.",
+      "frec": "Antes de uso o compra.",
+      "evidencia": "Inventario y fichas."
+    },
+    "6": {
+      "resp": "Pareja / proveedor / apoyo técnico.",
+      "frec": "Antes de instalación o intervención.",
+      "evidencia": "Ficha / procedimiento revisado."
+    },
+    "7": {
+      "resp": "Pareja / apoyo.",
+      "frec": "Inicial y por evento.",
+      "evidencia": "Ruta, lista y registros."
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "P/C",
+      "detalles": "No informa participación específica.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "1": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "2": {
+      "aplica": "P/C",
+      "detalles": "No se reporta uso comercial o medio de pedidos.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "3": {
+      "aplica": "P/C",
+      "detalles": "No se reporta uso comercial o medio de pedidos.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "4": {
+      "aplica": "Sí",
+      "detalles": "Abastecía restaurante sin nombre aportado; continuidad por verificar.",
+      "frec": "No informada.",
+      "resp": "Pareja / comprador."
+    },
+    "5": {
+      "aplica": "P/C",
+      "detalles": "No se reportan contratos con entidades.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "6": {
+      "aplica": "P/C",
+      "detalles": "No se atribuye asociación al nombre del comprador sin verificarlo.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "7": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f14": [
+    {
+      "producto": "Huevo / presentación de venta",
+      "costo": "Por calcular.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "No informado.",
+      "logistica": "Por confirmar.",
+      "precio": "No informa cifra.",
+      "justificacion": "Consultar precio por unidad y presentación, fecha, categoría, descuentos y pago antes de comparar."
+    },
+    {
+      "producto": "Gallinas vendidas al cierre",
+      "costo": "Costo y precio por ave sin dato.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular si corresponde.",
+      "pmercado": "No informado.",
+      "logistica": "Por confirmar.",
+      "precio": "No informado.",
+      "justificacion": "No se determina cantidad exacta vendida, peso, destino o ingreso por venta del lote."
+    },
+    {
+      "producto": "Gallinaza / cama",
+      "costo": "Costos de manejo por medir.",
+      "margen": "No calculado.",
+      "pmin": "No aplica sin venta confirmada.",
+      "pmercado": "No informado.",
+      "logistica": "Por confirmar si corresponde.",
+      "precio": "Sin venta reportada.",
+      "justificacion": "Aplicación en potrero como abono; no atribuir ingreso, compost comercial o ahorro cuantificado."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Situación actual",
+      "cantidad": "Galpón en descanso y lote vendido; sin producción activa de huevos referida.",
+      "precio": "No informado.",
+      "ingresos": "No determinados; no se infiere ingreso actual de la unidad.",
+      "pago": "Por confirmar.",
+      "cliente": "Clientes anteriores, sin pedidos vigentes confirmados."
+    },
+    {
+      "producto": "Referencia histórica condicional",
+      "cantidad": "50-55 huevos/día × 30 días = 1.500-1.650 huevos solo si se mantuviera esa postura durante todo el periodo.",
+      "precio": "No informado.",
+      "ingresos": "No se calcula sin precio y ventas reales.",
+      "pago": "Por confirmar.",
+      "cliente": "No es proyección actual ni oferta garantizada de reinicio."
+    },
+    {
+      "producto": "Eventual reinicio",
+      "cantidad": "Aves, fecha, postura y disponibilidad por definir; no se confirma reposición de 60.",
+      "precio": "Por consultar.",
+      "ingresos": "No determinados.",
+      "pago": "Por confirmar.",
+      "cliente": "Demanda por validar con comunidad y restaurante."
+    },
+    {
+      "producto": "Venta de aves / abono",
+      "cantidad": "Aves vendidas al cierre sin cantidad o valor; no reporta venta de gallinaza.",
+      "precio": "No informado.",
+      "ingresos": "No determinados para lote; sin ingreso atribuido al abono.",
+      "pago": "Por confirmar si hubo venta.",
+      "cliente": "Comprador del lote sin identificar / uso en potrero."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Consultar demanda y presentación antes de ofrecer cantidades del nuevo ciclo.",
+      "med": "Contacto local por precisar.",
+      "frec": "Antes de reinicio y por venta.",
+      "resp": "Pareja."
+    },
+    "1": {
+      "est": "Confirmar comprador, cantidad, requisitos, precio, entrega y pago.",
+      "med": "Contacto directo y soporte.",
+      "frec": "Según gestión y pedido.",
+      "resp": "Pareja / restaurante."
+    },
+    "2": {
+      "est": "Identificar nombre y vínculo y consultar interés vigente sin suponer afiliación.",
+      "med": "Contacto por verificar.",
+      "frec": "Antes de comprometer suministro.",
+      "resp": "Productora / esposo."
+    },
+    "3": {
+      "est": "Registrar lote, fecha y novedad para seguimiento pertinente.",
+      "med": "Conversación y ficha.",
+      "frec": "Cuando se presente.",
+      "resp": "Pareja / apoyo competente."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Huevos a comunidad",
+      "canal": "Canal local histórico.",
+      "tiempo": "No informado.",
+      "transporte": "Medio, ruta y recogida/entrega no detallados.",
+      "condicion": "Caracterizar recolección, selección, empaque y conservación antes de reiniciar.",
+      "capacidad": "Cantidad por salida no informada.",
+      "costo": "Por confirmar.",
+      "resp": "Pareja / comprador por precisar."
+    },
+    {
+      "prod": "Huevos a restaurante / “procanzo”",
+      "canal": "Abastecimiento anterior; demanda vigente por consultar.",
+      "tiempo": "Por acordar.",
+      "transporte": "No informado.",
+      "condicion": "Verificar presentación y recepción requeridas.",
+      "capacidad": "No se usa postura histórica como oferta actual.",
+      "costo": "Por confirmar.",
+      "resp": "Pareja / compradores."
+    },
+    {
+      "prod": "Dotación / alimento",
+      "canal": "Recepción de compras por definir.",
+      "tiempo": "Por acordar.",
+      "transporte": "Medio y entrega por cotizar.",
+      "condicion": "Ajustar a fichas, almacenamiento, espacio y suministro de agua.",
+      "capacidad": "Cuatro comederos, tres bebederos y 10-15 bultos; plástico por medir.",
+      "costo": "Por cotizar.",
+      "resp": "Pareja / proveedor."
+    },
+    {
+      "prod": "Gallinaza / cama",
+      "canal": "Aplicación en parte del potrero durante ciclo anterior.",
+      "tiempo": "Permanencia por confirmar.",
+      "transporte": "Medio de manejo/traslado sin dato.",
+      "condicion": "Caracterizar acumulación, aplicación y destino con apoyo técnico.",
+      "capacidad": "Volumen sin medir.",
+      "costo": "Por confirmar.",
+      "resp": "Pareja / apoyo."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Productora.",
+      "med": "Ficha; QR opcional por validar.",
+      "frec": "Inicial y cambios.",
+      "evi": "Ficha validada."
+    },
+    "1": {
+      "resp": "Pareja.",
+      "med": "Planilla sencilla por lote.",
+      "frec": "Por ingreso, salida y revisión.",
+      "evi": "Inventario / registro."
+    },
+    "2": {
+      "resp": "Responsable de manejo por acordar.",
+      "med": "Registro diario.",
+      "frec": "Cada día de producción.",
+      "evi": "Planilla / soportes."
+    },
+    "3": {
+      "resp": "Pareja / apoyo técnico.",
+      "med": "Ficha de manejo.",
+      "frec": "Por suministro / periodo.",
+      "evi": "Etiqueta / registros."
+    },
+    "4": {
+      "resp": "Pareja / apoyo técnico.",
+      "med": "Ficha y croquis.",
+      "frec": "Por revisión / evento.",
+      "evi": "Informe / registro."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Necesidad expresada para mejorar dotación.",
+      "valunit": "Por cotizar.",
+      "cant": "Cuatro unidades.",
+      "total": "No determinado.",
+      "req": "Definir tipo, material, capacidad, instalación y limpieza según lote futuro.",
+      "fuente": "Impulso por evaluar; monto no informado."
+    },
+    {
+      "desc": "Menciona dos o tres y el cierre registra tres.",
+      "valunit": "Por cotizar.",
+      "cant": "Tres unidades como cantidad final conversada.",
+      "total": "No determinado.",
+      "req": "Definir capacidad, conexión, suministro y mantenimiento.",
+      "fuente": "Sin compra o entrega acreditada."
+    },
+    {
+      "desc": "Prefiere plástico para alrededor; techo de teja referido bueno.",
+      "valunit": "Por cotizar.",
+      "cant": "16 m² conversados; otras medidas y “por dos” requieren verificación.",
+      "total": "No determinado.",
+      "req": "Medir longitud/altura, definir material, espesor, color, fijación y ventilación.",
+      "fuente": "Cantidad final y alcance por confirmar."
+    },
+    {
+      "desc": "Nombre transcrito “Maxihuevo con integral”; mantuvo el mismo durante ciclo.",
+      "valunit": "Por cotizar tras verificar producto.",
+      "cant": "10-15 bultos solicitados; peso por bulto y periodo sin dato.",
+      "total": "No determinado.",
+      "req": "Confirmar etiqueta, fabricante, presentación y recursos para reposición.",
+      "fuente": "Sin entrega o compra acreditada."
+    },
+    {
+      "desc": "Plantean picar placa, plástico debajo y más cemento para humedad.",
+      "valunit": "Por definir si procede.",
+      "cant": "Sin área, diseño, cantidades o fecha.",
+      "total": "No determinado.",
+      "req": "Evaluación de filtración y alternativa técnica antes de intervenir.",
+      "fuente": "Idea a largo plazo, no obra aprobada."
+    },
+    {
+      "desc": "Dotación y alimento para eventual reinicio; posible visita por acordar.",
+      "valunit": "No determinado.",
+      "cant": "No añadir aves, tejas o malla como compras confirmadas.",
+      "total": "Por cotizar.",
+      "req": "Verificar galpón, medidas y financiación antes de cerrar presupuesto.",
+      "fuente": "Entrevista 2026 según solicitud; apoyo mencionado para 2027 por verificar."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Lote anterior de 60 vendido; nuevo lote no confirmado.",
+      "val": "Por confirmar.",
+      "obs": "No se presume compra financiada o cantidad futura igual a 60."
+    },
+    {
+      "desc": "Un solo alimento durante ciclo anterior; 10-15 bultos requeridos para empezar.",
+      "val": "Por confirmar.",
+      "obs": "Producto, kg, consumo por periodo y precio pendientes."
+    },
+    {
+      "desc": "Acueducto veredal; energía no descrita.",
+      "val": "Por confirmar.",
+      "obs": "Consumo y tarifa sin dato; no asumir costo cero."
+    },
+    {
+      "desc": "Productora y esposo.",
+      "val": "Por confirmar.",
+      "obs": "Roles, horas y remuneración no informados."
+    },
+    {
+      "desc": "Cascarilla de arroz cambiada frecuentemente por humedad.",
+      "val": "Por confirmar.",
+      "obs": "Productos, cantidades, frecuencia y atención sin detalle."
+    },
+    {
+      "desc": "Comederos, bebederos, malla, teja y plástico.",
+      "val": "Por confirmar.",
+      "obs": "Separar equipo actual, compra futura y mantenimiento."
+    },
+    {
+      "desc": "Ventas locales históricas.",
+      "val": "Por confirmar.",
+      "obs": "Presentación, entrega, flete, precio y cobros sin dato."
+    },
+    {
+      "desc": "Aplicación de cama en potrero y venta de aves al cierre.",
+      "val": "Por confirmar.",
+      "obs": "No se atribuye merma cero, compost o ingreso por abono."
+    },
+    {
+      "desc": "Dotación, alimento y posible mejora futura de piso.",
+      "val": "Total y utilidad no determinados.",
+      "obs": "Separar datos del ciclo vendido, pausa y eventual reinicio."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "Cantidad y humedad por medir.",
+      "manejo": "En ciclo anterior la acumulaban y regaban en parte del potrero como abono.",
+      "destino": "Pasto/potrero referido.",
+      "resp": "Pareja / apoyo técnico."
+    },
+    {
+      "cant": "Cantidad sin dato.",
+      "manejo": "Recambio frecuente por humedad, sin periodicidad exacta.",
+      "destino": "Por verificar.",
+      "resp": "Pareja / proveedor."
+    },
+    {
+      "cant": "Material y número por identificar.",
+      "manejo": "Ruta no descrita.",
+      "destino": "Por verificar.",
+      "resp": "Pareja / proveedor."
+    },
+    {
+      "cant": "Cantidad y estado por inventariar.",
+      "manejo": "Malla existente y plástico requerido; sin nueva instalación acreditada.",
+      "destino": "Por definir.",
+      "resp": "Pareja / proveedor / instalador."
+    },
+    {
+      "cant": "Estado y cantidades actuales por revisar.",
+      "manejo": "Necesidad de cuatro y tres, respectivamente.",
+      "destino": "Por verificar.",
+      "resp": "Pareja / técnico / proveedor."
+    },
+    {
+      "cant": "Generación y volumen sin dato.",
+      "manejo": "Manejo no descrito.",
+      "destino": "Por verificar.",
+      "resp": "Pareja / apoyo competente."
+    },
+    {
+      "cant": "No hay intervención aprobada o ejecutada.",
+      "manejo": "Idea de modificar piso a largo plazo.",
+      "destino": "Por definir si procede.",
+      "resp": "Pareja / apoyo técnico."
+    },
+    {
+      "cant": "No determinado.",
+      "manejo": "Aplicación de cama como abono relatada; sin balance integral.",
+      "destino": "Rutas por verificar.",
+      "resp": "Validación conjunta."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar eventos y condiciones verificables.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "No determinado.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Separar condición ambiental, ciclo y causas técnicas evaluadas.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Revisar piso, entorno y laterales sin asumir fuga del techo.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Evaluar condiciones para reposición y registrar decisiones.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Verificar continuidad y necesidad real.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Evaluar filtración y alternativa pertinente antes de cualquier obra.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Productivo",
+      "riesgo": "Historial confundido con oferta actual.",
+      "causa": "Lote previo de 60; 50-55 huevos/día históricos.",
+      "consecuencia": "Oferta o proyección incorrectas potenciales.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Separar ciclo, pausa y reinicio.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ciclo / postura",
+      "riesgo": "Baja final sin evaluación técnica.",
+      "causa": "Últimos dos meses; edad según terceros.",
+      "consecuencia": "Menor producción sin monto medido.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Registrar lote, edad y postura.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ambiental / locativo",
+      "riesgo": "Filtración y humedad del piso.",
+      "causa": "Cama mojada; zanjas sin resolver.",
+      "consecuencia": "Recambios frecuentes y dificultad de manejo.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Evaluar origen y condición del sitio.",
+      "resp": ""
+    },
+    {
+      "tipo": "Climático",
+      "riesgo": "Lluvias agravan humedad.",
+      "causa": "Lluvia intensa referida, sin medición.",
+      "consecuencia": "Afectación sin cuantificar.",
+      "nivel": "Por confirmar.",
+      "prev": "Registrar clima, filtración y cama.",
+      "resp": ""
+    },
+    {
+      "tipo": "SST / sanidad",
+      "riesgo": "Exposición de tareas sin evaluar.",
+      "causa": "Cama, alimento, humedad y aves.",
+      "consecuencia": "Afectación potencial sin diagnóstico.",
+      "nivel": "Por confirmar.",
+      "prev": "Evaluar tareas, higiene y protección.",
+      "resp": ""
+    },
+    {
+      "tipo": "Comercial",
+      "riesgo": "Clientes anteriores sin pedidos vigentes.",
+      "causa": "Pausa; demanda actual no consultada.",
+      "consecuencia": "Salida incierta al reiniciar.",
+      "nivel": "Por confirmar.",
+      "prev": "Contactar clientes y registrar requisitos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Financiero",
+      "riesgo": "Precio y costos ausentes.",
+      "causa": "Ventas y consumos sin registros.",
+      "consecuencia": "Presupuesto o utilidad erróneos potenciales.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Registrar costo y precio por unidad.",
+      "resp": ""
+    },
+    {
+      "tipo": "Dotación",
+      "riesgo": "Plástico o alimento supuestos.",
+      "causa": "Medidas, “por dos” y kg/bulto por aclarar.",
+      "consecuencia": "Compra inadecuada potencial.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Medir y verificar etiquetas y fichas.",
+      "resp": ""
+    },
+    {
+      "tipo": "Obra / infraestructura",
+      "riesgo": "Obra de piso sin diagnóstico.",
+      "causa": "Sobrepiso/plástico son idea futura.",
+      "consecuencia": "Gasto o intervención ineficaces potenciales.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Evaluar causa y alternativas.",
+      "resp": ""
+    },
+    {
+      "tipo": "Residuos / hídrico",
+      "riesgo": "Cama y agua sin balance.",
+      "causa": "Consumos y aplicación de abono sin detalle.",
+      "consecuencia": "Manejo inadecuado potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Caracterizar usos y destinos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Organizativo / digital",
+      "riesgo": "Registros y seguimiento sin soporte.",
+      "causa": "Roles, reposición y vigencia por precisar.",
+      "consecuencia": "Pérdida de información o coordinación potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Acordar registros, copia y visita.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Validar documento, contacto, ubicación, roles y vigencia del apoyo.",
+      "componente": "Estratégico / territorial.",
+      "responsable": "Productora / equipo PMAPC.",
+      "tiempo": "Inicial.",
+      "resultado": "Identificación y alcance verificados."
+    },
+    {
+      "actividad": "Documentar lote vendido, pausa y reposición por definir.",
+      "componente": "Productivo.",
+      "responsable": "Pareja / apoyo técnico.",
+      "tiempo": "Antes de reinicio.",
+      "resultado": "Estado y recursos conocidos."
+    },
+    {
+      "actividad": "Evaluar filtración y medir plástico lateral.",
+      "componente": "Infraestructura / ambiental.",
+      "responsable": "Pareja / apoyo técnico.",
+      "tiempo": "Antes de cotizar o intervenir.",
+      "resultado": "Diagnóstico y medidas verificados."
+    },
+    {
+      "actividad": "Definir 4 comederos, 3 bebederos y 10-15 bultos con fichas.",
+      "componente": "Dotación / insumos.",
+      "responsable": "Pareja / proveedor / apoyo.",
+      "tiempo": "Antes de compra.",
+      "resultado": "Solicitud precisa y pertinente."
+    },
+    {
+      "actividad": "Cotizar y registrar costos, precios y pedidos.",
+      "componente": "Financiero / comercial.",
+      "responsable": "Pareja / equipo de apoyo.",
+      "tiempo": "Por proceso y periodo.",
+      "resultado": "Presupuesto y demanda conocidos."
+    },
+    {
+      "actividad": "Evaluar agua, cama, residuos, tareas y protección.",
+      "componente": "Ambiental / SST.",
+      "responsable": "Pareja / apoyo competente.",
+      "tiempo": "Antes de reiniciar y seguimiento.",
+      "resultado": "Manejo caracterizado."
+    },
+    {
+      "actividad": "Acordar visita y evaluar idea de piso a largo plazo.",
+      "componente": "Seguimiento / infraestructura.",
+      "responsable": "Productora / equipo PMAPC / técnico.",
+      "tiempo": "Por acordar.",
+      "resultado": "Alcance y alternativa revisados."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Lotes, pausa, postura y días efectivos.",
+      "meta": "Verificar cierre de 60 aves y separar 50-55 huevos históricos de eventual producción nueva.",
+      "frecuencia": "Por ciclo y día de postura.",
+      "fuente": "",
+      "responsable": "Pareja / apoyo."
+    },
+    {
+      "indicador": "Filtración, lluvias, cama y recambios.",
+      "meta": "Caracterizar origen y condiciones antes de obra o reposición; no asumir solución por sobrepiso.",
+      "frecuencia": "Por lluvia / revisión / cambio.",
+      "fuente": "",
+      "responsable": "Pareja / apoyo técnico."
+    },
+    {
+      "indicador": "Fichas y cantidades verificadas.",
+      "meta": "Definir cuatro comederos, tres bebederos, plástico medido y 10-15 bultos con producto/peso confirmado.",
+      "frecuencia": "Antes de inversión.",
+      "fuente": "",
+      "responsable": "Pareja / proveedor / apoyo."
+    },
+    {
+      "indicador": "Comprador, cantidad, precio y pago.",
+      "meta": "Consultar demanda vigente y registrar ventas por unidad real al reiniciar.",
+      "frecuencia": "Por gestión / venta.",
+      "fuente": "",
+      "responsable": "Pareja."
+    },
+    {
+      "indicador": "Costo completo por ciclo y resultado.",
+      "meta": "Separar lote anterior, pausa, inversión y reinicio; no calcular utilidad sin valores.",
+      "frecuencia": "Por operación / periodo.",
+      "fuente": "",
+      "responsable": "Pareja / apoyo."
+    },
+    {
+      "indicador": "Agua, cascarilla, gallinaza y materiales.",
+      "meta": "Crear línea base y verificar aplicación en potrero sin atribuir compostaje o ahorro validados.",
+      "frecuencia": "Por periodo / gestión.",
+      "fuente": "",
+      "responsable": "Pareja / apoyo técnico."
+    },
+    {
+      "indicador": "Tareas, higiene y protección pertinente.",
+      "meta": "Evaluar humedad, recambio de cama, cargas y manejo de aves sin lesión o diagnóstico inferidos.",
+      "frecuencia": "Por tarea y novedad.",
+      "fuente": "",
+      "responsable": "Pareja / apoyo competente."
+    },
+    {
+      "indicador": "Visita, datos y respaldo.",
+      "meta": "Acordar seguimiento y registro sencillo; QR solo si es viable y se acepta.",
+      "frecuencia": "Por gestión / operación.",
+      "fuente": "",
+      "responsable": "Responsable por acordar."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Entrevista 21 de Impulsos 2026 según la solicitud. Nombre completo tomado del encabezado de la transcripción. Autoriza grabación a Jairo Ruiz. La apertura menciona apoyo para 2027; vigencia, nivel, monto y entrega por verificar. Se separan lote y producción históricos de la situación actual: vendió las gallinas y dejó descansar el galpón.\n\nNecesidades declaradas: Cuatro comederos y tres bebederos, según cierre del intercambio; plástico para laterales y 10-15 bultos del alimento llamado “Maxihuevo con integral”, producto y peso por bulto por verificar. Teja referida como buena y malla existente. Sobrepiso con plástico inferior y cemento es idea a largo plazo, sin diseño o intervención aprobados.\n\nNo se atribuyen ingreso de sustento declarado, salario, formalización o fecha de reinicio. La solicitud de alimento no demuestra compra de nuevas aves ni garantiza continuidad de la producción histórica.\n\nLa aceptación histórica no garantiza pedidos actuales, inocuidad o rentabilidad. La pausa del galpón impide presentar 50-55 huevos diarios como oferta vigente.\n\nSe ordena el ciclo relatado sin recomendar ración, edad de reemplazo, desinfección o diseño de piso. La producción histórica y la propuesta de mejora no se presentan como operación actual.\n\nP/C = por confirmar. X = condición relatada, sin nivel evaluado. Describe humedad y cama mojada; no se preguntan ni precisan accidentes, enfermedades, EPP o controles de SST. Los riesgos de tarea requieren observación, sin diagnóstico inferido.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nNo hay base para fijar precio recomendado o utilidad. Incluir compra/reposición de aves, alimento, agua, trabajo, cama, limpieza, mantenimiento, merma y venta; separar inversión de operación y datos históricos de futuros.\n\n1.500-1.650 huevos en 30 días es cálculo condicional con la plena postura histórica, no venta mensual comprobada. No se convierten a cubetas sin unidad comercial confirmada ni se multiplican por un precio supuesto.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nNo se atribuyen vehículo, recipientes, empaque, clasificación de huevo, frío o frecuencia de reparto. La preparación del galpón y la reposición deben verificarse antes de prometer entregas.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nNo se acreditan QR, marca, plataforma o registros escritos existentes. Separar el ciclo vendido del eventual nuevo lote; no reutilizar cifras históricas como datos vigentes.\n\nLos 16 m² no se convierten automáticamente en 32 m² por la expresión “por dos”; no se fija área del galpón a partir de ese fragmento. No se asignan 40 kg por bulto, fecha de reinicio o solución constructiva por suposición.\n\nAño y periodos por confirmar. La pausa no permite inferir todos los movimientos de caja. No se distribuyen 50-55 huevos diarios históricos como ventas actuales ni se calculan ingresos sin precio; registrar cierre y eventual reinicio por separado.\n\nNo se estiman huellas con el lote vendido o producción histórica como actividad vigente. Aplicar cama en potrero no acredita tratamiento, ahorro o reducción de emisiones medidos.\n\nAcumular y regar material de cama no acredita compostaje controlado, madurez o inocuidad. No se prescribe aplicación al potrero ni se supone manejo de aves muertas, envases o efluentes que no fue descrito.\n\nNo se asigna calificación integral por contar con acueducto, dejar descansar el galpón o usar abono. La filtración, dotación, manejo y recursos deben verificarse en sitio.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nConclusión: adaptación no determinada. No se presenta el sobrepiso como solución garantizada ni se prescribe obra, impermeabilización o dimensiones por la entrevista; falta evaluación del sitio y del manejo.\n\nAnálisis preliminar: niveles por validar con probabilidad, consecuencia y controles. Se distinguen hechos relatados de efectos potenciales; no se atribuyen enfermedad, lesión, mortalidad o pérdidas monetarias no comprobadas.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Nombre completo en transcripción: Liliana Marcela Campos Morales. Cédula, teléfono, correo y formalización no informados.\n• Entrevista n.º 21 de Impulsos 2026 según solicitud; apertura menciona apoyo para 2027. Verificar vigencia, nivel, monto, alcance y entrega.\n• Autoriza grabación a Jairo Ruiz. Inicio desde 2024 según la productora; fecha de entrevista y comienzo exacto por confirmar.\n• Santa Rosa Baja, vereda Santa Rosa, corregimiento de Nazaret, finca La Primavera: ubicación administrativa exacta, dirección, área, coordenadas y tenencia.\n• Participan productora y esposo: roles, dedicación, remuneración y distribución de tareas.\n• Lote anterior de 60 gallinas vendido y galpón en descanso: fecha, cantidad efectivamente vendida, comprador y recursos para eventual reposición.\n• Producción histórica de 50-55 huevos diarios en plena postura, comienzo de 20-30 y descenso final: fechas, pesajes/clasificación y registros por periodo.\n• Le dijeron que la baja de los últimos dos meses era por edad; validar edad documentada y manejo sin inferir diagnóstico o causa climática.\n• Aves compradas a una semana aproximadamente de iniciar postura: proveedor, edad y línea genética, sin atribuir cría desde pollito o incubación.\n• Compradores locales, restaurante de Nazaret y nombre “procanzo”: identidad, demanda vigente, cantidad, presentación, precio y condiciones de pago/entrega.\n• Alimento llamado “Maxihuevo con integral”: etiqueta, fabricante, presentación, kg por bulto y consumo. Solicitud inicial de 10-15 bultos, sin cantidad cerrada.\n• Cuatro comederos y tres bebederos: inventario actual, estado, material, capacidad, conexión y compatibilidad con lote futuro.\n• Plástico lateral: medidas 4 × 4 o 3 × 3, referencia de 16 m² y “por dos”; medir perímetro y altura antes de fijar cantidad, color, espesor e instalación.\n• Techo con teja referido bueno y malla existente: verificar estado; no se registran tejas, malla o plástico superior como compras solicitadas.\n• Filtración por piso, zona húmeda, lluvias y cascarilla mojada: origen, magnitud, eventos y frecuencia de recambio; zanjas no resolvieron según relato.\n• Idea futura de picar placa, plástico inferior y más cemento/sobrepiso: diagnóstico, alternativa, diseño, alcance y financiación antes de cualquier intervención.\n• Cascarilla de arroz y gallinaza: cantidades, acumulación y aplicación en parte del potrero. No se acredita compostaje controlado o tratamiento.\n• Agua de acueducto veredal: prestador, continuidad, calidad, consumos y manejo; energía, lavado y demás residuos no descritos.\n• Seguridad y salud: tareas, humedad, cargas, productos, EPP y controles sin evaluación; no se aportan accidentes o enfermedades.\n• Precios, costos, ventas y cobros del ciclo anterior, pausa y reinicio. Posible visita anunciada: fecha, responsables y ejecución por acordar."
+}

@@ -1,0 +1,1583 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "Sin nombre comercial informado. Finca San Miguel; porcicultura de ciclo completo: reproducción, cría, levante, engorde y salida a sacrificio/venta de carne.",
+  "productora": "Néstor Humberto García",
+  "vereda": "Vereda referida como Lagunita, Sumapaz; ubicación por verificar",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "Sin nombre comercial informado. Finca San Miguel; porcicultura de ciclo completo: reproducción, cría, levante, engorde y salida a sacrificio/venta de carne."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Vereda referida como “Lagunita”, finca San Miguel, Sumapaz. Dice que es propiedad de él y su esposa, aunque no está a su nombre. Ubicación administrativa y soportes de tenencia por verificar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Desarrollar porcicultura familiar de ciclo completo y comercializar carne en el entorno local, con manejo, infraestructura y condiciones del producto por verificar y mejorar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "El productor quiere tecnificar parideras y cocheras, ampliar manejo de engorde y llegar a Bogotá urbana. Metas, capacidad, recursos y plazos requieren evaluación antes de concretarlos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Trabajo familiar, atención al cliente, higiene, presentación y responsabilidad. Atención, higiene y presentación fueron mencionadas; su formulación como valores requiere validación."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Pedidos de carne de cerdo por cortes, como brazo o costilla, para vecinos y otras veredas cercanas. Cantidad por cliente y requisitos sin registro aportado."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Reproducción propia, cría, levante/engorde y comercialización de carne. También vende algunos pequeños que no retiene, aunque actualmente refiere poca compra y precios bajos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "Atender bien, procurar higiene, buena presentación y sabor. Son prácticas/intenciones relatadas; no equivalen a certificación o calidad técnica comprobada."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "Almacena orina y agua de cochera en tanque y las aplica para “fumigar” potreros. No se acredita tratamiento, aptitud de uso, beneficio ambiental o reducción de huellas."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": "Participan productor, esposa, cuñado y hermana; actividad como sustento/ahorro. No se cuantifican ingresos familiares o remuneraciones."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": "Se proponen registros de reproducción, inventario, alimento, peso, salida, ventas, entrega, agua y residuos. No lleva cuaderno; recuerda fechas y resultados aproximados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• Experiencia con cerdas desde pequeño y unos dos años en la unidad actual.\n• Participación familiar y reproducción propia con dos cerdas paridas y reproductor referidos.\n• Pedidos de vecinos, venta por cortes en bolsa y entrega en moto.\n• Reconoce fechas aproximadas y aspectos de atención, higiene y presentación."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Medir y evaluar cocheras, parideras y dotación antes de ampliar o cotizar.\n• Definir tejas, ladrillos/bloques y bebederos; aclarar comederos y cantidades finales.\n• Crear registros sencillos de ciclo, inventario, costos, pedidos y conservación.\n• Revisar agua, manejo de líquidos y protección ante invierno con apoyo pertinente."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• Infraestructura poco tecnificada, exposición al frío y comedero referido pequeño.\n• No lleva registro escrito o costeo completo por animal y periodo.\n• Cantidad y tipo de materiales sin definir; no conoce requerimientos constructivos.\n• Proceso de sacrificio, frío, agua y aplicación de líquidos sin caracterización."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• Refiere menor compra/precio de pequeños; podría requerir retener más animales.\n• Con mucho invierno, engordes expuestos al frío y a veces enferman según relato, sin diagnóstico.\n• Demanda de carne variable: a veces no alcanza y a veces queda producto.\n• Riesgo de resbalar/caer identificado por condición del corral; no refiere accidente ocurrido. No se generaliza la percepción de crisis o precios bajos como estudio del mercado. Las enfermedades relatadas no tienen diagnóstico aportado y no justifican prescripción de tratamiento o dosis."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "Carne de cerdo por cortes, con presentación e higiene que el productor procura. Peso, empaque requerido, conservación y recepción por consultar."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": "Clientes lo llaman y solicitan cortes antes de la salida. No aporta pedidos escritos, recibos, encuesta de satisfacción o balance por animal."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": "Vecinos y veredas cercanas; ocasional venta de lechones. Bogotá urbana es una aspiración sin clientes actuales identificados."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": "Carne a $9.000/lb según referencia local. Costos aproximados para seis animales, sin peso comercial o ventas mensuales suficientes para calcular resultado."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": "Ciclo familiar y entrega local en moto. Aplicar líquidos a potreros no demuestra tratamiento, producción orgánica o ventaja ambiental validada."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": "Según temporada a veces no alcanza el producto y otras queda. Refiere dificultad para vender pequeños; no se asume venta total o demanda ilimitada."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": "No determinada para toda la unidad. Seis es límite de engorde referido, sin validación técnica."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": "Intermitente por lote/temporada: a veces no alcanza y otras queda. No proyectar salida simultánea de los 26."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Entrevista 25 de Impulsos 2026 según solicitud. Néstor Humberto García autoriza grabación a Héctor Laverde, del equipo de emprendimiento de la Alcaldía de Sumapaz. Se distinguen inventario por etapas, capacidad referida y ampliación deseada. No se validan dosis, planos o cantidades de obra por la entrevista.\n\nNecesidades declaradas: Mejorar cocheras y dotación. Al cierre se mencionan tejas, ladrillos/bloques y bebederos; antes se conversó sobre comederos. Cantidades, materiales y selección final por confirmar tras medición y presupuesto. Apoyo en elementos, sin mano de obra ni construcción completa prometida.\n\nLa aspiración de expansión no es venta vigente en Bogotá ni capacidad validada para diez, doce o trece animales de engorde. No se convierte el apoyo en elementos en financiación de una obra completa.\n\nSe separan mercado actual de carne, venta ocasional de pequeños y meta futura en Bogotá. No se proyectan ventas urbanas como contratos, pedidos o ingreso ya existente.\n\nTener reproductores y lechones no prueba capacidad de engorde o salida comercial para todos. La expansión debe revisarse con la demanda y las condiciones de manejo reales.\n\nLas prácticas neonatales, dosis y edades se registran como declaraciones, sin recomendación clínica. No se certifica sacrificio, conservación o aplicación de líquidos; faltan condiciones, productos, cantidades y revisión competente.\n\nP/C = por confirmar. X = peligro potencial reconocido por el productor, sin frecuencia evaluada. Identifica posible resbalón/caída por condición del corral/cama; no refiere un accidente ocurrido. Los demás peligros y controles requieren observación.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nLos $9.000/lb son precio relatado, no utilidad o cotización actual verificada. La referencia de gasolina no es un gasto mensual fijo ni el costo logístico completo; verificar pedido, recorrido y soporte.\n\nLa venta cada ocho/quince días ocurre cuando dispone de lote y depende de demanda. No se supone suministro mensual continuo, venta total o equivalencia de arrobas a carne vendible. Primero registrar libras por corte, saldo, precio y cobro.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nBolsa y domicilio no acreditan cadena de frío o vida útil. No se prescribe temperatura, ruta o procedimiento de sacrificio. Bogotá es una aspiración comercial y no se incorpora como reparto ya ejecutado.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo lleva cuaderno o registro escrito: recuerda fechas de nacimiento y salidas aproximadas. No se acreditan QR, plataforma o trazabilidad digital existentes. El medio y alcance se acordarán según acceso y aceptación.\n\n2 × 4 = 8 m² y 10 × 4 = 40 m² son referencias geométricas del relato, sin validación técnica. No se extrapolan materiales, densidades, capacidad de engorde o costo de obra con esas cifras.\n\nAño y movimientos por confirmar. No cargar $3-$3,5 millones o $4,5 millones cada mes: son referencias por conjunto/ciclo, con alcances distintos. Registrar nacimientos, retención, compras, alimento, salidas, ventas, cobros, combustible e inversión por fecha, sin duplicar rangos.\n\nNo se calculan emisiones solo con inventario o gasto monetario de gasolina. Almacenar y aplicar líquidos no acredita sanitización, fertilización validada, reducción de huellas o neutralidad.\n\nTanque no equivale a biodigestor o compostaje. No se acredita abono inocuo, tratamiento, aplicación adecuada, vertimiento a fuente o ahorro económico; tampoco se prescribe aplicación de líquidos al potrero.\n\nNo se certifica producción regenerativa, sanidad, aptitud de uso de líquidos o capacidad técnica con esta entrevista. La tenencia declarada requiere soportes sin atribuir titularidad registrada.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se prescribe diseño, densidad animal, material o tratamiento clínico. El invierno es un evento relatado, sin demostración de tendencia de cambio climático o causa diagnóstica específica.\n\nAnálisis preliminar: niveles por validar con probabilidad, consecuencia y controles. Se distinguen hechos relatados, percepciones y efectos potenciales; no se certifican daños, diagnósticos o cumplimiento.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Néstor Humberto García: cédula, contacto y formalización pendientes. Entrevista Héctor Laverde por Alcaldía de Sumapaz; grabación autorizada.\n• Entrevista n.º 25 de Impulsos 2026 según solicitud: fecha, nivel, monto, ítems y entrega del apoyo pendientes; no hay construcción completa o mano de obra ofrecidas.\n• Lagunita, San Miguel: validar ubicación, área y tenencia. Declara propiedad con esposa, aunque no está a su nombre; soportes pendientes.\n• Unos dos años en unidad actual y experiencia desde pequeño con cerdas: fechas exactas y distribución de tareas con esposa, cuñado y hermana.\n• Inventario declarado: cuatro de engorde tras salir uno de cinco; un reproductor, dos cerdas y camadas de nueve y diez. Suma 26, por confirmar sin duplicar históricos.\n• Límite referido de seis para engorde/cochera: no es máximo de animales de toda la unidad o capacidad técnica validada. Medir espacios de cada etapa.\n• Lechones: menciona unos catorce días en pasaje relativo y separación próxima. Verificar fechas; fragmentos entrecortados no se toman como plazos literales.\n• Monta, gestación y alimento: ficha, consumo y criterio de ajuste; uno-dos kg/día es relato, no ración prescrita.\n• Ombligo y hierro: producto, concentración, responsable y criterio veterinario. Refiere aprox. 1 mL hacia tercer día y repetir hacia veinte; no se valida dosis o protocolo.\n• “Reinicio” hacia veinte días y destete a treinta-treinta y cinco: verificar producto, fechas y manejo sin fórmula supuesta.\n• Referencia de cinco arrobas cerca de cinco meses y medio desde nacimiento en lote reciente, antes casi seis: verificar pesaje y base; no equivale a ganancia fija por mes.\n• Vecinos/veredas cercanas: pedidos, cortes, peso, demanda variable, sobrantes, precio $9.000/lb, cobro y conservación. Bogotá urbana es una meta futura.\n• Venta de pequeños: precio, edad, peso y retención ante baja compra percibida; no hay 19 ventas confirmadas.\n• Proceso y lugar de sacrificio, higiene, conservación, bolsa, tiempos, vida útil y gestión de sobrantes no caracterizados.\n• Moto: ruta, carga, tiempos, conservación y gasto real. Hasta $30.000/pedido es referencia alta, no costo mensual fijo.\n• Costos para seis: $3-$3,5 millones sin compra y unos $4,5 millones con pequeños; verificar ciclo, alcance y soportes sin sumar rangos.\n• Agua de cerros del páramo: identificar fuente, acceso, calidad y consumo. Energía sin medir.\n• Tanque de orina/agua de cochera y aplicación a potreros: capacidad, retención, volúmenes, frecuencia, área y manejo. No se acreditan tratamiento o aptitud de uso.\n• Corrales de tabla, 2 × 4 m referidos e idea de 10 × 4 m. Comedero de dos metros y “40 de ancho”, unidad pendiente; evaluar antes de materiales o densidad.\n• Tejas, ladrillos/bloques y bebederos al cierre; aclarar comederos. Definir fichas/cantidades con apoyo técnico y atender llamada según presupuesto."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "Sin nombre comercial informado. Finca San Miguel; porcicultura de ciclo completo: reproducción, cría, levante, engorde y salida a sacrificio/venta de carne.",
+    "tipo_actividad": "",
+    "ubicacion": "Vereda referida como “Lagunita”, finca San Miguel, Sumapaz. Dice que es propiedad de él y su esposa, aunque no está a su nombre. Ubicación administrativa y soportes de tenencia por verificar.",
+    "coordenadas": "",
+    "producto_principal": "",
+    "estado_actual": "",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Desarrollar porcicultura familiar de ciclo completo y comercializar carne en el entorno local, con manejo, infraestructura y condiciones del producto por verificar y mejorar.",
+    "vision": "El productor quiere tecnificar parideras y cocheras, ampliar manejo de engorde y llegar a Bogotá urbana. Metas, capacidad, recursos y plazos requieren evaluación antes de concretarlos.",
+    "valores": "Trabajo familiar, atención al cliente, higiene, presentación y responsabilidad. Atención, higiene y presentación fueron mencionadas; su formulación como valores requiere validación."
+  },
+  "f03": {
+    "problema": "Pedidos de carne de cerdo por cortes, como brazo o costilla, para vecinos y otras veredas cercanas. Cantidad por cliente y requisitos sin registro aportado.",
+    "solucion": "Reproducción propia, cría, levante/engorde y comercialización de carne. También vende algunos pequeños que no retiene, aunque actualmente refiere poca compra y precios bajos.",
+    "diferencial": "Atender bien, procurar higiene, buena presentación y sabor. Son prácticas/intenciones relatadas; no equivalen a certificación o calidad técnica comprobada.",
+    "valor_ambiental": "Almacena orina y agua de cochera en tanque y las aplica para “fumigar” potreros. No se acredita tratamiento, aptitud de uso, beneficio ambiental o reducción de huellas.",
+    "valor_social": "Participan productor, esposa, cuñado y hermana; actividad como sustento/ahorro. No se cuantifican ingresos familiares o remuneraciones.",
+    "demostracion": "Se proponen registros de reproducción, inventario, alimento, peso, salida, ventas, entrega, agua y residuos. No lleva cuaderno; recuerda fechas y resultados aproximados."
+  },
+  "f04": {
+    "fortalezas": "• Experiencia con cerdas desde pequeño y unos dos años en la unidad actual.\n• Participación familiar y reproducción propia con dos cerdas paridas y reproductor referidos.\n• Pedidos de vecinos, venta por cortes en bolsa y entrega en moto.\n• Reconoce fechas aproximadas y aspectos de atención, higiene y presentación.",
+    "oportunidades": "• Medir y evaluar cocheras, parideras y dotación antes de ampliar o cotizar.\n• Definir tejas, ladrillos/bloques y bebederos; aclarar comederos y cantidades finales.\n• Crear registros sencillos de ciclo, inventario, costos, pedidos y conservación.\n• Revisar agua, manejo de líquidos y protección ante invierno con apoyo pertinente.",
+    "debilidades": "• Infraestructura poco tecnificada, exposición al frío y comedero referido pequeño.\n• No lleva registro escrito o costeo completo por animal y periodo.\n• Cantidad y tipo de materiales sin definir; no conoce requerimientos constructivos.\n• Proceso de sacrificio, frío, agua y aplicación de líquidos sin caracterización.",
+    "amenazas": "• Refiere menor compra/precio de pequeños; podría requerir retener más animales.\n• Con mucho invierno, engordes expuestos al frío y a veces enferman según relato, sin diagnóstico.\n• Demanda de carne variable: a veces no alcanza y a veces queda producto.\n• Riesgo de resbalar/caer identificado por condición del corral; no refiere accidente ocurrido. No se generaliza la percepción de crisis o precios bajos como estudio del mercado. Las enfermedades relatadas no tienen diagnóstico aportado y no justifican prescripción de tratamiento o dosis."
+  },
+  "f05": [
+    {
+      "actor": "Vecinos",
+      "perfil": "Piden carne y cortes como brazo o costilla; cantidad por cliente sin dato.",
+      "ubicacion": "Vereda del productor.",
+      "necesidad": "Carne de cerdo según pedido.",
+      "frecuencia": "Cuando hay lote; ocho/quince días referidos.",
+      "criterio": "Higiene, presentación y sabor según productor; validar con cliente.",
+      "canal": "Llamada/pedido y domicilio."
+    },
+    {
+      "actor": "Otras veredas cercanas",
+      "perfil": "Compradores ocasionales sin nombre o volumen.",
+      "ubicacion": "Veredas próximas sin identificar.",
+      "necesidad": "Carne por presentación a precisar.",
+      "frecuencia": "No medida.",
+      "criterio": "Precio local y requisitos por consultar.",
+      "canal": "Entrega en moto referida."
+    },
+    {
+      "actor": "Compradores de pequeños",
+      "perfil": "Vende los que no retiene; refiere menor compra y precios bajos.",
+      "ubicacion": "Sin ubicación precisa.",
+      "necesidad": "Lechones; edad y peso comercial por verificar.",
+      "frecuencia": "Según disponibilidad/demanda.",
+      "criterio": "Precio no informado.",
+      "canal": "Medio y entrega por precisar."
+    },
+    {
+      "actor": "Bogotá urbana",
+      "perfil": "Mercado al que desea llegar.",
+      "ubicacion": "Bogotá urbana.",
+      "necesidad": "Demanda futura por investigar.",
+      "frecuencia": "Sin venta vigente acreditada.",
+      "criterio": "Requisitos por validar.",
+      "canal": "Aspiración, no canal actual."
+    },
+    {
+      "actor": "Consumidor / institucional",
+      "perfil": "No distingue consumidor final o contratos con entidades.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Por consultar si aplica.",
+      "frecuencia": "Por confirmar.",
+      "criterio": "No documentados.",
+      "canal": "Por caracterizar."
+    }
+  ],
+  "f06": {
+    "necesidad": "Carne de cerdo por cortes, con presentación e higiene que el productor procura. Peso, empaque requerido, conservación y recepción por consultar.",
+    "como_sabe": "Clientes lo llaman y solicitan cortes antes de la salida. No aporta pedidos escritos, recibos, encuesta de satisfacción o balance por animal.",
+    "a_quien_afecta": "Vecinos y veredas cercanas; ocasional venta de lechones. Bogotá urbana es una aspiración sin clientes actuales identificados.",
+    "evidencia": "Carne a $9.000/lb según referencia local. Costos aproximados para seis animales, sin peso comercial o ventas mensuales suficientes para calcular resultado.",
+    "oportunidad_organicos": "Ciclo familiar y entrega local en moto. Aplicar líquidos a potreros no demuestra tratamiento, producción orgánica o ventaja ambiental validada.",
+    "cambio": "",
+    "dificultad": "Según temporada a veces no alcanza el producto y otras queda. Refiere dificultad para vender pequeños; no se asume venta total o demanda ilimitada."
+  },
+  "f07": [
+    {
+      "actor": "Productor y familia",
+      "aporta": "Trabajo y experiencia.",
+      "recibe": "Sustento/ahorro sin medir.",
+      "trabajo": "Roles por precisar.",
+      "ambiental": "Manejo animal, agua y residuos.",
+      "accion": "Acordar tareas y registros."
+    },
+    {
+      "actor": "Vecinos / otras veredas",
+      "aporta": "Pedidos relatados.",
+      "recibe": "Carne por corte.",
+      "trabajo": "Sin cantidades o contratos anexos.",
+      "ambiental": "Empaque y ruta por revisar.",
+      "accion": "Registrar demanda y condiciones."
+    },
+    {
+      "actor": "Compradores de pequeños",
+      "aporta": "Compra que refiere hoy reducida.",
+      "recibe": "Lechones según acuerdo.",
+      "trabajo": "Precio y frecuencia sin dato.",
+      "ambiental": "Traslado y manejo por verificar.",
+      "accion": "Consultar demanda antes de retener/ampliar."
+    },
+    {
+      "actor": "Héctor Laverde / equipo PMAPC",
+      "aporta": "Entrevista, plan y revisión de elementos.",
+      "recibe": "Información de la unidad.",
+      "trabajo": "Nueva llamada para cantidades anunciada.",
+      "ambiental": "Necesidad técnica por verificar.",
+      "accion": "Confirmar materiales, medidas y alcance."
+    },
+    {
+      "actor": "Maestro / apoyo de construcción",
+      "aporta": "Medición y requerimientos por evaluar.",
+      "recibe": "Condiciones por acordar.",
+      "trabajo": "Productor plantea consultar.",
+      "ambiental": "Materiales y manejo de obra si procede.",
+      "accion": "Obtener propuesta técnica antes de cotizar."
+    },
+    {
+      "actor": "Proveedor de dotación / materiales",
+      "aporta": "Tejas, mampostería y equipos por definir.",
+      "recibe": "Pago por acordar.",
+      "trabajo": "Sin cantidades o ofertas aportadas.",
+      "ambiental": "Durabilidad y residuos por revisar.",
+      "accion": "Cotizar fichas verificadas."
+    },
+    {
+      "actor": "Apoyo sanitario / productivo",
+      "aporta": "Evaluación de ciclo, frío y prácticas neonatales.",
+      "recibe": "Datos y coordinación.",
+      "trabajo": "No se acredita seguimiento veterinario.",
+      "ambiental": "Manejo y recursos por caracterizar.",
+      "accion": "Revisar prácticas con apoyo pertinente."
+    },
+    {
+      "actor": "Fuente de agua / apoyo ambiental",
+      "aporta": "Agua que baja por la finca.",
+      "recibe": "Condiciones de acceso por confirmar.",
+      "trabajo": "Sin acuerdos o análisis aportados.",
+      "ambiental": "Calidad, uso y líquidos de cochera.",
+      "accion": "Caracterizar fuente y destinos."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "Vereda y veredas próximas.\nCompradores de pequeños.",
+    "resultado_ventas": "Comercializa y lleva a domicilio en moto.\nRefiere poca compra y precio bajo actualmente.",
+    "motivacion_ventas": "Requisitos por consultar.\nPrecio y motivos por validar.",
+    "evidencia_ventas": "Sin pesos, ruta o recibos aportados.\nPercepción, no estudio de mercado.",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Pedidos de carne\nBalance estacional relatado\nValidación propuesta",
+    "quien_otro": "Vecinos.\nCompradores actuales.\nClientes actuales y posibles nuevos.",
+    "resultado_otro": "Llaman y piden cantidades/cortes antes de salida.\nA veces no alcanza y a veces queda producto.\nRegistrar pedido, peso, precio, presentación, conservación, entrega y pago.",
+    "motivacion_otro": "Productor menciona higiene, presentación y sabor.\nDemanda variable, sin medición.\nPor consultar.",
+    "evidencia_otro": "Entrevista; sin pedidos anexos.\nNo se acredita venta total.\nFicha por generar; Bogotá solo si se gestiona."
+  },
+  "f09": [
+    {
+      "producto": "Carne de cerdo",
+      "descripcion": "Ciclo propio y venta por cortes; refiere salida cercana a cinco arrobas en unos cinco meses y medio desde nacimiento en lote reciente.",
+      "unidad": "Libra; base de pesaje por verificar.",
+      "insumos": "Animales, alimento, agua y manejo.",
+      "almacenamiento": "Lugar/proceso de sacrificio, frío, tiempo y vida útil sin detalle.",
+      "presentacion": "Bolsas según relato; material y rotulado por verificar.",
+      "diferencial": "Atención, higiene, presentación y sabor declarados."
+    },
+    {
+      "producto": "Lechones",
+      "descripcion": "Dos camadas referidas: nueve y diez. Vende algunos que no retiene.",
+      "unidad": "Animal.",
+      "insumos": "Reproductor, cerdas, alimento y manejo neonatal.",
+      "almacenamiento": "Edad/peso de venta y prácticas por verificar.",
+      "presentacion": "Sin presentación o traslado descritos.",
+      "diferencial": "Reproducción propia; sin raza/certificación aportada."
+    },
+    {
+      "producto": "Reproductores / engorde",
+      "descripcion": "Un reproductor, dos cerdas y cuatro de engorde actuales declarados.",
+      "unidad": "Animal por etapa.",
+      "insumos": "Alimento por fase y agua; fichas por verificar.",
+      "almacenamiento": "Corrales de tabla y limitaciones referidas.",
+      "presentacion": "Inventario no equivale a venta simultánea.",
+      "diferencial": "Ciclo completo familiar."
+    },
+    {
+      "producto": "Líquidos de cochera",
+      "descripcion": "Orina/agua almacenadas en tanque y aplicadas para “fumigar” potreros.",
+      "unidad": "Volumen por medir.",
+      "insumos": "Corrientes reales por caracterizar.",
+      "almacenamiento": "Retención, tratamiento y aplicación sin detalle.",
+      "presentacion": "No se reporta venta de abono.",
+      "diferencial": "Práctica relatada, sin aptitud o tratamiento validados."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Monta / gestación",
+      "unidades": "Un reproductor y dos cerdas referidos.",
+      "actividad": "1. Realiza monta y manejo de gestación. Refiere concentrado y ajuste según condición, entre uno y dos kg/día; producto y criterio por verificar.",
+      "tiempo": "Fechas de monta/gestación sin registro escrito."
+    },
+    {
+      "bien": "Parto / neonatos",
+      "unidades": "Camadas de nueve y diez.",
+      "actividad": "2. Refiere cama, limpieza y corte del ombligo; sustancia aplicada no identificable con certeza. No se valida procedimiento o producto por la entrevista.",
+      "tiempo": "Al nacimiento según relato."
+    },
+    {
+      "bien": "Práctica sanitaria relatada",
+      "unidades": "Producto, concentración y peso sin dato.",
+      "actividad": "3. Dice aplicar hierro inyectable de aprox. 1 mL al tercer día y repetir hacia veinte días. Es relato, no dosis recomendada; requiere revisión veterinaria.",
+      "tiempo": "Tercer día y hacia veinte días referidos, por verificar."
+    },
+    {
+      "bien": "Alimento / destete",
+      "unidades": "Lechones; ración sin ficha validada.",
+      "actividad": "4. Menciona alimento llamado “reinicio” hacia veinte días y destete alrededor de treinta a treinta y cinco. Producto, fechas y manejo por confirmar.",
+      "tiempo": "Días aproximados relatados."
+    },
+    {
+      "bien": "Levante / engorde",
+      "unidades": "Cuatro actuales; límite referido de seis por cochera.",
+      "actividad": "5. Sigue hasta salida; refiere unas cinco arrobas cerca de cinco meses y medio desde nacimiento, antes casi seis meses. No se valida ganancia fija por mes.",
+      "tiempo": "Ciclo variable, sin pesajes aportados."
+    },
+    {
+      "bien": "Sacrificio / venta",
+      "unidades": "Carne a $9.000/lb; peso vendido sin dato.",
+      "actividad": "6. Atiende pedidos, empaca en bolsas y entrega en moto a veredas cercanas. Lugar, proceso, frío y sobrantes por caracterizar.",
+      "tiempo": "Ocho/quince días cuando hay lote, según demanda."
+    },
+    {
+      "bien": "Agua / líquidos / mejora",
+      "unidades": "Agua de cerros; tanque sin capacidad.",
+      "actividad": "7. Almacena orina/agua de cochera y aplica a potreros; quiere mejorar corrales y dotación. Evaluar manejo y medir antes de definir materiales.",
+      "tiempo": "Frecuencias y seguimiento por acordar."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Alimento por etapa",
+      "cantidad": "Cerda: uno-dos kg/día relatados; resto sin dato.",
+      "frecuencia": "Por fase, sin registro.",
+      "proveedor": "Producto/proveedor sin identificar.",
+      "toxicidad": "Según ficha.",
+      "impacto": "Consumo y envases.",
+      "manejo": "Verificar etiqueta y manejo."
+    },
+    {
+      "insumo": "Alimento de lechones",
+      "cantidad": "Llamado “reinicio”; cantidad sin dato.",
+      "frecuencia": "Hacia veinte días según relato.",
+      "proveedor": "Por identificar.",
+      "toxicidad": "Según ficha.",
+      "impacto": "Envases y consumo.",
+      "manejo": "Aclarar producto y requerimiento."
+    },
+    {
+      "insumo": "Hierro / otros productos",
+      "cantidad": "Hierro y ombligo; ficha sin dato.",
+      "frecuencia": "Edades relatadas, por revisar.",
+      "proveedor": "No identificado.",
+      "toxicidad": "Según ficha.",
+      "impacto": "Envases y punzantes.",
+      "manejo": "Revisión veterinaria del manejo."
+    },
+    {
+      "insumo": "Agua",
+      "cantidad": "Baja de cerros del páramo; sin litros.",
+      "frecuencia": "Sin consumo medido.",
+      "proveedor": "Fuente por identificar.",
+      "toxicidad": "Calidad sin soporte.",
+      "impacto": "Consumo y efluentes.",
+      "manejo": "Verificar origen, calidad y usos."
+    },
+    {
+      "insumo": "Tejas",
+      "cantidad": "Tipo, tamaño y número sin definir.",
+      "frecuencia": "Mejora por evaluar.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según material.",
+      "impacto": "Instalación y residuos.",
+      "manejo": "Medir y definir ficha."
+    },
+    {
+      "insumo": "Ladrillos / bloques",
+      "cantidad": "Opciones mencionadas; sin número.",
+      "frecuencia": "Mejora por evaluar.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según ficha.",
+      "impacto": "Obra y residuos.",
+      "manejo": "Definir diseño y materiales."
+    },
+    {
+      "insumo": "Bebederos / comederos",
+      "cantidad": "Sin número; cierre dice bebederos.",
+      "frecuencia": "Dotación por evaluar.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según material.",
+      "impacto": "Agua, alimento y limpieza.",
+      "manejo": "Aclarar equipos y capacidad."
+    },
+    {
+      "insumo": "Cama / corrales / tanque",
+      "cantidad": "Existentes referidos, sin inventario.",
+      "frecuencia": "Por verificar.",
+      "proveedor": "Por identificar.",
+      "toxicidad": "Según condición.",
+      "impacto": "Líquidos y materiales.",
+      "manejo": "Caracterizar operación y destinos."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "",
+    "produccion_maxima": "No determinada para toda la unidad. Seis es límite de engorde referido, sin validación técnica.",
+    "area": "",
+    "limitantes_prod": "",
+    "limitantes_amb": "",
+    "capacidad_instalada": "",
+    "capacidad_utilizada": "",
+    "misma_cantidad": "",
+    "alcanza_demanda": "Intermitente por lote/temporada: a veces no alcanza y otras queda. No proyectar salida simultánea de los 26.",
+    "necesidad_sostenible": ""
+  },
+  "f12a": {
+    "estado_agua": "Baja desde cerros del páramo.",
+    "limite_agua": "Calidad y continuidad sin datos.",
+    "efecto_agua": "No determinado.",
+    "accion_agua": "Identificar fuente y consumo.",
+    "estado_fuentes": "",
+    "limite_fuentes": "",
+    "efecto_fuentes": "",
+    "accion_fuentes": "",
+    "estado_suelo": "“Fumiga” potreros con líquidos del tanque.",
+    "limite_suelo": "Dosis, área y condiciones sin dato.",
+    "efecto_suelo": "No determinado.",
+    "accion_suelo": "Revisar práctica con apoyo pertinente.",
+    "estado_pendiente": "",
+    "limite_pendiente": "",
+    "efecto_pendiente": "",
+    "accion_pendiente": "",
+    "estado_clima": "",
+    "limite_clima": "",
+    "efecto_clima": "",
+    "accion_clima": "",
+    "estado_bio": "",
+    "limite_bio": "",
+    "efecto_bio": "",
+    "accion_bio": "",
+    "estado_insumos": "",
+    "limite_insumos": "",
+    "efecto_insumos": "",
+    "accion_insumos": "",
+    "estado_residuos": "",
+    "limite_residuos": "",
+    "efecto_residuos": "",
+    "accion_residuos": ""
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Exposición no caracterizada.",
+      "mejora": "Observar manejo y tareas."
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Animales, carne y líquidos; higiene sin evaluar.",
+      "mejora": "Revisar prácticas por tarea."
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No describe eventos.",
+      "mejora": "Reconocer entorno."
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Monta, cría y engorde sin evaluación.",
+      "mejora": "Caracterizar manejo."
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Frío referido para animales; exposición personal sin dato.",
+      "mejora": "Observar condiciones de trabajo."
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Exposición sin caracterizar.",
+      "mejora": "Revisar labores."
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Fuentes sin identificar.",
+      "mejora": "Verificar aplicabilidad."
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Alimentos sin medición de exposición.",
+      "mejora": "Revisar manipulación."
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Tanque/corrales sin evaluación.",
+      "mejora": "Caracterizar sistema y tareas."
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Manejo y proceso sin evaluación.",
+      "mejora": "Observar puesto y tarea."
+    },
+    "movimientos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Frecuencia y método por conocer.",
+      "mejora": "Evaluar tareas."
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Bultos, animales y carne sin pesos de tarea.",
+      "mejora": "Evaluar manipulación y ayudas."
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": true,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Posible resbalón/caída reconocido por condición del corral.",
+      "mejora": "Evaluar superficies, cama y accesos."
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Equipos e instalación sin dato.",
+      "mejora": "Verificar aplicabilidad."
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Entrega en moto referida; controles sin detalle.",
+      "mejora": "Evaluar ruta, carga y traslado."
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Familia / apoyo competente.",
+      "frec": "Inicial y cambios.",
+      "evidencia": "Lista de tareas."
+    },
+    "2": {
+      "resp": "Familia / apoyo técnico.",
+      "frec": "Inicial y por cambio.",
+      "evidencia": "Inspección / acuerdos."
+    },
+    "3": {
+      "resp": "Familia / apoyo competente.",
+      "frec": "Por tarea y revisión.",
+      "evidencia": "Evaluación."
+    },
+    "4": {
+      "resp": "Familia / apoyo veterinario pertinente.",
+      "frec": "Antes de uso y revisión.",
+      "evidencia": "Inventario / fichas."
+    },
+    "5": {
+      "resp": "Familia / apoyo pertinente.",
+      "frec": "Por proceso / cambio.",
+      "evidencia": "Ficha / evaluación."
+    },
+    "6": {
+      "resp": "Familia / apoyo competente.",
+      "frec": "Por tarea / traslado.",
+      "evidencia": "Acuerdos / registro."
+    },
+    "7": {
+      "resp": "Familia / apoyo competente.",
+      "frec": "Inicial y antes de intervenir.",
+      "evidencia": "Lista / ruta / informe."
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "P/C",
+      "detalles": "Se mencionan llamadas de clientes; no plataformas o participación en ferias.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "1": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "2": {
+      "aplica": "P/C",
+      "detalles": "Se mencionan llamadas de clientes; no plataformas o participación en ferias.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "3": {
+      "aplica": "P/C",
+      "detalles": "Se mencionan llamadas de clientes; no plataformas o participación en ferias.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "4": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "5": {
+      "aplica": "P/C",
+      "detalles": "Sin contratos o venta colectiva reportados.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "6": {
+      "aplica": "P/C",
+      "detalles": "Sin contratos o venta colectiva reportados.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "7": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f14": [
+    {
+      "producto": "Carne por libra",
+      "costo": "Por calcular con ciclo, peso y costos completos.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Referencia local relatada, sin estudio.",
+      "logistica": "Gasolina aprox. hasta $30.000/pedido según estimación alta; demás sin dato.",
+      "precio": "$9.000 por libra en la entrevista.",
+      "justificacion": "Ajusta precio al que manejan otros vendedores locales. No se aportan pesajes, rendimiento, merma o costo por corte."
+    },
+    {
+      "producto": "Lechones",
+      "costo": "Costo por animal no calculado.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Refiere baratos y poca compra, sin cifra.",
+      "logistica": "Por confirmar.",
+      "precio": "No informado.",
+      "justificacion": "No fijar precio a partir de costo estimado del lote de engorde o de carne."
+    },
+    {
+      "producto": "Subproductos / líquidos",
+      "costo": "Generación y manejo sin costeo.",
+      "margen": "No calculado.",
+      "pmin": "No aplica sin venta confirmada.",
+      "pmercado": "No informado.",
+      "logistica": "Por confirmar.",
+      "precio": "Sin venta reportada.",
+      "justificacion": "Aplicación en potrero no acredita ingreso, ahorro o producto comercial validado."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Carne: oferta actual",
+      "cantidad": "Cuatro en engorde declarados; peso vendible y calendario por verificar. No son cuatro ventas del mismo mes.",
+      "precio": "$9.000/lb referido.",
+      "ingresos": "No determinados sin libras efectivamente vendidas, salidas y cobros.",
+      "pago": "No informada.",
+      "cliente": "Vecinos y veredas cercanas."
+    },
+    {
+      "producto": "Fórmula de proyección",
+      "cantidad": "Libras vendibles por salida × número de salidas efectivas del periodo.",
+      "precio": "Validar precio por operación.",
+      "ingresos": "Libras realmente vendidas × $9.000, solo si se conserva ese precio. No hay base para cifra mensual cerrada.",
+      "pago": "Por confirmar.",
+      "cliente": "Pedidos, faltantes y sobrantes por registrar."
+    },
+    {
+      "producto": "Referencia de ciclo/peso",
+      "cantidad": "Alrededor de cinco arrobas hacia cinco meses y medio desde nacimiento en lote reciente; base sin verificar.",
+      "precio": "No convertir automáticamente a libras.",
+      "ingresos": "No calculable sin pesaje comercial, presentación y rendimiento comprobados.",
+      "pago": "Por confirmar.",
+      "cliente": "No usar inventario total de 26 como lote simultáneo de carne."
+    },
+    {
+      "producto": "Lechones / expansión",
+      "cantidad": "Diecinueve pequeños referidos; retención/venta y peso por definir. Bogotá urbana es meta futura.",
+      "precio": "Lechón sin precio aportado.",
+      "ingresos": "No se asignan ingresos por 19 ventas, expansión o clientes urbanos no confirmados.",
+      "pago": "Por acordar si aplica.",
+      "cliente": "Demanda de pequeños referida como reducida."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Mantener buena atención y registrar corte, cantidad, presentación y fecha acordados.",
+      "med": "Llamada y ficha sencilla.",
+      "frec": "Antes de salida y por pedido.",
+      "resp": "Familia."
+    },
+    "1": {
+      "est": "Confirmar recepción, ruta, conservación y costo antes de entregar.",
+      "med": "Contacto directo por precisar.",
+      "frec": "Cada pedido.",
+      "resp": "Productor / comprador."
+    },
+    "2": {
+      "est": "Consultar demanda, edad/peso y precio antes de decidir retención o venta.",
+      "med": "Contacto por definir.",
+      "frec": "Por gestión y lote.",
+      "resp": "Familia / apoyo."
+    },
+    "3": {
+      "est": "Registrar lote, corte, peso, entrega y observación para revisión pertinente.",
+      "med": "Conversación y ficha.",
+      "frec": "Cuando se presente.",
+      "resp": "Responsable por acordar."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Carne local / veredas",
+      "canal": "Domicilio confirmado.",
+      "tiempo": "No informado.",
+      "transporte": "Moto del traslado referido; titularidad sin precisar.",
+      "condicion": "Bolsa referida; verificar material, manejo, tiempo y conservación hasta recepción.",
+      "capacidad": "Peso por viaje sin dato.",
+      "costo": "Gasolina estimada alta de hasta $30.000/pedido; por verificar.",
+      "resp": "Productor."
+    },
+    {
+      "prod": "Producto sobrante",
+      "canal": "A veces queda según temporada.",
+      "tiempo": "No informado.",
+      "transporte": "Ruta o entrega posterior sin dato.",
+      "condicion": "Caracterizar almacenamiento y gestión; no se acredita frío.",
+      "capacidad": "Cantidad sin registro.",
+      "costo": "Por confirmar.",
+      "resp": "Familia / apoyo pertinente."
+    },
+    {
+      "prod": "Lechones",
+      "canal": "Venta ocasional de los no retenidos.",
+      "tiempo": "Por acordar.",
+      "transporte": "Medio y traslado sin detalle.",
+      "condicion": "Verificar condiciones de manejo y recepción.",
+      "capacidad": "Edad/peso por venta sin dato.",
+      "costo": "Por confirmar.",
+      "resp": "Familia / comprador."
+    },
+    {
+      "prod": "Materiales / dotación",
+      "canal": "Recepción por definir tras fichas y cantidades.",
+      "tiempo": "Por acordar.",
+      "transporte": "Flete y acceso sin dato.",
+      "condicion": "Verificar especificación, manipulación y almacenamiento.",
+      "capacidad": "Tejas, mampostería y equipos aún sin cantidades.",
+      "costo": "Por cotizar.",
+      "resp": "Familia / proveedor."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Productor.",
+      "med": "Ficha; QR opcional por validar.",
+      "frec": "Inicial y cambios.",
+      "evi": "Ficha validada."
+    },
+    "1": {
+      "resp": "Familia.",
+      "med": "Planilla por lote.",
+      "frec": "Cada evento / revisión.",
+      "evi": "Inventario / registro."
+    },
+    "2": {
+      "resp": "Familia / apoyo competente.",
+      "med": "Etiquetas y ficha.",
+      "frec": "Por compra / evento.",
+      "evi": "Registro / soportes."
+    },
+    "3": {
+      "resp": "Responsable por acordar.",
+      "med": "Ficha de salida.",
+      "frec": "Por lote / venta.",
+      "evi": "Planilla."
+    },
+    "4": {
+      "resp": "Familia / apoyo técnico.",
+      "med": "Ficha y croquis.",
+      "frec": "Por tarea / revisión.",
+      "evi": "Informe / registro."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Elemento de mejora solicitado; ficha sin definir.",
+      "valunit": "Por cotizar.",
+      "cant": "Sin número, dimensiones o material.",
+      "total": "No determinado.",
+      "req": "Medir cubierta y definir soporte, material, instalación y manejo de residuos con apoyo técnico.",
+      "fuente": "Impulso en elementos por evaluar; sin entrega acreditada."
+    },
+    {
+      "desc": "Ambos términos aparecen como opciones para corrales.",
+      "valunit": "Por cotizar.",
+      "cant": "Sin tipo o número.",
+      "total": "No determinado.",
+      "req": "Diseño y medición antes de cómputo de materiales; aclarar cuál corresponde.",
+      "fuente": "No se ofrece construcción completa o mano de obra."
+    },
+    {
+      "desc": "Nombrados reiteradamente al cierre.",
+      "valunit": "Por cotizar.",
+      "cant": "Sin número, sistema o capacidad.",
+      "total": "No determinado.",
+      "req": "Verificar agua, etapa, instalación y limpieza.",
+      "fuente": "Selección final sujeta a presupuesto y ficha."
+    },
+    {
+      "desc": "Necesidad discutida; existe uno autoconstruido.",
+      "valunit": "Por cotizar.",
+      "cant": "Sin número nuevo; actual de dos metros y “40 de ancho”, unidad por aclarar.",
+      "total": "No determinado.",
+      "req": "Verificar medidas, capacidad y diferenciación frente a bebederos.",
+      "fuente": "No sustituir un equipo por otro sin confirmar."
+    },
+    {
+      "desc": "Idea de 10 × 4 m; área geométrica 40 m².",
+      "valunit": "Sin diseño o presupuesto.",
+      "cant": "No equivale a cantidad de teja, ladrillo o animales autorizados.",
+      "total": "No determinado.",
+      "req": "Evaluar sitio, espacios por etapa, estructura, agua y residuos antes de intervenir.",
+      "fuente": "No es obra aprobada; mano de obra excluida según entrevista."
+    },
+    {
+      "desc": "Apoyo de elementos según estudio de mercado y presupuesto.",
+      "valunit": "Cotizar fichas verificadas.",
+      "cant": "Productor plantea consultar maestro; llamada posterior para cantidades.",
+      "total": "Por cotizar.",
+      "req": "Definir alcance, transporte e instalación sin prometer totalidad de ítems.",
+      "fuente": "Monto, ítems finales y cantidades pendientes."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Ejercicio verbal de ciclo hasta sacrificio, sin compra de pequeños.",
+      "val": "Aprox. $3.000.000-$3.500.000 por lote/ciclo.",
+      "obs": "No es gasto mensual o por animal. Conceptos, fechas y soportes sin desglose."
+    },
+    {
+      "desc": "Al incluir compra en el ejercicio verbal de seis animales.",
+      "val": "Aprox. $4.500.000 para el conjunto.",
+      "obs": "No sumarlo otra vez al rango anterior; no es presupuesto de mejora o costo actual de todos los 26."
+    },
+    {
+      "desc": "Reproductor, cerdas y camadas propias.",
+      "val": "Por confirmar.",
+      "obs": "Separar costo del ciclo propio de referencia con compra; incluir reproducción y manejo real."
+    },
+    {
+      "desc": "Productos, consumo y manejo relatados sin valores individuales.",
+      "val": "Por confirmar.",
+      "obs": "Verificar lo incluido en estimación del lote para evitar doble conteo."
+    },
+    {
+      "desc": "Agua natural y trabajo familiar; consumos y pagos sin dato.",
+      "val": "Por confirmar.",
+      "obs": "No asumir recursos o trabajo gratuitos; valorar según registros reales."
+    },
+    {
+      "desc": "Bolsas referidas; proceso y frío sin datos.",
+      "val": "Por confirmar.",
+      "obs": "Falta costo, peso vendible, merma y saldo de producto."
+    },
+    {
+      "desc": "Entrega en moto.",
+      "val": "Referencia alta aprox. hasta $30.000 en gasolina por pedido/viaje.",
+      "obs": "Validar ruta, combustible y frecuencia; no es costo mensual fijo ni logística completa."
+    },
+    {
+      "desc": "Tanque y aplicación a potreros; compra de elementos por definir.",
+      "val": "Por confirmar.",
+      "obs": "Separar operación, mantenimiento e inversión; sin mano de obra del impulso."
+    },
+    {
+      "desc": "Ventas, pesos y costos completos sin balance.",
+      "val": "No determinados.",
+      "obs": "No calcular ganancia con cinco arrobas no verificadas ni restar solo alimento al ingreso de carne."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "Volumen por medir.",
+      "manejo": "Almacena en tanque y aplica para “fumigar” potreros.",
+      "destino": "Potreros referidos; rutas por verificar.",
+      "resp": "Familia / apoyo técnico."
+    },
+    {
+      "cant": "Generación y cantidad por caracterizar.",
+      "manejo": "No diferencia manejo de sólidos y líquidos.",
+      "destino": "Por verificar.",
+      "resp": "Familia / apoyo."
+    },
+    {
+      "cant": "Cantidad y lugar por verificar.",
+      "manejo": "Proceso y destinos no descritos.",
+      "destino": "Por verificar.",
+      "resp": "Responsable por acordar."
+    },
+    {
+      "cant": "A veces queda según temporada; sin peso.",
+      "manejo": "Conservación y destino no informados.",
+      "destino": "Por verificar.",
+      "resp": "Familia / apoyo."
+    },
+    {
+      "cant": "Número y material sin dato.",
+      "manejo": "Ruta no relatada.",
+      "destino": "Por verificar.",
+      "resp": "Familia / proveedor."
+    },
+    {
+      "cant": "Elementos de hierro y ombligo por inventariar.",
+      "manejo": "Manejo de residuos sin dato.",
+      "destino": "Por verificar.",
+      "resp": "Familia / apoyo competente."
+    },
+    {
+      "cant": "Bolsas usadas; tejas y mampostería por definir.",
+      "manejo": "Sin cantidades o ruta final.",
+      "destino": "Por definir.",
+      "resp": "Familia / apoyo / proveedor."
+    },
+    {
+      "cant": "Sin balance de corrientes.",
+      "manejo": "Aplicación de líquidos relatada, sin validación.",
+      "destino": "Por definir.",
+      "resp": "Familia / equipo de apoyo."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar eventos y condiciones reales.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "No cuantificado.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Evaluar ambiente, manejo y sanidad sin inferir enfermedad específica.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Revisar instalaciones y medidas pertinentes antes de comprar.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Separar necesidades de espacio, mercado y protección.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Verificar suministro y almacenamiento sin confundir ambas corrientes.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Medir y evaluar alternativa técnica y presupuesto antes de intervenir.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Inventario / espacio",
+      "riesgo": "Etapas y capacidad confundidas.",
+      "causa": "26 por suma; seis en engorde referidos.",
+      "consecuencia": "Retención o expansión inadecuadas potenciales.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Inventariar y evaluar espacios por etapa.",
+      "resp": ""
+    },
+    {
+      "tipo": "Construcción / dotación",
+      "riesgo": "Cantidades y diseño imprecisos.",
+      "causa": "10 × 4 m es idea; equipos por aclarar.",
+      "consecuencia": "Compra inadecuada potencial.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Medir y definir fichas con apoyo técnico.",
+      "resp": ""
+    },
+    {
+      "tipo": "Clima / sanidad",
+      "riesgo": "Frío y enfermedad relatada.",
+      "causa": "Engordes expuestos en invierno.",
+      "consecuencia": "Afectación sin diagnóstico o monto.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Evaluar ambiente y manejo.",
+      "resp": ""
+    },
+    {
+      "tipo": "Neonatos / alimento",
+      "riesgo": "Prácticas sin soporte aportado.",
+      "causa": "Hierro, ombligo y alimento por verificar.",
+      "consecuencia": "Manejo inadecuado potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Revisar productos y prácticas.",
+      "resp": ""
+    },
+    {
+      "tipo": "Comercial",
+      "riesgo": "Demanda variable y pequeños baratos.",
+      "causa": "Percepción y salidas sin registro.",
+      "consecuencia": "Retención o sobrantes potenciales.",
+      "nivel": "Por confirmar.",
+      "prev": "Registrar pedidos y saldo por lote.",
+      "resp": ""
+    },
+    {
+      "tipo": "Financiero",
+      "riesgo": "Costos de ciclo como mensuales.",
+      "causa": "Rangos con/sin compra de pequeños.",
+      "consecuencia": "Resultado económico erróneo potencial.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Separar alcances y registrar pesos/cobros.",
+      "resp": ""
+    },
+    {
+      "tipo": "Hídrico / suelo",
+      "riesgo": "Líquidos aplicados sin caracterizar.",
+      "causa": "Tanque, orina y agua a potrero.",
+      "consecuencia": "Impacto potencial sin comprobar.",
+      "nivel": "Por confirmar.",
+      "prev": "Evaluar corrientes, manejo y destinos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Producto / logística",
+      "riesgo": "Conservación sin caracterizar.",
+      "causa": "Carne en bolsa; entrega en moto.",
+      "consecuencia": "Calidad afectada potencialmente.",
+      "nivel": "Por confirmar.",
+      "prev": "Revisar proceso, tiempos y entrega.",
+      "resp": ""
+    },
+    {
+      "tipo": "SST",
+      "riesgo": "Posible resbalón/caída.",
+      "causa": "Condición de corral/cama reconocida.",
+      "consecuencia": "Lesión potencial, no accidente relatado.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Evaluar superficies, tareas y controles.",
+      "resp": ""
+    },
+    {
+      "tipo": "Organizativo / digital",
+      "riesgo": "Fechas sin registro escrito.",
+      "causa": "Recuerdo aproximado y llamada pendiente.",
+      "consecuencia": "Pérdida de información potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Acordar planilla, copia y seguimiento.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Validar identidad, ubicación, tenencia y roles familiares.",
+      "componente": "Estratégico / territorial.",
+      "responsable": "Productor / equipo PMAPC.",
+      "tiempo": "Inicial.",
+      "resultado": "Datos verificados."
+    },
+    {
+      "actividad": "Verificar inventario por etapas y medir cocheras actuales.",
+      "componente": "Productivo / infraestructura.",
+      "responsable": "Familia / apoyo técnico.",
+      "tiempo": "Antes de ampliar.",
+      "resultado": "Capacidad y necesidad conocidas."
+    },
+    {
+      "actividad": "Consultar maestro y precisar tejas, mampostería y equipos.",
+      "componente": "Dotación / materiales.",
+      "responsable": "Productor / maestro / apoyo.",
+      "tiempo": "Antes de cotizar.",
+      "resultado": "Cantidades y selección definidas."
+    },
+    {
+      "actividad": "Evaluar invierno, sanidad, prácticas neonatales y alimentación.",
+      "componente": "Productivo / climático.",
+      "responsable": "Familia / apoyo pertinente.",
+      "tiempo": "Inicial y por evento.",
+      "resultado": "Manejo revisado."
+    },
+    {
+      "actividad": "Caracterizar agua, tanque, aplicación, residuos y caídas.",
+      "componente": "Ambiental / SST.",
+      "responsable": "Familia / apoyo competente.",
+      "tiempo": "Inicial y seguimiento.",
+      "resultado": "Acciones acordadas."
+    },
+    {
+      "actividad": "Registrar pedidos, pesos, conservación, entrega y costos por ciclo.",
+      "componente": "Comercial / financiero.",
+      "responsable": "Familia / equipo de apoyo.",
+      "tiempo": "Por operación / periodo.",
+      "resultado": "Resultado sustentado."
+    },
+    {
+      "actividad": "Atender nueva llamada y verificar alcance del apoyo en elementos.",
+      "componente": "Seguimiento.",
+      "responsable": "Productor / Héctor Laverde / equipo.",
+      "tiempo": "Por acordar.",
+      "resultado": "Apoyo definido según presupuesto."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Inventario, fechas, peso y salida por etapa.",
+      "meta": "Verificar cuatro de engorde, reproductor, dos cerdas y 19 lechones; no confundir 26 totales con seis de engorde.",
+      "frecuencia": "Por evento / revisión.",
+      "fuente": "",
+      "responsable": "Familia / apoyo."
+    },
+    {
+      "indicador": "Medidas, capacidad y fichas.",
+      "meta": "Evaluar ocho m² referidos e idea de 10 × 4 m; definir materiales sin cantidades o densidad supuestas.",
+      "frecuencia": "Antes de intervención.",
+      "fuente": "",
+      "responsable": "Productor / técnico / maestro."
+    },
+    {
+      "indicador": "Selección y cantidades validadas.",
+      "meta": "Aclarar tejas, ladrillos/bloques y bebederos; distinguir comederos. Apoyo sin mano de obra según entrevista.",
+      "frecuencia": "Antes de cotizar y gestionar.",
+      "fuente": "",
+      "responsable": "Productor / equipo PMAPC."
+    },
+    {
+      "indicador": "Alimento, neonatos y exposición en invierno.",
+      "meta": "Revisar productos y prácticas con apoyo pertinente; registrar novedades sin diagnóstico inferido.",
+      "frecuencia": "Por etapa / evento.",
+      "fuente": "",
+      "responsable": "Familia / apoyo competente."
+    },
+    {
+      "indicador": "Libras, pedido, precio, cobro y costo.",
+      "meta": "Registrar $9.000/lb por operación y separar rangos por ciclo con/sin compra; no calcular utilidad sin pesos y costos.",
+      "frecuencia": "Por venta / periodo.",
+      "fuente": "",
+      "responsable": "Familia / apoyo."
+    },
+    {
+      "indicador": "Consumo y líquidos de tanque.",
+      "meta": "Caracterizar origen, usos, almacenamiento y aplicación a potrero sin atribuir tratamiento o ahorro validados.",
+      "frecuencia": "Por tarea / gestión.",
+      "fuente": "",
+      "responsable": "Familia / técnico."
+    },
+    {
+      "indicador": "Caídas potenciales, tareas, moto y conservación.",
+      "meta": "Evaluar corral, manejo y entrega; registrar combustible real y condiciones del producto.",
+      "frecuencia": "Por tarea / traslado.",
+      "fuente": "",
+      "responsable": "Familia / apoyo competente."
+    },
+    {
+      "indicador": "Datos escritos y llamada de cantidades.",
+      "meta": "Crear planilla y copia; coordinar seguimiento. QR solo si es viable y aceptado.",
+      "frecuencia": "Por operación / actualización.",
+      "fuente": "",
+      "responsable": "Responsable por acordar."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Entrevista 25 de Impulsos 2026 según solicitud. Néstor Humberto García autoriza grabación a Héctor Laverde, del equipo de emprendimiento de la Alcaldía de Sumapaz. Se distinguen inventario por etapas, capacidad referida y ampliación deseada. No se validan dosis, planos o cantidades de obra por la entrevista.\n\nNecesidades declaradas: Mejorar cocheras y dotación. Al cierre se mencionan tejas, ladrillos/bloques y bebederos; antes se conversó sobre comederos. Cantidades, materiales y selección final por confirmar tras medición y presupuesto. Apoyo en elementos, sin mano de obra ni construcción completa prometida.\n\nLa aspiración de expansión no es venta vigente en Bogotá ni capacidad validada para diez, doce o trece animales de engorde. No se convierte el apoyo en elementos en financiación de una obra completa.\n\nSe separan mercado actual de carne, venta ocasional de pequeños y meta futura en Bogotá. No se proyectan ventas urbanas como contratos, pedidos o ingreso ya existente.\n\nTener reproductores y lechones no prueba capacidad de engorde o salida comercial para todos. La expansión debe revisarse con la demanda y las condiciones de manejo reales.\n\nLas prácticas neonatales, dosis y edades se registran como declaraciones, sin recomendación clínica. No se certifica sacrificio, conservación o aplicación de líquidos; faltan condiciones, productos, cantidades y revisión competente.\n\nP/C = por confirmar. X = peligro potencial reconocido por el productor, sin frecuencia evaluada. Identifica posible resbalón/caída por condición del corral/cama; no refiere un accidente ocurrido. Los demás peligros y controles requieren observación.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nLos $9.000/lb son precio relatado, no utilidad o cotización actual verificada. La referencia de gasolina no es un gasto mensual fijo ni el costo logístico completo; verificar pedido, recorrido y soporte.\n\nLa venta cada ocho/quince días ocurre cuando dispone de lote y depende de demanda. No se supone suministro mensual continuo, venta total o equivalencia de arrobas a carne vendible. Primero registrar libras por corte, saldo, precio y cobro.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nBolsa y domicilio no acreditan cadena de frío o vida útil. No se prescribe temperatura, ruta o procedimiento de sacrificio. Bogotá es una aspiración comercial y no se incorpora como reparto ya ejecutado.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo lleva cuaderno o registro escrito: recuerda fechas de nacimiento y salidas aproximadas. No se acreditan QR, plataforma o trazabilidad digital existentes. El medio y alcance se acordarán según acceso y aceptación.\n\n2 × 4 = 8 m² y 10 × 4 = 40 m² son referencias geométricas del relato, sin validación técnica. No se extrapolan materiales, densidades, capacidad de engorde o costo de obra con esas cifras.\n\nAño y movimientos por confirmar. No cargar $3-$3,5 millones o $4,5 millones cada mes: son referencias por conjunto/ciclo, con alcances distintos. Registrar nacimientos, retención, compras, alimento, salidas, ventas, cobros, combustible e inversión por fecha, sin duplicar rangos.\n\nNo se calculan emisiones solo con inventario o gasto monetario de gasolina. Almacenar y aplicar líquidos no acredita sanitización, fertilización validada, reducción de huellas o neutralidad.\n\nTanque no equivale a biodigestor o compostaje. No se acredita abono inocuo, tratamiento, aplicación adecuada, vertimiento a fuente o ahorro económico; tampoco se prescribe aplicación de líquidos al potrero.\n\nNo se certifica producción regenerativa, sanidad, aptitud de uso de líquidos o capacidad técnica con esta entrevista. La tenencia declarada requiere soportes sin atribuir titularidad registrada.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se prescribe diseño, densidad animal, material o tratamiento clínico. El invierno es un evento relatado, sin demostración de tendencia de cambio climático o causa diagnóstica específica.\n\nAnálisis preliminar: niveles por validar con probabilidad, consecuencia y controles. Se distinguen hechos relatados, percepciones y efectos potenciales; no se certifican daños, diagnósticos o cumplimiento.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Néstor Humberto García: cédula, contacto y formalización pendientes. Entrevista Héctor Laverde por Alcaldía de Sumapaz; grabación autorizada.\n• Entrevista n.º 25 de Impulsos 2026 según solicitud: fecha, nivel, monto, ítems y entrega del apoyo pendientes; no hay construcción completa o mano de obra ofrecidas.\n• Lagunita, San Miguel: validar ubicación, área y tenencia. Declara propiedad con esposa, aunque no está a su nombre; soportes pendientes.\n• Unos dos años en unidad actual y experiencia desde pequeño con cerdas: fechas exactas y distribución de tareas con esposa, cuñado y hermana.\n• Inventario declarado: cuatro de engorde tras salir uno de cinco; un reproductor, dos cerdas y camadas de nueve y diez. Suma 26, por confirmar sin duplicar históricos.\n• Límite referido de seis para engorde/cochera: no es máximo de animales de toda la unidad o capacidad técnica validada. Medir espacios de cada etapa.\n• Lechones: menciona unos catorce días en pasaje relativo y separación próxima. Verificar fechas; fragmentos entrecortados no se toman como plazos literales.\n• Monta, gestación y alimento: ficha, consumo y criterio de ajuste; uno-dos kg/día es relato, no ración prescrita.\n• Ombligo y hierro: producto, concentración, responsable y criterio veterinario. Refiere aprox. 1 mL hacia tercer día y repetir hacia veinte; no se valida dosis o protocolo.\n• “Reinicio” hacia veinte días y destete a treinta-treinta y cinco: verificar producto, fechas y manejo sin fórmula supuesta.\n• Referencia de cinco arrobas cerca de cinco meses y medio desde nacimiento en lote reciente, antes casi seis: verificar pesaje y base; no equivale a ganancia fija por mes.\n• Vecinos/veredas cercanas: pedidos, cortes, peso, demanda variable, sobrantes, precio $9.000/lb, cobro y conservación. Bogotá urbana es una meta futura.\n• Venta de pequeños: precio, edad, peso y retención ante baja compra percibida; no hay 19 ventas confirmadas.\n• Proceso y lugar de sacrificio, higiene, conservación, bolsa, tiempos, vida útil y gestión de sobrantes no caracterizados.\n• Moto: ruta, carga, tiempos, conservación y gasto real. Hasta $30.000/pedido es referencia alta, no costo mensual fijo.\n• Costos para seis: $3-$3,5 millones sin compra y unos $4,5 millones con pequeños; verificar ciclo, alcance y soportes sin sumar rangos.\n• Agua de cerros del páramo: identificar fuente, acceso, calidad y consumo. Energía sin medir.\n• Tanque de orina/agua de cochera y aplicación a potreros: capacidad, retención, volúmenes, frecuencia, área y manejo. No se acreditan tratamiento o aptitud de uso.\n• Corrales de tabla, 2 × 4 m referidos e idea de 10 × 4 m. Comedero de dos metros y “40 de ancho”, unidad pendiente; evaluar antes de materiales o densidad.\n• Tejas, ladrillos/bloques y bebederos al cierre; aclarar comederos. Definir fichas/cantidades con apoyo técnico y atender llamada según presupuesto."
+}

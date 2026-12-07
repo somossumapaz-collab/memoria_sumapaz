@@ -1,0 +1,1571 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "Cerdos vereda Santo Domingo. Cría de lechones, venta de animales en pie y venta de carne cuando realizan sacrificio en casa. El entrevistador acuerda enfocar el impulso en porcicultura.",
+  "productora": "Jaqueline López Meneses",
+  "vereda": "Finca Porvenir - Vereda Santo Domingo - Sumapaz",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "Cerdos vereda Santo Domingo. Cría de lechones, venta de animales en pie y venta de carne cuando realizan sacrificio en casa. El entrevistador acuerda enfocar el impulso en porcicultura."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Finca Porvenir, vereda Santo Domingo, Sumapaz; nombre del predio transcrito inicialmente como «por venir». Área, dirección, coordenadas y tenencia por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Criar y comercializar lechones y cerdos, procurando alimentación por etapa, agua disponible y espacios adecuados. Diferenciar venta en pie y carne, con revisión de procesos y soportes. Síntesis por validar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "Avanzar y sostener el proyecto en lugar de dejarlo acabar, superando limitaciones de alimentación y recursos. Tamaño objetivo, plazo y metas de venta no definidos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Cuidado animal, continuidad del emprendimiento y cumplimiento con compradores. Formulación para validar; equipo de trabajo y funciones no identificados en la transcripción."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Oferta de lechones para cría/engorde, cerdos grandes en pie y carne por arroba/libra según operación. Compradores de comunidad y conocidos; no se cuantifica demanda por producto."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Mantiene dos hembras y un reproductor. Refiere lechones de 18–20 lb hacia dos meses; vende en pie o realiza sacrificio en casa y entrega carne en bolsa y canastilla. Cada proceso debe caracterizarse por separado."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "Refiere buena venta de lechones, peso de animales y selección/cambio de genética. Atributos «doble jamón» y «doble propósito» sin ficha racial. Sabor positivo es percepción, no prueba de calidad."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "Recoge agua lluvia y usa tanque para bebida/lavado; estiércol al pasto como abono. Plásticos salen al carro de basura. No hay balance, tratamiento o beneficio ambiental medido."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": "Actividad de unos ocho años que busca sostener y ampliar pese al costo de comida. No se detallan personas, empleo, jornadas o utilidad familiar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": "Registrar inventario, partos, alimento por etapa, peso, ventas y costos. Verificar instalación de agua/luz, resguardo, manejo de animales, sacrificio, residuos y entregas antes de atribuir calidad o sostenibilidad."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• Unos ocho años de experiencia y pie de cría conservado: dos hembras y un macho.\n• Reconoce etapas de alimentación y necesidades de madres y lechones.\n• Recompra y recomendaciones; canales de celular/redes relatados.\n• Tanque de lluvia existente y uso de guantes, tapabocas, delantal y botas."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Precisar el reparto por etapas de los diez bultos solicitados y sus fichas.\n• Reparar comederos, chupos, agua/luz, puertas y protección lateral.\n• Evaluar reserva adicional y mangueras, con motobomba opcional.\n• Registrar costos y diferenciar lechones, cerdos en pie y carne."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• Costo de alimentación redujo inventario y limita continuidad.\n• Partos coincidentes generan oferta por temporada, sin flujo mensual estable.\n• Deterioro de conexiones y laterales expuestos al frío.\n• Declara no tener registros/permisos/certificaciones; costos y proceso sin soportes."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• Alza de alimento/papa y baja del precio de lechones según relato.\n• Frío/lluvia para recién nacidos y sequía reciente sin pérdidas cuantificadas.\n• Cortaduras, manejo animal y conexiones deterioradas por evaluar.\n• Afecciones de hembras sin diagnóstico y restricciones de recursos para mejorar. No se atribuyen enfermedades por frío ni calidad superior por origen en páramo. Las propuestas del entrevistador no se convierten en cantidades solicitadas si la productora no las adopta."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "Lechones para continuar cría/engorde o animales/carne para consumo posterior. No se caracterizan requisitos, cantidades ni destino de cada comprador."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": "Refiere que vuelven, compran y recomiendan. Menciona un cliente fijo como origen de nuevas referencias, sin lista, frecuencia o pedidos anexos."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": "Comunidad, amigos y conocidos; envíos ocasionales a Bogotá/Usme. Los otros lugares transcritos no permiten fijar rutas o nuevas alianzas."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": "Lechones mencionados $200.000–$300.000; posteriormente recuerda $250.000–$300.000 y afirma baja reciente. Grandes: precio histórico de arroba $170.000–$180.000, sin tarifa actual cerrada."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": "Experiencia y aceptación percibida de genética/peso. No hay certificación ni ventaja de sabor demostrada; el entrevistador propone atributos que no sustituyen evidencia."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": "Alimento costoso, dos hembras con partos coincidentes, deterioro de instalaciones y clima. Inventario actual no equivale a disponibilidad mensual de animales terminados."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Entrevista 35 de Impulsos 2026. Se usa Jaqueline López Meneses, como indica el mensaje de la usuaria. Entrevista Roberto Barrera, emprendimiento, Alcaldía de Sumapaz; respuesta afirmativa a grabación. Se enfoca porcicultura; el proyecto de pollos gigantes ya no tiene animales según relato. Datos ausentes o imprecisos: por confirmar.\n\nNecesidades declaradas: Alimentación primero: diez bultos de concentrado, reparto por etapas pendiente. Cuatro comederos; dos tanques, uno de 250 L y otro de 500 L; dos rollos de manguera de 50 m. También tuberías de agua y electricidad, rosetas, chupos, puertas y protección lateral; motobomba aceptada como opción. No hay entrega del conjunto aprobada.\n\nDeclara no tener registro, permiso o certificación. Se registra el sacrificio en casa como hecho relatado, sin presentarlo como proceso validado; condiciones y soportes requieren revisión con apoyo competente.\n\nNo se construye una línea avícola actual: los pollos gigantes del proyecto anterior se agotaron. La baja de precios de cerdo se conserva sin inventar un precio vigente menor específico.\n\nRecompra no acredita condiciones de sacrificio, inocuidad, calidad certificada o demanda mensual fija. Proponer registro por producto, comprador, peso, precio, fecha y observaciones.\n\nNo se añade receta, medicamento, vacunación o ciclo técnico desde suposiciones. La mención imprecisa de vacunación no permite establecer un estado sanitario completo.\n\nNo se confunden tres/cuatro bultos históricos de cría con los diez bultos solicitados. Fuente de agua, diagnóstico animal, etapas y diseño requieren verificación con la productora y apoyo competente.\n\nP/C = por confirmar. X marca un peligro expresamente reconocido o una condición de deterioro relatada; no acredita accidente ocurrido. Guantes, tapabocas, delantal y botas sí están mencionados. Valoración y frecuencias pendientes.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nNo se calcula margen con el concentrado solamente: faltan madres/macho, suplementos, cascarilla, agua, energía, trabajo, infraestructura, pérdidas y costos de venta/proceso. Validar periodos y modalidad de pesaje.\n\nLos partos coincidentes generan oferta estacional y periodos sin venta. No se multiplican 10–12 crías por dos madres como venta garantizada ni precios históricos por doce meses. Registrar nacidos, destete, venta, cobro y costos por ciclo.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nNo se acredita cadena de frío, vehículo propio ni ruta formal de sacrificio. La intención de entregar el impulso antes de enero no es plazo aprobado de suministro individual.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nNo se informa cuaderno, Excel, contabilidad ni QR existentes; no se afirma que lleve todo de memoria. Celular/redes comerciales sí se mencionan, sin plataforma identificada.\n\nLa cifra de $1.900.000 es aritmética condicional, no cotización para diez bultos de una sola etapa. No se toman ejemplos del entrevistador de bebederos/tanques como cantidades finales; rige la lista adoptada por la productora.\n\nAño y registros por confirmar. Las dos madres coinciden en partos y hay periodos sin animales de venta; no se reparten ingresos hipotéticos por doce meses. Compra del impulso y entrega antes de enero no se registran como caja ejecutada.\n\nLa reserva solicitada de 750 L no permite calcular autonomía o ahorro sin consumo. No hay calificación ambiental numérica en la transcripción; no se asigna por inferencia.\n\nAplicar estiércol al pasto no acredita compostaje. Entregar plásticos al carro de basura no acredita reciclaje. No se inventa aprovechamiento de sangre, vísceras, aguas de lavado o cama usada.\n\nLa captación de lluvia y el uso de estiércol son prácticas relatadas; no certifican producción regenerativa, inocuidad, cumplimiento o ausencia de contaminación.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nAl cierre refiere tejado en buen estado. La protección lateral buscada no se convierte en solicitud de cubierta nueva ni obra con metros cuadrados conocidos.\n\nAnálisis preliminar: prioridades de revisión propuestas; probabilidad, severidad y controles pendientes de evaluación. Se distinguen hechos relatados y consecuencias potenciales, sin inventar accidentes o pérdidas.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Jaqueline López Meneses, como el mensaje de la usuaria. Entrevista n.º 35; fecha exacta, cédula, edad, contacto, nivel, monto y alcance del impulso por confirmar.\n• Cerdos vereda Santo Domingo, finca Porvenir, Sumapaz. Dirección, área, coordenadas, tenencia y equipo de trabajo sin detalle. Roberto Barrera entrevista; respuesta afirmativa a grabación.\n• Unos ocho años de actividad. Tres adultos actuales: dos hembras próximas a parir y un reproductor. Reducción de inventario por alimento costoso. Pollos gigantes ya agotados, sin línea avícola actual.\n• Venta de lechones, grandes en pie y carne tras sacrificio ocasional en casa. Declara no tener registro, permiso o certificación. Revisar procesos, condiciones y soportes con apoyo competente.\n• Lechones hacia dos meses y 18–20 lb; lactancia de mes y medio. Describe paridera con luz y salidas nocturnas iniciales, pasaje por aclarar. Gestación «tres meses menos una semana» y servicio posterior requieren ratificación técnica.\n• Históricamente 10–12 crías por madre; criaba la mayoría, sin vendidos exactos. Partos coincidentes generan oferta por temporada. Próxima camada, sobrevivencia y ventas mensuales no cuantificadas.\n• Lechones: refiere $200.000–$300.000 por animal y luego recuerda $250.000–$300.000 con baja reciente; precio actual por ratificar. Grandes: pesos históricos de 7–8 arrobas y tarifa histórica $170.000–$180.000; no ingreso actual.\n• Comunidad, conocidos, recompra, recomendación, celular/redes y envíos ocasionales a Bogotá/Usme. Otros destinos son imprecisos. Forma de pago, clientes, rutas y costos pendientes.\n• Lechones en costales/canastillas y carro; carne en bolsa/canastilla. Transporte, cargue, bienestar, conservación, tiempos y temperatura sin validación. No cadena de frío acreditada.\n• Alimento principal costo. Tres/cuatro bultos de unos $190.000 para cerca de diez crías hasta salida: $570.000–$760.000 si se confirma, sin madres/macho u otros costos. No es utilidad ni gasto mensual fijo.\n• Papa, suero, pasto, concentrado, hierro/suplementos y cascarilla mencionados. Productos, dosis, raciones, kg/bulto y uso real pendientes; no se prescribe dieta ni se completa estado vacunal por un pasaje impreciso.\n• Diez bultos solicitados por etapas: reparto para gestación, lactancia y crías pendiente. $1.900.000 es cálculo condicional a $190.000 cada uno, no cotización vigente para todas las etapas.\n• Cuatro comederos; dos tanques adicionales, uno de 250 L y otro de 500 L; dos rollos de manguera de 50 m. Capacidad nominal solicitada 750 L y longitud 100 m; fichas, diámetro, presión y conexiones pendientes.\n• Chupos metálicos, tubería de agua, conducción/tubería eléctrica, rosetas y puertas deterioradas: cantidades y materiales por definir. Motobomba sugerida y aceptada como opción; no existente, sin potencia/energía definidas.\n• Al cierre dice tejado bien; laterales descubiertos dejan entrar frío. Busca forrar/cerrar con material tipo lámina por identificar; no m², número de piezas ni compra de techo nuevo definidos.\n• Tanque actual recoge lluvia para lavado y bebida por chupos; capacidad desconocida. Refiere punto complementario de acueducto y luego niega fuente cercana: aclarar origen, conexión, calidad y continuidad. No reúso descrito.\n• Estiércol al pasto como abono y plásticos al carro de basura. Sin compostaje, reciclaje o balance acreditados. Residuos de sacrificio, cama, envases y agua de lavado sin rutas detalladas.\n• Reconoce posible cortadura al sacrificar; usa guantes, tapabocas, delantal y botas. No accidente ocurrido relatado. Revisar herramientas, conexiones dañadas, manipulación y responsabilidades.\n• Bultos en rodillas de hembras y cambio a potrero sin diagnóstico. Identifica sequía reciente y dificultad climática con recién paridas; pasaje «infierno» por aclarar, sin pérdidas medidas o calificación ambiental numérica.\n• No informa sistema de cuentas; no atribuir memoria, cuaderno o Excel. Prioridad alimentaria y lista ampliada por evaluar; ejemplos del entrevistador no son aprobación. Intención de entrega antes de enero sin fecha garantizada."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "Cerdos vereda Santo Domingo. Cría de lechones, venta de animales en pie y venta de carne cuando realizan sacrificio en casa. El entrevistador acuerda enfocar el impulso en porcicultura.",
+    "tipo_actividad": "",
+    "ubicacion": "Finca Porvenir, vereda Santo Domingo, Sumapaz; nombre del predio transcrito inicialmente como «por venir». Área, dirección, coordenadas y tenencia por confirmar.",
+    "coordenadas": "",
+    "producto_principal": "",
+    "estado_actual": "",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Criar y comercializar lechones y cerdos, procurando alimentación por etapa, agua disponible y espacios adecuados. Diferenciar venta en pie y carne, con revisión de procesos y soportes. Síntesis por validar.",
+    "vision": "Avanzar y sostener el proyecto en lugar de dejarlo acabar, superando limitaciones de alimentación y recursos. Tamaño objetivo, plazo y metas de venta no definidos.",
+    "valores": "Cuidado animal, continuidad del emprendimiento y cumplimiento con compradores. Formulación para validar; equipo de trabajo y funciones no identificados en la transcripción."
+  },
+  "f03": {
+    "problema": "Oferta de lechones para cría/engorde, cerdos grandes en pie y carne por arroba/libra según operación. Compradores de comunidad y conocidos; no se cuantifica demanda por producto.",
+    "solucion": "Mantiene dos hembras y un reproductor. Refiere lechones de 18–20 lb hacia dos meses; vende en pie o realiza sacrificio en casa y entrega carne en bolsa y canastilla. Cada proceso debe caracterizarse por separado.",
+    "diferencial": "Refiere buena venta de lechones, peso de animales y selección/cambio de genética. Atributos «doble jamón» y «doble propósito» sin ficha racial. Sabor positivo es percepción, no prueba de calidad.",
+    "valor_ambiental": "Recoge agua lluvia y usa tanque para bebida/lavado; estiércol al pasto como abono. Plásticos salen al carro de basura. No hay balance, tratamiento o beneficio ambiental medido.",
+    "valor_social": "Actividad de unos ocho años que busca sostener y ampliar pese al costo de comida. No se detallan personas, empleo, jornadas o utilidad familiar.",
+    "demostracion": "Registrar inventario, partos, alimento por etapa, peso, ventas y costos. Verificar instalación de agua/luz, resguardo, manejo de animales, sacrificio, residuos y entregas antes de atribuir calidad o sostenibilidad."
+  },
+  "f04": {
+    "fortalezas": "• Unos ocho años de experiencia y pie de cría conservado: dos hembras y un macho.\n• Reconoce etapas de alimentación y necesidades de madres y lechones.\n• Recompra y recomendaciones; canales de celular/redes relatados.\n• Tanque de lluvia existente y uso de guantes, tapabocas, delantal y botas.",
+    "oportunidades": "• Precisar el reparto por etapas de los diez bultos solicitados y sus fichas.\n• Reparar comederos, chupos, agua/luz, puertas y protección lateral.\n• Evaluar reserva adicional y mangueras, con motobomba opcional.\n• Registrar costos y diferenciar lechones, cerdos en pie y carne.",
+    "debilidades": "• Costo de alimentación redujo inventario y limita continuidad.\n• Partos coincidentes generan oferta por temporada, sin flujo mensual estable.\n• Deterioro de conexiones y laterales expuestos al frío.\n• Declara no tener registros/permisos/certificaciones; costos y proceso sin soportes.",
+    "amenazas": "• Alza de alimento/papa y baja del precio de lechones según relato.\n• Frío/lluvia para recién nacidos y sequía reciente sin pérdidas cuantificadas.\n• Cortaduras, manejo animal y conexiones deterioradas por evaluar.\n• Afecciones de hembras sin diagnóstico y restricciones de recursos para mejorar. No se atribuyen enfermedades por frío ni calidad superior por origen en páramo. Las propuestas del entrevistador no se convierten en cantidades solicitadas si la productora no las adopta."
+  },
+  "f05": [
+    {
+      "actor": "Compradores de lechones",
+      "perfil": "Comunidad y conocidos; cría/engorde por precisar.",
+      "ubicacion": "Santo Domingo y otras zonas, nombres imprecisos.",
+      "necesidad": "Lechones hacia dos meses, 18–20 lb referidas.",
+      "frecuencia": "Por camada; sin frecuencia mensual.",
+      "criterio": "Precio por animal, peso y disponibilidad.",
+      "canal": "Directo, recomendación, celular/redes."
+    },
+    {
+      "actor": "Compradores de cerdo en pie",
+      "perfil": "Retiran animales grandes y sacrifican por su cuenta.",
+      "ubicacion": "Territorio y ocasionalmente Usme/Bogotá.",
+      "necesidad": "Animal vivo; peso y condiciones por registrar.",
+      "frecuencia": "Según oferta/demanda.",
+      "criterio": "Precio de mercado; tarifa vigente por confirmar.",
+      "canal": "Retiro o envío, transporte por caracterizar."
+    },
+    {
+      "actor": "Compradores de carne",
+      "perfil": "Comunidad y conocidos, sin listado.",
+      "ubicacion": "Local; destino por operación sin dato.",
+      "necesidad": "Carne por libra/arroba cuando sacrifican en casa.",
+      "frecuencia": "Por ocasión.",
+      "criterio": "Precio y requisitos sin detalle.",
+      "canal": "Bolsa y canastilla; entrega sin proceso validado."
+    },
+    {
+      "actor": "Cliente fijo / referidos",
+      "perfil": "Menciona cliente que recomienda a otras personas.",
+      "ubicacion": "Sin identidad o dirección.",
+      "necesidad": "Producto y cantidad por precisar.",
+      "frecuencia": "Recompra relatada, no medida.",
+      "criterio": "Experiencia y recomendación según testimonio.",
+      "canal": "Contacto directo / celular."
+    },
+    {
+      "actor": "Destinos externos",
+      "perfil": "Pasajes de veredas de destino imprecisos.",
+      "ubicacion": "Bogotá/Usme sí mencionados; restantes por confirmar.",
+      "necesidad": "Lechones, animal grande o carne por discriminar.",
+      "frecuencia": "Ocasional.",
+      "criterio": "Sin criterios documentados.",
+      "canal": "Carro, costales/canastillas para lechones según relato."
+    }
+  ],
+  "f06": {
+    "necesidad": "Lechones para continuar cría/engorde o animales/carne para consumo posterior. No se caracterizan requisitos, cantidades ni destino de cada comprador.",
+    "como_sabe": "Refiere que vuelven, compran y recomiendan. Menciona un cliente fijo como origen de nuevas referencias, sin lista, frecuencia o pedidos anexos.",
+    "a_quien_afecta": "Comunidad, amigos y conocidos; envíos ocasionales a Bogotá/Usme. Los otros lugares transcritos no permiten fijar rutas o nuevas alianzas.",
+    "evidencia": "Lechones mencionados $200.000–$300.000; posteriormente recuerda $250.000–$300.000 y afirma baja reciente. Grandes: precio histórico de arroba $170.000–$180.000, sin tarifa actual cerrada.",
+    "oportunidad_organicos": "Experiencia y aceptación percibida de genética/peso. No hay certificación ni ventaja de sabor demostrada; el entrevistador propone atributos que no sustituyen evidencia.",
+    "cambio": "",
+    "dificultad": "Alimento costoso, dos hembras con partos coincidentes, deterioro de instalaciones y clima. Inventario actual no equivale a disponibilidad mensual de animales terminados."
+  },
+  "f07": [
+    {
+      "actor": "Productora / grupo por identificar",
+      "aporta": "Manejo y ventas según relato.",
+      "recibe": "Resultado económico sin cuantificar.",
+      "trabajo": "No identifica equipo, parentescos o funciones.",
+      "ambiental": "Agua lluvia y abono al pasto.",
+      "accion": "Precisar responsables y registros."
+    },
+    {
+      "actor": "Compradores locales",
+      "aporta": "Compras, recompra y recomendaciones.",
+      "recibe": "Lechones, animales o carne según operación.",
+      "trabajo": "Peso, entrega y pago por documentar.",
+      "ambiental": "Condiciones de traslado por revisar.",
+      "accion": "Separar modalidades y registrar comprador."
+    },
+    {
+      "actor": "Cliente fijo / referidos",
+      "aporta": "Recomienda a otras personas.",
+      "recibe": "Producto según compra.",
+      "trabajo": "Sin contrato o frecuencia firme.",
+      "ambiental": "Sin aporte específico informado.",
+      "accion": "Registrar pedidos y observaciones."
+    },
+    {
+      "actor": "Compradores de Usme/Bogotá",
+      "aporta": "Compra/recepción, a veces sacrificio posterior.",
+      "recibe": "Cerdo en pie u otro producto por precisar.",
+      "trabajo": "No hay establecimiento o proceso validado.",
+      "ambiental": "Transporte y destino por caracterizar.",
+      "accion": "Verificar ruta y condiciones reales."
+    },
+    {
+      "actor": "Proveedores / apoyo competente",
+      "aporta": "Alimentos por etapa, fichas y reparaciones.",
+      "recibe": "Información y eventual pago.",
+      "trabajo": "Sin cotización formal adjunta.",
+      "ambiental": "Agua, energía, residuos y bienestar.",
+      "accion": "Validar dieta, productos, instalación y proceso."
+    },
+    {
+      "actor": "Roberto Barrera / PMAPC",
+      "aporta": "Entrevista y evaluación de opciones de impulso.",
+      "recibe": "Datos para ajustar apoyo.",
+      "trabajo": "Presupuesto no informado; lista ampliada.",
+      "ambiental": "Revisión de necesidades por validar.",
+      "accion": "Cerrar fichas y alcance sin prometer kit completo."
+    },
+    {
+      "actor": "Acueducto / recolección",
+      "aporta": "Punto complementario y carro de basura.",
+      "recibe": "Condiciones/costo sin dato.",
+      "trabajo": "Conexión y rutas por ratificar.",
+      "ambiental": "Suministro y salida de plásticos.",
+      "accion": "Identificar origen, frecuencia y receptor."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "Lechones y grandes en ciclos anteriores.",
+    "resultado_ventas": "Refiere buen peso y salida de lechones.",
+    "motivacion_ventas": "Genética y precio percibidos.",
+    "evidencia_ventas": "Sin pesajes, devoluciones o recibos.",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Recompra\nRecomendación\nCelular / redes\nConsulta del mercado",
+    "quien_otro": "Compradores de la comunidad.\nCliente y nuevas personas referidas.\nAmigos, conocidos y comunidad.\nNegociación según precio del mercado.",
+    "resultado_otro": "Afirma que vuelven y compran.\nNuevos contactos por recomendación.\nUsa estos canales para comercializar.\nReconoce caída reciente del precio.",
+    "motivacion_otro": "Aceptación según relato.\nConfianza/experiencia por consultar.\nDisponibilidad y contacto.\nPrecio comparable por precisar.",
+    "evidencia_otro": "Sin tasa o base de clientes.\nTestimonio, no pedidos anexos.\nPlataforma y resultados sin dato.\nSin estudio o tarifa actual validada."
+  },
+  "f09": [
+    {
+      "producto": "Lechón en pie",
+      "descripcion": "Salida aproximada a dos meses, 18–20 lb; precio por animal, no por libra.",
+      "unidad": "Animal; peso a registrar.",
+      "insumos": "Leche materna, alimento por etapa, hierro/suplemento mencionados.",
+      "almacenamiento": "Paridera con luz y cochera/potrero; manejo por revisar.",
+      "presentacion": "Vivo; costal/canastilla y carro según relato.",
+      "diferencial": "Aceptación y selección genética percibidas, sin ficha racial."
+    },
+    {
+      "producto": "Cerdo grande en pie",
+      "descripcion": "Históricamente 7–8 arrobas; inventario actual solo pie de cría referido.",
+      "unidad": "Animal / arroba en pie.",
+      "insumos": "Concentrado, papa, suero, pasto y agua relatados.",
+      "almacenamiento": "Instalaciones y dieta por caracterizar.",
+      "presentacion": "Animal vivo; comprador puede sacrificar después.",
+      "diferencial": "Peso y venta relatados, sin rendimiento medido."
+    },
+    {
+      "producto": "Carne de cerdo",
+      "descripcion": "Sacrificio ocasional en casa; venta por arroba/libra. Sin protocolo o cadena térmica descritos.",
+      "unidad": "Libra / arroba, base de pesaje por confirmar.",
+      "insumos": "Animal y elementos reales por inventariar.",
+      "almacenamiento": "Tiempo, temperatura y conservación sin dato.",
+      "presentacion": "Bolsa y canastilla.",
+      "diferencial": "No se acredita certificación o calidad técnica."
+    },
+    {
+      "producto": "Pie de cría",
+      "descripcion": "Dos hembras gestantes y un reproductor actuales; no venta de estos animales acordada.",
+      "unidad": "Tres adultos referidos.",
+      "insumos": "Alimento por estado, agua y manejo sanitario.",
+      "almacenamiento": "Gestación/lactancia y condiciones por evaluar.",
+      "presentacion": "Inventario reproductivo de la unidad.",
+      "diferencial": "Mantiene posibilidad de continuidad, no producción futura garantizada."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Reproducción",
+      "unidades": "Dos hembras próximas a parir.",
+      "actividad": "1. Mantiene dos hembras y un reproductor; partos coincidentes generan oferta por temporada. Gestación referida «tres meses menos una semana» y retorno a cría requieren ratificación técnica.",
+      "tiempo": "Sin calendario productivo validado."
+    },
+    {
+      "bien": "Nacimiento / lactancia",
+      "unidades": "Próxima camada sin cantidad.",
+      "actividad": "2. Refiere paridera con luz y lactancia de mes y medio. Describe salidas para comer tres veces por noche durante primeros quince días, pasaje por aclarar. Hierro y otros insumos mencionados sin dosis.",
+      "tiempo": "Primeros quince días / mes y medio referidos."
+    },
+    {
+      "bien": "Levante / alimento",
+      "unidades": "Lechones hacia 18–20 lb.",
+      "actividad": "3. Empieza alimento alrededor de quince días; menciona concentrado de levante y suplemento. Tres/cuatro bultos para cerca de diez lechones hasta salida, por ratificar. No constituye formulación de dieta.",
+      "tiempo": "Unos dos meses hasta venta."
+    },
+    {
+      "bien": "Engorde / alojamiento",
+      "unidades": "Grandes según disponibilidad.",
+      "actividad": "4. Refiere papa, suero, pasto, concentrado y agua. Reduce inventario por costo de comida; alterna potrero/cochera ante problemas observados en hembras, sin diagnóstico.",
+      "tiempo": "Duración de engorde sin dato."
+    },
+    {
+      "bien": "Venta en pie",
+      "unidades": "Por animal o peso acordado.",
+      "actividad": "5. Lechones en costales/canastillas y retiro/envío en carro; grandes pueden ir a Usme y ser sacrificados por comprador. Verificar manejo, ruta y condiciones.",
+      "tiempo": "Por camada / demanda."
+    },
+    {
+      "bien": "Sacrificio / carne",
+      "unidades": "Ocasional en casa.",
+      "actividad": "6. Realiza sacrificio algunas veces y vende por arroba/libra; entrega en bolsa y canastilla. Guantes, tapabocas, delantal y botas relatados; proceso y soportes por revisar.",
+      "tiempo": "Sin tiempos o temperaturas."
+    },
+    {
+      "bien": "Agua / residuos",
+      "unidades": "Tanque existente sin capacidad.",
+      "actividad": "7. Recoge lluvia para lavado y chupos; punto complementario por ratificar. Estiércol al pasto y plásticos a carro de basura. Descargas y envases sanitarios sin detalle.",
+      "tiempo": "Consumos y frecuencias por medir."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Concentrado",
+      "cantidad": "Solicita diez bultos; reparto y kg/bulto sin definir.",
+      "frecuencia": "Por etapa / consumo.",
+      "proveedor": "Marca y proveedor por confirmar.",
+      "toxicidad": "Según producto.",
+      "impacto": "Empaques y consumo.",
+      "manejo": "Validar etapa, ficha, almacenamiento y rotación."
+    },
+    {
+      "insumo": "Papa / suero / pasto",
+      "cantidad": "Consumos sin dato.",
+      "frecuencia": "Relatados para alimentación.",
+      "proveedor": "Origen y costo por precisar.",
+      "toxicidad": "Calidad por revisar.",
+      "impacto": "Sobrantes y agua.",
+      "manejo": "Caracterizar dieta, calidad y destinos."
+    },
+    {
+      "insumo": "Hierro / suplementos",
+      "cantidad": "Productos, dosis y cantidades sin dato.",
+      "frecuencia": "Según manejo por verificar.",
+      "proveedor": "Por identificar.",
+      "toxicidad": "Según ficha.",
+      "impacto": "Exposición y envases.",
+      "manejo": "Inventariar y revisar con apoyo competente."
+    },
+    {
+      "insumo": "Cascarilla / cama",
+      "cantidad": "Mencionada para época de cría.",
+      "frecuencia": "No todas las veces.",
+      "proveedor": "Cantidad/precio sin dato.",
+      "toxicidad": "Según material.",
+      "impacto": "Cama usada y humedad.",
+      "manejo": "Identificar compra y manejo posterior."
+    },
+    {
+      "insumo": "Comederos / chupos",
+      "cantidad": "Cuatro comederos pedidos; chupos sin cantidad.",
+      "frecuencia": "Reposición por deterioro.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según ficha/material.",
+      "impacto": "Higiene y pérdidas de agua/alimento.",
+      "manejo": "Definir tamaño, conexión y limpieza."
+    },
+    {
+      "insumo": "Tanques / mangueras",
+      "cantidad": "Uno de 250 L y otro de 500 L; dos rollos de 50 m.",
+      "frecuencia": "Dotación solicitada.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según uso/ficha.",
+      "impacto": "Reserva, pérdidas y residuos.",
+      "manejo": "Definir ubicación, conexiones, calidad y mantenimiento."
+    },
+    {
+      "insumo": "Reparaciones / laterales",
+      "cantidad": "Tubería agua/luz, rosetas, puertas y cerramiento lateral sin cantidades.",
+      "frecuencia": "Por evaluar.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según materiales.",
+      "impacto": "Seguridad, abrigo y sobrantes.",
+      "manejo": "Levantar ficha y diseño con apoyo competente."
+    },
+    {
+      "insumo": "Motobomba / EPP",
+      "cantidad": "Motobomba opcional; guantes, tapabocas, delantal y botas actuales.",
+      "frecuencia": "Opción futura / uso por tarea.",
+      "proveedor": "Por identificar.",
+      "toxicidad": "Según equipo.",
+      "impacto": "Energía y mantenimiento.",
+      "manejo": "Dimensionar bomba y revisar protección pertinente."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "",
+    "produccion_maxima": "",
+    "area": "",
+    "limitantes_prod": "",
+    "limitantes_amb": "",
+    "capacidad_instalada": "",
+    "capacidad_utilizada": "",
+    "misma_cantidad": "",
+    "alcanza_demanda": "",
+    "necesidad_sostenible": ""
+  },
+  "f12a": {
+    "estado_agua": "Identifica sequía reciente.\nTanque existente y punto de acueducto mencionado.",
+    "limite_agua": "Fuente, caudal y autonomía sin medir.\nCapacidad y conexión imprecisas.",
+    "efecto_agua": "Sin pérdida cuantificada.\nSin balance.",
+    "accion_agua": "Caracterizar suministro y reserva.\nRatificar origen, calidad, continuidad y uso.",
+    "estado_fuentes": "",
+    "limite_fuentes": "",
+    "efecto_fuentes": "",
+    "accion_fuentes": "",
+    "estado_suelo": "Aplica estiércol al pasto.",
+    "limite_suelo": "Sin dosis, área o proceso detallados.",
+    "efecto_suelo": "No calculado.",
+    "accion_suelo": "Verificar sitio, carga y rutas de agua.",
+    "estado_pendiente": "",
+    "limite_pendiente": "",
+    "efecto_pendiente": "",
+    "accion_pendiente": "",
+    "estado_clima": "",
+    "limite_clima": "",
+    "efecto_clima": "",
+    "accion_clima": "",
+    "estado_bio": "",
+    "limite_bio": "",
+    "efecto_bio": "",
+    "accion_bio": "",
+    "estado_insumos": "",
+    "limite_insumos": "",
+    "efecto_insumos": "",
+    "accion_insumos": "",
+    "estado_residuos": "",
+    "limite_residuos": "",
+    "efecto_residuos": "",
+    "accion_residuos": ""
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Uso de potrero; tiempo de exposición sin dato.",
+      "mejora": "Observar labores y protección."
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No caracteriza equipos; motobomba solo opción.",
+      "mejora": "Identificar fuentes reales."
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Cría, limpieza y sacrificio sin evaluación.",
+      "mejora": "Observar tareas y apoyos."
+    },
+    "movimientos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Bultos, animales y canastillas sin pesos de manipulación.",
+      "mejora": "Medir cargas y recorridos."
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Cochera/potrero y lavado; superficies sin descripción.",
+      "mejora": "Revisar accesos y drenaje."
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Productora / apoyo competente.",
+      "frec": "Inicial y antes de operación.",
+      "evidencia": "Evaluación / acuerdos."
+    },
+    "2": {
+      "resp": "Responsables por identificar / apoyo.",
+      "frec": "Antes de uso y cambios.",
+      "evidencia": "Lista de revisión."
+    },
+    "3": {
+      "resp": "Productora / apoyo competente.",
+      "frec": "Por manejo / entrega.",
+      "evidencia": "Ficha / observación."
+    },
+    "4": {
+      "resp": "Personal competente / productora.",
+      "frec": "Antes de reparación/uso.",
+      "evidencia": "Informe / comprobación."
+    },
+    "5": {
+      "resp": "Productora / instalador competente.",
+      "frec": "Inicial y mantenimiento.",
+      "evidencia": "Ficha / registro."
+    },
+    "6": {
+      "resp": "Productora / apoyo competente.",
+      "frec": "Por producto y manejo.",
+      "evidencia": "Inventario / ficha."
+    },
+    "7": {
+      "resp": "Productora / equipo por identificar.",
+      "frec": "Inicial y por evento.",
+      "evidencia": "Registro / contactos."
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "1": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "2": {
+      "aplica": "Sí",
+      "detalles": "Declara comercialización por estos medios; plataformas sin precisar.",
+      "frec": "Variable.",
+      "resp": "Productora."
+    },
+    "3": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "4": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "5": {
+      "aplica": "P/C",
+      "detalles": "Sin alianza formal o venta colectiva informadas.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "6": {
+      "aplica": "P/C",
+      "detalles": "Sin alianza formal o venta colectiva informadas.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "7": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f14": [
+    {
+      "producto": "Lechón de 18–20 lb",
+      "costo": "Sin costeo completo.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Dice basarse en precio de mercado.",
+      "logistica": "Sin desglose.",
+      "precio": "Refiere $200.000–$300.000 por animal.",
+      "justificacion": "Posteriormente recuerda $250.000–$300.000 y baja reciente; ratificar precio actual, no tarifa por libra."
+    },
+    {
+      "producto": "Cerdo grande",
+      "costo": "Alimento y ciclo sin costo total.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Referencia histórica de arroba $170.000–$180.000.",
+      "logistica": "Por confirmar.",
+      "precio": "Precio actual no informado.",
+      "justificacion": "Peso histórico 7–8 arrobas. Base de pesaje y modalidad deben aclararse."
+    },
+    {
+      "producto": "Carne por libra / arroba",
+      "costo": "Proceso, merma y conservación sin costos.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Sin tarifa vigente diferenciada.",
+      "logistica": "Bolsa/canastilla y viaje sin valor.",
+      "precio": "Por confirmar.",
+      "justificacion": "No trasladar automáticamente precio de animal vivo a carne."
+    },
+    {
+      "producto": "Referencias de insumos",
+      "costo": "Bulto de alimento de unos $190.000, según marca.",
+      "margen": "No aplica.",
+      "pmin": "No aplica.",
+      "pmercado": "Sin cotización formal.",
+      "logistica": "Flete por cotizar.",
+      "precio": "No es precio del producto vendido.",
+      "justificacion": "Marca, etapa, kg/bulto y vigencia pendientes; no determina costo completo del lechón."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Lechones actuales",
+      "cantidad": "Próxima camada aún sin conteo; dos madres próximas a parir.",
+      "precio": "Tarifa actual por ratificar.",
+      "ingresos": "No determinado.",
+      "pago": "Por confirmar.",
+      "cliente": "Comunidad / redes / referidos."
+    },
+    {
+      "producto": "Histórico por camada",
+      "cantidad": "10–12 crías por madre; criaba la mayoría, sin vendidos exactos.",
+      "precio": "Recuerda $250.000–$300.000; baja reciente.",
+      "ingresos": "No se fija ingreso: nacidos no equivalen a vendidos.",
+      "pago": "Por confirmar.",
+      "cliente": "Compradores por registrar."
+    },
+    {
+      "producto": "Lechón de salida",
+      "cantidad": "18–20 lb hacia dos meses; cantidad vendible pendiente.",
+      "precio": "Refiere $200.000–$300.000 por animal.",
+      "ingresos": "Cantidad efectivamente vendida × precio validado.",
+      "pago": "Por acordar.",
+      "cliente": "Venta en pie."
+    },
+    {
+      "producto": "Grandes / carne",
+      "cantidad": "Sin animales terminados o volumen mensual actual informado.",
+      "precio": "Precio histórico por arroba; vigente sin dato.",
+      "ingresos": "No proyectado como caja mensual.",
+      "pago": "Por confirmar.",
+      "cliente": "Venta en pie o carne según operación."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Registrar edad, peso, etapa, precio y disponibilidad real; recoger observaciones.",
+      "med": "Celular/red acordada y registro.",
+      "frec": "Cada consulta / venta.",
+      "resp": "Productora / apoyo."
+    },
+    "1": {
+      "est": "Identificar cliente, producto y motivo de recompra/recomendación.",
+      "med": "Contacto directo.",
+      "frec": "Por operación.",
+      "resp": "Productora."
+    },
+    "2": {
+      "est": "Diferenciar animal vivo y carne; acordar peso, proceso, retiro y pago.",
+      "med": "Medio acordado y soporte.",
+      "frec": "Antes de comprometer venta.",
+      "resp": "Productora / comprador."
+    },
+    "3": {
+      "est": "Ofrecer según ciclo y alimento disponible; no prometer salida mensual fija.",
+      "med": "Planilla por implementar.",
+      "frec": "Por camada y pedido.",
+      "resp": "Responsable por acordar."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Lechones en pie",
+      "canal": "Retiro/envío a compradores.",
+      "tiempo": "Sin máximo definido.",
+      "transporte": "Carro; refiere costales y canastillas.",
+      "condicion": "Revisar ventilación, sujeción, bienestar y cargue; no protocolo validado.",
+      "capacidad": "Animales/peso por viaje sin dato.",
+      "costo": "Por confirmar.",
+      "resp": "Productora / comprador."
+    },
+    {
+      "prod": "Cerdo grande en pie",
+      "canal": "Comprador retira o se envía, a veces a Usme.",
+      "tiempo": "Por acordar.",
+      "transporte": "Vehículo y ruta por precisar.",
+      "condicion": "Verificar manejo y destino; sacrificio posterior por comprador en algunos casos.",
+      "capacidad": "Peso y número por viaje sin registro.",
+      "costo": "Por confirmar.",
+      "resp": "Productora / comprador."
+    },
+    {
+      "prod": "Carne",
+      "canal": "Venta después de sacrificio ocasional en casa.",
+      "tiempo": "Sin tiempo validado.",
+      "transporte": "Medio por precisar.",
+      "condicion": "Bolsa/canastilla; temperatura, conservación y condiciones sin dato.",
+      "capacidad": "Cantidad por entrega pendiente.",
+      "costo": "Por calcular.",
+      "resp": "Productora / apoyo competente."
+    },
+    {
+      "prod": "Alimento / dotación",
+      "canal": "Abastecimiento futuro.",
+      "tiempo": "Sin fecha aprobada.",
+      "transporte": "Proveedor / flete por definir.",
+      "condicion": "Fichas por etapa, tanques, conexiones y materiales compatibles.",
+      "capacidad": "Diez bultos y resto según validación.",
+      "costo": "Por cotizar.",
+      "resp": "Productora / proveedor / PMAPC."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Productora.",
+      "med": "Ficha; QR opcional por validar.",
+      "frec": "Inicial y cambios.",
+      "evi": "Ficha validada."
+    },
+    "1": {
+      "resp": "Productora / apoyo competente.",
+      "med": "Registro por implementar.",
+      "frec": "Por evento.",
+      "evi": "Inventario / calendario."
+    },
+    "2": {
+      "resp": "Productora / apoyo competente.",
+      "med": "Planilla / fichas.",
+      "frec": "Por compra y manejo.",
+      "evi": "Registro / soporte."
+    },
+    "3": {
+      "resp": "Productora / apoyo.",
+      "med": "Registro / recibo.",
+      "frec": "Cada operación.",
+      "evi": "Pedido / soporte."
+    },
+    "4": {
+      "resp": "Productora / apoyo.",
+      "med": "Ficha / evidencias.",
+      "frec": "Por uso / gestión.",
+      "evi": "Medición / registro."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Diez bultos de concentrado; madres/lechones y etapas por discriminar.",
+      "valunit": "Referencia $190.000/bulto.",
+      "cant": "Diez bultos solicitados.",
+      "total": "$1.900.000 solo si aplica igual referencia; no presupuesto cerrado.",
+      "req": "Etapa, marca, kg/bulto, reparto, consumo, precio y entrega por validar; la referencia histórica corresponde a alimento de crías.",
+      "fuente": "Solicitud de impulso; monto no informado."
+    },
+    {
+      "desc": "Cuatro comederos; chupos y tubería de agua deteriorados.",
+      "valunit": "Por cotizar.",
+      "cant": "Cuatro comederos; demás sin cantidad.",
+      "total": "No determinado.",
+      "req": "Dimensión, uso por etapa, material, capacidad, conexión y limpieza por definir.",
+      "fuente": "Sin aprobación individual."
+    },
+    {
+      "desc": "Tanques y rollos de manguera adicionales.",
+      "valunit": "Por cotizar.",
+      "cant": "Un tanque de 250 L, uno de 500 L y dos rollos de 50 m.",
+      "total": "No determinado.",
+      "req": "750 L y 100 m nominales solicitados; definir uso, diámetro, presión, conexiones y sitio. No son instalación actual.",
+      "fuente": "Por evaluar según bolsa."
+    },
+    {
+      "desc": "Tubería/conducción eléctrica, rosetas, puertas y protección lateral.",
+      "valunit": "Por cotizar.",
+      "cant": "Sin metrado o piezas.",
+      "total": "No determinado.",
+      "req": "Tejado final en buen estado; lámina/panel lateral por identificar, sin escoger material por suposición. Personal competente.",
+      "fuente": "Alcance por definir."
+    },
+    {
+      "desc": "No tiene; sugerida por entrevistador y aceptada como opción.",
+      "valunit": "Por cotizar.",
+      "cant": "Una como opción, ficha pendiente.",
+      "total": "No determinado.",
+      "req": "Fuente, caudal, altura, energía, uso y compatibilidad por evaluar; no potencia o combustible fijados.",
+      "fuente": "Sujeta a viabilidad y recursos."
+    },
+    {
+      "desc": "Lista ampliada de necesidades; alimentación mantiene prioridad.",
+      "valunit": "Sin cotización integral.",
+      "cant": "Por ratificar.",
+      "total": "No calculado.",
+      "req": "Fletes, reparación, montaje y conexiones no valorados; no entrega completa garantizada.",
+      "fuente": "Presupuesto y fecha de entrega por confirmar."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Refiere tres/cuatro bultos de unos $190.000 para cerca de diez crías hasta salida.",
+      "val": "$570.000–$760.000 por ese lote si se ratifica.",
+      "obs": "Equivaldría a $57.000–$76.000 por cría solo en ese concentrado, si son diez; no costo total ni mensual."
+    },
+    {
+      "desc": "Dos madres y un macho; consumo cambia con gestación/lactancia.",
+      "val": "Por confirmar.",
+      "obs": "No incluido en rango anterior; faltan etapas, cantidades y precios."
+    },
+    {
+      "desc": "Insumos alimentarios mencionados; papa cara limitó inventario.",
+      "val": "Por confirmar.",
+      "obs": "Separar compras, recursos propios y pérdidas, sin costo cero supuesto."
+    },
+    {
+      "desc": "Hierro, droga y cascarilla mencionados; productos/dosis sin detalle.",
+      "val": "Por calcular.",
+      "obs": "Revisar uso real, compra y manejo; no prescribir desde la transcripción."
+    },
+    {
+      "desc": "Equipo, horas, jornales, agua y energía sin valores.",
+      "val": "Por confirmar.",
+      "obs": "No inferir ausencia de costo o trabajo familiar gratuito."
+    },
+    {
+      "desc": "En pie o carne; bolsas, canastillas, transporte y manejo.",
+      "val": "Por calcular por modalidad.",
+      "obs": "Faltan rendimiento, merma, conservación, cobro y fletes."
+    },
+    {
+      "desc": "Reparaciones, tanques, comederos, bomba opcional y residuos.",
+      "val": "Por cotizar / medir.",
+      "obs": "Separar inversión de gasto recurrente y mantenimiento."
+    },
+    {
+      "desc": "Sin costo integral, ventas actuales por periodo o balance.",
+      "val": "No determinados.",
+      "obs": "No restar solo alimento de cría al precio del lechón para declarar utilidad."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "Sin kg o volumen.",
+      "manejo": "Lo aplica al pasto como abono.",
+      "destino": "Pasturas según relato.",
+      "resp": "Productora / apoyo técnico."
+    },
+    {
+      "cant": "Sin peso o frecuencia.",
+      "manejo": "Se entregan al carro de basura.",
+      "destino": "Recolección relatada; destino final sin dato.",
+      "resp": "Productora / servicio por identificar."
+    },
+    {
+      "cant": "Sin litros o productos.",
+      "manejo": "Lava cocheras; no describe descarga.",
+      "destino": "Por verificar.",
+      "resp": "Productora / apoyo competente."
+    },
+    {
+      "cant": "Sin cantidad.",
+      "manejo": "Usa cascarilla algunas veces en cría; destino posterior sin detalle.",
+      "destino": "Por confirmar.",
+      "resp": "Productora / apoyo."
+    },
+    {
+      "cant": "Sin cantidad o ruta.",
+      "manejo": "Concentrado, papa y suero relatados; sobrantes no descritos.",
+      "destino": "Por verificar.",
+      "resp": "Productora / apoyo."
+    },
+    {
+      "cant": "Sin cantidades o rutas descritas.",
+      "manejo": "Sacrificio en casa algunas veces, manejo de residuos sin detalle.",
+      "destino": "Por verificar.",
+      "resp": "Productora / apoyo competente."
+    },
+    {
+      "cant": "Productos y envases sin inventario.",
+      "manejo": "Hierro y drogas mencionados; ruta sin dato.",
+      "destino": "Por confirmar.",
+      "resp": "Productora / proveedor / apoyo."
+    },
+    {
+      "cant": "Sin balance de residuos.",
+      "manejo": "Rutas parciales relatadas.",
+      "destino": "Rutas por validar.",
+      "resp": "Productora / equipo de apoyo."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Ratificar evento, fechas y efecto sin corregir el pasaje como dato cierto.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar producción, agua, alojamiento y estado animal por periodo.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Revisar salud y condiciones con apoyo competente, sin atribuir causa al frío.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Separar efecto económico de efecto climático y evaluar manejo.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Medir consumo y continuidad; diseñar reserva antes de fijar autonomía.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Definir fichas, reparación y presupuesto; no elegir material lateral por suposición.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Productivo / alimento",
+      "riesgo": "Falta de alimento suficiente.",
+      "causa": "Comida costosa y etapas distintas.",
+      "consecuencia": "Reducción de inventario ya relatada; continuidad por evaluar.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Validar consumo y abastecimiento por etapa.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ciclo / ventas",
+      "riesgo": "Oferta concentrada y caja variable.",
+      "causa": "Dos madres con partos coincidentes.",
+      "consecuencia": "Periodos sin animales para vender.",
+      "nivel": "Por evaluar.",
+      "prev": "Registrar calendario y disponibilidad.",
+      "resp": ""
+    },
+    {
+      "tipo": "Salud / alojamiento",
+      "riesgo": "Afección de hembras sin diagnóstico.",
+      "causa": "Bultos en rodillas; alterna cochera/potrero.",
+      "consecuencia": "Impacto potencial sobre bienestar.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Revisar con apoyo competente.",
+      "resp": ""
+    },
+    {
+      "tipo": "Clima / agua",
+      "riesgo": "Frío y disponibilidad en sequía.",
+      "causa": "Laterales expuestos; reserva sin balance.",
+      "consecuencia": "Afectación potencial a crías y manejo.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Evaluar abrigo, fuente y demanda.",
+      "resp": ""
+    },
+    {
+      "tipo": "SST / conexiones",
+      "riesgo": "Cortadura y red deteriorada.",
+      "causa": "Sacrificio y rosetas/tuberías dañadas.",
+      "consecuencia": "Lesión o incidente potencial, no ocurrido informado.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Evaluar proceso y reparaciones competentes.",
+      "resp": ""
+    },
+    {
+      "tipo": "Proceso / venta de carne",
+      "riesgo": "Condiciones y soportes no verificados.",
+      "causa": "Sacrificio en casa; declara no tener documentación.",
+      "consecuencia": "Afectación potencial al proceso y entrega.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Revisar modalidad, higiene, conservación y soportes.",
+      "resp": ""
+    },
+    {
+      "tipo": "Comercial / financiero",
+      "riesgo": "Precio menor y costo incompleto.",
+      "causa": "Baja reciente y referencias históricas.",
+      "consecuencia": "Margen/caja inciertos.",
+      "nivel": "Por evaluar.",
+      "prev": "Registrar tarifa, venta y costo integral.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ambiental",
+      "riesgo": "Rutas de residuos sin balance.",
+      "causa": "Estiércol, lavado y sacrificio sin datos completos.",
+      "consecuencia": "Impacto no identificado potencial.",
+      "nivel": "Por evaluar.",
+      "prev": "Caracterizar cantidad y destino.",
+      "resp": ""
+    },
+    {
+      "tipo": "Dotación / datos",
+      "riesgo": "Ficha o cantidad mal definidas.",
+      "causa": "Etapas, conexiones, laterales y bomba sin especificación.",
+      "consecuencia": "Compra incompatible o insuficiente potencial.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Medir, validar fichas y respaldar registros.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Completar identidad, predio, área, tenencia, responsables y soportes.",
+      "componente": "Estratégico / territorial.",
+      "responsable": "Productora / equipo PMAPC.",
+      "tiempo": "Inicial.",
+      "resultado": "Datos y condiciones verificados."
+    },
+    {
+      "actividad": "Registrar tres adultos, partos, crías, pesos y calendario; revisar salud de hembras.",
+      "componente": "Productivo / bienestar.",
+      "responsable": "Productora / apoyo competente.",
+      "tiempo": "Inicial y por evento.",
+      "resultado": "Ciclo y estado documentados."
+    },
+    {
+      "actividad": "Definir diez bultos por etapas y cuatro comederos con fichas.",
+      "componente": "Prioridad alimentaria.",
+      "responsable": "Productora / proveedor / apoyo.",
+      "tiempo": "Antes de cotizar.",
+      "resultado": "Necesidad y reparto precisos."
+    },
+    {
+      "actividad": "Precisar reserva 250/500 L, mangueras, chupos y red; evaluar bomba opcional.",
+      "componente": "Agua / dotación.",
+      "responsable": "Productora / apoyo competente.",
+      "tiempo": "Antes de compra.",
+      "resultado": "Sistema compatible."
+    },
+    {
+      "actividad": "Revisar rosetas, conducción, puertas y protección lateral; validar manejo y entrega.",
+      "componente": "Infraestructura / SST.",
+      "responsable": "Productora / personal competente.",
+      "tiempo": "Inicial y cambios.",
+      "resultado": "Reparaciones y controles definidos."
+    },
+    {
+      "actividad": "Caracterizar residuos, agua, proceso de carne; registrar ventas y costos por modalidad.",
+      "componente": "Ambiental / comercial.",
+      "responsable": "Productora / apoyo competente.",
+      "tiempo": "Por proceso y periodo.",
+      "resultado": "Rutas y costos documentados."
+    },
+    {
+      "actividad": "Validar lista ampliada, prioridad alimentaria, presupuesto y alcance con PMAPC.",
+      "componente": "Seguimiento.",
+      "responsable": "Productora / Roberto Barrera / equipo.",
+      "tiempo": "Por acordar.",
+      "resultado": "Plan y apoyo validados."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Inventario, partos, nacidos, destete y salidas.",
+      "meta": "Registrar dos madres y un macho; contar próxima camada sin proyectar 20–24 ventas garantizadas.",
+      "frecuencia": "Por evento / ciclo.",
+      "fuente": "",
+      "responsable": "Productora / apoyo competente."
+    },
+    {
+      "indicador": "Etapa, producto, kg/bulto y consumo.",
+      "meta": "Precisar reparto de diez bultos; verificar referencia de tres/cuatro por lote de cerca de diez crías.",
+      "frecuencia": "Por compra / manejo.",
+      "fuente": "",
+      "responsable": "Productora / proveedor / apoyo."
+    },
+    {
+      "indicador": "Fichas y cantidad efectiva.",
+      "meta": "Validar cuatro comederos, reserva 250/500 L, dos rollos de 50 m y resto de reparaciones; bomba opcional.",
+      "frecuencia": "Antes de compra / montaje.",
+      "fuente": "",
+      "responsable": "Productora / proveedor / equipo."
+    },
+    {
+      "indicador": "Peso, tarifa, venta, cobro y costo por modalidad.",
+      "meta": "Registrar lechones, grandes y carne; separar precios históricos, gastos de madres y costo de crías.",
+      "frecuencia": "Por operación / periodo.",
+      "fuente": "",
+      "responsable": "Productora / apoyo."
+    },
+    {
+      "indicador": "Origen, calidad, consumo, reserva y exposición.",
+      "meta": "Aclarar complemento de agua, tanque actual y necesidad adicional; revisar abrigo lateral.",
+      "frecuencia": "Inicial / por periodo.",
+      "fuente": "",
+      "responsable": "Productora / apoyo."
+    },
+    {
+      "indicador": "Cantidades y rutas de residuos/efluentes.",
+      "meta": "Registrar estiércol, plásticos, cama, envases y sacrificio; no asumir compostaje o reciclaje.",
+      "frecuencia": "Por proceso / gestión.",
+      "fuente": "",
+      "responsable": "Productora / apoyo competente."
+    },
+    {
+      "indicador": "Proceso, protección, conexiones y estado animal.",
+      "meta": "Evaluar cortaduras, red deteriorada, alojamiento y hembras sin diagnóstico; definir controles.",
+      "frecuencia": "Inicial y cambios.",
+      "fuente": "",
+      "responsable": "Productora / apoyo competente."
+    },
+    {
+      "indicador": "Datos, fichas y alcance validados.",
+      "meta": "Mantener alimento como prioridad; cerrar presupuesto sin prometer kit completo o entrega antes de enero.",
+      "frecuencia": "Por gestión.",
+      "fuente": "",
+      "responsable": "Productora / PMAPC."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Entrevista 35 de Impulsos 2026. Se usa Jaqueline López Meneses, como indica el mensaje de la usuaria. Entrevista Roberto Barrera, emprendimiento, Alcaldía de Sumapaz; respuesta afirmativa a grabación. Se enfoca porcicultura; el proyecto de pollos gigantes ya no tiene animales según relato. Datos ausentes o imprecisos: por confirmar.\n\nNecesidades declaradas: Alimentación primero: diez bultos de concentrado, reparto por etapas pendiente. Cuatro comederos; dos tanques, uno de 250 L y otro de 500 L; dos rollos de manguera de 50 m. También tuberías de agua y electricidad, rosetas, chupos, puertas y protección lateral; motobomba aceptada como opción. No hay entrega del conjunto aprobada.\n\nDeclara no tener registro, permiso o certificación. Se registra el sacrificio en casa como hecho relatado, sin presentarlo como proceso validado; condiciones y soportes requieren revisión con apoyo competente.\n\nNo se construye una línea avícola actual: los pollos gigantes del proyecto anterior se agotaron. La baja de precios de cerdo se conserva sin inventar un precio vigente menor específico.\n\nRecompra no acredita condiciones de sacrificio, inocuidad, calidad certificada o demanda mensual fija. Proponer registro por producto, comprador, peso, precio, fecha y observaciones.\n\nNo se añade receta, medicamento, vacunación o ciclo técnico desde suposiciones. La mención imprecisa de vacunación no permite establecer un estado sanitario completo.\n\nNo se confunden tres/cuatro bultos históricos de cría con los diez bultos solicitados. Fuente de agua, diagnóstico animal, etapas y diseño requieren verificación con la productora y apoyo competente.\n\nP/C = por confirmar. X marca un peligro expresamente reconocido o una condición de deterioro relatada; no acredita accidente ocurrido. Guantes, tapabocas, delantal y botas sí están mencionados. Valoración y frecuencias pendientes.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nNo se calcula margen con el concentrado solamente: faltan madres/macho, suplementos, cascarilla, agua, energía, trabajo, infraestructura, pérdidas y costos de venta/proceso. Validar periodos y modalidad de pesaje.\n\nLos partos coincidentes generan oferta estacional y periodos sin venta. No se multiplican 10–12 crías por dos madres como venta garantizada ni precios históricos por doce meses. Registrar nacidos, destete, venta, cobro y costos por ciclo.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nNo se acredita cadena de frío, vehículo propio ni ruta formal de sacrificio. La intención de entregar el impulso antes de enero no es plazo aprobado de suministro individual.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nNo se informa cuaderno, Excel, contabilidad ni QR existentes; no se afirma que lleve todo de memoria. Celular/redes comerciales sí se mencionan, sin plataforma identificada.\n\nLa cifra de $1.900.000 es aritmética condicional, no cotización para diez bultos de una sola etapa. No se toman ejemplos del entrevistador de bebederos/tanques como cantidades finales; rige la lista adoptada por la productora.\n\nAño y registros por confirmar. Las dos madres coinciden en partos y hay periodos sin animales de venta; no se reparten ingresos hipotéticos por doce meses. Compra del impulso y entrega antes de enero no se registran como caja ejecutada.\n\nLa reserva solicitada de 750 L no permite calcular autonomía o ahorro sin consumo. No hay calificación ambiental numérica en la transcripción; no se asigna por inferencia.\n\nAplicar estiércol al pasto no acredita compostaje. Entregar plásticos al carro de basura no acredita reciclaje. No se inventa aprovechamiento de sangre, vísceras, aguas de lavado o cama usada.\n\nLa captación de lluvia y el uso de estiércol son prácticas relatadas; no certifican producción regenerativa, inocuidad, cumplimiento o ausencia de contaminación.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nAl cierre refiere tejado en buen estado. La protección lateral buscada no se convierte en solicitud de cubierta nueva ni obra con metros cuadrados conocidos.\n\nAnálisis preliminar: prioridades de revisión propuestas; probabilidad, severidad y controles pendientes de evaluación. Se distinguen hechos relatados y consecuencias potenciales, sin inventar accidentes o pérdidas.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Jaqueline López Meneses, como el mensaje de la usuaria. Entrevista n.º 35; fecha exacta, cédula, edad, contacto, nivel, monto y alcance del impulso por confirmar.\n• Cerdos vereda Santo Domingo, finca Porvenir, Sumapaz. Dirección, área, coordenadas, tenencia y equipo de trabajo sin detalle. Roberto Barrera entrevista; respuesta afirmativa a grabación.\n• Unos ocho años de actividad. Tres adultos actuales: dos hembras próximas a parir y un reproductor. Reducción de inventario por alimento costoso. Pollos gigantes ya agotados, sin línea avícola actual.\n• Venta de lechones, grandes en pie y carne tras sacrificio ocasional en casa. Declara no tener registro, permiso o certificación. Revisar procesos, condiciones y soportes con apoyo competente.\n• Lechones hacia dos meses y 18–20 lb; lactancia de mes y medio. Describe paridera con luz y salidas nocturnas iniciales, pasaje por aclarar. Gestación «tres meses menos una semana» y servicio posterior requieren ratificación técnica.\n• Históricamente 10–12 crías por madre; criaba la mayoría, sin vendidos exactos. Partos coincidentes generan oferta por temporada. Próxima camada, sobrevivencia y ventas mensuales no cuantificadas.\n• Lechones: refiere $200.000–$300.000 por animal y luego recuerda $250.000–$300.000 con baja reciente; precio actual por ratificar. Grandes: pesos históricos de 7–8 arrobas y tarifa histórica $170.000–$180.000; no ingreso actual.\n• Comunidad, conocidos, recompra, recomendación, celular/redes y envíos ocasionales a Bogotá/Usme. Otros destinos son imprecisos. Forma de pago, clientes, rutas y costos pendientes.\n• Lechones en costales/canastillas y carro; carne en bolsa/canastilla. Transporte, cargue, bienestar, conservación, tiempos y temperatura sin validación. No cadena de frío acreditada.\n• Alimento principal costo. Tres/cuatro bultos de unos $190.000 para cerca de diez crías hasta salida: $570.000–$760.000 si se confirma, sin madres/macho u otros costos. No es utilidad ni gasto mensual fijo.\n• Papa, suero, pasto, concentrado, hierro/suplementos y cascarilla mencionados. Productos, dosis, raciones, kg/bulto y uso real pendientes; no se prescribe dieta ni se completa estado vacunal por un pasaje impreciso.\n• Diez bultos solicitados por etapas: reparto para gestación, lactancia y crías pendiente. $1.900.000 es cálculo condicional a $190.000 cada uno, no cotización vigente para todas las etapas.\n• Cuatro comederos; dos tanques adicionales, uno de 250 L y otro de 500 L; dos rollos de manguera de 50 m. Capacidad nominal solicitada 750 L y longitud 100 m; fichas, diámetro, presión y conexiones pendientes.\n• Chupos metálicos, tubería de agua, conducción/tubería eléctrica, rosetas y puertas deterioradas: cantidades y materiales por definir. Motobomba sugerida y aceptada como opción; no existente, sin potencia/energía definidas.\n• Al cierre dice tejado bien; laterales descubiertos dejan entrar frío. Busca forrar/cerrar con material tipo lámina por identificar; no m², número de piezas ni compra de techo nuevo definidos.\n• Tanque actual recoge lluvia para lavado y bebida por chupos; capacidad desconocida. Refiere punto complementario de acueducto y luego niega fuente cercana: aclarar origen, conexión, calidad y continuidad. No reúso descrito.\n• Estiércol al pasto como abono y plásticos al carro de basura. Sin compostaje, reciclaje o balance acreditados. Residuos de sacrificio, cama, envases y agua de lavado sin rutas detalladas.\n• Reconoce posible cortadura al sacrificar; usa guantes, tapabocas, delantal y botas. No accidente ocurrido relatado. Revisar herramientas, conexiones dañadas, manipulación y responsabilidades.\n• Bultos en rodillas de hembras y cambio a potrero sin diagnóstico. Identifica sequía reciente y dificultad climática con recién paridas; pasaje «infierno» por aclarar, sin pérdidas medidas o calificación ambiental numérica.\n• No informa sistema de cuentas; no atribuir memoria, cuaderno o Excel. Prioridad alimentaria y lista ampliada por evaluar; ejemplos del entrevistador no son aprobación. Intención de entrega antes de enero sin fecha garantizada."
+}

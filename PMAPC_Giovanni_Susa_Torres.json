@@ -1,0 +1,1559 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "Unidad familiar de huerta y vivero - Finca La Floresta (La Federación), según la transcripción; la finca también es conocida como La Federación.",
+  "productora": "Giovanni Susa Torres",
+  "vereda": "",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "Unidad familiar de huerta y vivero - Finca La Floresta (La Federación), según la transcripción; la finca también es conocida como La Federación."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": "Huerta y vivero familiares con plantas medicinales y cultivos alimenticios; menciona habas, cebolla, lechuga, papa criolla y cubios (denominación por confirmar)."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Finca La Floresta, conocida como La Federación, en Tunal Alto. Vereda, localidad, dirección administrativa, área y coordenadas: por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Mantener una huerta y un vivero familiares que aporten alimentos y plantas de uso diverso para el hogar y permitan comercializar excedentes de acuerdo con la producción disponible."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "Mejorar el riego y la protección de la huerta para sostener una producción más ordenada y, si las condiciones del predio y los recursos lo permiten, ofrecer parte de la cosecha a compradores locales."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "El productor no enumera valores expresamente. Se propone validar el trabajo familiar, el cuidado del suelo y el aprovechamiento de los residuos como orientaciones posibles, sin presentarlos como declaración textual."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Disponibilidad familiar y local de hortalizas, tubérculos, habas y plantas medicinales. La prioridad declarada es el sustento y la variedad alimentaria del hogar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Cultivo de diversas especies en huerta y vivero, con venta ocasional de cosechas como habas cuando hay volumen y demanda."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "El productor refiere que las plantas medicinales se mantienen aun cuando no puede dedicar tiempo completo a la tierra y que algunos cultivos se adaptan al páramo; estas apreciaciones no son una evaluación agronómica."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": "La unidad aporta alimentos para la familia y puede complementar ingresos mediante ventas ocasionales. Ingresos, ahorro y empleo no están cuantificados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": "Registrar cultivos, área o surcos, semilla, fechas, agua, insumos, cosecha, autoconsumo, ventas, precios y destino de residuos. No se presentan registros o soportes."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• Experiencia familiar de varios años en la finca y participación del productor y su esposa.\n• Diversidad de cultivos alimenticios y presencia de plantas medicinales.\n• El productor reconoce que algunas plantas medicinales se mantienen con menor dedicación.\n• Aprovechamiento referido de residuos vegetales para el ganado o para reincorporarlos al suelo.\n• Conocimiento de compradores locales y posibilidad de comercialización cuando hay cosecha."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Instalar manguera de media pulgada para conectar el tanque y mejorar el riego del vivero.\n• Proteger la huerta frente a perros y gallinas mediante malla y cerramiento dimensionados.\n• Recuperar siembras en surcos y registrar fechas, cosechas y destino de los productos.\n• Mejorar la disponibilidad de semillas mediante identificación de proveedores e intercambio local.\n• Validar compradores y costos de transporte antes de ampliar ventas a la plaza u otras localidades."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• La huerta está quieta y no se han repuesto las habas tras la cosecha referida hace unos tres meses.\n• La producción se describe como pequeña y variable; no hay registros de área, rendimiento, costos o ingresos.\n• El productor informa que la adquisición de algunas semillas es difícil.\n• Falta manguera para adecuar el riego y la huerta requiere protección.\n• El predio no es propio; el acuerdo de uso y las autorizaciones para inversiones fijas no están precisados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• Perros y gallinas dañan la malla o afectan la huerta, según el productor.\n• Los periodos de verano pueden afectar los cultivos; frecuencia y magnitud no están medidas.\n• El traslado a la plaza y los cobros asociados reducen el precio neto recibido.\n• La escasez de semillas de especies menos comunes puede interrumpir la producción.\n• Aplicar materiales de origen o composición no caracterizados puede afectar suelo, agua o inocuidad. Análisis preliminar basado en la entrevista; debe validarse con el productor y con una visita a la unidad."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "Habas y otros productos de huerta cuando están disponibles; volumen, calidad requerida y preferencias específicas no se documentan."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": "El productor señala que las habas gustan a parte de la clientela y que los compradores conocidos las preguntan cuando salen. No hay encuestas ni registros de pedidos."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": "Vecinos, personas que pasan comprando queso y personas que pueden llevar productos a la plaza. No se precisan nombres ni cantidades de compradores."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": "La huerta está quieta; el productor no ha vuelto a sembrar habas desde la cosecha de hace unos tres meses."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": "No se informa área de vivero, huerta, número de surcos, densidad ni capacidad máxima."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Se usa el nombre Giovanni Susa Torres, confirmado por la usuaria y corregido durante la entrevista. La unidad comprende una huerta y un vivero familiar; se distinguen la producción para el hogar y las ventas ocasionales. No se atribuyen certificaciones orgánicas ni volúmenes de producción no respaldados.\n\nEstado actual: El productor refiere que la huerta está quieta y que hace aproximadamente tres meses obtuvo una cosecha de habas; todavía no ha vuelto a sembrar. Informa ciclos de cerca de seis meses para las habas y producción pequeña y variable en los demás cultivos.\n\nMisión, visión y valores son formulaciones propuestas a partir de la entrevista; deben validarse con el productor.\n\nLa aceptación descrita es cualitativa y se basa en el relato del productor; no acredita volumen, precios sostenidos ni atributos certificados.\n\nLa transcripción no informa área, variedades, calidad, volumen regular, costos, empaque estándar ni condiciones de almacenamiento. No se declara producción orgánica o certificada.\n\nEl proceso se resume a partir de la entrevista. No se describen calendario completo, fertilización con dosis, controles de plagas validados ni registros de producción.\n\n(SG-SST) 12B. ¿Qué riesgos se presentan durante las actividades productivas, comerciales o logísticas? El productor menciona como posibilidades cortes con el azadón, una mala fuerza y exposición al sol; no refiere accidentes ocurridos. La matriz es preliminar y debe verificarse en la unidad. “X” identifica el peligro referido, no un accidente.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se calcula costo, margen o precio unitario; faltan cantidades, rendimiento por cultivo, costos de trabajo, venta y transporte.\n\nNo se proyectan ventas mensuales: la huerta está quieta, no hay series de cosecha ni precios y las ventas dependen de cada cultivo y temporada.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se reporta cadena de frío; la presentación referida para cosechas pequeñas son bolsitas y para volúmenes mayores costal o lona. Confirmar empaque, higiene, transporte y cantidades.\n\nNo se informa uso de QR o plataforma digital. Se propone iniciar con registros sencillos y usar un código solo cuando la información esté comprobada y actualizada.\n\nDurante la entrevista, quien acompaña menciona un rango aproximado de $1.000.000 a $1.500.000 para el impulso; no es presupuesto validado ni asignación confirmada. La compra debe priorizar medidas, compatibilidad, permiso de instalación y cotizaciones.\n\nNo se estima flujo mensual ni utilidad. Registrar siembra, compras, autoconsumo, cosecha, ventas, transporte y cobros de plaza por ciclo.\n\nNo se asignan impactos numéricos sin consumo, medición y método de cálculo.\n\nLa evaluación se deja sin puntajes definitivos hasta verificar condiciones del predio, agua, suelo, especies e insumos.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nDIGITALES\n\n23. ¿Qué riesgos tiene su proyecto y cómo los mitigará? Matriz preliminar de riesgos referidos o previsibles; los niveles deben validarse en el sitio. No es una valoración de SST, agronómica ni ambiental.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Confirmar identificación, datos de contacto, fecha de entrevista y nombre completo del padrino David Prieto.\n• Precisar localidad, vereda, dirección, área y coordenadas de Tunal Alto; confirmar si “La Floresta” y “La Federación” son nombre formal y nombre de uso local de la finca.\n• Confirmar el acuerdo de uso y las autorizaciones para instalar manguera, malla o alambre, dado que el productor indica que la finca no es propia.\n• Inventariar vivero, huerta, especies medicinales y alimenticias; confirmar si la palabra transcrita como “cuyos” corresponde a cubios.\n• Medir área, surcos, número de plantas y situación actual de cada cultivo; precisar fecha y volumen de la última cosecha.\n• Confirmar cantidades y unidades: tres bultos de habas, dos arrobas de papa criolla y 12–20 plantas o matas de cebolla/lechuga; identificar unidad y especie de cada dato.\n• Precisar variedades, proveedores y disponibilidad de semillas; documentar calendarios de siembra y duración de los cultivos distintos a habas.\n• Medir longitud requerida para la manguera de media pulgada; confirmar si el rollo disponible es de 60 o 90 m y revisar conectores/caudal.\n• Medir uno o dos rollos de malla y especificar altura, calibre, postes y cerramiento; verificar el alambre dulce de aproximadamente 200 m y el diseño eléctrico seguro.\n• Identificar fuente, calidad, caudal y condiciones de captación de agua de quebrada; cuantificar riego y estado del tanque.\n• Precisar origen, composición y manejo de ceniza, lombrices, cascarilla/material de galpón; consultar asistencia antes de uso repetido.\n• Confirmar qué residuos de cada cultivo se destinan al ganado y cuáles se pican o reincorporan al suelo; registrar cantidades y manejo sanitario.\n• Precisar compradores, presentación, cantidades, precios, pagos, transporte, tarifas de plaza y frecuencia de venta por especie.\n• Definir si plantas medicinales o productos del vivero se autoconsumen, se usan en el hogar o se comercializan.\n• Revisar riesgos de trabajo en campo: herramientas, sol, cargas, menores participantes, químicos y eventual cerca eléctrica.\n• Consultar las condiciones ambientales aplicables al predio y completar recorrido de agua, suelo, residuos y biodiversidad."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "Unidad familiar de huerta y vivero - Finca La Floresta (La Federación), según la transcripción; la finca también es conocida como La Federación.",
+    "tipo_actividad": "Huerta y vivero familiares con plantas medicinales y cultivos alimenticios; menciona habas, cebolla, lechuga, papa criolla y cubios (denominación por confirmar).",
+    "ubicacion": "Finca La Floresta, conocida como La Federación, en Tunal Alto. Vereda, localidad, dirección administrativa, área y coordenadas: por confirmar.",
+    "coordenadas": "",
+    "producto_principal": "",
+    "estado_actual": "",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Mantener una huerta y un vivero familiares que aporten alimentos y plantas de uso diverso para el hogar y permitan comercializar excedentes de acuerdo con la producción disponible.",
+    "vision": "Mejorar el riego y la protección de la huerta para sostener una producción más ordenada y, si las condiciones del predio y los recursos lo permiten, ofrecer parte de la cosecha a compradores locales.",
+    "valores": "El productor no enumera valores expresamente. Se propone validar el trabajo familiar, el cuidado del suelo y el aprovechamiento de los residuos como orientaciones posibles, sin presentarlos como declaración textual."
+  },
+  "f03": {
+    "problema": "Disponibilidad familiar y local de hortalizas, tubérculos, habas y plantas medicinales. La prioridad declarada es el sustento y la variedad alimentaria del hogar.",
+    "solucion": "Cultivo de diversas especies en huerta y vivero, con venta ocasional de cosechas como habas cuando hay volumen y demanda.",
+    "diferencial": "El productor refiere que las plantas medicinales se mantienen aun cuando no puede dedicar tiempo completo a la tierra y que algunos cultivos se adaptan al páramo; estas apreciaciones no son una evaluación agronómica.",
+    "valor_ambiental": "",
+    "valor_social": "La unidad aporta alimentos para la familia y puede complementar ingresos mediante ventas ocasionales. Ingresos, ahorro y empleo no están cuantificados.",
+    "demostracion": "Registrar cultivos, área o surcos, semilla, fechas, agua, insumos, cosecha, autoconsumo, ventas, precios y destino de residuos. No se presentan registros o soportes."
+  },
+  "f04": {
+    "fortalezas": "• Experiencia familiar de varios años en la finca y participación del productor y su esposa.\n• Diversidad de cultivos alimenticios y presencia de plantas medicinales.\n• El productor reconoce que algunas plantas medicinales se mantienen con menor dedicación.\n• Aprovechamiento referido de residuos vegetales para el ganado o para reincorporarlos al suelo.\n• Conocimiento de compradores locales y posibilidad de comercialización cuando hay cosecha.",
+    "oportunidades": "• Instalar manguera de media pulgada para conectar el tanque y mejorar el riego del vivero.\n• Proteger la huerta frente a perros y gallinas mediante malla y cerramiento dimensionados.\n• Recuperar siembras en surcos y registrar fechas, cosechas y destino de los productos.\n• Mejorar la disponibilidad de semillas mediante identificación de proveedores e intercambio local.\n• Validar compradores y costos de transporte antes de ampliar ventas a la plaza u otras localidades.",
+    "debilidades": "• La huerta está quieta y no se han repuesto las habas tras la cosecha referida hace unos tres meses.\n• La producción se describe como pequeña y variable; no hay registros de área, rendimiento, costos o ingresos.\n• El productor informa que la adquisición de algunas semillas es difícil.\n• Falta manguera para adecuar el riego y la huerta requiere protección.\n• El predio no es propio; el acuerdo de uso y las autorizaciones para inversiones fijas no están precisados.",
+    "amenazas": "• Perros y gallinas dañan la malla o afectan la huerta, según el productor.\n• Los periodos de verano pueden afectar los cultivos; frecuencia y magnitud no están medidas.\n• El traslado a la plaza y los cobros asociados reducen el precio neto recibido.\n• La escasez de semillas de especies menos comunes puede interrumpir la producción.\n• Aplicar materiales de origen o composición no caracterizados puede afectar suelo, agua o inocuidad. Análisis preliminar basado en la entrevista; debe validarse con el productor y con una visita a la unidad."
+  },
+  "f05": [
+    {
+      "actor": "Familia del productor",
+      "perfil": "Consumo del hogar; volumen no informado.",
+      "ubicacion": "Finca La Floresta / La Federación, Tunal Alto.",
+      "necesidad": "Alimentos variados para la familia.",
+      "frecuencia": "Según cosecha.",
+      "criterio": "Disponibilidad y necesidades del hogar.",
+      "canal": "Autoconsumo."
+    },
+    {
+      "actor": "Vecinos y personas de la zona",
+      "perfil": "Compradores conocidos de habas y otros productos; número no informado.",
+      "ubicacion": "Entorno local; ubicación puntual por confirmar.",
+      "necesidad": "Productos frescos cuando hay cosecha.",
+      "frecuencia": "Ocasional, según producción.",
+      "criterio": "Disponibilidad, precio y cantidad acordada.",
+      "canal": "Voz a voz y compra directa."
+    },
+    {
+      "actor": "Personas que pasan por queso",
+      "perfil": "Algunos compradores pasan comprando queso y pueden llevar productos agrícolas.",
+      "ubicacion": "Ruta/localidad por confirmar.",
+      "necesidad": "Habas u otros productos disponibles.",
+      "frecuencia": "Cuando hay cosecha y pasa el comprador.",
+      "criterio": "Cantidad y precio por acordar.",
+      "canal": "Venta directa o a través de la persona que transporta."
+    },
+    {
+      "actor": "Compradores de la plaza",
+      "perfil": "Personas o intermediarios que llevan producto a la plaza; identidad no indicada.",
+      "ubicacion": "Plaza/destino por confirmar.",
+      "necesidad": "Volumen disponible para comercialización.",
+      "frecuencia": "Según cosecha y transporte.",
+      "criterio": "Precio de mercado, transporte y cobros asociados.",
+      "canal": "Entrega directa o con terceros."
+    },
+    {
+      "actor": "Compradores institucionales / negocios",
+      "perfil": "No se mencionan contratos con tiendas, restaurantes o instituciones.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Por confirmar.",
+      "frecuencia": "No informado.",
+      "criterio": "No informado.",
+      "canal": "No reportado."
+    }
+  ],
+  "f06": {
+    "necesidad": "Habas y otros productos de huerta cuando están disponibles; volumen, calidad requerida y preferencias específicas no se documentan.",
+    "como_sabe": "El productor señala que las habas gustan a parte de la clientela y que los compradores conocidos las preguntan cuando salen. No hay encuestas ni registros de pedidos.",
+    "a_quien_afecta": "Vecinos, personas que pasan comprando queso y personas que pueden llevar productos a la plaza. No se precisan nombres ni cantidades de compradores.",
+    "evidencia": "",
+    "oportunidad_organicos": "",
+    "cambio": "",
+    "dificultad": ""
+  },
+  "f07": [
+    {
+      "actor": "Productor, esposa e hijos",
+      "aporta": "Trabajo en vivero, huerta y cosecha según disponibilidad.",
+      "recibe": "Alimentos y posible ingreso complementario.",
+      "trabajo": "Acordar tiempos y distribución de tareas.",
+      "ambiental": "Manejo de agua, suelo y residuos por documentar.",
+      "accion": "Definir labores seguras y registrar actividades."
+    },
+    {
+      "actor": "Vecinos / compradores locales",
+      "aporta": "Demanda local y comentarios sobre los productos.",
+      "recibe": "Hortalizas y habas disponibles.",
+      "trabajo": "Acordar cantidades, fecha y precio.",
+      "ambiental": "Pedidos confirmados pueden reducir pérdidas.",
+      "accion": "Anotar pedidos y ventas."
+    },
+    {
+      "actor": "Personas que compran queso / transportan productos",
+      "aporta": "Acceso a compradores y traslado a plaza.",
+      "recibe": "Producto disponible y pago por definir.",
+      "trabajo": "Precisar comisión, transporte y responsabilidad de entrega.",
+      "ambiental": "Planificar carga y envases reutilizables.",
+      "accion": "Registrar costo y destino de cada entrega."
+    },
+    {
+      "actor": "Padrino / acompañamiento PMAPC",
+      "aporta": "Acompañamiento por validar.",
+      "recibe": "Información para seguimiento.",
+      "trabajo": "Definir alcance y próximos pasos.",
+      "ambiental": "Apoyo potencial en gestión de recursos.",
+      "accion": "Confirmar contacto y compromisos."
+    },
+    {
+      "actor": "Proveedores e intercambios de semilla",
+      "aporta": "Semillas de habas y especies de huerta.",
+      "recibe": "Compra o intercambio por acordar.",
+      "trabajo": "Identificar variedades, disponibilidad y fechas.",
+      "ambiental": "Conservar semillas y diversidad local si es viable.",
+      "accion": "Elaborar lista de especies y fuentes."
+    },
+    {
+      "actor": "Apoyo técnico agropecuario",
+      "aporta": "Orientación sobre suelo, riego, semillas, plagas y materiales de abono.",
+      "recibe": "Mejor manejo y producción.",
+      "trabajo": "Solicitar revisión de la huerta y del vivero.",
+      "ambiental": "Evitar afectaciones por insumos no caracterizados.",
+      "accion": "Gestionar asistencia técnica; no consta realizada."
+    },
+    {
+      "actor": "Titular o administrador del predio",
+      "aporta": "Autorización y condiciones de uso por aclarar.",
+      "recibe": "Mejoras sujetas a acuerdo.",
+      "trabajo": "Acordar permiso para manguera, malla y alambre.",
+      "ambiental": "Evitar obras no autorizadas o que afecten el predio.",
+      "accion": "Confirmar autorización antes de instalar infraestructura."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "Vecinos y compradores conocidos.\nCompradores o transportadores no identificados.",
+    "resultado_ventas": "El productor refiere que algunas personas buscan las habas cuando hay cosecha.\nEl producto puede salir si hay volumen o una persona que lo lleve.",
+    "motivacion_ventas": "Gusto por el producto y disponibilidad local, según relato.\nPrecio de mercado menos transporte y otros cobros.",
+    "evidencia_ventas": "Entrevista; no se aportan registros.\nNo se presentan cuentas ni comprobantes.",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "No reportado.",
+    "resultado_encuesta": "No hay resultados cuantificados.",
+    "motivacion_encuesta": "Por confirmar.",
+    "evidencia_encuesta": "Sin evidencia.",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Voz a voz\nOtras especies / vivero",
+    "quien_otro": "Personas de la zona y compradores que preguntan por el producto.\nNo se especifica venta de plantas medicinales o plántulas.",
+    "resultado_otro": "El productor conoce a algunos clientes por las ventas ocasionales.\nDestino comercial por confirmar; se refiere principalmente a uso familiar y mantenimiento de plantas.",
+    "motivacion_otro": "Recomendación y confianza local.\nPor confirmar.",
+    "evidencia_otro": "Sin lista o captura de pedidos.\nSin evidencia."
+  },
+  "f09": [
+    {
+      "producto": "Habas",
+      "descripcion": "Cultivo por surcos; el productor estima cerca de seis meses de ciclo. La semilla de algunas variedades puede ser difícil de conseguir.",
+      "unidad": "Bulto, libra o arroba; unidad y peso por confirmar.",
+      "insumos": "Semilla, suelo, agua, herramientas; abono/insumos según práctica referida.",
+      "almacenamiento": "Autoconsumo y venta al cosechar; condiciones posteriores por confirmar.",
+      "presentacion": "Bolsitas para pedidos pequeños; costal o lona para mayor volumen.",
+      "diferencial": "Producto conocido por compradores locales; no se reportan atributos certificados."
+    },
+    {
+      "producto": "Papa criolla",
+      "descripcion": "Producción pequeña mencionada en una siembra variada. El productor refiere unas dos arrobas en la ocasión comentada.",
+      "unidad": "Arroba; peso y cantidad por confirmar.",
+      "insumos": "Semilla, suelo, agua y herramientas.",
+      "almacenamiento": "Uso y almacenamiento no descritos.",
+      "presentacion": "Bolsas, costal o lona según cantidad.",
+      "diferencial": "Adaptación local según apreciación del productor."
+    },
+    {
+      "producto": "Cebolla y lechuga",
+      "descripcion": "Siembra en pocos surcos; se mencionan alrededor de 12–20 plantas, sin aclarar cantidad por especie.",
+      "unidad": "Planta, atado o unidad por definir.",
+      "insumos": "Semilla/plántula, suelo, agua y herramientas.",
+      "almacenamiento": "Principalmente huerta familiar; venta por confirmar.",
+      "presentacion": "No caracterizada.",
+      "diferencial": "Producción pequeña para variedad alimentaria."
+    },
+    {
+      "producto": "Cubios",
+      "descripcion": "Especie mencionada en la transcripción como cultivo manejado; confirmar denominación y cantidad.",
+      "unidad": "Unidad o peso por confirmar.",
+      "insumos": "Semilla/material de siembra, suelo, agua y herramientas.",
+      "almacenamiento": "Autoconsumo/venta por precisar.",
+      "presentacion": "No caracterizada.",
+      "diferencial": "Adaptación al entorno según el productor; por validar."
+    },
+    {
+      "producto": "Plantas medicinales y vivero",
+      "descripcion": "El productor refiere que las plantas medicinales se mantienen con menor dedicación; especies, número de plantas y destino comercial no informados.",
+      "unidad": "Plántula, planta o unidad por definir.",
+      "insumos": "Material vegetal, agua y sustrato por caracterizar.",
+      "almacenamiento": "Manejo en vivero; conservación y venta por confirmar.",
+      "presentacion": "No caracterizada.",
+      "diferencial": "Persistencia observada por el productor; sin evaluación técnica."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Planeación y semilla",
+      "unidades": "Área y cantidad no informadas.",
+      "actividad": "Buscar semillas; el productor indica que algunas son difíciles de conseguir. Definir especies y cantidades antes de sembrar.",
+      "tiempo": "Previo a cada cultivo; frecuencia por confirmar."
+    },
+    {
+      "bien": "Preparación del suelo",
+      "unidades": "Surcos; extensión por medir.",
+      "actividad": "Preparar el terreno con azadón. El productor refiere habas como cultivo que, según su conocimiento, contribuye al suelo.",
+      "tiempo": "Antes de siembra."
+    },
+    {
+      "bien": "Siembra",
+      "unidades": "Habas, cebolla, lechuga, papa criolla, cubios y plantas medicinales; cantidad variable.",
+      "actividad": "Sembrar en surcos o en vivero según el cultivo; fechas y densidad no informadas.",
+      "tiempo": "Ciclo de habas referido en unos seis meses; otros ciclos por confirmar."
+    },
+    {
+      "bien": "Manejo y riego",
+      "unidades": "Según número de surcos y plantas.",
+      "actividad": "Cuenta con tanque; solicita una manguera de media pulgada para mejorar la distribución del agua. El agua procede de quebrada, según relato.",
+      "tiempo": "Riego según clima y cultivo; frecuencia no aportada."
+    },
+    {
+      "bien": "Abono y control de plagas",
+      "unidades": "Cantidades no informadas.",
+      "actividad": "Dice que rara vez usa químicos; menciona lombrices, ceniza para babosas y cascarilla/material de galpón como insumos usados ocasionalmente. Validar uso y manejo técnico.",
+      "tiempo": "Por necesidad; dosis y frecuencia por confirmar."
+    },
+    {
+      "bien": "Cosecha y residuos",
+      "unidades": "En una cosecha favorable de habas refiere cerca de tres bultos; otros volúmenes pequeños.",
+      "actividad": "Cosechar cuando el cultivo está listo. Hojas/tallos de habas se destinan al ganado; otros residuos se secan, pican y reincorporan al suelo, según relato.",
+      "tiempo": "Variable; habas cerca de seis meses."
+    },
+    {
+      "bien": "Venta / autoconsumo",
+      "unidades": "Según cosecha y pedidos.",
+      "actividad": "Destinar parte al hogar y vender excedentes; coordinar con vecinos o con personas que llevan producto a la plaza.",
+      "tiempo": "Ocasional; según disponibilidad."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Semillas y material vegetal",
+      "cantidad": "Por especie y siembra; cantidades por definir.",
+      "frecuencia": "Por ciclo.",
+      "proveedor": "Fuentes no identificadas; disponibilidad difícil para algunas variedades.",
+      "toxicidad": "Según especie y tratamiento; por confirmar.",
+      "impacto": "Empaque y transporte.",
+      "manejo": "Registrar origen y conservar en condiciones apropiadas."
+    },
+    {
+      "insumo": "Agua",
+      "cantidad": "De quebrada; cuenta con tanque. Consumo no medido.",
+      "frecuencia": "Según necesidad de cultivo.",
+      "proveedor": "Fuente de quebrada; caudal/derecho de uso por confirmar.",
+      "toxicidad": "No aplica.",
+      "impacto": "Captación, consumo y posible contaminación.",
+      "manejo": "Proteger fuente y registrar riego."
+    },
+    {
+      "insumo": "Manguera de riego",
+      "cantidad": "Media pulgada; un rollo, longitud estimada 60–90 m por confirmar.",
+      "frecuencia": "Inversión inicial y reposición según estado.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "No aplica.",
+      "impacto": "Material plástico y residuos al final de vida.",
+      "manejo": "Medir ruta, proteger de daño y reparar fugas."
+    },
+    {
+      "insumo": "Malla de protección",
+      "cantidad": "Uno o dos rollos; largo, alto y calibre por medir.",
+      "frecuencia": "Inversión para huerta.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "No aplica.",
+      "impacto": "Residuos plásticos y posible desgaste.",
+      "manejo": "Fijación segura y mantenimiento."
+    },
+    {
+      "insumo": "Alambre dulce para cerca eléctrica",
+      "cantidad": "Aproximadamente 200 m referidos; validar tipo y compatibilidad.",
+      "frecuencia": "Instalación / mantenimiento.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Riesgo eléctrico según sistema y montaje.",
+      "impacto": "Material y seguridad de fauna/personas.",
+      "manejo": "Instalación segura por persona competente; señalizar y revisar normatividad aplicable."
+    },
+    {
+      "insumo": "Azadón y herramientas",
+      "cantidad": "Disponibilidad y estado por confirmar.",
+      "frecuencia": "Uso por jornada/cultivo.",
+      "proveedor": "Herramientas de la unidad; origen por confirmar.",
+      "toxicidad": "Riesgo de cortes y golpes.",
+      "impacto": "Desgaste metálico.",
+      "manejo": "Revisar mango, almacenar y usar protección."
+    },
+    {
+      "insumo": "Ceniza, lombrices y cascarilla/material de galpón",
+      "cantidad": "Uso ocasional; cantidades y composición no informadas.",
+      "frecuencia": "Según práctica/siembr a.",
+      "proveedor": "Origen por confirmar.",
+      "toxicidad": "Composición y riesgos no caracterizados.",
+      "impacto": "Puede modificar el suelo o introducir contaminantes.",
+      "manejo": "Consultar asistencia técnica y evitar materiales no caracterizados."
+    },
+    {
+      "insumo": "Bolsas, costal o lona",
+      "cantidad": "Según cosecha y pedido.",
+      "frecuencia": "Por venta.",
+      "proveedor": "Por confirmar.",
+      "toxicidad": "No aplica.",
+      "impacto": "Generación de residuos de empaque.",
+      "manejo": "Reutilizar si están limpios y son aptos para alimentos."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "La huerta está quieta; el productor no ha vuelto a sembrar habas desde la cosecha de hace unos tres meses.",
+    "produccion_maxima": "",
+    "area": "No se informa área de vivero, huerta, número de surcos, densidad ni capacidad máxima.",
+    "limitantes_prod": "",
+    "limitantes_amb": "",
+    "capacidad_instalada": "",
+    "capacidad_utilizada": "",
+    "misma_cantidad": "",
+    "alcanza_demanda": "",
+    "necesidad_sostenible": ""
+  },
+  "f12a": {
+    "estado_agua": "El productor refiere que el agua proviene de quebrada; cuenta con tanque.",
+    "limite_agua": "Caudal, calidad, uso y protección no medidos.",
+    "efecto_agua": "No cuantificado.",
+    "accion_agua": "Medir recorrido, revisar tanque y manguera y proteger la fuente.",
+    "estado_fuentes": "",
+    "limite_fuentes": "",
+    "efecto_fuentes": "",
+    "accion_fuentes": "",
+    "estado_suelo": "Preparación manual con azadón; el productor menciona características de suelo y habas.",
+    "limite_suelo": "Análisis, fertilidad y erosión no informados.",
+    "efecto_suelo": "No determinado.",
+    "accion_suelo": "Caracterizar suelo y registrar manejo.",
+    "estado_pendiente": "",
+    "limite_pendiente": "",
+    "efecto_pendiente": "",
+    "accion_pendiente": "",
+    "estado_clima": "",
+    "limite_clima": "",
+    "efecto_clima": "",
+    "accion_clima": "",
+    "estado_bio": "El productor refiere cultivos que considera adaptados al páramo.",
+    "limite_bio": "Ubicación ambiental precisa y restricciones aplicables por confirmar.",
+    "efecto_bio": "No determinado.",
+    "accion_bio": "Completar visita y consultar lineamientos aplicables al predio.",
+    "estado_insumos": "",
+    "limite_insumos": "",
+    "efecto_insumos": "",
+    "accion_insumos": "",
+    "estado_residuos": "Reincorpora residuos vegetales y menciona ceniza/cascarilla.",
+    "limite_residuos": "Tipo, origen, cantidad y manejo de materiales por precisar.",
+    "efecto_residuos": "No determinado.",
+    "accion_residuos": "Registrar materiales y validarlos con asistencia técnica."
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "movimientos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "cargas": {
+      "si": true,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No se detallan pesos ni métodos.\nNo se precisan medio ni peso.",
+      "mejora": "Usar técnicas de levantamiento, dividir cargas y alternar tareas.\nDefinir peso manejable, transporte y apoyo para cargas."
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No se reporta instalación existente.",
+      "mejora": "Instalar con sistema seguro, señalización y personal competente."
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Productor y familia participante.",
+      "frec": "Antes y después de cada jornada.",
+      "evidencia": "Lista sencilla de revisión."
+    },
+    "2": {
+      "resp": "Productor y esposa.",
+      "frec": "Semanal y tras adecuaciones.",
+      "evidencia": "Registro/fotos."
+    },
+    "3": {
+      "resp": "Productor y familia adulta.",
+      "frec": "Cada jornada.",
+      "evidencia": "Acuerdo familiar."
+    },
+    "4": {
+      "resp": "Productor y familia adulta.",
+      "frec": "Cada cosecha.",
+      "evidencia": "Registro de carga/método."
+    },
+    "5": {
+      "resp": "Productor / asistencia técnica por gestionar.",
+      "frec": "Antes de cada aplicación.",
+      "evidencia": "Etiqueta, ficha o recomendación."
+    },
+    "6": {
+      "resp": "Productor y esposa.",
+      "frec": "Antes de asignar tareas.",
+      "evidencia": "Acuerdo familiar."
+    },
+    "7": {
+      "resp": "Productor / instalador competente.",
+      "frec": "Antes de energizar y revisar periódicamente.",
+      "evidencia": "Ficha técnica y revisión."
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "1": {
+      "aplica": "Sí",
+      "detalles": "Vecinos y compradores conocidos; disponibilidad ocasional.",
+      "frec": "Según cosecha.",
+      "resp": "Productor/familia."
+    },
+    "2": {
+      "aplica": "P/C",
+      "detalles": "No se menciona uso de estos canales.",
+      "frec": "No reportada.",
+      "resp": "Por confirmar."
+    },
+    "3": {
+      "aplica": "P/C",
+      "detalles": "No se menciona uso de estos canales.",
+      "frec": "No reportada.",
+      "resp": "Por confirmar."
+    },
+    "4": {
+      "aplica": "P/C",
+      "detalles": "El producto puede enviarse con otras personas; destino y acuerdo por precisar.\nNo se reportan contratos o ventas a establecimientos.",
+      "frec": "Según volumen.\nNo reportada.",
+      "resp": "Por confirmar.\nPor confirmar."
+    },
+    "5": {
+      "aplica": "P/C",
+      "detalles": "No se reportan contratos o ventas a establecimientos.",
+      "frec": "No reportada.",
+      "resp": "Por confirmar."
+    },
+    "6": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "7": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f14": [
+    {
+      "producto": "Habas",
+      "costo": "No calculado; registrar semilla, preparación, insumos, agua y mano de obra.",
+      "margen": "Por definir.",
+      "pmin": "Por calcular.",
+      "pmercado": "Consulta precios de mercado, según el productor.",
+      "logistica": "Descuenta transporte y otros cobros para llevar a plaza; valor no informado.",
+      "precio": "No informado.",
+      "justificacion": "Busca acercarse al precio de mercado y considerar gastos de salida."
+    },
+    {
+      "producto": "Papa criolla / otros cultivos",
+      "costo": "No informado.",
+      "margen": "Por definir.",
+      "pmin": "Por calcular.",
+      "pmercado": "Por consultar al cosechar.",
+      "logistica": "Por confirmar.",
+      "precio": "No informado.",
+      "justificacion": "Volumen pequeño y ventas ocasionales."
+    },
+    {
+      "producto": "Plantas de vivero / medicinales",
+      "costo": "No se informa venta ni costo.",
+      "margen": "N/A hasta definir oferta.",
+      "pmin": "Por confirmar.",
+      "pmercado": "Por confirmar.",
+      "logistica": "Por confirmar.",
+      "precio": "No informado.",
+      "justificacion": "Destino comercial debe aclararse antes de fijar precio."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Habas",
+      "cantidad": "No regular; productor refiere cosecha aproximada de tres bultos en una ocasión favorable.",
+      "precio": "No informado.",
+      "ingresos": "No calculable.",
+      "pago": "Por confirmar.",
+      "cliente": "Vecinos / compradores que pasan."
+    },
+    {
+      "producto": "Papa criolla, cebolla, lechuga, cubios",
+      "cantidad": "Pequeñas cantidades; última siembra variada no estandarizada.",
+      "precio": "No informado.",
+      "ingresos": "No calculable.",
+      "pago": "Por confirmar.",
+      "cliente": "Autoconsumo y venta ocasional por confirmar."
+    },
+    {
+      "producto": "Plantas medicinales / vivero",
+      "cantidad": "No se informa venta.",
+      "precio": "No informado.",
+      "ingresos": "No proyectado.",
+      "pago": "No informado.",
+      "cliente": "Destino comercial por confirmar."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Avisar cuando haya cosecha, acordar cantidad y precio y solicitar comentarios.",
+      "med": "Voz a voz y contacto directo.",
+      "frec": "Por cosecha / pedido.",
+      "resp": "Productor."
+    },
+    "1": {
+      "est": "Informar disponibilidad y presentación antes de entregar.",
+      "med": "Contacto personal.",
+      "frec": "Cuando visiten o haya producto.",
+      "resp": "Productor/familia."
+    },
+    "2": {
+      "est": "Acordar comisión, transporte, cobros y destino antes de enviar.",
+      "med": "Contacto directo.",
+      "frec": "Cada entrega.",
+      "resp": "Productor / transportador por acordar."
+    },
+    "3": {
+      "est": "Definir especies, tamaños, disponibilidad y precios antes de promocionar.",
+      "med": "Por definir.",
+      "frec": "Según producción.",
+      "resp": "Productor."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Habas / cosecha de huerta",
+      "canal": "Entrega local o mediante comprador que lleva productos a la plaza.",
+      "tiempo": "Por acordar según cosecha y destino.",
+      "transporte": "Medio no precisado; puede usar terceros.",
+      "condicion": "Proteger de humedad, contaminación y aplastamiento.",
+      "capacidad": "Volumen variable; una cosecha se refirió en tres bultos.",
+      "costo": "No informado.",
+      "resp": "Productor / tercero por acordar."
+    },
+    {
+      "prod": "Papa criolla y otros cultivos",
+      "canal": "Compra directa o entrega local, modalidad exacta por confirmar.",
+      "tiempo": "Según pedido.",
+      "transporte": "Por identificar.",
+      "condicion": "Separar producto en buen estado y usar empaque limpio.",
+      "capacidad": "Pequeñas cantidades según relato.",
+      "costo": "No informado.",
+      "resp": "Productor/familia."
+    },
+    {
+      "prod": "Plantas de vivero",
+      "canal": "Venta y entrega no reportadas.",
+      "tiempo": "Por definir.",
+      "transporte": "Por identificar.",
+      "condicion": "Proteger raíces y evitar deshidratación durante traslado.",
+      "capacidad": "Por definir según oferta.",
+      "costo": "No calculado.",
+      "resp": "Productor."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Productor / padrino por validar.",
+      "med": "Ficha física o digital; QR solo si se acuerda.",
+      "frec": "Al actualizar datos.",
+      "evi": "Ficha validada."
+    },
+    "1": {
+      "resp": "Productor.",
+      "med": "Bitácora por cultivo.",
+      "frec": "Cada siembra.",
+      "evi": "Registro y comprobantes disponibles."
+    },
+    "2": {
+      "resp": "Productor.",
+      "med": "Ficha por surco/cultivo.",
+      "frec": "Por labor o aplicación.",
+      "evi": "Bitácora/fotos."
+    },
+    "3": {
+      "resp": "Productor.",
+      "med": "Planilla física o celular.",
+      "frec": "Cada cosecha/venta.",
+      "evi": "Registro y recibos si existen."
+    },
+    "4": {
+      "resp": "Productor.",
+      "med": "Ficha de manejo y fotos.",
+      "frec": "Por cultivo/aplicación.",
+      "evi": "Registro/fotos."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Media pulgada para conectar tanque y mejorar riego del vivero; longitud del rollo referida como 60–90 m, por verificar.",
+      "valunit": "Por cotizar.",
+      "cant": "1 rollo solicitado; confirmar metraje y conexión.",
+      "total": "Por cotizar.",
+      "req": "Medir distancia, presión/flujo, resistencia UV y compatibilidad con instalación existente.",
+      "fuente": "Por definir/gestionar."
+    },
+    {
+      "desc": "Protección frente a perros y gallinas; alto, calibre y longitud por precisar.",
+      "valunit": "Por cotizar.",
+      "cant": "Uno o dos rollos referidos; verificar con medición.",
+      "total": "Por cotizar.",
+      "req": "Definir perímetro, tipo de tejido, postes y fijación segura.",
+      "fuente": "Por definir/gestionar."
+    },
+    {
+      "desc": "El productor refiere cerca de 200 m para poner corriente; especificación y diseño por validar.",
+      "valunit": "Por cotizar.",
+      "cant": "Aprox. 200 m solicitados; verificar trazado.",
+      "total": "Por cotizar.",
+      "req": "Instalación segura y compatible; señalización y revisión por personal competente.",
+      "fuente": "Por definir/gestionar."
+    },
+    {
+      "desc": "Medición de áreas, conexión del tanque y protección de cultivos.",
+      "valunit": "Por cotizar tras diagnóstico.",
+      "cant": "Según visita.",
+      "total": "Por calcular.",
+      "req": "Asegurar autorización del titular del predio y no afectar agua, suelo o tránsito.",
+      "fuente": "Por gestionar."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Compra o consecución de semillas y material vegetal.",
+      "val": "Por confirmar.",
+      "obs": "Especies, proveedor, frecuencia y precio no informados."
+    },
+    {
+      "desc": "Jornadas del productor, esposa e hijos en forma ocasional.",
+      "val": "Por calcular.",
+      "obs": "Horas y valoración del trabajo no aportadas."
+    },
+    {
+      "desc": "Agua de quebrada; tanque existente y manguera solicitada.",
+      "val": "Por confirmar.",
+      "obs": "Consumo, mantenimiento y costos no medidos."
+    },
+    {
+      "desc": "Lombrices, ceniza y cascarilla/material de galpón mencionados.",
+      "val": "Por confirmar.",
+      "obs": "Origen, cantidad, costo y tratamiento por precisar."
+    },
+    {
+      "desc": "Azadón y herramientas de trabajo.",
+      "val": "Por confirmar.",
+      "obs": "Estado, compra/reposición y mantenimiento no informados."
+    },
+    {
+      "desc": "Bolsitas, costal o lona según volumen.",
+      "val": "Por confirmar.",
+      "obs": "Cantidad, costo y reutilización no reportados."
+    },
+    {
+      "desc": "Entrega por el productor o con otras personas; se descuentan transporte y cobros.",
+      "val": "Por confirmar.",
+      "obs": "Destino, tarifa, intermediación y frecuencia por precisar."
+    },
+    {
+      "desc": "Inversión requerida para riego y protección.",
+      "val": "Por cotizar.",
+      "obs": "Especificaciones y cantidades por verificar."
+    },
+    {
+      "desc": "No calculable con información disponible.",
+      "val": "No determinado.",
+      "obs": "Registrar costo por cultivo, área y cosecha, junto con autoconsumo y ventas."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "No cuantificada.",
+      "manejo": "El productor refiere destinarlos al ganado bovino.",
+      "destino": "Alimentación de ganado, según relato.",
+      "resp": "Productor / responsable del ganado."
+    },
+    {
+      "cant": "No cuantificada.",
+      "manejo": "Se dejan secar, se pican y se mezclan nuevamente con el suelo.",
+      "destino": "Suelo de la huerta, según relato.",
+      "resp": "Productor."
+    },
+    {
+      "cant": "Uso y cantidad no informados.",
+      "manejo": "El productor dice que la usa para controlar babosas.",
+      "destino": "Suelo / uso agrícola por validar.",
+      "resp": "Productor / técnico por gestionar."
+    },
+    {
+      "cant": "No cuantificada.",
+      "manejo": "El productor refiere que las lombrices ayudan con el abono.",
+      "destino": "Suelo/vivero, por confirmar.",
+      "resp": "Productor."
+    },
+    {
+      "cant": "Pequeñas cantidades referidas; composición desconocida.",
+      "manejo": "Solicita “puchitos” para abonar.",
+      "destino": "Suelo, solo si se valida.",
+      "resp": "Productor / apoyo técnico."
+    },
+    {
+      "cant": "No se informa volumen.",
+      "manejo": "Usados según cantidad de producto.",
+      "destino": "Reutilización/gestión por definir.",
+      "resp": "Productor."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar eventos, priorizar riego y revisar capacidad del tanque y manguera.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por valorar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Observar drenaje, humedad y daños por especie.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Pendiente de verificación.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Medir trayecto y elegir manguera compatible; prevenir fugas.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Sin línea base.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar especies, fechas de siembra y respuesta a sequía/lluvia.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Sin línea base.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Crear ficha de clima, agua, labores y cosecha por ciclo.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Pendiente.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Completar diagnóstico de sitio y priorizar medidas viables.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Productivo",
+      "riesgo": "Daño de cultivos por perros y gallinas.",
+      "causa": "El productor refiere daños en la malla y presencia de animales.",
+      "consecuencia": "Pérdida de plantas y cosecha.",
+      "nivel": "Por valorar.",
+      "prev": "Dimensionar cerramiento y revisar ingreso de animales.",
+      "resp": ""
+    },
+    {
+      "tipo": "Productivo / climático",
+      "riesgo": "Afectación por verano o falta de riego adecuado.",
+      "causa": "Falta manguera; datos de disponibilidad de agua no medidos.",
+      "consecuencia": "Menor crecimiento o pérdida de cultivos.",
+      "nivel": "Por confirmar.",
+      "prev": "Mejorar riego, priorizar cultivos y monitorear agua.",
+      "resp": ""
+    },
+    {
+      "tipo": "Abastecimiento",
+      "riesgo": "Dificultad para conseguir semilla.",
+      "causa": "Variedades no comunes según relato.",
+      "consecuencia": "Retraso o imposibilidad de sembrar.",
+      "nivel": "Por valorar.",
+      "prev": "Identificar proveedores, reservar semilla e intercambio.",
+      "resp": ""
+    },
+    {
+      "tipo": "Comercial",
+      "riesgo": "Bajo volumen e irregularidad de oferta.",
+      "causa": "Huerta pequeña y temporal; no hay siembra actual.",
+      "consecuencia": "Ingresos ocasionales e incumplimiento de pedidos.",
+      "nivel": "Por confirmar.",
+      "prev": "Ofrecer solo cantidades cosechadas y registrar pedidos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Financiero",
+      "riesgo": "No conocer costo neto ni margen.",
+      "causa": "No hay registro de mano de obra, transporte y cobros.",
+      "consecuencia": "Precio que no cubre costos.",
+      "nivel": "Alta prioridad de análisis.",
+      "prev": "Registrar gastos y precio neto por cultivo.",
+      "resp": ""
+    },
+    {
+      "tipo": "Infraestructura / tenencia",
+      "riesgo": "Invertir en mejoras en un predio no propio.",
+      "causa": "Acuerdo de uso y autorización para obras no precisados.",
+      "consecuencia": "Pérdida de inversión o conflicto sobre instalación.",
+      "nivel": "Por confirmar.",
+      "prev": "Aclarar permiso y condiciones con titular antes de comprar/instalar.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ambiental",
+      "riesgo": "Uso de fuente de quebrada sin caracterización.",
+      "causa": "Caudal, calidad y protección desconocidos.",
+      "consecuencia": "Afectación de agua o interrupción de riego.",
+      "nivel": "Por confirmar.",
+      "prev": "Ubicar fuente, revisar condiciones y evitar contaminación.",
+      "resp": ""
+    },
+    {
+      "tipo": "Insumos / inocuidad",
+      "riesgo": "Aplicar ceniza o cascarilla de origen no identificado.",
+      "causa": "Composición, tratamiento y cantidad desconocidos.",
+      "consecuencia": "Riesgo para suelo, cultivos o inocuidad.",
+      "nivel": "Por valorar.",
+      "prev": "Verificar procedencia y consultar asistencia técnica.",
+      "resp": ""
+    },
+    {
+      "tipo": "Logístico",
+      "riesgo": "Costos y pérdida en transporte a plaza.",
+      "causa": "Medio, distancia y cobros por aclarar.",
+      "consecuencia": "Menor precio neto o daño de cosecha.",
+      "nivel": "Por valorar.",
+      "prev": "Acordar condiciones y registrar entrega.",
+      "resp": ""
+    },
+    {
+      "tipo": "SST",
+      "riesgo": "Cortes, sobreesfuerzo y exposición al sol.",
+      "causa": "Uso de azadón, trabajo manual y exposición exterior.",
+      "consecuencia": "Lesión o afectación de salud.",
+      "nivel": "Por evaluar.",
+      "prev": "Aplicar medidas de SST y asignar labores seguras.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Completar datos de unidad, ubicación, tenencia, participantes y áreas.",
+      "componente": "Estratégico.",
+      "responsable": "Productor / padrino.",
+      "tiempo": "Inicial.",
+      "resultado": "Línea base de la unidad."
+    },
+    {
+      "actividad": "Confirmar autorización de uso para instalar manguera, malla o cerramiento.",
+      "componente": "Tenencia / infraestructura.",
+      "responsable": "Productor / titular del predio.",
+      "tiempo": "Antes de cotizar o instalar.",
+      "resultado": "Mejoras autorizadas."
+    },
+    {
+      "actividad": "Medir trayecto y especificaciones para manguera de media pulgada.",
+      "componente": "Riego.",
+      "responsable": "Productor / apoyo técnico.",
+      "tiempo": "Antes de compra.",
+      "resultado": "Riego funcional del vivero."
+    },
+    {
+      "actividad": "Dimensionar malla y alambre para proteger huerta de animales.",
+      "componente": "Infraestructura/ productivo.",
+      "responsable": "Productor / técnico.",
+      "tiempo": "Antes de nueva siembra.",
+      "resultado": "Área de cultivo protegida."
+    },
+    {
+      "actividad": "Inventariar especies, semilla, surcos, fechas y rendimiento.",
+      "componente": "Productivo.",
+      "responsable": "Productor/familia.",
+      "tiempo": "Previo a reactivar y en cada ciclo.",
+      "resultado": "Producción planificada y medible."
+    },
+    {
+      "actividad": "Consultar disponibilidad de semilla y asistencia sobre suelo/insumos.",
+      "componente": "Técnico/ productivo.",
+      "responsable": "Productor / asistencia por gestionar.",
+      "tiempo": "Antes de próxima siembra.",
+      "resultado": "Insumos identificados y uso más seguro."
+    },
+    {
+      "actividad": "Registrar cosecha, autoconsumo, venta, precio y costos de plaza.",
+      "componente": "Comercial/ financiero.",
+      "responsable": "Productor.",
+      "tiempo": "Cada cosecha/entrega.",
+      "resultado": "Conocer ingreso neto."
+    },
+    {
+      "actividad": "Definir manejo de residuos vegetales y materiales usados como abono.",
+      "componente": "Ambiental.",
+      "responsable": "Productor / apoyo técnico.",
+      "tiempo": "Antes de próximas aplicaciones.",
+      "resultado": "Manejo documentado y seguro."
+    },
+    {
+      "actividad": "Revisar labores y medidas de seguridad para familia participante.",
+      "componente": "SST.",
+      "responsable": "Productor y esposa.",
+      "tiempo": "Antes de cada jornada/siembra.",
+      "resultado": "Tareas organizadas y seguras."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Especie, área/surcos sembrados y número de plantas.",
+      "meta": "Establecer línea base por cultivo.",
+      "frecuencia": "Cada siembra.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Cantidad cosechada, autoconsumo y pérdidas por especie.",
+      "meta": "Registrar todo volumen cosechado; sin fijar meta sin línea base.",
+      "frecuencia": "Cada cosecha.",
+      "fuente": "",
+      "responsable": "Productor/familia."
+    },
+    {
+      "indicador": "Disponibilidad de agua, funcionamiento de tanque y manguera.",
+      "meta": "Medir riego y reparar fugas.",
+      "frecuencia": "Semanal/en temporada seca.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Semillas identificadas y disponibles para el próximo ciclo.",
+      "meta": "Registrar origen y especies prioritarias.",
+      "frecuencia": "Antes de sembrar.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Costo de producción y transporte por cultivo/cosecha.",
+      "meta": "Calcular costo neto con gastos documentados.",
+      "frecuencia": "Cada ciclo/entrega.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Ventas, precio, canal, comprador y pago.",
+      "meta": "Registrar cada venta y el precio recibido neto.",
+      "frecuencia": "Por transacción.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Destino de restos vegetales, ceniza y material de galpón.",
+      "meta": "Caracterizar y documentar manejo.",
+      "frecuencia": "Por aplicación/ciclo.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Daños por perros/gallinas y estado de cerramiento.",
+      "meta": "Definir línea base y revisar protección instalada.",
+      "frecuencia": "Mensual/cada daño.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Lesiones, incidentes y medidas preventivas en labores.",
+      "meta": "Registrar eventos y revisar tareas.",
+      "frecuencia": "Por jornada/evento.",
+      "fuente": "",
+      "responsable": "Productor/familia."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Se usa el nombre Giovanni Susa Torres, confirmado por la usuaria y corregido durante la entrevista. La unidad comprende una huerta y un vivero familiar; se distinguen la producción para el hogar y las ventas ocasionales. No se atribuyen certificaciones orgánicas ni volúmenes de producción no respaldados.\n\nEstado actual: El productor refiere que la huerta está quieta y que hace aproximadamente tres meses obtuvo una cosecha de habas; todavía no ha vuelto a sembrar. Informa ciclos de cerca de seis meses para las habas y producción pequeña y variable en los demás cultivos.\n\nMisión, visión y valores son formulaciones propuestas a partir de la entrevista; deben validarse con el productor.\n\nLa aceptación descrita es cualitativa y se basa en el relato del productor; no acredita volumen, precios sostenidos ni atributos certificados.\n\nLa transcripción no informa área, variedades, calidad, volumen regular, costos, empaque estándar ni condiciones de almacenamiento. No se declara producción orgánica o certificada.\n\nEl proceso se resume a partir de la entrevista. No se describen calendario completo, fertilización con dosis, controles de plagas validados ni registros de producción.\n\n(SG-SST) 12B. ¿Qué riesgos se presentan durante las actividades productivas, comerciales o logísticas? El productor menciona como posibilidades cortes con el azadón, una mala fuerza y exposición al sol; no refiere accidentes ocurridos. La matriz es preliminar y debe verificarse en la unidad. “X” identifica el peligro referido, no un accidente.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se calcula costo, margen o precio unitario; faltan cantidades, rendimiento por cultivo, costos de trabajo, venta y transporte.\n\nNo se proyectan ventas mensuales: la huerta está quieta, no hay series de cosecha ni precios y las ventas dependen de cada cultivo y temporada.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se reporta cadena de frío; la presentación referida para cosechas pequeñas son bolsitas y para volúmenes mayores costal o lona. Confirmar empaque, higiene, transporte y cantidades.\n\nNo se informa uso de QR o plataforma digital. Se propone iniciar con registros sencillos y usar un código solo cuando la información esté comprobada y actualizada.\n\nDurante la entrevista, quien acompaña menciona un rango aproximado de $1.000.000 a $1.500.000 para el impulso; no es presupuesto validado ni asignación confirmada. La compra debe priorizar medidas, compatibilidad, permiso de instalación y cotizaciones.\n\nNo se estima flujo mensual ni utilidad. Registrar siembra, compras, autoconsumo, cosecha, ventas, transporte y cobros de plaza por ciclo.\n\nNo se asignan impactos numéricos sin consumo, medición y método de cálculo.\n\nLa evaluación se deja sin puntajes definitivos hasta verificar condiciones del predio, agua, suelo, especies e insumos.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nDIGITALES\n\n23. ¿Qué riesgos tiene su proyecto y cómo los mitigará? Matriz preliminar de riesgos referidos o previsibles; los niveles deben validarse en el sitio. No es una valoración de SST, agronómica ni ambiental.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Confirmar identificación, datos de contacto, fecha de entrevista y nombre completo del padrino David Prieto.\n• Precisar localidad, vereda, dirección, área y coordenadas de Tunal Alto; confirmar si “La Floresta” y “La Federación” son nombre formal y nombre de uso local de la finca.\n• Confirmar el acuerdo de uso y las autorizaciones para instalar manguera, malla o alambre, dado que el productor indica que la finca no es propia.\n• Inventariar vivero, huerta, especies medicinales y alimenticias; confirmar si la palabra transcrita como “cuyos” corresponde a cubios.\n• Medir área, surcos, número de plantas y situación actual de cada cultivo; precisar fecha y volumen de la última cosecha.\n• Confirmar cantidades y unidades: tres bultos de habas, dos arrobas de papa criolla y 12–20 plantas o matas de cebolla/lechuga; identificar unidad y especie de cada dato.\n• Precisar variedades, proveedores y disponibilidad de semillas; documentar calendarios de siembra y duración de los cultivos distintos a habas.\n• Medir longitud requerida para la manguera de media pulgada; confirmar si el rollo disponible es de 60 o 90 m y revisar conectores/caudal.\n• Medir uno o dos rollos de malla y especificar altura, calibre, postes y cerramiento; verificar el alambre dulce de aproximadamente 200 m y el diseño eléctrico seguro.\n• Identificar fuente, calidad, caudal y condiciones de captación de agua de quebrada; cuantificar riego y estado del tanque.\n• Precisar origen, composición y manejo de ceniza, lombrices, cascarilla/material de galpón; consultar asistencia antes de uso repetido.\n• Confirmar qué residuos de cada cultivo se destinan al ganado y cuáles se pican o reincorporan al suelo; registrar cantidades y manejo sanitario.\n• Precisar compradores, presentación, cantidades, precios, pagos, transporte, tarifas de plaza y frecuencia de venta por especie.\n• Definir si plantas medicinales o productos del vivero se autoconsumen, se usan en el hogar o se comercializan.\n• Revisar riesgos de trabajo en campo: herramientas, sol, cargas, menores participantes, químicos y eventual cerca eléctrica.\n• Consultar las condiciones ambientales aplicables al predio y completar recorrido de agua, suelo, residuos y biodiversidad."
+}

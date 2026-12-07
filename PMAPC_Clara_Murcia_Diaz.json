@@ -1,0 +1,1540 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "Tienda familiar de abarrotes, cigarrería, bebidas y papelería; nombre comercial por confirmar; razón social, registro y nombre comercial: por confirmar.",
+  "productora": "Clara Murcia Díaz",
+  "vereda": "Vereda/centro poblado, dirección y nombre comercial: por confirmar",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "Tienda familiar de abarrotes, cigarrería, bebidas y papelería; nombre comercial por confirmar; razón social, registro y nombre comercial: por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "La entrevista se realiza en un establecimiento de la localidad de Sumapaz, Bogotá D. C.; vereda/centro poblado, dirección exacta, predio y referencia: por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Mantener y fortalecer la tienda familiar ofreciendo productos de abarrotes, cigarrería, bebidas y papelería a la comunidad, con atención amable, surtido útil y manejo ordenado del establecimiento."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "Conservar el legado de la tienda y avanzar hacia un negocio mejor surtido y organizado, que pueda atender de forma sostenible la demanda local y, si se valida su viabilidad, realizar ventas al por mayor."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Continuidad del legado familiar, honestidad al describir el negocio, servicio amable y disposición a mantener la actividad, según lo expresado por la productora."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Disponibilidad de productos de tienda, papelería, bebidas y artículos de cigarrería para personas de la zona que requieren una compra pequeña o un producto faltante, según la descripción de la productora."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Comercialización minorista de productos adquiridos a proveedores o comprados por la productora en Bogotá; no se describe proceso de fabricación.\nAcceso cercano a algunos productos y compra fraccionada, por ejemplo arroz por libra, conforme a lo relatado."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "Legado familiar, conocimiento del establecimiento y atención amable que, según la productora, ayuda a que los clientes regresen."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "La productora separa materiales para reciclaje cuando existe recolección y aprovecha agua lluvia almacenada para lavado; frecuencia, cantidades y destinos deben verificarse."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• La tienda constituye un legado familiar que, según la productora, se ha mantenido por aproximadamente 100 años.\n• La productora conoce el funcionamiento del negocio y manifiesta interés en conservarlo.\n• Atiende directamente y valora el carisma y buen trato como factores para que el cliente regrese.\n• Ofrece variedad de categorías, entre ellas abarrotes, cigarrería, bebidas y papelería.\n• Refiere que recicla y recolecta agua lluvia para labores de limpieza."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Organizar el surtido de acuerdo con registros de demanda, faltantes y compras pequeñas.\n• Evaluar vitrinas exhibidoras y restaurar/pintar la estantería existente, preservando la madera si resulta segura y adecuada.\n• Verificar el requerimiento que la productora atribuye al Hospital y conocer alcance, soporte y plazo.\n• Estudiar la venta al por mayor de manera gradual, solo con validación de clientela, capital y logística.\n• Acordar o confirmar una frecuencia fija de recolección de reciclaje y registrar entregas.\n• Implementar registros sencillos de compras, inventario, ventas, precios, acarreo y desperdicio."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• La productora refiere disminución de ventas y reducción del surtido después de la pandemia; no presenta cifras que permitan cuantificar el cambio.\n• No se aportan registros de ventas, inventario, compras, costos, acarreo o utilidades.\n• El establecimiento depende de una sola persona para su operación, según lo manifestado.\n• No están documentados el nombre comercial, ubicación exacta, datos formales, horarios ni proveedores completos.\n• Las características y costos de vitrinas y arreglos de la estantería no están definidos.\n• La recolección de reciclaje no ha tenido frecuencia regular según la productora."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• La productora percibe que la entrega de mercados y el desplazamiento de habitantes a Bogotá reducen las compras locales; magnitud y causas requieren validación.\n• La falta de surtido puede generar ventas no realizadas cuando el cliente busca un producto que no está disponible.\n• Acarreo, precios de proveedores y costos de abastecimiento podrían afectar el margen; valores no registrados.\n• La demora de la recolección puede saturar el espacio para reciclables y llevar a disponerlos con la basura ordinaria, según relata.\n• La condición de estanterías, vitrinas y circulación debe verificarse; no se describen accidentes dentro de la tienda.\n• La caída relatada desde un árbol ocurrió mientras alimentaba a su loro; no se confirma relación con el trabajo ni con las condiciones del local. Análisis preliminar basado en lo relatado; validar con registros, revisión del punto y verificación del requerimiento atribuido al Hospital."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": "No establecida; se requiere medir espacio de almacenamiento/exhibición, inventario, demanda y recursos para surtido."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Se conserva “Clara Murcia Díaz”, como en la solicitud. La entrevista describe un comercio familiar heredado, no una unidad que elabore los productos que vende. La referencia aproximada a 100 años corresponde a la historia de la tienda familiar; no determina cuánto tiempo lleva la entrevistada como propietaria. Los datos comerciales y financieros no mencionados quedan por confirmar.\n\nNecesidades expresadas: La productora desea mejorar y organizar la estantería de madera, pintarla o restaurarla y contar con vitrinas exhibidoras. Refiere que el Hospital le ha indicado que debe cambiar la estantería; no se aportó requerimiento escrito. Desea surtir mejor y avanzar hacia ventas al por mayor. Cantidades, medidas, costos y condiciones: por confirmar.\n\nMisión, visión y objetivo son propuestas basadas en la entrevista; validar su redacción y alcance con la productora.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nNo se calcula margen porque no hay costos de compra, precios vigentes por presentación, unidades vendidas ni acarreo desagregado.\n\nNo se proyectan ingresos mensuales: la productora no aporta cantidades vendidas, precios, costos o registros de pago.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nNecesidades expresadas o derivadas del diagnóstico preliminar. Cantidades, costos, especificaciones y fuentes deben validarse antes de definir una compra.\n\nLa productora refiere descenso de ventas tras la pandemia, pero no brinda cifras o periodo para reconstruir ingresos y egresos.\n\nNo se atribuyen cantidades, certificaciones, destinos de reciclaje ni procedimientos no documentados en la entrevista.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nDIGITALES\n\n23. ¿Qué riesgos tiene su proyecto y cómo los mitigará?\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Confirmar nombre comercial, razón social si existe, identificación, contacto, vereda/centro poblado y dirección del establecimiento.\n• Precisar cuánto tiempo lleva Clara administrando la tienda; la referencia aproximada a 100 años corresponde a la historia familiar relatada.\n• Identificar formalmente al camión/proveedor denominado “El Libertador”, frecuencia, pedido, facturas, precios y cobro de acarreo.\n• Precisar productos, marcas, presentaciones y cantidades; aclarar la referencia poco inteligible a “botas”.\n• Levantar registros de ventas, inventario, compras, precios, costos, pagos, gastos y productos agotados; comparar la percepción de menor venta con datos disponibles.\n• Confirmar cómo se fijan precios por producto y presentación, incluyendo costo de acarreo y margen.\n• Verificar si la papelería se compra de forma regular en Bogotá, cantidades, proveedores y costo del viaje.\n• Solicitar o confirmar soporte del requerimiento atribuido al Hospital para cambiar la estantería, incluyendo alcance, criterio y plazo.\n• Medir y revisar estabilidad, estado, material y distribución de estantería y vitrinas; precisar cantidad, dimensiones y costos de mejora.\n• Confirmar calendario, ruta, materiales aceptados y destino de reciclaje recogido por el vehículo de la Alcaldía; documentar la interrupción referida.\n• Precisar uso de agua de acueducto y lluvia en el negocio, frecuencia, almacenamiento y volumen; agua de garrafa se reporta para consumo personal.\n• Revisar condiciones de limpieza, circulación, almacenamiento, carga, instalación eléctrica y seguridad mediante visita.\n• Aclarar las circunstancias de la caída relatada desde el árbol y su eventual relación con el trabajo o el establecimiento; no asumir nexo laboral.\n• Confirmar fecha y duración de entrevista, horarios de atención, medios de pago, permisos y requisitos aplicables."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "Tienda familiar de abarrotes, cigarrería, bebidas y papelería; nombre comercial por confirmar; razón social, registro y nombre comercial: por confirmar.",
+    "tipo_actividad": "",
+    "ubicacion": "La entrevista se realiza en un establecimiento de la localidad de Sumapaz, Bogotá D. C.; vereda/centro poblado, dirección exacta, predio y referencia: por confirmar.",
+    "coordenadas": "",
+    "producto_principal": "",
+    "estado_actual": "",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Mantener y fortalecer la tienda familiar ofreciendo productos de abarrotes, cigarrería, bebidas y papelería a la comunidad, con atención amable, surtido útil y manejo ordenado del establecimiento.",
+    "vision": "Conservar el legado de la tienda y avanzar hacia un negocio mejor surtido y organizado, que pueda atender de forma sostenible la demanda local y, si se valida su viabilidad, realizar ventas al por mayor.",
+    "valores": "Continuidad del legado familiar, honestidad al describir el negocio, servicio amable y disposición a mantener la actividad, según lo expresado por la productora."
+  },
+  "f03": {
+    "problema": "Disponibilidad de productos de tienda, papelería, bebidas y artículos de cigarrería para personas de la zona que requieren una compra pequeña o un producto faltante, según la descripción de la productora.",
+    "solucion": "Comercialización minorista de productos adquiridos a proveedores o comprados por la productora en Bogotá; no se describe proceso de fabricación.\nAcceso cercano a algunos productos y compra fraccionada, por ejemplo arroz por libra, conforme a lo relatado.",
+    "diferencial": "Legado familiar, conocimiento del establecimiento y atención amable que, según la productora, ayuda a que los clientes regresen.",
+    "valor_ambiental": "La productora separa materiales para reciclaje cuando existe recolección y aprovecha agua lluvia almacenada para lavado; frecuencia, cantidades y destinos deben verificarse.",
+    "valor_social": "",
+    "demostracion": ""
+  },
+  "f04": {
+    "fortalezas": "• La tienda constituye un legado familiar que, según la productora, se ha mantenido por aproximadamente 100 años.\n• La productora conoce el funcionamiento del negocio y manifiesta interés en conservarlo.\n• Atiende directamente y valora el carisma y buen trato como factores para que el cliente regrese.\n• Ofrece variedad de categorías, entre ellas abarrotes, cigarrería, bebidas y papelería.\n• Refiere que recicla y recolecta agua lluvia para labores de limpieza.",
+    "oportunidades": "• Organizar el surtido de acuerdo con registros de demanda, faltantes y compras pequeñas.\n• Evaluar vitrinas exhibidoras y restaurar/pintar la estantería existente, preservando la madera si resulta segura y adecuada.\n• Verificar el requerimiento que la productora atribuye al Hospital y conocer alcance, soporte y plazo.\n• Estudiar la venta al por mayor de manera gradual, solo con validación de clientela, capital y logística.\n• Acordar o confirmar una frecuencia fija de recolección de reciclaje y registrar entregas.\n• Implementar registros sencillos de compras, inventario, ventas, precios, acarreo y desperdicio.",
+    "debilidades": "• La productora refiere disminución de ventas y reducción del surtido después de la pandemia; no presenta cifras que permitan cuantificar el cambio.\n• No se aportan registros de ventas, inventario, compras, costos, acarreo o utilidades.\n• El establecimiento depende de una sola persona para su operación, según lo manifestado.\n• No están documentados el nombre comercial, ubicación exacta, datos formales, horarios ni proveedores completos.\n• Las características y costos de vitrinas y arreglos de la estantería no están definidos.\n• La recolección de reciclaje no ha tenido frecuencia regular según la productora.",
+    "amenazas": "• La productora percibe que la entrega de mercados y el desplazamiento de habitantes a Bogotá reducen las compras locales; magnitud y causas requieren validación.\n• La falta de surtido puede generar ventas no realizadas cuando el cliente busca un producto que no está disponible.\n• Acarreo, precios de proveedores y costos de abastecimiento podrían afectar el margen; valores no registrados.\n• La demora de la recolección puede saturar el espacio para reciclables y llevar a disponerlos con la basura ordinaria, según relata.\n• La condición de estanterías, vitrinas y circulación debe verificarse; no se describen accidentes dentro de la tienda.\n• La caída relatada desde un árbol ocurrió mientras alimentaba a su loro; no se confirma relación con el trabajo ni con las condiciones del local. Análisis preliminar basado en lo relatado; validar con registros, revisión del punto y verificación del requerimiento atribuido al Hospital."
+  },
+  "f05": [
+    {
+      "actor": "Clientes de la zona",
+      "perfil": "Personas que buscan productos de tienda o artículos faltantes; la productora refiere compras pequeñas y urgentes.",
+      "ubicacion": "Localidad de Sumapaz; vereda/centro poblado por confirmar.",
+      "necesidad": "Acceso cercano a productos de consumo cotidiano.",
+      "frecuencia": "No informada; ventas no registradas.",
+      "criterio": "Disponibilidad, cercanía, cantidad, precio y atención.",
+      "canal": "Compra presencial en la tienda, según entrevista."
+    },
+    {
+      "actor": "Compradores de abarrotes",
+      "perfil": "Personas que compran productos básicos en cantidades pequeñas; menciona arroz por libra.",
+      "ubicacion": "Zona de influencia del establecimiento, por confirmar.",
+      "necesidad": "Adquirir una cantidad puntual o cubrir una necesidad inmediata.",
+      "frecuencia": "Ocasional/no registrada.",
+      "criterio": "Disponibilidad, precio por cantidad y cercanía.",
+      "canal": "Atención directa; canal digital no informado."
+    },
+    {
+      "actor": "Compradores de papelería",
+      "perfil": "Personas que requieren artículos de papelería; surtido y tipos específicos por confirmar.",
+      "ubicacion": "Comunidad cercana; ubicación puntual por confirmar.",
+      "necesidad": "Acceso local a útiles y artículos de papelería.",
+      "frecuencia": "No informada.",
+      "criterio": "Disponibilidad y precio.",
+      "canal": "Compra presencial; pedidos no descritos."
+    },
+    {
+      "actor": "Compradores de cigarrería y bebidas",
+      "perfil": "Personas que compran galletas, bebidas y otros productos de cigarrería mencionados por la productora.",
+      "ubicacion": "Comunidad cercana; destinos no identificados.",
+      "necesidad": "Compra individual de productos de consumo.",
+      "frecuencia": "No cuantificada.",
+      "criterio": "Surtido, disponibilidad, precio y trato.",
+      "canal": "Venta en el punto, según relato."
+    },
+    {
+      "actor": "Proveedores/transportador",
+      "perfil": "El camión denominado “El Libertador” lleva productos de tienda y bebidas, según la productora; ella compra la papelería en Bogotá.",
+      "ubicacion": "Origen del camión y ubicación de proveedores por confirmar.",
+      "necesidad": "Abastecimiento del inventario.",
+      "frecuencia": "Frecuencia no informada.",
+      "criterio": "Precio, surtido, acarreo y disponibilidad.",
+      "canal": "Entrega mediante camión y compra directa en Bogotá; soportes por confirmar."
+    }
+  ],
+  "f06": {
+    "necesidad": "",
+    "como_sabe": "",
+    "a_quien_afecta": "",
+    "evidencia": "",
+    "oportunidad_organicos": "",
+    "cambio": "",
+    "dificultad": ""
+  },
+  "f07": [
+    {
+      "actor": "Productora",
+      "aporta": "Es propietaria y atiende el negocio sola, según entrevista.",
+      "recibe": "Mantener el legado y generar ingresos de la tienda.",
+      "trabajo": "Registrar compras, existencias, ventas, precios y costos.",
+      "ambiental": "Separar reciclables y organizar uso de agua lluvia.",
+      "accion": "Definir prioridades de surtido y mejora física."
+    },
+    {
+      "actor": "Camión “El Libertador”",
+      "aporta": "Transporta productos de tienda y bebidas, según relato.",
+      "recibe": "Venta/relación de abastecimiento; condiciones no informadas.",
+      "trabajo": "Confirmar frecuencia, precios, pedido, acarreo y productos entregados.",
+      "ambiental": "Coordinar embalajes retornables o reciclables cuando aplique.",
+      "accion": "Registrar compras, proveedor y condiciones de entrega."
+    },
+    {
+      "actor": "Proveedores de papelería",
+      "aporta": "La productora viaja a Bogotá para comprar artículos de papelería.",
+      "recibe": "Venta y suministro de mercancías.",
+      "trabajo": "Registrar proveedor, precios, transporte y frecuencia.",
+      "ambiental": "Planear compras agrupadas para evitar traslados innecesarios cuando sea viable.",
+      "accion": "Conservar facturas/soportes y comparar presentaciones."
+    },
+    {
+      "actor": "Clientes locales",
+      "aporta": "Compran productos faltantes, cantidades pequeñas y artículos diversos, según entrevista.",
+      "recibe": "Acceso a bienes de consumo cotidianos.",
+      "trabajo": "Recoger pedidos y comentarios para organizar inventario.",
+      "ambiental": "Facilitar retorno/reciclaje de envases si corresponde.",
+      "accion": "Llevar registro sencillo de ventas y solicitudes no atendidas."
+    },
+    {
+      "actor": "Hospital referido por la productora",
+      "aporta": "La productora indica que le han exigido cambiar la estantería.",
+      "recibe": "Orientación o inspección cuyo alcance no se documenta.",
+      "trabajo": "Solicitar o verificar requerimiento, criterio técnico, plazo y alternativas permitidas.",
+      "ambiental": "Considerar materiales seguros y durables.",
+      "accion": "Conservar soporte de visita/comunicación y plan de adecuación."
+    },
+    {
+      "actor": "Recolección municipal de reciclaje",
+      "aporta": "La productora señala que la volqueta de la Alcaldía recoge material reciclable, pero que no ha pasado en cerca de dos meses.",
+      "recibe": "Retiro de material separado; destino final por confirmar.",
+      "trabajo": "Confirmar calendario, ruta, materiales aceptados y mecanismo de aviso.",
+      "ambiental": "Mantener separación sin acumulación que genere riesgo.",
+      "accion": "Registrar solicitudes y fechas de entrega/recolección."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "Personas que acuden a la tienda.",
+    "resultado_ventas": "La productora refiere compras pequeñas y de productos faltantes; no hay cifras.",
+    "motivacion_ventas": "Cercanía, disponibilidad y atención.",
+    "evidencia_ventas": "Entrevista; contrastar con libro de ventas.",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Consulta sobre productos faltantes\nCompra fraccionada\nServicio y atención\nReciclaje",
+    "quien_otro": "Clientes que preguntan por productos que no encuentran en el surtido.\nCompradores de pequeñas cantidades, como arroz por libra, según relato.\nLa productora manifiesta que el carisma y el buen trato pueden hacer que el cliente vuelva.\nLa productora separa materiales cuando pasa la recolección.",
+    "resultado_otro": "La productora explica que si no hay el artículo, puede no concretarse la compra; frecuencia no registrada.\nNo se aportan cantidades, precios ni frecuencia.\nNo se presentan encuestas o comentarios escritos.\nIndica que el vehículo lleva cerca de dos meses sin pasar y que ha debido disponer material con la basura.",
+    "motivacion_otro": "Disponibilidad y amplitud del surtido.\nAcceso a compras pequeñas.\nAtención amable y satisfacción percibida.\nSeparación para reciclaje; continuidad depende de la ruta.",
+    "evidencia_otro": "Implementar registro de solicitudes y ventas no realizadas.\nValidar con registros por producto y presentación.\nPercepción de la productora; proponer registro voluntario de opiniones.\nRelato de entrevista; confirmar frecuencia y entregas con soporte."
+  },
+  "f09": [
+    {
+      "producto": "Abarrotes / productos de tienda",
+      "descripcion": "Mercancías compradas para reventa; se mencionan productos básicos y arroz vendido por libra. Marcas, referencias y condiciones de almacenamiento por documentar.",
+      "unidad": "Unidad, paquete o libra según producto.",
+      "insumos": "Compra a proveedores; cantidades y costo por confirmar.",
+      "almacenamiento": "Almacenamiento seco, limpio y seguro según etiqueta; condiciones actuales por revisar.",
+      "presentacion": "Empaque original o fraccionamiento en venta; material de empaque por confirmar.",
+      "diferencial": "Venta local de cantidades pequeñas, según relato."
+    },
+    {
+      "producto": "Cigarrería y snacks",
+      "descripcion": "La productora menciona galletas y productos de cigarrería entre los que más vende. Referencias y marcas no especificadas.",
+      "unidad": "Unidad/paquete por confirmar.",
+      "insumos": "Compra de mercancía para reventa.",
+      "almacenamiento": "Conservar según indicaciones de cada producto.",
+      "presentacion": "Empaque original.",
+      "diferencial": "Surtido de consumo frecuente según apreciación de la productora."
+    },
+    {
+      "producto": "Bebidas",
+      "descripcion": "Bebidas adquiridas para reventa; tipo, marca y presentaciones específicas por confirmar.",
+      "unidad": "Unidad/presentación por confirmar.",
+      "insumos": "Proveedor/transportador “El Libertador”, según relato.",
+      "almacenamiento": "Almacenamiento de acuerdo con el producto y la etiqueta; no se reportan equipos.",
+      "presentacion": "Envase/empaque del fabricante.",
+      "diferencial": "No reportado."
+    },
+    {
+      "producto": "Papelería",
+      "descripcion": "Artículos de papelería comprados directamente por la productora en Bogotá; referencias no identificadas.",
+      "unidad": "Unidad/paquete por confirmar.",
+      "insumos": "Compra directa; proveedor, cantidades y costo por confirmar.",
+      "almacenamiento": "Almacenamiento seco y ordenado; espacio por verificar.",
+      "presentacion": "Empaque original/individual.",
+      "diferencial": "Disponibilidad local de artículos, por validar con ventas."
+    },
+    {
+      "producto": "Otros productos mencionados como “botas”",
+      "descripcion": "La transcripción incluye una referencia a “venta de botas” y una frase poco clara sobre “bota que el maíz”; producto exacto por confirmar.",
+      "unidad": "Por confirmar.",
+      "insumos": "Proveedor y costos por confirmar.",
+      "almacenamiento": "Por confirmar.",
+      "presentacion": "Por confirmar.",
+      "diferencial": "No se atribuye un tipo de producto hasta aclarar el audio/transcripción."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Abastecimiento de tienda y bebidas",
+      "unidades": "La productora refiere que el camión “El Libertador” trae los productos generales y bebidas.",
+      "actividad": "Origen, frecuencia, pedido, cantidades, condiciones de entrega y soportes por verificar.",
+      "tiempo": "Por confirmar."
+    },
+    {
+      "bien": "Compra de papelería",
+      "unidades": "La productora viaja a Bogotá y compra directamente artículos de papelería.",
+      "actividad": "Registrar productos, precios, comprobantes, acarreo y frecuencia.",
+      "tiempo": "Por compra; sin periodicidad informada."
+    },
+    {
+      "bien": "Recepción y almacenamiento",
+      "unidades": "El negocio almacena mercancía para vender; distribución, capacidad y condiciones no descritas.",
+      "actividad": "Revisar estantería, limpieza, orden, productos incompatibles y rotación según indicaciones.",
+      "tiempo": "Hasta venta; tiempos por confirmar."
+    },
+    {
+      "bien": "Exhibición y atención",
+      "unidades": "La productora organiza y vende los artículos en la tienda; desea estanterías más bonitas y vitrinas exhibidoras.",
+      "actividad": "Observar el espacio, estado de la estantería, visibilidad, circulación y seguridad.",
+      "tiempo": "Durante horario de atención, por confirmar."
+    },
+    {
+      "bien": "Venta y fijación de precios",
+      "unidades": "Venta directa y fraccionada en algunos productos, según relato. La productora considera costos, acarreo y ganancia.",
+      "actividad": "Registrar precio por artículo y presentación, costo de compra, acarreo y fecha de actualización.",
+      "tiempo": "En cada venta y cambio de precio."
+    },
+    {
+      "bien": "Separación y recolección de residuos",
+      "unidades": "La productora separa reciclables y los entrega cuando pasa el vehículo municipal; refiere pausas de alrededor de dos meses.",
+      "actividad": "Confirmar ruta, calendario y destino; registrar material entregado y disposición cuando no hay recolección.",
+      "tiempo": "Por generación y recolección."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Mercancía de tienda y abarrotes",
+      "cantidad": "Productos de tienda y básicos; arroz por libra mencionado. Cantidades y referencias por establecer.",
+      "frecuencia": "Por compra; frecuencia no reportada.",
+      "proveedor": "Camión “El Liber tador”/proveed or por identificar, según relato.",
+      "toxicidad": "Registrar presentación, cantidad, estado, fecha, precio y vencimiento cuando aplique.",
+      "impacto": "Inventario por medir.",
+      "manejo": "Empaques y residuos por clasificar."
+    },
+    {
+      "insumo": "Galletas y productos de cigarrería",
+      "cantidad": "Categorías señaladas entre los productos de mayor venta. Marcas y referencias por confirmar.",
+      "frecuencia": "Por compra; no registrada.",
+      "proveedor": "Camión “El Liber tador”/proveed or por identificar.",
+      "toxicidad": "Verificar integridad, fechas y condiciones de almacenamiento.",
+      "impacto": "Cantidades no reportadas.",
+      "manejo": "Empaques posconsumo por caracterizar."
+    },
+    {
+      "insumo": "Bebidas",
+      "cantidad": "Se venden bebidas; tipo, presentación y cantidades específicas no informadas.",
+      "frecuencia": "Por compra; frecuencia por confirmar.",
+      "proveedor": "Camión “El Libertador”, según la productora.",
+      "toxicidad": "Revisar estado de envases, fechas e indicaciones de almacenamiento.",
+      "impacto": "Inventario por medir.",
+      "manejo": "Envases para retorno/reciclaje por caracterizar."
+    },
+    {
+      "insumo": "Papelería",
+      "cantidad": "La productora compra directamente los artículos en Bogotá; no detalla cantidad o referencias.",
+      "frecuencia": "Por compra; frecuencia no informada.",
+      "proveedor": "Compra directa en Bogotá; proveedor por identificar.",
+      "toxicidad": "Proteger de humedad y ordenar por tipo.",
+      "impacto": "Cantidades no reportadas.",
+      "manejo": "Empaques de mercancía por clasificar."
+    },
+    {
+      "insumo": "Estantería y vitrinas",
+      "cantidad": "La productora solicita mejor estantería y vitrinas; refiere que el Hospital le pidió cambiar la estantería.",
+      "frecuencia": "Inversión puntual; dimensiones y cantidad por definir.",
+      "proveedor": "Proveedor por identificar.",
+      "toxicidad": "Verificar estabilidad, materiales, limpieza, espacio y requerimiento atribuido al Hospital.",
+      "impacto": "Mobiliario actual y requerido por inventariar.",
+      "manejo": "Reparar/pintar puede prolongar uso si es seguro y permitido."
+    },
+    {
+      "insumo": "Agua y limpieza",
+      "cantidad": "Acueducto, agua de garrafa para consumo personal y agua lluvia en caneca para pisos/baños, según relato.",
+      "frecuencia": "Frecuencia y volumen no informados.",
+      "proveedor": "Acueducto, garrafa y lluvia recolectada.",
+      "toxicidad": "Precisar usos y almacenamiento higiénico; evitar consumo de agua lluvia sin tratamiento.",
+      "impacto": "Caneca existente, capacidad por confirmar.",
+      "manejo": "Uso de lluvia para limpieza referido, volumen no medido."
+    },
+    {
+      "insumo": "Limpieza e higiene",
+      "cantidad": "Productos y cantidades no descritos.",
+      "frecuencia": "Frecuencia no informada.",
+      "proveedor": "Por confirmar.",
+      "toxicidad": "Identificar productos y seguir indicaciones de uso.",
+      "impacto": "Por confirmar.",
+      "manejo": "Envases y aguas de limpieza por caracterizar."
+    },
+    {
+      "insumo": "Empaques y residuos",
+      "cantidad": "La productora recicla cuando hay recolección; si no pasa, refiere que ha debido ponerlos con basura ordinaria.",
+      "frecuencia": "Según generación; no cuantificado.",
+      "proveedor": "Volqueta de la Alcaldía cuando acude; ruta por confirmar.",
+      "toxicidad": "Separar y almacenar temporalmente de forma segura.",
+      "impacto": "Bolsas/reciclables por medir.",
+      "manejo": "Aprovechamiento intermitente según relato."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "",
+    "produccion_maxima": "No establecida; se requiere medir espacio de almacenamiento/exhibición, inventario, demanda y recursos para surtido.",
+    "area": "",
+    "limitantes_prod": "",
+    "limitantes_amb": "",
+    "capacidad_instalada": "",
+    "capacidad_utilizada": "",
+    "misma_cantidad": "",
+    "alcanza_demanda": "",
+    "necesidad_sostenible": ""
+  },
+  "f12a": {
+    "estado_agua": "La productora indica que dispone de acueducto y recolecta lluvia en una caneca para lavar pisos/baños; agua de garrafa para consumo personal.",
+    "limite_agua": "No se informan consumo, capacidad de almacenamiento ni usos diferenciados del negocio.",
+    "efecto_agua": "Consumo y efecto no medidos.",
+    "accion_agua": "Registrar usos/volumen y mantener almacenamiento cubierto y limpio.",
+    "estado_fuentes": "",
+    "limite_fuentes": "",
+    "efecto_fuentes": "",
+    "accion_fuentes": "",
+    "estado_suelo": "",
+    "limite_suelo": "",
+    "efecto_suelo": "",
+    "accion_suelo": "",
+    "estado_pendiente": "",
+    "limite_pendiente": "",
+    "efecto_pendiente": "",
+    "accion_pendiente": "",
+    "estado_clima": "La productora describe el clima como normal y manifiesta que la comunidad está acostumbrada a sus cambios.",
+    "limite_clima": "No se reportan impactos estacionales en ventas o mercancía.",
+    "efecto_clima": "No cuantificado.",
+    "accion_clima": "Registrar novedades que afecten mercancía, acceso o almacenamiento.",
+    "estado_bio": "Actividad comercial en localidad rural de Sumapaz; ubicación precisa por confirmar.",
+    "limite_bio": "No se reportan impactos directos en suelo, agua natural o biodiversidad.",
+    "efecto_bio": "Información insuficiente.",
+    "accion_bio": "Verificar gestión de residuos y condiciones del punto en visita.",
+    "estado_insumos": "",
+    "limite_insumos": "",
+    "efecto_insumos": "",
+    "accion_insumos": "",
+    "estado_residuos": "La productora separa materiales y espera recolección de la Alcaldía.",
+    "limite_residuos": "Volumen, material aceptado y destino final no confirmados.",
+    "efecto_residuos": "Aprovechamiento intermitente referido.",
+    "accion_residuos": "Confirmar calendario y receptor; registrar entregas e interrupciones."
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "movimientos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Productora; entidad competente por confirmar.",
+      "frec": "Antes de cotizar o intervenir el mobiliario.",
+      "evidencia": "Verificar estabilidad, altura, anclaje, estado de madera, circulación y alcance del requerimiento; conservar soporte."
+    },
+    "2": {
+      "resp": "Productora.",
+      "frec": "En revisión participativa, con respeto a su relato.",
+      "evidencia": "Precisar si ocurrió en el predio y si se relacionó con tareas del negocio; no registrar como accidente laboral sin verificación."
+    },
+    "3": {
+      "resp": "Productora.",
+      "frec": "Cada recepción; revisión periódica.",
+      "evidencia": "Observar manipulación, despejar pasillos y evitar sobrecargar estantes."
+    },
+    "4": {
+      "resp": "Productora.",
+      "frec": "Rutina diaria y cuando se requiera.",
+      "evidencia": "Mantener circulación despejada y piso seco; registrar novedades si se identifican."
+    },
+    "5": {
+      "resp": "Productora.",
+      "frec": "Al adquirir/usar productos.",
+      "evidencia": "Identificar etiquetas, dosificación, almacenamiento y separación de mercancías."
+    },
+    "6": {
+      "resp": "Productora; apoyo por gestionar.",
+      "frec": "En diagnóstico inicial y actualización.",
+      "evidencia": "Precisar horario, contacto de emergencia y medidas pertinentes al local."
+    },
+    "7": {
+      "resp": "Productora.",
+      "frec": "Cada compra y venta; consolidación mensual propuesta.",
+      "evidencia": "Registrar compras, ventas, existencias, precios, acarreo y solicitud de productos agotados."
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "P/C",
+      "detalles": "No se mencionan participaciones.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "1": {
+      "aplica": "Sí",
+      "detalles": "La productora describe ventas presenciales de productos faltantes y compras pequeñas.",
+      "frec": "Según demanda; no registrada.",
+      "resp": "Productora."
+    },
+    "2": {
+      "aplica": "P/C",
+      "detalles": "No se informa uso de pedidos digitales o redes.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "3": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "4": {
+      "aplica": "Sí",
+      "detalles": "La productora describe ventas presenciales de productos faltantes y compras pequeñas.",
+      "frec": "Según demanda; no registrada.",
+      "resp": "Productora."
+    },
+    "5": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "6": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "7": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f14": [
+    {
+      "producto": "Abarrotes/prod uctos de tienda",
+      "costo": "No se aportan costos por artículo ni gastos mensuales.",
+      "margen": "No calculado.",
+      "pmin": "Precios vigentes por levantar; frac cionamiento por libra requiere costo equivalente.",
+      "pmercado": "No se aportan referencias comparables.",
+      "logistica": "El acarreo de compr as/proveedores se considera, pero no se cuantifica.",
+      "precio": "Por confirmar.",
+      "justificacion": "Registrar costo de compra, cantidad, merma, acarreo y precio de venta."
+    },
+    {
+      "producto": "Galletas y cigarrería",
+      "costo": "No informado.",
+      "margen": "No calculado.",
+      "pmin": "Por confirmar.",
+      "pmercado": "No se aporta comparación.",
+      "logistica": "Incluido o no en acarreo general: por confirmar.",
+      "precio": "Por confirmar.",
+      "justificacion": "Registrar costo/precio por presentación y rotación."
+    },
+    {
+      "producto": "Bebidas",
+      "costo": "No informado.",
+      "margen": "No calculado.",
+      "pmin": "Por confirmar.",
+      "pmercado": "No se aportan precios de referencia.",
+      "logistica": "Acarreo del camión por distribuir, si existe cobro separado.",
+      "precio": "Por confirmar.",
+      "justificacion": "Comparar costo, precio local y disponibilidad por presentación."
+    },
+    {
+      "producto": "Papelería",
+      "costo": "No informado; compra directa en Bogotá.",
+      "margen": "No calculado.",
+      "pmin": "Por confirmar.",
+      "pmercado": "No se aporta comparación.",
+      "logistica": "Incluir transporte del viaje de abastecimiento cuando sea posible estimarlo.",
+      "precio": "Por confirmar.",
+      "justificacion": "Registrar costo de compra y acarreo asignado."
+    },
+    {
+      "producto": "Vitrinas/estante ría",
+      "costo": "No es producto de venta; inversión por cotizar.",
+      "margen": "No aplica.",
+      "pmin": "Requerimien to atribuido al Hospital y necesidad de exhibición por precisar.",
+      "pmercado": "Solicitar varias cotizaciones comparables.",
+      "logistica": "Instalación/transpor te por confirmar.",
+      "precio": "No aplica.",
+      "justificacion": "Verificar alcance del requerimiento, medidas, material, seguridad y presupuesto antes de adquirir."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Abarrotes y arroz por libra",
+      "cantidad": "No se informa cantidad mensual; la productora menciona ventas pequeñas y fraccionadas.",
+      "precio": "Por confirmar.",
+      "ingresos": "No calculables.",
+      "pago": "No informado.",
+      "cliente": "Clientes locales que requieren productos faltantes."
+    },
+    {
+      "producto": "Galletas/cigarrería",
+      "cantidad": "Categoría descrita como de buena salida, sin unidades registradas.",
+      "precio": "Por confirmar.",
+      "ingresos": "No calculables.",
+      "pago": "No informado.",
+      "cliente": "Compradores de la zona; canal presencial."
+    },
+    {
+      "producto": "Bebidas",
+      "cantidad": "Mencionadas entre productos vendidos; cantidades y referencias no registradas.",
+      "precio": "Por confirmar.",
+      "ingresos": "No calculables.",
+      "pago": "No informado.",
+      "cliente": "Compradores locales."
+    },
+    {
+      "producto": "Papelería",
+      "cantidad": "Categoría disponible; unidades y frecuencia no informadas.",
+      "precio": "Por confirmar.",
+      "ingresos": "No calculables.",
+      "pago": "No informado.",
+      "cliente": "Personas que buscan artículos de papelería en la zona."
+    },
+    {
+      "producto": "Venta mayorista",
+      "cantidad": "Aspiración expresada; no se reporta actividad mayorista actual.",
+      "precio": "Por confirmar.",
+      "ingresos": "No calculables.",
+      "pago": "No informado.",
+      "cliente": "Canal y compradores por identificar."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Mantener atención amable y cercana; registrar productos solicitados que no están disponibles.",
+      "med": "Atención directa; otros medios por confirmar.",
+      "frec": "En cada compra; seguimiento mensual propuesto.",
+      "resp": "Productora."
+    },
+    "1": {
+      "est": "Mantener venta fraccionada cuando sea viable y registrar cantidades/precios.",
+      "med": "Atención presencial.",
+      "frec": "Por compra.",
+      "resp": "Productora."
+    },
+    "2": {
+      "est": "Registrar referencias consultadas y productos más solicitados para programar compras.",
+      "med": "Atención directa.",
+      "frec": "En cada solicitud; consolidación mensual.",
+      "resp": "Productora."
+    },
+    "3": {
+      "est": "Recoger comentarios sobre surtido y trato sin asumir datos de fidelidad existentes.",
+      "med": "Comunicación en la tienda.",
+      "frec": "Mensual propuesto.",
+      "resp": "Productora."
+    },
+    "4": {
+      "est": "Consultar precios comparables y condiciones de abastecimiento, registrando presentación y fecha.",
+      "med": "Comunicación directa.",
+      "frec": "Cuando se actualicen precios o surtido.",
+      "resp": "Productora."
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Productos de tienda y bebidas",
+      "canal": "Compra por cliente en establecimiento; entrega a domicilio no descrita.",
+      "tiempo": "Al momento de la compra.",
+      "transporte": "Retiro en tienda; transporte al cliente por su cuenta, sujeto a confirmar.",
+      "condicion": "Almacenamiento según indicaciones de producto y revisión de estantería.",
+      "capacidad": "Por confirmar.",
+      "costo": "No informado.",
+      "resp": "Productora."
+    },
+    {
+      "prod": "Papelería",
+      "canal": "Compra presencial en el punto; modalidad de entrega no informada.",
+      "tiempo": "Por confirmar.",
+      "transporte": "Traslado desde Bogotá a cargo de la productora en el abastecimiento, según relato.",
+      "condicion": "Proteger de humedad y mantener ordenada.",
+      "capacidad": "Por confirmar.",
+      "costo": "Acarreo no calculado.",
+      "resp": "Productora."
+    },
+    {
+      "prod": "Abastecimiento en camión",
+      "canal": "Productos generales y bebidas llegan en el camión denominado “El Libertador”.",
+      "tiempo": "Frecuencia/tie mpo por confirmar.",
+      "transporte": "Camión del provee dor/transportador por identificar.",
+      "condicion": "Verificar integridad, embalaje y condiciones al recibir.",
+      "capacidad": "Carga no reportada.",
+      "costo": "Costo logístico por confirmar.",
+      "resp": "Proveedor/prod uctora; roles por precisar."
+    },
+    {
+      "prod": "Reciclaje",
+      "canal": "Material separado se entrega cuando llega el vehículo de la Alcaldía.",
+      "tiempo": "Frecuencia variable; no pasó aproxima damente en dos meses, según relato.",
+      "transporte": "Recolección municipal referida; destino final por confirmar.",
+      "condicion": "Mantener material separado y almacenado de forma segura.",
+      "capacidad": "Volumen por medir.",
+      "costo": "No informado.",
+      "resp": "Productora/serv icio municipal; ruta por confirmar."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Productora.",
+      "med": "Cuaderno o planilla física.",
+      "frec": "Cada compra/entrega.",
+      "evi": "Registro y soportes de compra."
+    },
+    "1": {
+      "resp": "Productora.",
+      "med": "Cuaderno/planilla.",
+      "frec": "Cada recepción y revisión semanal propuesta.",
+      "evi": "Registro de invent ario/faltantes."
+    },
+    "2": {
+      "resp": "Productora.",
+      "med": "Libro de ventas sencillo.",
+      "frec": "Cada venta; consolidación mensual.",
+      "evi": "Registro comercial."
+    },
+    "3": {
+      "resp": "Productora.",
+      "med": "Planilla de costos.",
+      "frec": "Cada compra/viaje.",
+      "evi": "Soportes y registro de gastos."
+    },
+    "4": {
+      "resp": "Productora.",
+      "med": "Archivo físico/digital.",
+      "frec": "Al recibir comunica ciones/visitas.",
+      "evi": "Acta, concepto o comunicación."
+    }
+  },
+  "f16": [
+    {
+      "desc": "La productora desea mejorar y organizar la estantería de madera; refiere exigencia de cambio por parte del Hospital, sin soporte presentado.",
+      "valunit": "Por cotizar.",
+      "cant": "Mobiliario actual a inventariar; can tidad/dimensio nes por confirmar.",
+      "total": "Por cotizar.",
+      "req": "Verificar requisito, estado, estabilidad, material aceptable, medidas, anclaje y limpieza antes de definir si se restaura o reemplaza.",
+      "fuente": "Recursos propios/apoyo por confirmar."
+    },
+    {
+      "desc": "Necesidad expresada para mejorar exhibición y presentación.",
+      "valunit": "Por cotizar.",
+      "cant": "Cantidad, dimensiones y ubicación por confirmar.",
+      "total": "Por cotizar.",
+      "req": "Revisar visibilidad, seguridad, estabilidad, facilidad de limpieza y espacio de circulación.",
+      "fuente": "Por gestionar/confirmar."
+    },
+    {
+      "desc": "La productora considera que podría conservarse la madera con arreglos y pintura.",
+      "valunit": "Por cotizar.",
+      "cant": "Por confirmar tras revisión del mobiliario.",
+      "total": "Por cotizar.",
+      "req": "Verificar estado estructural y compatibilidad con cualquier requerimiento sanitario/técnico.",
+      "fuente": "Por confirmar."
+    },
+    {
+      "desc": "Desea tener mayor surtido y contempla mayorista; no hay inventario o capital reportado.",
+      "valunit": "Por confirmar.",
+      "cant": "Definir a partir del registro de demanda y rotación.",
+      "total": "Por confirmar.",
+      "req": "Calcular capital de trabajo, espacio, riesgos de vencimiento y demanda antes de ampliar.",
+      "fuente": "Recursos propios/apoyo por confirmar."
+    },
+    {
+      "desc": "No se describen registros de inventario, ventas o costos; herramienta sencilla propuesta.",
+      "valunit": "Bajo costo/por definir.",
+      "cant": "Una libreta o planilla.",
+      "total": "Por definir.",
+      "req": "Debe permitir registrar compras, ventas, precios, existencias y transporte.",
+      "fuente": "Recursos propios o acompañamiento por gestionar."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Abarrotes, cigarrería, bebidas y papelería; valores y cantidades no aportados.",
+      "val": "Por confirmar.",
+      "obs": "Registrar costo y cantidad por presentación/producto."
+    },
+    {
+      "desc": "Productos generales llegan en camión; papelería se compra en Bogotá.",
+      "val": "Por confirmar.",
+      "obs": "Separar transporte/costo de cada vía de abastecimiento."
+    },
+    {
+      "desc": "Agua de acueducto; consumo/gasto comercial no especificado. Energía no descrita.",
+      "val": "Por confirmar.",
+      "obs": "Consultar recibos y establecer proporción atribuible a la tienda."
+    },
+    {
+      "desc": "Mejora/restauración solicitada; inversión puntual por cotizar.",
+      "val": "Por cotizar.",
+      "obs": "Medir, validar requerimiento del Hospital y comparar alternativas."
+    },
+    {
+      "desc": "Productos y gastos no detallados.",
+      "val": "Por confirmar.",
+      "obs": "Identificar insumos y frecuencia de reposición."
+    },
+    {
+      "desc": "No se informan vencimientos, daños o robos.",
+      "val": "Por confirmar.",
+      "obs": "Registrar pérdidas y causa cuando se presenten; no estimar sin datos."
+    },
+    {
+      "desc": "No se reportan costos; interrupción del servicio puede afectar almacenamiento.",
+      "val": "Por confirmar.",
+      "obs": "Confirmar servicio y necesidades de bolsas/espacio."
+    },
+    {
+      "desc": "No hay datos para calcular costos totales, costo unitario o margen.",
+      "val": "No determinado.",
+      "obs": "Registrar compras, acarreo, servicios, mermas y ventas por producto."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "Empaques de productos de tienda, bebidas y papelería; tipo y cantidad no especificados.",
+      "manejo": "No cuantificado.",
+      "destino": "Reciclaje municipal cuando pase, según relato; destino final por confirmar.",
+      "resp": "Productora."
+    },
+    {
+      "cant": "La productora separa y espera la volqueta; refiere cerca de dos meses sin recolección.",
+      "manejo": "No cuantificado.",
+      "destino": "Recolección municipal por confirmar.",
+      "resp": "Productora/servi cio de recolección."
+    },
+    {
+      "cant": "Cuando no llega el servicio de reciclaje, la productora refiere disponer el material con la basura.",
+      "manejo": "No cuantificado.",
+      "destino": "Recolección ordinaria; confirmar.",
+      "resp": "Productora."
+    },
+    {
+      "cant": "Mobiliario existente; la productora propone arreglarlo y pintarlo, si es viable.",
+      "manejo": "Cantidad y estado por evaluar.",
+      "destino": "Reuso en la tienda si resulta seguro; materiales retirados a caracterizar.",
+      "resp": "Productora/prov eedor por gestionar."
+    },
+    {
+      "cant": "La productora recolecta lluvia en una caneca y la usa para pisos/baños; otras personas también la aprovechan.",
+      "manejo": "Volumen no medido.",
+      "destino": "Uso para limpieza, según relato.",
+      "resp": "Productora/com unidad."
+    },
+    {
+      "cant": "No se describen consumos o prácticas de ahorro.",
+      "manejo": "No informado.",
+      "destino": "Servicio eléctrico; por confirmar.",
+      "resp": "Productora."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "No se identifica afectación en la entrevista; impacto futuro no caracterizado.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar si lluvias intensas, vientos u otros eventos afectan acceso, local o mercancía.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "No se reportan cortes; continuidad y almacenamiento no verificados.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Precisar usos, proteger el recipiente y registrar interrupciones si ocurren.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "No se describen pérdidas por calor/humedad.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Revisar características de los productos, ventilación y protección frente a humedad.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Frecuencia, demoras y afectación por clima no informadas.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar demoras, faltantes o cambios de ruta; planear inventario básico.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Riesgos de derrame, contaminación o acumulación no caracterizados.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Mantener recipiente estable/cubierto y coordinar retiro periódico de reciclables.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Comercial/de manda",
+      "riesgo": "La productora percibe reducción de compras locales y menor venta tras la pandemia.",
+      "causa": "Mercados entregados y viajes de compra a Bogotá, según percepción; sin datos de ventas.",
+      "consecuencia": "Menores ingresos o rotación; magnitud por establecer.",
+      "nivel": "Por caracterizar.",
+      "prev": "Registrar ventas, solicitudes y faltantes; revisar surtido.",
+      "resp": ""
+    },
+    {
+      "tipo": "Inventario/a bastecimient o",
+      "riesgo": "La productora indica que el surtido se redujo; proveedor y entregas de mercancía no documentados.",
+      "causa": "Falta de registros de existencias y dependencia de camión/proveedores.",
+      "consecuencia": "Agotamientos o capital inmovilizado; no cuantificado.",
+      "nivel": "Por confirmar.",
+      "prev": "Registrar compras, existencias y productos agotados.",
+      "resp": ""
+    },
+    {
+      "tipo": "Financiero/pr ecios",
+      "riesgo": "No se aportan precios, costos o márgenes; se consideran costos y acarreo al vender.",
+      "causa": "Sin registros por producto o presentación.",
+      "consecuencia": "No es posible estimar rentabilidad ni proyectar ingresos.",
+      "nivel": "Incertidumbre alta.",
+      "prev": "Registrar compras, acarreo, precio de venta y unidades.",
+      "resp": ""
+    },
+    {
+      "tipo": "Logística",
+      "riesgo": "Mercancía general llega con camión “El Libertador”; papelería se compra en Bogotá.",
+      "causa": "Frecuencia, ruta y gastos no informados.",
+      "consecuencia": "Faltantes, retrasos o costos variables.",
+      "nivel": "Por confirmar.",
+      "prev": "Documentar entrega/viaje y costo.",
+      "resp": ""
+    },
+    {
+      "tipo": "Infraestructu ra/seguridad",
+      "riesgo": "Estantería requiere mejora según productora; vitrinas solicitadas y Hospital habría pedido cambio.",
+      "causa": "No hay inspección ni documento aportado.",
+      "consecuencia": "Riesgo de exhibición inadecuada o incumplimiento de requerimiento; por evaluar.",
+      "nivel": "Por valorar.",
+      "prev": "Verificar estabilidad, alcance del requerimiento y alternativas.",
+      "resp": ""
+    },
+    {
+      "tipo": "Seguridad y salud",
+      "riesgo": "Se relata caída desde árbol al alimentar loro; no se confirma nexo laboral. Condiciones del local sin revisar.",
+      "causa": "No se reportan accidentes dentro de la tienda; evaluación no realizada.",
+      "consecuencia": "Peligros de circulación, carga o estanterías por identificar.",
+      "nivel": "Por caracterizar.",
+      "prev": "Aclarar contexto y revisar condiciones reales del punto.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ambiental/re siduos",
+      "riesgo": "Separación de reciclables interrumpida por ausencia de recolección durante cerca de dos meses, según relato.",
+      "causa": "Calendario y destino no confirmados.",
+      "consecuencia": "Acumulación o disposición junto con basura ordinaria.",
+      "nivel": "Por confirmar.",
+      "prev": "Confirmar servicio, materiales y frecuencia; registrar.",
+      "resp": ""
+    },
+    {
+      "tipo": "Digital/traza bilidad",
+      "riesgo": "No se describen redes, códigos QR o registros digitales.",
+      "causa": "No se informa canal digital.",
+      "consecuencia": "Sin información de ventas/stock para seguimiento.",
+      "nivel": "Por confirmar.",
+      "prev": "Comenzar con registro físico; valorar opción digital sencilla si es útil.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Confirmar ubicación, datos y nombre comercial",
+      "componente": "Comercial/orga nizativo.",
+      "responsable": "Productora.",
+      "tiempo": "Diagnóstico inicial.",
+      "resultado": "Ficha de identidad completa."
+    },
+    {
+      "actividad": "Registrar compras, ventas y faltantes",
+      "componente": "Comercial/fina nciero.",
+      "responsable": "Productora.",
+      "tiempo": "Desde la próxima compra y venta; revisión mensual.",
+      "resultado": "Línea base de productos, precios, rotación y costos."
+    },
+    {
+      "actividad": "Verificar exigencia sobre estantería",
+      "componente": "Infraestructura /organizativo.",
+      "responsable": "Productora; Hospital/entidad por confirmar.",
+      "tiempo": "Antes de cotizar o intervenir.",
+      "resultado": "Alcance, plazo y criterios identificados."
+    },
+    {
+      "actividad": "Medir y cotizar estantería/vitrinas",
+      "componente": "Infraestructura /comercial.",
+      "responsable": "Productora/provee dor.",
+      "tiempo": "Después de verificar requerimiento.",
+      "resultado": "Alternativa segura y acorde con la necesidad."
+    },
+    {
+      "actividad": "Revisar posible mayorista de manera gradual",
+      "componente": "Comercial/fina nciero.",
+      "responsable": "Productora.",
+      "tiempo": "Tras disponer de datos iniciales de ventas y costos.",
+      "resultado": "Decisión sustentada de ampliar o mantener surtido."
+    },
+    {
+      "actividad": "Confirmar ruta y frecuencia de reciclaje",
+      "componente": "Ambiental.",
+      "responsable": "Productora/servici o municipal.",
+      "tiempo": "En siguiente contacto y cada recolección.",
+      "resultado": "Frecuencia y destino documentados."
+    },
+    {
+      "actividad": "Revisar agua, limpieza y condiciones de seguridad",
+      "componente": "Ambiental/segu ridad y salud.",
+      "responsable": "Productora/acomp añamiento por gestionar.",
+      "tiempo": "Visita inicial y seguimiento.",
+      "resultado": "Usos de agua, estanterías, circulación y limpieza caracterizados."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Productos vendidos y valor por producto/presentación.",
+      "meta": "Establecer línea base el primer mes de registro.",
+      "frecuencia": "Mensual propuesta.",
+      "fuente": "",
+      "responsable": "Productora."
+    },
+    {
+      "indicador": "Existencias, productos agotados y rotación.",
+      "meta": "Contar inventario inicial; meta por definir tras observar demanda.",
+      "frecuencia": "Semanal/mensual propuesta.",
+      "fuente": "",
+      "responsable": "Productora."
+    },
+    {
+      "indicador": "Costo de compra, acarreo, precio y margen estimable.",
+      "meta": "Sin dato inicial; recopilar soportes.",
+      "frecuencia": "Por compra y mensual.",
+      "fuente": "",
+      "responsable": "Productora."
+    },
+    {
+      "indicador": "Estado, orden y disponibilidad de estanterías/vitrinas.",
+      "meta": "Verificar mobiliario actual.",
+      "frecuencia": "Inicial y después de mejora.",
+      "fuente": "",
+      "responsable": "Productora/proveed or."
+    },
+    {
+      "indicador": "Condiciones de circulación, estabilidad de estantes y manejo de cargas.",
+      "meta": "Por valorar en visita; no se reportan incidentes del establecimiento.",
+      "frecuencia": "Inicial y periódica.",
+      "fuente": "",
+      "responsable": "Productora."
+    },
+    {
+      "indicador": "Material reciclable separado y entregado; uso de agua lluvia para limpieza.",
+      "meta": "Sin cantidades/frecuencia documentadas.",
+      "frecuencia": "Por entrega y mensual propuesta.",
+      "fuente": "",
+      "responsable": "Productora."
+    },
+    {
+      "indicador": "Entregas del camión y viajes para comprar papelería.",
+      "meta": "Frecuencia y costo por recopilar.",
+      "frecuencia": "Por compra/viaje.",
+      "fuente": "",
+      "responsable": "Productora."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Se conserva “Clara Murcia Díaz”, como en la solicitud. La entrevista describe un comercio familiar heredado, no una unidad que elabore los productos que vende. La referencia aproximada a 100 años corresponde a la historia de la tienda familiar; no determina cuánto tiempo lleva la entrevistada como propietaria. Los datos comerciales y financieros no mencionados quedan por confirmar.\n\nNecesidades expresadas: La productora desea mejorar y organizar la estantería de madera, pintarla o restaurarla y contar con vitrinas exhibidoras. Refiere que el Hospital le ha indicado que debe cambiar la estantería; no se aportó requerimiento escrito. Desea surtir mejor y avanzar hacia ventas al por mayor. Cantidades, medidas, costos y condiciones: por confirmar.\n\nMisión, visión y objetivo son propuestas basadas en la entrevista; validar su redacción y alcance con la productora.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nNo se calcula margen porque no hay costos de compra, precios vigentes por presentación, unidades vendidas ni acarreo desagregado.\n\nNo se proyectan ingresos mensuales: la productora no aporta cantidades vendidas, precios, costos o registros de pago.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nNecesidades expresadas o derivadas del diagnóstico preliminar. Cantidades, costos, especificaciones y fuentes deben validarse antes de definir una compra.\n\nLa productora refiere descenso de ventas tras la pandemia, pero no brinda cifras o periodo para reconstruir ingresos y egresos.\n\nNo se atribuyen cantidades, certificaciones, destinos de reciclaje ni procedimientos no documentados en la entrevista.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nDIGITALES\n\n23. ¿Qué riesgos tiene su proyecto y cómo los mitigará?\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Confirmar nombre comercial, razón social si existe, identificación, contacto, vereda/centro poblado y dirección del establecimiento.\n• Precisar cuánto tiempo lleva Clara administrando la tienda; la referencia aproximada a 100 años corresponde a la historia familiar relatada.\n• Identificar formalmente al camión/proveedor denominado “El Libertador”, frecuencia, pedido, facturas, precios y cobro de acarreo.\n• Precisar productos, marcas, presentaciones y cantidades; aclarar la referencia poco inteligible a “botas”.\n• Levantar registros de ventas, inventario, compras, precios, costos, pagos, gastos y productos agotados; comparar la percepción de menor venta con datos disponibles.\n• Confirmar cómo se fijan precios por producto y presentación, incluyendo costo de acarreo y margen.\n• Verificar si la papelería se compra de forma regular en Bogotá, cantidades, proveedores y costo del viaje.\n• Solicitar o confirmar soporte del requerimiento atribuido al Hospital para cambiar la estantería, incluyendo alcance, criterio y plazo.\n• Medir y revisar estabilidad, estado, material y distribución de estantería y vitrinas; precisar cantidad, dimensiones y costos de mejora.\n• Confirmar calendario, ruta, materiales aceptados y destino de reciclaje recogido por el vehículo de la Alcaldía; documentar la interrupción referida.\n• Precisar uso de agua de acueducto y lluvia en el negocio, frecuencia, almacenamiento y volumen; agua de garrafa se reporta para consumo personal.\n• Revisar condiciones de limpieza, circulación, almacenamiento, carga, instalación eléctrica y seguridad mediante visita.\n• Aclarar las circunstancias de la caída relatada desde el árbol y su eventual relación con el trabajo o el establecimiento; no asumir nexo laboral.\n• Confirmar fecha y duración de entrevista, horarios de atención, medios de pago, permisos y requisitos aplicables."
+}

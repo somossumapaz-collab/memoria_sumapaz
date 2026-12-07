@@ -1,0 +1,1563 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "Al preguntar por la unidad responde «Camila Delgado»; nombre o sentido por ratificar, sin asumir que es la hija. Idea de yogur con mora de la finca; no actividad comercial iniciada.",
+  "productora": "Custodia Delgado",
+  "vereda": "Vereda Santo Domingo - Sumapaz",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "Al preguntar por la unidad responde «Camila Delgado»; nombre o sentido por ratificar, sin asumir que es la hija. Idea de yogur con mora de la finca; no actividad comercial iniciada."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Vereda Santo Domingo, Sumapaz; refiere haber nacido y vivido toda la vida allí. Nombre del predio, dirección, área, coordenadas y soporte de tenencia no informados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Explorar con su hija la elaboración de yogur con mora, aprovechando recursos de la finca y conocimientos domésticos, antes de definir proceso, costos y venta. Síntesis para validar con ambas."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "Quiere comenzar y conocer cómo les iría; no fija plazo, tamaño o meta comercial. Se propone validar primero recursos, producto y mercado, sin atribuir un negocio consolidado."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Colaboración entre madre e hija, aprendizaje e iniciativa familiar. Formulación por validar; no hay declaración formal ni organización empresarial documentada."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Posible oferta de yogur con mora a partir de recursos de finca. No se identifican problema de compradores, demanda, segmento o necesidad de consumo comprobados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Preparación de yogur con apoyo de la hija, usando mora de finca y leche cuya disponibilidad debe medirse. Han preparado para el hogar; formulación, porciones, proceso y conservación comerciales sin definir."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "Uso de mora presente en finca y conocimientos de la hija. Son recursos de la idea, no atributos de calidad certificada, superioridad, inocuidad o precio diferencial demostrado."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "No se caracteriza manejo de agua, energía, suelo, residuos o biodiversidad. Disponibilidad de mora/leche no demuestra por sí sola sostenibilidad o circularidad."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": "Trabajo proyectado entre madre e hija para iniciar un emprendimiento. No hay empleos, salarios, ventas o ingreso familiar adicional cuantificados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": "Completar entrevista con ambas; definir producto/proceso e inventario real, medir costos, consultar posibles compradores y documentar pruebas pertinentes antes de comprometer venta."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• Interés de madre e hija en comenzar y experiencia doméstica de yogur.\n• La hija refiere aprendizaje escolar en elaboración de yogur.\n• Mora en finca y leche para autoconsumo según relato.\n• Dispone de contacto por WhatsApp/internet, aunque irregular."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Adaptar la entrevista y completar insumos con la hija.\n• Precisar cantina de veinte litros y envases antes de cotizar.\n• Validar producto, costos y compradores potenciales.\n• Revisar disponibilidad de leche y mora por temporada antes de proyectar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• No ha iniciado ventas ni conoce precio, demanda o costo comercial.\n• Proceso, conservación, equipos e insumos sin descripción suficiente.\n• Litros de leche, inventario animal y oferta de fruta sin medir.\n• Recursos limitados; gastos de internet dificultan invertir en la idea."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• Conexión irregular dificulta completar información y coordinar apoyo.\n• Vacas secando y cambios de disponibilidad de leche sin calendario.\n• Compra de elementos sin definir uso, cantidades o proceso.\n• Proyectar ventas o producción sin validar recursos y demanda. La experiencia de autoconsumo no equivale a validación comercial. No se inventan plagas, eventos climáticos, accidentes, certificaciones o pérdidas que el fragmento no relata."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "No se ha consultado a compradores. Preferencias, presentación, sabor, volumen, conservación y disposición a pagar deben investigarse como parte de la idea."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": "No hay ventas, pedidos, comentarios de compradores o prueba de mercado descritos. La preparación doméstica no permite afirmar aceptación comercial."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": "Por identificar. No se nombran vecinos compradores, tiendas, asociaciones o contratos. Se propone definir y consultar segmentos con la productora y su hija."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": "No aporta tarifa, costo, ingreso, margen o volumen de venta. Se menciona dificultad para disponer de recursos después de instalar internet, sin montos."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": "No ha emprendido comercialmente y la entrevista original se orientaba a negocios ya activos. Falta completar proceso, insumos y disponibilidad con la hija; conectividad irregular."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": "Sin clientes, pedidos, precio, ingresos o frecuencia de venta. No se deduce demanda a partir de preparar para el hogar."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Entrevista 37 de Impulsos 2026. Nombre: Custodia Delgado, como mensaje y archivo. La productora aclara que es una idea, sin ventas. El profesional propone nueva entrevista adaptada a esa etapa. No se identifica formalmente en el fragmento ni consta autorización de grabación; datos por verificar.\n\nNecesidades declaradas: Una cantina lechera de 20 L por el momento, tras mencionar 15/20 L y aceptar 20 L; envases plásticos para empacar, cantidad y capacidad sin dato. Otros insumos pendientes de consultar con su hija y enviar por audio/WhatsApp. No se informa presupuesto, cotización o entrega aprobada.\n\nLa entrevista está incompleta para la etapa de idea y se prevé ampliarla. Todos los formatos se diligencian con la información disponible; datos comerciales, técnicos y ambientales ausentes quedan por confirmar.\n\nNo se transforma la intención de iniciar en demanda comprobada. Registro, permisos, condiciones del producto y responsabilidades requieren verificación, sin afirmar existencia o ausencia de documentación no preguntada.\n\nNo hay clientes fijos, recomendaciones, reservas o contratos acreditados. La validación es una tarea propuesta para la siguiente etapa, no un resultado ya obtenido.\n\nLa secuencia anterior es una ruta propuesta de caracterización; no un procedimiento de fabricación ejecutado o validado. No se fijan parámetros técnicos sin datos.\n\nNo se atribuye una capacidad de veinte litros a partir de la cantina. Tampoco se asignan leche diaria, animales productivos, unidades de yogur, ventas o utilidades inexistentes en el fragmento.\n\nP/C = por confirmar. Matriz prospectiva para una idea: no se identifican peligros evaluados, accidentes, enfermedades o uso de EPP en el fragmento. Las tareas deberán definirse antes de valorar exposición y controles.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hija; no corresponden a actividad comercial iniciada ni a compromisos ejecutados.\n\nCostear materia prima, ingredientes que se confirmen, trabajo, agua, energía, limpieza, envase, conservación, pérdidas y entrega real. No hay montos para calcular punto de equilibrio o rentabilidad.\n\nNo se asigna cuota mensual, ingreso o margen a la idea. Definir presentación, rendimiento, demanda y ciclo antes de proyectar. La disponibilidad de leche de autoconsumo no demuestra excedente para comercializar.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hija; no corresponden a actividad comercial iniciada ni a compromisos ejecutados.\n\nNo se acredita nevera, cadena de frío, vehículo, ruta o entrega comercial. WhatsApp es medio actual de contacto con el profesional; no se da por probado como canal de venta.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hija; no corresponden a actividad comercial iniciada ni a compromisos ejecutados.\n\nNo se informa cuaderno, Excel, contabilidad o QR existentes. No se afirma que lleve cuentas de memoria. La trazabilidad digital es una opción a validar cuando se defina proceso y operación.\n\nLa lista inicial no es un kit completo de fabricación. No se definen tres compras distintas si la productora solo nombra cantina y envases; lo demás queda pendiente de su hija.\n\nAño, inicio y movimientos por confirmar. No se inventan ingresos mensuales o pagos de impulso. El autoconsumo no se registra como venta comercial; internet del hogar no se convierte en gasto exclusivo de yogur sin criterio acordado.\n\nNo se extrapolan huellas a partir de una cantina de 20 L ni de una referencia no confirmada de dos vacas. Sin calificación ambiental numérica en el fragmento.\n\nNo se atribuye compostaje, reciclaje, reúso de agua, suero o aprovechamiento de fruta como práctica realizada. Las acciones de esta matriz son propuestas sujetas a definición del proceso.\n\nLa presencia de leche y mora no certifica producción regenerativa, calidad, cumplimiento o ausencia de impacto. No se asigna puntaje ambiental a datos ausentes.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hija; no corresponden a actividad comercial iniciada ni a compromisos ejecutados.\n\nLa conectividad irregular sí está relatada; no es prueba de afectación climática o pérdida productiva. No se incorporan riego, motobomba, tanque o cerramiento como pedidos realizados.\n\nAnálisis prospectivo para la etapa de idea: prioridades de revisión propuestas; probabilidad, severidad y controles pendientes de evaluación. No se presentan riesgos hipotéticos como accidentes, pérdidas o problemas ya ocurridos.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hija; no corresponden a actividad comercial iniciada ni a compromisos ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hija; no corresponden a actividad comercial iniciada ni a compromisos ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Custodia Delgado como mensaje y archivo, entrevista n.º 37. Cédula, edad, contacto, fecha exacta, nivel, monto y alcance del impulso por confirmar; repetición de nombre en diálogo imprecisa.\n• Vereda Santo Domingo, Sumapaz; refiere nacimiento/vida en la finca. Nombre del predio, dirección, área, coordenadas y tenencia no aportados.\n• Al preguntar nombre de unidad responde «Camila Delgado»; ratificar si es nombre comercial u otra referencia. No sustituye el nombre de Custodia ni permite identificar automáticamente a la hija.\n• El profesional no se identifica formalmente en el fragmento; en despedida ella lo llama «señor Cristóbal», sin verificación. No consta solicitud/respuesta de autorización de grabación en este fragmento.\n• Idea de yogur con mora de finca, sin emprendimiento comercial iniciado. Han preparado para la casa; declara que nunca han vendido y comenzarían desde cero. Pollos se mencionan como alternativa pensada, no línea activa.\n• La hija ayudaría y aprendió a elaborar yogur en el colegio; se menciona Ximena, identidad por ratificar. Estudia por internet. Edad, roles, dedicación, pagos y conocimientos específicos por precisar.\n• Leche y cuajada para autoconsumo; queso en otros momentos. Vacas secando y otras próximas sin censo, litros o fechas. Referencia inicial del profesional a dos vacas sin confirmación inequívoca de total/en ordeño.\n• Mora en finca, sin cantidad, cosecha, temporada, manejo o precio. No se presume excedente de fruta/leche, producción orgánica o materia prima gratuita.\n• No ventas, clientes, pedidos, tarifa, ingreso, costos o utilidad comerciales informados. Preparación doméstica no es validación de mercado. Sin segmentos de compradores identificados.\n• Declara que nunca ha recibido impulso y es primer contacto de apoyo. No se preguntan/concluyen registro, permiso o certificación; no marcar automáticamente sí o no.\n• Una cantina lechera de 20 L por el momento, tras mencionar 15/20 L y aceptar 20. Material, cierre, dimensiones, compatibilidad, limpieza, precio y flete por definir. No capacidad productiva de veinte litros.\n• Tarritos/envases plásticos para empacar; cantidad, capacidad, cierre, material y precio pendientes. No tres compras cerradas: otros insumos se consultarán con la hija y se enviarán por audio.\n• El profesional propone reformular entrevista para idea y volver a contactar. No se ha recibido en este fragmento el audio complementario ni una lista técnica completa.\n• Recepción solo por WhatsApp/internet; línea telefónica normal no funciona y conexión irregular. Instalar internet compite con recursos para emprender, sin monto o presupuesto cuantificados.\n• Receta, ingredientes restantes, proceso, equipo existente, lugar, temperaturas, tiempos, conservación, vida útil y rendimiento pendientes de definir con apoyo competente. No se inventa dotación adicional.\n• Fuente/calidad de agua, energía, limpieza, residuos, envases, suelo, biodiversidad y clima sin caracterización. No se atribuyen compostaje, reciclaje, tanques, protección de fuentes o reúso.\n• No hay puntaje ambiental, huellas, accidentes, enfermedades laborales o uso de EPP informados. Matrices de riesgos y acciones son prospectivas y deben validarse después de definir tareas.\n• Sin calendario o proyección comercial anual. Autoconsumo no se registra como venta ni costo del internet doméstico como gasto exclusivo de yogur. No hay presupuesto o kit completo aprobados."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "Al preguntar por la unidad responde «Camila Delgado»; nombre o sentido por ratificar, sin asumir que es la hija. Idea de yogur con mora de la finca; no actividad comercial iniciada.",
+    "tipo_actividad": "",
+    "ubicacion": "Vereda Santo Domingo, Sumapaz; refiere haber nacido y vivido toda la vida allí. Nombre del predio, dirección, área, coordenadas y soporte de tenencia no informados.",
+    "coordenadas": "",
+    "producto_principal": "",
+    "estado_actual": "",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Explorar con su hija la elaboración de yogur con mora, aprovechando recursos de la finca y conocimientos domésticos, antes de definir proceso, costos y venta. Síntesis para validar con ambas.",
+    "vision": "Quiere comenzar y conocer cómo les iría; no fija plazo, tamaño o meta comercial. Se propone validar primero recursos, producto y mercado, sin atribuir un negocio consolidado.",
+    "valores": "Colaboración entre madre e hija, aprendizaje e iniciativa familiar. Formulación por validar; no hay declaración formal ni organización empresarial documentada."
+  },
+  "f03": {
+    "problema": "Posible oferta de yogur con mora a partir de recursos de finca. No se identifican problema de compradores, demanda, segmento o necesidad de consumo comprobados.",
+    "solucion": "Preparación de yogur con apoyo de la hija, usando mora de finca y leche cuya disponibilidad debe medirse. Han preparado para el hogar; formulación, porciones, proceso y conservación comerciales sin definir.",
+    "diferencial": "Uso de mora presente en finca y conocimientos de la hija. Son recursos de la idea, no atributos de calidad certificada, superioridad, inocuidad o precio diferencial demostrado.",
+    "valor_ambiental": "No se caracteriza manejo de agua, energía, suelo, residuos o biodiversidad. Disponibilidad de mora/leche no demuestra por sí sola sostenibilidad o circularidad.",
+    "valor_social": "Trabajo proyectado entre madre e hija para iniciar un emprendimiento. No hay empleos, salarios, ventas o ingreso familiar adicional cuantificados.",
+    "demostracion": "Completar entrevista con ambas; definir producto/proceso e inventario real, medir costos, consultar posibles compradores y documentar pruebas pertinentes antes de comprometer venta."
+  },
+  "f04": {
+    "fortalezas": "• Interés de madre e hija en comenzar y experiencia doméstica de yogur.\n• La hija refiere aprendizaje escolar en elaboración de yogur.\n• Mora en finca y leche para autoconsumo según relato.\n• Dispone de contacto por WhatsApp/internet, aunque irregular.",
+    "oportunidades": "• Adaptar la entrevista y completar insumos con la hija.\n• Precisar cantina de veinte litros y envases antes de cotizar.\n• Validar producto, costos y compradores potenciales.\n• Revisar disponibilidad de leche y mora por temporada antes de proyectar.",
+    "debilidades": "• No ha iniciado ventas ni conoce precio, demanda o costo comercial.\n• Proceso, conservación, equipos e insumos sin descripción suficiente.\n• Litros de leche, inventario animal y oferta de fruta sin medir.\n• Recursos limitados; gastos de internet dificultan invertir en la idea.",
+    "amenazas": "• Conexión irregular dificulta completar información y coordinar apoyo.\n• Vacas secando y cambios de disponibilidad de leche sin calendario.\n• Compra de elementos sin definir uso, cantidades o proceso.\n• Proyectar ventas o producción sin validar recursos y demanda. La experiencia de autoconsumo no equivale a validación comercial. No se inventan plagas, eventos climáticos, accidentes, certificaciones o pérdidas que el fragmento no relata."
+  },
+  "f05": [
+    {
+      "actor": "Clientes actuales",
+      "perfil": "No existen ventas iniciadas según declaración.",
+      "ubicacion": "No aplica a operación actual.",
+      "necesidad": "No caracterizada.",
+      "frecuencia": "Sin frecuencia comercial.",
+      "criterio": "Sin criterios registrados.",
+      "canal": "No hay canal de venta utilizado."
+    },
+    {
+      "actor": "Compradores potenciales",
+      "perfil": "Segmento por identificar y consultar.",
+      "ubicacion": "Ubicación por validar, sin mercado definido.",
+      "necesidad": "Necesidad, presentación y cantidad por consultar.",
+      "frecuencia": "Por validar.",
+      "criterio": "Precio, gusto y requisitos por explorar.",
+      "canal": "Medio futuro por acordar."
+    },
+    {
+      "actor": "Consumidor del hogar",
+      "perfil": "Ha preparado yogur para la casa.",
+      "ubicacion": "Hogar de la productora.",
+      "necesidad": "Autoconsumo; cantidad sin dato.",
+      "frecuencia": "Sin frecuencia informada.",
+      "criterio": "No sustituye criterio de comprador.",
+      "canal": "Consumo doméstico, no venta."
+    },
+    {
+      "actor": "Familia como apoyo",
+      "perfil": "Hija con conocimientos de elaboración.",
+      "ubicacion": "Finca, dirección sin dato.",
+      "necesidad": "Ayudar a definir producto e insumos.",
+      "frecuencia": "Por acordar.",
+      "criterio": "No se presume compra de familiares.",
+      "canal": "Apoyo proyectado, no canal comercial."
+    },
+    {
+      "actor": "Otros segmentos",
+      "perfil": "No identificados en el fragmento.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Por consultar.",
+      "frecuencia": "Por confirmar.",
+      "criterio": "Por confirmar.",
+      "canal": "No se inventan compradores institucionales o externos."
+    }
+  ],
+  "f06": {
+    "necesidad": "No se ha consultado a compradores. Preferencias, presentación, sabor, volumen, conservación y disposición a pagar deben investigarse como parte de la idea.",
+    "como_sabe": "No hay ventas, pedidos, comentarios de compradores o prueba de mercado descritos. La preparación doméstica no permite afirmar aceptación comercial.",
+    "a_quien_afecta": "Por identificar. No se nombran vecinos compradores, tiendas, asociaciones o contratos. Se propone definir y consultar segmentos con la productora y su hija.",
+    "evidencia": "No aporta tarifa, costo, ingreso, margen o volumen de venta. Se menciona dificultad para disponer de recursos después de instalar internet, sin montos.",
+    "oportunidad_organicos": "",
+    "cambio": "",
+    "dificultad": "No ha emprendido comercialmente y la entrevista original se orientaba a negocios ya activos. Falta completar proceso, insumos y disponibilidad con la hija; conectividad irregular."
+  },
+  "f07": [
+    {
+      "actor": "Custodia Delgado",
+      "aporta": "Conocimiento de finca e intención de emprender.",
+      "recibe": "Beneficio futuro sin cuantificar.",
+      "trabajo": "Definir información y decisiones.",
+      "ambiental": "Manejo de recursos aún no caracterizado.",
+      "accion": "Completar entrevista y validar plan."
+    },
+    {
+      "actor": "Hija por identificar plenamente",
+      "aporta": "Aprendió elaboración de yogur en colegio.",
+      "recibe": "Participación y condiciones por acordar.",
+      "trabajo": "Precisar proceso, equipos e insumos.",
+      "ambiental": "Consumos y residuos por identificar.",
+      "accion": "Consultar y enviar audio de necesidades."
+    },
+    {
+      "actor": "Profesional / equipo de apoyo",
+      "aporta": "Propone entrevista adaptada y recibir novedades por WhatsApp.",
+      "recibe": "Datos para evaluar apoyo.",
+      "trabajo": "No hay dotación o monto aprobados.",
+      "ambiental": "Revisión futura por acordar.",
+      "accion": "Recontactar y validar fichas."
+    },
+    {
+      "actor": "Proveedores potenciales",
+      "aporta": "Cantina, envases y ficha de productos pertinentes.",
+      "recibe": "Información y eventual pago.",
+      "trabajo": "Sin cotización, acuerdo o visita.",
+      "ambiental": "Materiales y residuos por evaluar.",
+      "accion": "Cotizar solo con necesidad definida."
+    },
+    {
+      "actor": "Posibles compradores",
+      "aporta": "Información de preferencia y demanda potencial.",
+      "recibe": "Producto futuro, si se valida.",
+      "trabajo": "Consulta de mercado por gestionar.",
+      "ambiental": "Empaque/entrega por consultar.",
+      "accion": "Validar interés sin atribuir ventas."
+    },
+    {
+      "actor": "Conectividad / contacto",
+      "aporta": "WhatsApp como medio disponible; no línea normal.",
+      "recibe": "Costo no cuantificado.",
+      "trabajo": "Acordar audio y horario con señal.",
+      "ambiental": "Sin relación ambiental medida.",
+      "accion": "Guardar datos y completar contacto."
+    },
+    {
+      "actor": "Apoyo técnico pertinente",
+      "aporta": "Revisión de proceso, recursos, conservación y costos.",
+      "recibe": "Condiciones por definir.",
+      "trabajo": "Sin asistencia técnica acreditada.",
+      "ambiental": "Agua, energía, limpieza y residuos por caracterizar.",
+      "accion": "Validar viabilidad antes de producción comercial."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "No aplica a operación actual.",
+    "resultado_ventas": "Declara no haber vendido.",
+    "motivacion_ventas": "No hay comprador evaluado.",
+    "evidencia_ventas": "Declaración de la entrevista.",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Experiencia doméstica\nAprendizaje de la hija\nPrueba de mercado propuesta\nConsulta de viabilidad propuesta",
+    "quien_otro": "Hogar.\nColegio según relato.\nSegmentos por definir.\nProductora e hija / apoyo competente.",
+    "resultado_otro": "Ha preparado yogur para la casa.\nSabe elaborar yogur; conocimientos por precisar.\nAún no realizada en lo informado.\nCompletar información antes de comercializar.",
+    "motivacion_otro": "Autoconsumo, sin evaluación comercial.\nBase para explorar idea.\nInterés, presentación y precio por explorar.\nRecursos y proceso posibles.",
+    "evidencia_otro": "Relato; no muestra, registro o ensayo anexados.\nNo certificado, proceso o ficha aportados.\nRegistro por generar si se acuerda.\nEntrevista complementaria y fichas por generar."
+  },
+  "f09": [
+    {
+      "producto": "Yogur con mora proyectado",
+      "descripcion": "Idea a partir de preparaciones domésticas; receta, proceso y tamaño sin definir.",
+      "unidad": "Presentación y contenido por validar.",
+      "insumos": "Leche y mora relatadas; otros insumos pendientes de la hija.",
+      "almacenamiento": "Conservación y equipos sin inventario.",
+      "presentacion": "Envases plásticos solicitados, capacidad/cierre sin dato.",
+      "diferencial": "Recursos de finca y aprendizaje familiar, sin atributo certificado."
+    },
+    {
+      "producto": "Leche de autoconsumo",
+      "descripcion": "Vacas secando y otras próximas según relato; litros y calendario sin dato.",
+      "unidad": "Litros por medir.",
+      "insumos": "Manejo animal no descrito.",
+      "almacenamiento": "Extracción, calidad y almacenamiento sin caracterizar.",
+      "presentacion": "Uso doméstico, no venta informada.",
+      "diferencial": "Disponibilidad potencial, no excedente comercial demostrado."
+    },
+    {
+      "producto": "Cuajada / queso domésticos",
+      "descripcion": "Refiere cuajada de autoconsumo y queso en otros momentos.",
+      "unidad": "Cantidad/frecuencia por confirmar.",
+      "insumos": "Leche; demás sin detalle.",
+      "almacenamiento": "Proceso y conservación no descritos.",
+      "presentacion": "No se ofrece como línea comercial definida.",
+      "diferencial": "Experiencia doméstica, sin venta acreditada."
+    },
+    {
+      "producto": "Mora de finca",
+      "descripcion": "Fruta presente en predio, sin cosecha, calidad o estacionalidad cuantificadas.",
+      "unidad": "Cantidad por medir.",
+      "insumos": "Cultivo/manejo no caracterizados.",
+      "almacenamiento": "Recolección y guarda sin dato.",
+      "presentacion": "Recurso de la idea, no producto comercial validado.",
+      "diferencial": "No se atribuye producción orgánica o calidad superior."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Definición de idea",
+      "unidades": "Sin lote comercial.",
+      "actividad": "1. Madre e hija piensan elaborar yogur con mora. Se ha preparado para el hogar; no existe proceso comercial descrito. Completar alcance de la idea con ambas.",
+      "tiempo": "Por acordar."
+    },
+    {
+      "bien": "Recursos / materia prima",
+      "unidades": "Leche y mora sin cantidades.",
+      "actividad": "2. Medir disponibilidad real y separar autoconsumo de posible excedente. Vacas en secado/otras próximas no permiten fijar litros o calendario.",
+      "tiempo": "Sin periodicidad validada."
+    },
+    {
+      "bien": "Proceso por caracterizar",
+      "unidades": "Receta y equipo pendientes.",
+      "actividad": "3. La hija aportaría conocimiento escolar. Identificar etapas, condiciones, insumos y equipos con apoyo competente; no se añaden cultivo, azúcar, tiempos o temperaturas por suposición.",
+      "tiempo": "No informado."
+    },
+    {
+      "bien": "Envase / conservación",
+      "unidades": "Cantidad y tamaño sin dato.",
+      "actividad": "4. Definir presentación y condiciones de empaque, limpieza, conservación y vida útil antes de venta. Cantina de 20 L es recipiente solicitado, no tamaño de lote.",
+      "tiempo": "No informado."
+    },
+    {
+      "bien": "Validación propuesta",
+      "unidades": "Sin compradores identificados.",
+      "actividad": "5. Consultar mercado, costear y verificar recursos/proceso antes de comprometer producción o venta. No hay pedidos o distribución actuales.",
+      "tiempo": "Por acordar."
+    },
+    {
+      "bien": "Agua / residuos",
+      "unidades": "Sin corrientes cuantificadas.",
+      "actividad": "6. Caracterizar usos de agua, energía, limpieza, envases y residuos si se implementa la idea. No se atribuye manejo actual no descrito.",
+      "tiempo": "Por acordar."
+    },
+    {
+      "bien": "Seguimiento de entrevista",
+      "unidades": "Contacto por WhatsApp.",
+      "actividad": "7. Productora consultará otros insumos con hija y enviará audio. Profesional reformulará la entrevista y volverá a contactar; información complementaria aún no incorporada.",
+      "tiempo": "Sin fecha cumplida acreditada."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Leche",
+      "cantidad": "Litros y excedente comercial sin dato.",
+      "frecuencia": "Según disponibilidad por medir.",
+      "proveedor": "Finca según relato.",
+      "toxicidad": "Calidad por verificar.",
+      "impacto": "Agua, manejo y residuos por caracterizar.",
+      "manejo": "Registrar origen, uso doméstico y calidad."
+    },
+    {
+      "insumo": "Mora",
+      "cantidad": "Cantidad y temporada sin dato.",
+      "frecuencia": "Por confirmar.",
+      "proveedor": "Presente en finca.",
+      "toxicidad": "Manejo por revisar.",
+      "impacto": "Recolección y sobrantes potenciales.",
+      "manejo": "Caracterizar disponibilidad y manejo."
+    },
+    {
+      "insumo": "Otros ingredientes",
+      "cantidad": "Pendientes de consulta con hija.",
+      "frecuencia": "Por definir.",
+      "proveedor": "Por identificar.",
+      "toxicidad": "Según producto.",
+      "impacto": "Empaques y sobrantes por evaluar.",
+      "manejo": "Definir ficha y proceso antes de comprar."
+    },
+    {
+      "insumo": "Cantina lechera",
+      "cantidad": "Una de 20 L por el momento.",
+      "frecuencia": "Dotación inicial solicitada.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según material/uso.",
+      "impacto": "Limpieza, vida útil y lavado.",
+      "manejo": "Verificar uso, material, cierre y compatibilidad."
+    },
+    {
+      "insumo": "Envases plásticos",
+      "cantidad": "Tarritos para empacar; cantidad y volumen pendientes.",
+      "frecuencia": "Por definir.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según ficha/uso.",
+      "impacto": "Residuos y limpieza por evaluar.",
+      "manejo": "Precisar presentación, cierre y manejo pertinente."
+    },
+    {
+      "insumo": "Agua / energía / limpieza",
+      "cantidad": "No caracterizados en el fragmento.",
+      "frecuencia": "Por confirmar.",
+      "proveedor": "Origen y servicios por identificar.",
+      "toxicidad": "Según calidad/producto.",
+      "impacto": "Consumo y efluentes por medir.",
+      "manejo": "Inventariar usos y condiciones reales."
+    },
+    {
+      "insumo": "Equipos / conservación",
+      "cantidad": "Inventario de cocina/equipos sin descripción.",
+      "frecuencia": "Por definir.",
+      "proveedor": "Por identificar.",
+      "toxicidad": "Según equipo.",
+      "impacto": "Energía, mantenimiento y residuos.",
+      "manejo": "Revisar necesidad real con hija/apoyo competente."
+    },
+    {
+      "insumo": "Trabajo / conectividad",
+      "cantidad": "Madre e hija proyectadas; internet de casa.",
+      "frecuencia": "Por acordar.",
+      "proveedor": "Hogar / servicio sin identificar.",
+      "toxicidad": "No aplica / tarea por evaluar.",
+      "impacto": "Consumos sin medición.",
+      "manejo": "Precisar funciones, costos y contacto."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "",
+    "produccion_maxima": "",
+    "area": "",
+    "limitantes_prod": "",
+    "limitantes_amb": "",
+    "capacidad_instalada": "",
+    "capacidad_utilizada": "",
+    "misma_cantidad": "",
+    "alcanza_demanda": "Sin clientes, pedidos, precio, ingresos o frecuencia de venta. No se deduce demanda a partir de preparar para el hogar.",
+    "necesidad_sostenible": ""
+  },
+  "f12a": {
+    "estado_agua": "No identifica origen, cantidad o calidad.",
+    "limite_agua": "Sin línea base.",
+    "efecto_agua": "No determinado.",
+    "accion_agua": "Caracterizar suministro antes de dimensionar.",
+    "estado_fuentes": "",
+    "limite_fuentes": "",
+    "efecto_fuentes": "",
+    "accion_fuentes": "",
+    "estado_suelo": "No caracterizados.",
+    "limite_suelo": "Sin área, prácticas o inventario.",
+    "efecto_suelo": "No determinado.",
+    "accion_suelo": "Levantar información pertinente.",
+    "estado_pendiente": "",
+    "limite_pendiente": "",
+    "efecto_pendiente": "",
+    "accion_pendiente": "",
+    "estado_clima": "No relata eventos o pérdidas climáticas.",
+    "limite_clima": "Sin datos de amenazas o estacionalidad.",
+    "efecto_clima": "No determinado.",
+    "accion_clima": "Consultar entorno en entrevista complementaria.",
+    "estado_bio": "",
+    "limite_bio": "",
+    "efecto_bio": "",
+    "accion_bio": "",
+    "estado_insumos": "",
+    "limite_insumos": "",
+    "efecto_insumos": "",
+    "accion_insumos": "",
+    "estado_residuos": "Proceso doméstico sin corrientes descritas.",
+    "limite_residuos": "Sin cantidades o rutas.",
+    "efecto_residuos": "No determinado.",
+    "accion_residuos": "Identificar corrientes cuando se precise proceso."
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Vacas referidas, labores personales sin detalle.",
+      "mejora": "Precisar tareas y exposición real."
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No describe calentamiento, equipo o procedimiento.",
+      "mejora": "Evaluar solo tras definir proceso."
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Sin inventario de maquinaria o ruido.",
+      "mejora": "Identificar equipo real si se implementa."
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No se detallan tareas o tiempos.",
+      "mejora": "Observar proceso propuesto antes de valorar."
+    },
+    "movimientos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Cantina de 20 L solicitada; carga real sin dato.",
+      "mejora": "Evaluar manipulación, recorridos y ayudas."
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Espacio productivo sin descripción.",
+      "mejora": "Revisar superficie, acceso y distribución."
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Productora / hija / apoyo competente.",
+      "frec": "Durante diseño.",
+      "evidencia": "Mapa de tareas / ficha."
+    },
+    "2": {
+      "resp": "Productora / hija / apoyo.",
+      "frec": "Antes de prueba pertinente.",
+      "evidencia": "Ficha / evaluación."
+    },
+    "3": {
+      "resp": "Productora / hija / apoyo competente.",
+      "frec": "Antes de comprar/usar.",
+      "evidencia": "Inventario / fichas."
+    },
+    "4": {
+      "resp": "Responsables por acordar / apoyo.",
+      "frec": "Antes de definir operación.",
+      "evidencia": "Observación / acuerdos."
+    },
+    "5": {
+      "resp": "Productora / hija / apoyo competente.",
+      "frec": "Durante diseño y cambios.",
+      "evidencia": "Evaluación / lista."
+    },
+    "6": {
+      "resp": "Productora / apoyo competente.",
+      "frec": "Antes de operar.",
+      "evidencia": "Ficha / revisión."
+    },
+    "7": {
+      "resp": "Productora / hija / apoyo.",
+      "frec": "Antes de operación y cambios.",
+      "evidencia": "Acuerdos / ruta."
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "1": {
+      "aplica": "P/C",
+      "detalles": "No se identifican compradores o lugar de venta.",
+      "frec": "Por validar.",
+      "resp": "Por definir con ambas."
+    },
+    "2": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "3": {
+      "aplica": "P/C",
+      "detalles": "Solo se acredita contacto de entrevista por internet.",
+      "frec": "Sin frecuencia de venta.",
+      "resp": "Productora para contacto; venta por definir."
+    },
+    "4": {
+      "aplica": "P/C",
+      "detalles": "No se nombran establecimientos o alianzas.",
+      "frec": "Por validar.",
+      "resp": "Por identificar."
+    },
+    "5": {
+      "aplica": "P/C",
+      "detalles": "No se informa venta colectiva o contrato.",
+      "frec": "Por validar.",
+      "resp": "Por identificar."
+    },
+    "6": {
+      "aplica": "P/C",
+      "detalles": "No se informa venta colectiva o contrato.",
+      "frec": "Por validar.",
+      "resp": "Por identificar."
+    },
+    "7": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f14": [
+    {
+      "producto": "Yogur con mora proyectado",
+      "costo": "Sin costeo.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "No consultado.",
+      "logistica": "No definido.",
+      "precio": "Sin precio de venta.",
+      "justificacion": "Idea sin ventas; validar presentación, proceso y costos antes de fijar tarifa."
+    },
+    {
+      "producto": "Presentación por envase",
+      "costo": "Tamaño y contenido sin dato.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Sin comparación.",
+      "logistica": "Empaque/entrega sin definir.",
+      "precio": "Por validar.",
+      "justificacion": "No convertir tarritos sin capacidad en unidad comercial cuantificada."
+    },
+    {
+      "producto": "Leche / mora propias",
+      "costo": "Consumo doméstico y excedente por medir.",
+      "margen": "No aplica aún.",
+      "pmin": "Por evaluar.",
+      "pmercado": "Precio/costo de oportunidad sin dato.",
+      "logistica": "Recolección/manejo sin valorar.",
+      "precio": "No son ventas informadas.",
+      "justificacion": "Recursos propios no se consideran costo cero por su origen."
+    },
+    {
+      "producto": "Cantina / envases",
+      "costo": "Sin cotización.",
+      "margen": "No aplica.",
+      "pmin": "No aplica.",
+      "pmercado": "Por cotizar con ficha.",
+      "logistica": "Flete por definir.",
+      "precio": "No precio de producto vendido.",
+      "justificacion": "Una cantina de 20 L y envases solicitados no determinan tarifa ni margen de yogur."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Yogur comercial",
+      "cantidad": "No se ha iniciado; cantidad por definir.",
+      "precio": "Sin tarifa.",
+      "ingresos": "Sin proyección sustentada.",
+      "pago": "Por definir.",
+      "cliente": "Compradores y canal por validar."
+    },
+    {
+      "producto": "Preparación doméstica",
+      "cantidad": "Frecuencia y volumen sin dato.",
+      "precio": "No hay venta doméstica informada.",
+      "ingresos": "Autoconsumo, no ingreso comercial.",
+      "pago": "No aplica a venta.",
+      "cliente": "Hogar."
+    },
+    {
+      "producto": "Lote futuro",
+      "cantidad": "Tamaño y rendimiento pendientes.",
+      "precio": "Por calcular con costos/mercado.",
+      "ingresos": "Unidades efectivamente vendidas × tarifa validada, cuando exista operación.",
+      "pago": "Por acordar.",
+      "cliente": "Por consultar."
+    },
+    {
+      "producto": "Cantina solicitada",
+      "cantidad": "Una de 20 L; es equipo, no producción/mes.",
+      "precio": "Sin cotización.",
+      "ingresos": "No permite proyectar veinte litros vendidos por día o lote.",
+      "pago": "Financiación por definir.",
+      "cliente": "Dotación solicitada, no venta."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Definir segmento y consultar necesidad, presentación, precio e interés.",
+      "med": "Medio por acordar.",
+      "frec": "Durante validación inicial.",
+      "resp": "Productora / hija / apoyo."
+    },
+    "1": {
+      "est": "Acordar proceso y condiciones antes de recoger opinión de posibles compradores.",
+      "med": "Ficha por generar.",
+      "frec": "Solo tras definir condiciones.",
+      "resp": "Productora / hija / apoyo competente."
+    },
+    "2": {
+      "est": "Establecer contacto, pedido, información del producto y respuesta a observaciones.",
+      "med": "Medio que se valide.",
+      "frec": "Si se inicia venta.",
+      "resp": "Responsable por acordar."
+    },
+    "3": {
+      "est": "Registrar resultados de consultas sin llamarlos recompra o cliente fijo antes de existir ventas.",
+      "med": "Planilla simple por implementar.",
+      "frec": "Por consulta / revisión.",
+      "resp": "Productora / hija."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Yogur proyectado",
+      "canal": "Canal aún sin definir.",
+      "tiempo": "No establecido.",
+      "transporte": "Sin transporte informado.",
+      "condicion": "Proceso, empaque, conservación y vida útil pendientes; no prometer entrega sin validarlos.",
+      "capacidad": "Sin lote o volumen validado.",
+      "costo": "Por calcular.",
+      "resp": "Responsables por acordar."
+    },
+    {
+      "prod": "Presentación / envases",
+      "canal": "Tarritos plásticos solicitados.",
+      "tiempo": "Por definir.",
+      "transporte": "Compra/entrega de envases por precisar.",
+      "condicion": "Definir contenido, cierre y compatibilidad con producto y uso.",
+      "capacidad": "Cantidad/capacidad sin dato.",
+      "costo": "Por cotizar.",
+      "resp": "Productora / hija / proveedor."
+    },
+    {
+      "prod": "Leche / mora",
+      "canal": "Recursos de finca para idea.",
+      "tiempo": "Sin ruta o tiempo descritos.",
+      "transporte": "Movimientos internos por caracterizar.",
+      "condicion": "Medir disponibilidad, calidad y condiciones de manejo.",
+      "capacidad": "Cantidades sin dato.",
+      "costo": "Por valorar.",
+      "resp": "Productora / hija / apoyo."
+    },
+    {
+      "prod": "Cantina / insumos",
+      "canal": "Abastecimiento futuro.",
+      "tiempo": "Sin fecha aprobada.",
+      "transporte": "Proveedor/flete por definir.",
+      "condicion": "Validar ficha y uso de cantina de 20 L; resto de insumos pendiente.",
+      "capacidad": "Una cantina; envases sin cantidad.",
+      "costo": "Por cotizar.",
+      "resp": "Productora / proveedor / equipo."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Productora.",
+      "med": "Ficha por completar; QR opcional futuro.",
+      "frec": "Inicial y cambios.",
+      "evi": "Ficha validada."
+    },
+    "1": {
+      "resp": "Productora / hija.",
+      "med": "Entrevista / registro.",
+      "frec": "Durante diseño.",
+      "evi": "Acuerdos / ficha."
+    },
+    "2": {
+      "resp": "Productora / hija / apoyo competente.",
+      "med": "Ficha por generar.",
+      "frec": "Antes de pruebas/operación.",
+      "evi": "Inventario / proceso."
+    },
+    "3": {
+      "resp": "Productora / hija / apoyo.",
+      "med": "Registro de consultas.",
+      "frec": "Durante validación.",
+      "evi": "Ficha / resultados."
+    },
+    "4": {
+      "resp": "Productora / hija / apoyo.",
+      "med": "Ficha / evidencias.",
+      "frec": "Durante diseño y medición.",
+      "evi": "Registro / línea base."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Solicita una por el momento; menciona 15/20 L y acepta 20 L.",
+      "valunit": "Por cotizar.",
+      "cant": "Una de 20 L.",
+      "total": "No determinado.",
+      "req": "Definir material, uso, cierre, limpieza y compatibilidad con leche/proceso. Capacidad de recipiente, no lote validado.",
+      "fuente": "Solicitud de impulso; monto no informado."
+    },
+    {
+      "desc": "Tarritos para empacar el producto proyectado.",
+      "valunit": "Por cotizar.",
+      "cant": "Unidades y capacidad por confirmar.",
+      "total": "No determinado.",
+      "req": "Precisar presentación, contenido, cierre, condiciones de uso y manejo de residuos.",
+      "fuente": "Sin dotación aprobada."
+    },
+    {
+      "desc": "Pendientes de consulta con la hija y envío de audio.",
+      "valunit": "Por identificar/c otizar.",
+      "cant": "Sin dato.",
+      "total": "No determinado.",
+      "req": "No inventar fórmula, equipos o cantidades. Completar entrevista antes de cerrar ficha.",
+      "fuente": "Por evaluar."
+    },
+    {
+      "desc": "Equipos, lugar, agua, conservación y trabajo por caracterizar.",
+      "valunit": "Sin valores.",
+      "cant": "Por definir si procede.",
+      "total": "No determinado.",
+      "req": "Primero revisar recursos existentes y viabilidad; no incorporarlos como compras ya pedidas.",
+      "fuente": "Sin financiación definida."
+    },
+    {
+      "desc": "Idea sin presupuesto integral.",
+      "valunit": "Sin cotización.",
+      "cant": "Una cantina y resto por precisar.",
+      "total": "No calculado.",
+      "req": "Flete, puesta en marcha y costos de operación sin definir; no se informa capital propio o monto de impulso.",
+      "fuente": "Alcance, prioridad final y entrega por confirmar."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Recursos de finca y autoconsumo sin cantidades.",
+      "val": "Por medir y valorar.",
+      "obs": "No asumir costo cero o disponibilidad comercial continua."
+    },
+    {
+      "desc": "Fórmula y lista pendientes de hija.",
+      "val": "Por identificar / cotizar.",
+      "obs": "No se agregan productos o dosificaciones como hechos."
+    },
+    {
+      "desc": "Madre e hija proyectadas; roles y tiempos sin dato.",
+      "val": "Por acordar / valorar.",
+      "obs": "No se cuantifican jornales, salarios o empleo efectivo."
+    },
+    {
+      "desc": "Origen, usos y equipos por caracterizar.",
+      "val": "Por medir y cotizar.",
+      "obs": "No hay volumen, recibos o consumo comercial."
+    },
+    {
+      "desc": "Tarritos sin tamaño/cantidad; proceso de conservación sin definir.",
+      "val": "Por cotizar.",
+      "obs": "No se fija costo por unidad ni vida útil desde supuestos."
+    },
+    {
+      "desc": "No hay operación comercial.",
+      "val": "Por diseñar / costear.",
+      "obs": "Canal, pedido, flete, cobro y pérdidas por evaluar."
+    },
+    {
+      "desc": "Cantina/envases solicitados; internet doméstico ya instalado.",
+      "val": "Sin montos informados.",
+      "obs": "Separa inversión y gasto recurrente; costo de internet afecta recursos según relato, sin asignarlo todo al futuro negocio."
+    },
+    {
+      "desc": "Sin costos, precios, producción o ventas comerciales definidos.",
+      "val": "No determinados.",
+      "obs": "No se calcula margen, punto de equilibrio o utilidad mensual de una operación aún no iniciada."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "Sin cantidad o ruta.",
+      "manejo": "Mora de finca, preparación sin detalle de sobrantes.",
+      "destino": "Por confirmar.",
+      "resp": "Productora / hija / apoyo."
+    },
+    {
+      "cant": "Sin volumen informado.",
+      "manejo": "Autoconsumo; manejo de sobrantes no descrito.",
+      "destino": "Por confirmar.",
+      "resp": "Productora / hija / apoyo."
+    },
+    {
+      "cant": "Cantidad/tamaño sin definir.",
+      "manejo": "Solicitados para empacar; no manejo posconsumo informado.",
+      "destino": "Por definir.",
+      "resp": "Productora / hija / proveedor."
+    },
+    {
+      "cant": "Sin litros, productos o descarga.",
+      "manejo": "Proceso de limpieza no descrito.",
+      "destino": "Por confirmar.",
+      "resp": "Productora / hija / apoyo."
+    },
+    {
+      "cant": "Sin lista de ingredientes completa.",
+      "manejo": "No se informan compras o residuos comerciales.",
+      "destino": "Por definir.",
+      "resp": "Productora / hija / proveedor."
+    },
+    {
+      "cant": "Sin censo o manejo detallados.",
+      "manejo": "Vacas relatadas; estiércol no caracterizado.",
+      "destino": "Por confirmar.",
+      "resp": "Productora / apoyo."
+    },
+    {
+      "cant": "Una cantina futura y otros equipos sin inventario.",
+      "manejo": "No se identifica mantenimiento o fin de uso.",
+      "destino": "Por definir.",
+      "resp": "Productora / proveedor / apoyo."
+    },
+    {
+      "cant": "Sin balance de corrientes.",
+      "manejo": "No hay prácticas ambientales detalladas.",
+      "destino": "Rutas por validar.",
+      "resp": "Productora / hija / equipo."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Consultar entorno, fechas y efectos en entrevista complementaria.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Distinguir ciclos de leche, autoconsumo y efectos climáticos si se informan.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Inventariar prácticas reales antes de proponer mejoras.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Caracterizar cosecha, manejo y disponibilidad.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Consultar suministro y consumo antes de dimensionar reserva.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Completar proceso y recursos; proponer adaptación pertinente si se identifica necesidad.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Información / contacto",
+      "riesgo": "Datos insuficientes y comunicación irregular.",
+      "causa": "Cuestionario inicial no adaptado a idea; señal deficiente.",
+      "consecuencia": "Retraso o ficha incorrecta potenciales.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Reformular y recibir audio con hija.",
+      "resp": ""
+    },
+    {
+      "tipo": "Materia prima",
+      "riesgo": "Excedente/disponibilidad no medidos.",
+      "causa": "Leche de autoconsumo y mora sin cantidades.",
+      "consecuencia": "Oferta insuficiente o costo mal estimado potenciales.",
+      "nivel": "Por evaluar.",
+      "prev": "Medir ciclos y usos reales.",
+      "resp": ""
+    },
+    {
+      "tipo": "Proceso",
+      "riesgo": "Elaboración comercial sin definir.",
+      "causa": "Conocimiento doméstico, equipo y conservación sin ficha.",
+      "consecuencia": "Condición de producto o inversión por evaluar.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Definir proceso con apoyo competente.",
+      "resp": ""
+    },
+    {
+      "tipo": "Mercado",
+      "riesgo": "Demanda y tarifa desconocidas.",
+      "causa": "Sin clientes o prueba comercial.",
+      "consecuencia": "Venta/ingreso no sustentados potenciales.",
+      "nivel": "Por evaluar.",
+      "prev": "Consultar segmento y presentación.",
+      "resp": ""
+    },
+    {
+      "tipo": "Financiero",
+      "riesgo": "Presupuesto y costo completo ausentes.",
+      "causa": "Recursos limitados; internet compite con inversión.",
+      "consecuencia": "Compra no viable potencial.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Costear y priorizar sin duplicar gastos del hogar.",
+      "resp": ""
+    },
+    {
+      "tipo": "Dotación",
+      "riesgo": "Confundir cantina con capacidad de producción.",
+      "causa": "Una de 20 L, envases sin tamaño/cantidad.",
+      "consecuencia": "Compra o proyección equivocadas potenciales.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Precisar uso y ficha por elemento.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ambiental",
+      "riesgo": "Agua, energía y residuos sin caracterizar.",
+      "causa": "Sin proceso o línea base.",
+      "consecuencia": "Impacto no identificado potencial.",
+      "nivel": "Por evaluar.",
+      "prev": "Identificar usos y rutas pertinentes.",
+      "resp": ""
+    },
+    {
+      "tipo": "SST / organización",
+      "riesgo": "Tareas y controles aún sin definir.",
+      "causa": "Apoyo de hija proyectado; roles y edad sin dato.",
+      "consecuencia": "Exposición o responsabilidad mal asignadas potenciales.",
+      "nivel": "Por evaluar.",
+      "prev": "Acordar funciones y evaluar tareas reales.",
+      "resp": ""
+    },
+    {
+      "tipo": "Identidad / alcance",
+      "riesgo": "Nombre de unidad o apoyo mal interpretados.",
+      "causa": "«Camila Delgado» y profesional sin verificación; sin monto.",
+      "consecuencia": "Información o expectativa incorrectas potenciales.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Ratificar identidad, ficha y alcance.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Realizar entrevista adaptada a idea con productora e hija; completar identidad y predio.",
+      "componente": "Caracterización inicial.",
+      "responsable": "Productora / hija / profesional por identificar.",
+      "tiempo": "Por acordar.",
+      "resultado": "Datos y etapa validados."
+    },
+    {
+      "actividad": "Medir leche, mora, autoconsumo, censo y estacionalidad sin fijar lote supuesto.",
+      "componente": "Recursos productivos.",
+      "responsable": "Productora / hija / apoyo.",
+      "tiempo": "Durante diseño.",
+      "resultado": "Disponibilidad real."
+    },
+    {
+      "actividad": "Definir producto, proceso, lugar, equipo y conservación con apoyo competente.",
+      "componente": "Viabilidad técnica.",
+      "responsable": "Productora / hija / apoyo competente.",
+      "tiempo": "Antes de operar.",
+      "resultado": "Condiciones y recursos claros."
+    },
+    {
+      "actividad": "Precisar cantina de 20 L, envases y otros insumos que confirme la hija.",
+      "componente": "Dotación inicial.",
+      "responsable": "Productora / hija / proveedor.",
+      "tiempo": "Antes de cotizar.",
+      "resultado": "Necesidades completas."
+    },
+    {
+      "actividad": "Consultar posibles compradores y calcular costos/precio sin inventar ventas.",
+      "componente": "Comercial / financiero.",
+      "responsable": "Productora / hija / apoyo.",
+      "tiempo": "Durante validación.",
+      "resultado": "Viabilidad económica por evaluar."
+    },
+    {
+      "actividad": "Caracterizar agua, energía, residuos, tareas y controles antes de operar.",
+      "componente": "Ambiental / SST.",
+      "responsable": "Productora / hija / apoyo competente.",
+      "tiempo": "Durante diseño.",
+      "resultado": "Línea base y manejo acordados."
+    },
+    {
+      "actividad": "Validar prioridades, presupuesto, responsabilidades y alcance del impulso.",
+      "componente": "Seguimiento.",
+      "responsable": "Productora / hija / equipo.",
+      "tiempo": "Por acordar.",
+      "resultado": "Plan y apoyo precisados."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Entrevista adaptada y datos verificados.",
+      "meta": "Completar etapa, predio, identidad de hija/unidad/profesional y autorización que no consta en fragmento.",
+      "frecuencia": "Por gestión inicial.",
+      "fuente": "",
+      "responsable": "Productora / hija / equipo."
+    },
+    {
+      "indicador": "Leche, mora, usos y posible excedente.",
+      "meta": "Medir recursos antes de fijar lote o frecuencia; no usar 20 L como capacidad de producción.",
+      "frecuencia": "Durante observación.",
+      "fuente": "",
+      "responsable": "Productora / hija / apoyo."
+    },
+    {
+      "indicador": "Producto, equipo, cantina y envases definidos.",
+      "meta": "Validar una cantina de 20 L, tarritos y lista adicional por audio; no añadir compras sin confirmación.",
+      "frecuencia": "Antes de cotizar/operar.",
+      "fuente": "",
+      "responsable": "Productora / hija / proveedor."
+    },
+    {
+      "indicador": "Segmento, interés y presentación consultados.",
+      "meta": "Validar posibles compradores sin atribuir ventas, recomendaciones o recompra inexistentes.",
+      "frecuencia": "Por consulta.",
+      "fuente": "",
+      "responsable": "Productora / hija / apoyo."
+    },
+    {
+      "indicador": "Costo, precio potencial y recursos disponibles.",
+      "meta": "Construir presupuesto y separar hogar/idea; no calcular utilidad sin datos.",
+      "frecuencia": "Durante diseño / revisión.",
+      "fuente": "",
+      "responsable": "Productora / hija / apoyo."
+    },
+    {
+      "indicador": "Agua, energía y corrientes caracterizadas.",
+      "meta": "Construir línea base y manejo pertinente, sin puntaje o prácticas inventadas.",
+      "frecuencia": "Durante diseño.",
+      "fuente": "",
+      "responsable": "Productora / hija / apoyo."
+    },
+    {
+      "indicador": "Tareas, responsabilidades y controles.",
+      "meta": "Definir labores, lugar, participantes y evaluación antes de operación.",
+      "frecuencia": "Durante diseño y cambios.",
+      "fuente": "",
+      "responsable": "Productora / hija / apoyo competente."
+    },
+    {
+      "indicador": "Audio recibido, fichas y alcance validados.",
+      "meta": "Completar lista y entrevista; definir apoyo sin prometer dotación completa o fecha de entrega.",
+      "frecuencia": "Por gestión.",
+      "fuente": "",
+      "responsable": "Productora / hija / equipo."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Entrevista 37 de Impulsos 2026. Nombre: Custodia Delgado, como mensaje y archivo. La productora aclara que es una idea, sin ventas. El profesional propone nueva entrevista adaptada a esa etapa. No se identifica formalmente en el fragmento ni consta autorización de grabación; datos por verificar.\n\nNecesidades declaradas: Una cantina lechera de 20 L por el momento, tras mencionar 15/20 L y aceptar 20 L; envases plásticos para empacar, cantidad y capacidad sin dato. Otros insumos pendientes de consultar con su hija y enviar por audio/WhatsApp. No se informa presupuesto, cotización o entrega aprobada.\n\nLa entrevista está incompleta para la etapa de idea y se prevé ampliarla. Todos los formatos se diligencian con la información disponible; datos comerciales, técnicos y ambientales ausentes quedan por confirmar.\n\nNo se transforma la intención de iniciar en demanda comprobada. Registro, permisos, condiciones del producto y responsabilidades requieren verificación, sin afirmar existencia o ausencia de documentación no preguntada.\n\nNo hay clientes fijos, recomendaciones, reservas o contratos acreditados. La validación es una tarea propuesta para la siguiente etapa, no un resultado ya obtenido.\n\nLa secuencia anterior es una ruta propuesta de caracterización; no un procedimiento de fabricación ejecutado o validado. No se fijan parámetros técnicos sin datos.\n\nNo se atribuye una capacidad de veinte litros a partir de la cantina. Tampoco se asignan leche diaria, animales productivos, unidades de yogur, ventas o utilidades inexistentes en el fragmento.\n\nP/C = por confirmar. Matriz prospectiva para una idea: no se identifican peligros evaluados, accidentes, enfermedades o uso de EPP en el fragmento. Las tareas deberán definirse antes de valorar exposición y controles.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hija; no corresponden a actividad comercial iniciada ni a compromisos ejecutados.\n\nCostear materia prima, ingredientes que se confirmen, trabajo, agua, energía, limpieza, envase, conservación, pérdidas y entrega real. No hay montos para calcular punto de equilibrio o rentabilidad.\n\nNo se asigna cuota mensual, ingreso o margen a la idea. Definir presentación, rendimiento, demanda y ciclo antes de proyectar. La disponibilidad de leche de autoconsumo no demuestra excedente para comercializar.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hija; no corresponden a actividad comercial iniciada ni a compromisos ejecutados.\n\nNo se acredita nevera, cadena de frío, vehículo, ruta o entrega comercial. WhatsApp es medio actual de contacto con el profesional; no se da por probado como canal de venta.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hija; no corresponden a actividad comercial iniciada ni a compromisos ejecutados.\n\nNo se informa cuaderno, Excel, contabilidad o QR existentes. No se afirma que lleve cuentas de memoria. La trazabilidad digital es una opción a validar cuando se defina proceso y operación.\n\nLa lista inicial no es un kit completo de fabricación. No se definen tres compras distintas si la productora solo nombra cantina y envases; lo demás queda pendiente de su hija.\n\nAño, inicio y movimientos por confirmar. No se inventan ingresos mensuales o pagos de impulso. El autoconsumo no se registra como venta comercial; internet del hogar no se convierte en gasto exclusivo de yogur sin criterio acordado.\n\nNo se extrapolan huellas a partir de una cantina de 20 L ni de una referencia no confirmada de dos vacas. Sin calificación ambiental numérica en el fragmento.\n\nNo se atribuye compostaje, reciclaje, reúso de agua, suero o aprovechamiento de fruta como práctica realizada. Las acciones de esta matriz son propuestas sujetas a definición del proceso.\n\nLa presencia de leche y mora no certifica producción regenerativa, calidad, cumplimiento o ausencia de impacto. No se asigna puntaje ambiental a datos ausentes.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hija; no corresponden a actividad comercial iniciada ni a compromisos ejecutados.\n\nLa conectividad irregular sí está relatada; no es prueba de afectación climática o pérdida productiva. No se incorporan riego, motobomba, tanque o cerramiento como pedidos realizados.\n\nAnálisis prospectivo para la etapa de idea: prioridades de revisión propuestas; probabilidad, severidad y controles pendientes de evaluación. No se presentan riesgos hipotéticos como accidentes, pérdidas o problemas ya ocurridos.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hija; no corresponden a actividad comercial iniciada ni a compromisos ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hija; no corresponden a actividad comercial iniciada ni a compromisos ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Custodia Delgado como mensaje y archivo, entrevista n.º 37. Cédula, edad, contacto, fecha exacta, nivel, monto y alcance del impulso por confirmar; repetición de nombre en diálogo imprecisa.\n• Vereda Santo Domingo, Sumapaz; refiere nacimiento/vida en la finca. Nombre del predio, dirección, área, coordenadas y tenencia no aportados.\n• Al preguntar nombre de unidad responde «Camila Delgado»; ratificar si es nombre comercial u otra referencia. No sustituye el nombre de Custodia ni permite identificar automáticamente a la hija.\n• El profesional no se identifica formalmente en el fragmento; en despedida ella lo llama «señor Cristóbal», sin verificación. No consta solicitud/respuesta de autorización de grabación en este fragmento.\n• Idea de yogur con mora de finca, sin emprendimiento comercial iniciado. Han preparado para la casa; declara que nunca han vendido y comenzarían desde cero. Pollos se mencionan como alternativa pensada, no línea activa.\n• La hija ayudaría y aprendió a elaborar yogur en el colegio; se menciona Ximena, identidad por ratificar. Estudia por internet. Edad, roles, dedicación, pagos y conocimientos específicos por precisar.\n• Leche y cuajada para autoconsumo; queso en otros momentos. Vacas secando y otras próximas sin censo, litros o fechas. Referencia inicial del profesional a dos vacas sin confirmación inequívoca de total/en ordeño.\n• Mora en finca, sin cantidad, cosecha, temporada, manejo o precio. No se presume excedente de fruta/leche, producción orgánica o materia prima gratuita.\n• No ventas, clientes, pedidos, tarifa, ingreso, costos o utilidad comerciales informados. Preparación doméstica no es validación de mercado. Sin segmentos de compradores identificados.\n• Declara que nunca ha recibido impulso y es primer contacto de apoyo. No se preguntan/concluyen registro, permiso o certificación; no marcar automáticamente sí o no.\n• Una cantina lechera de 20 L por el momento, tras mencionar 15/20 L y aceptar 20. Material, cierre, dimensiones, compatibilidad, limpieza, precio y flete por definir. No capacidad productiva de veinte litros.\n• Tarritos/envases plásticos para empacar; cantidad, capacidad, cierre, material y precio pendientes. No tres compras cerradas: otros insumos se consultarán con la hija y se enviarán por audio.\n• El profesional propone reformular entrevista para idea y volver a contactar. No se ha recibido en este fragmento el audio complementario ni una lista técnica completa.\n• Recepción solo por WhatsApp/internet; línea telefónica normal no funciona y conexión irregular. Instalar internet compite con recursos para emprender, sin monto o presupuesto cuantificados.\n• Receta, ingredientes restantes, proceso, equipo existente, lugar, temperaturas, tiempos, conservación, vida útil y rendimiento pendientes de definir con apoyo competente. No se inventa dotación adicional.\n• Fuente/calidad de agua, energía, limpieza, residuos, envases, suelo, biodiversidad y clima sin caracterización. No se atribuyen compostaje, reciclaje, tanques, protección de fuentes o reúso.\n• No hay puntaje ambiental, huellas, accidentes, enfermedades laborales o uso de EPP informados. Matrices de riesgos y acciones son prospectivas y deben validarse después de definir tareas.\n• Sin calendario o proyección comercial anual. Autoconsumo no se registra como venta ni costo del internet doméstico como gasto exclusivo de yogur. No hay presupuesto o kit completo aprobados."
+}

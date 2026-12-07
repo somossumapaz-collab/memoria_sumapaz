@@ -1,0 +1,1517 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "Unidad familiar de producción/engorde, sacrificio y venta directa de carne bovina. Nombre comercial: por confirmar.",
+  "productora": "Juan Camilo Torres Hortua",
+  "vereda": "Vereda, predio y ubicación puntual: por confirmar",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "Unidad familiar de producción/engorde, sacrificio y venta directa de carne bovina. Nombre comercial: por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "La entrevista se refiere a Sumapaz y a venta en la localidad; vereda, nombre de finca, dirección y coordenadas del sitio de producción y sacrificio: por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Producir y comercializar carne bovina directamente a la comunidad, con participación familiar y cuidado de los animales, fortaleciendo gradualmente la infraestructura, la conservación y la seguridad del proceso."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "Contar con un establecimiento tipo carnicería/fama y herramientas adecuadas, como congeladores y sierra, ampliar las ventas y recibir capacitación técnica para mejorar la producción y comercialización."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "El productor destaca trabajo familiar, honestidad y ofrecer carne de animales jóvenes y en buen estado a la comunidad."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Proveer carne bovina a la comunidad de Sumapaz y a algunos compradores de Bogotá, con comercialización directa y menor dependencia de intermediarios."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Cría/engorde y sacrificio de animales bovinos jóvenes; venta por libra, avisando la disponibilidad por WhatsApp y atendiendo pedidos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "El productor afirma seleccionar novillas o novillos jóvenes en buen estado y ofrecer el producto de manera honesta a su comunidad. Estas características corresponden a su relato y no a certificación sanitaria u orgánica."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• Participación de Juan Camilo y sus padres; apoyo de dos personas durante el sacrificio.\n• Venta directa a la comunidad, familia y amigos, evitando intermediarios como objetivo declarado.\n• Uso de WhatsApp para informar y ofrecer el animal antes del sacrificio.\n• El productor refiere seleccionar animales jóvenes y en buen estado.\n• Nacederos de las fincas cercados y aseados, según el productor."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Adquirir sierra y ampliar capacidad de congelación para mejorar corte y conservación.\n• Recibir inducción de una persona con mayor experiencia en manejo, sacrificio, higiene y comercialización.\n• Fortalecer registros de animales, pesos, alimentación, costos, ventas y trazabilidad.\n• Atender una parte mayoritaria de la demanda local y explorar ventas urbanas con logística adecuada.\n• Planificar suplementación de verano y manejo de pasturas."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• El sacrificio se describe como casero, con instalación y condiciones técnicas pendientes de verificación.\n• Cortes manuales con hacha y bloque de madera; el productor indica que no quedan uniformes.\n• Capacidad limitada de congelación: conserva algo en un congelador doméstico y desea más equipos.\n• No cuenta con balance de gastos, peso/canal/rendimiento, margen ni registros de producción y ventas.\n• No se documentan protocolos sanitarios, cadena de frío, uso de bolsas, transporte o disposición de subproductos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• En verano disminuyen pastos y capacidad de sostener ganado, según el productor.\n• Riesgos de golpes con animales y cortes con cuchillos/hacha durante sacrificio y desposte.\n• Interrupción de cadena de frío durante almacenamiento o transporte si la capacidad resulta insuficiente.\n• Variaciones de precios de la arroba y mercado urbano pueden afectar margen.\n• Manejo no caracterizado de sangre, vísceras, residuos y aguas de limpieza puede generar riesgos ambientales/sanitarios. Análisis inicial basado en la entrevista. Requiere visita técnica, sanitaria, ambiental y financiera antes de definir ampliaciones o inversiones."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "Abastecimiento de carne bovina a la comunidad de Sumapaz y, ocasionalmente, a compradores de Bogotá urbana."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": "El productor describe clientela local, familiar y amistosa que conoce la oferta y realiza pedidos después de ver el animal publicado."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Se conserva el nombre indicado por la usuaria: Juan Camilo Torres Hortua. La unidad combina cría/engorde bovino, sacrificio y comercialización directa, según el relato. No se presenta la carne como certificada “orgánica”; el productor la describe como prácticamente orgánica por evitar inyecciones, aspecto que no equivale a certificación.\n\nAlcance de la información: La actividad se realiza con apoyo de sus padres y dos personas que colaboran durante el sacrificio. Se sacrifica aproximadamente cada 10 días; las cifras de 200 y hasta 300 libras no indican con precisión si corresponden a peso vivo, canal o carne comercializada. Se dejan para confirmar junto con costos, requisitos técnicos, rendimiento y manejo de subproductos.\n\nEl proceso se registra de acuerdo con la narración. Los requisitos de higiene, temperaturas y condiciones del sacrificio y transporte deben verificarse con acompañamiento técnico competente.\n\nMatriz preliminar de riesgos de las labores descritas. En las columnas Alta, Media y Baja se indica el nivel de frecuencia; P/C = por confirmar. El productor identifica golpes con animales y cortes con cuchillos; refiere aseo y medidas de protección, sin detallar elementos o procedimientos.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se proyectan ventas mensuales numéricas: las cifras de libras no están definidas como peso vivo, canal o carne vendible y faltan precios, costos y registros por sacrificio.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nEl productor publica videos del animal en WhatsApp, pero no informa un sistema formal de trazabilidad, registros por lote o código QR.\n\nLas prioridades expresadas son sierra y congeladores; el suplemento para verano aparece como posible necesidad. Cantidades, especificaciones y presupuesto requieren visita/cotización.\n\nNo se calcula flujo de caja ni utilidad. Registrar cada sacrificio, peso por etapa, ventas, costos, pagos, transporte y saldo pendiente.\n\nLa entrevista no describe el manejo de subproductos o aguas del sacrificio. Se dejan como aspectos prioritarios para observar y validar, sin atribuir un destino actual.\n\nDIGITALES\n\n23. ¿Qué riesgos tiene su proyecto y cómo los mitigará?\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Confirmar identificación, contacto, fecha de entrevista, nombre de la unidad, vereda, finca y ubicación del sitio de sacrificio.\n• Precisar cuántos bovinos maneja, su procedencia, tenencia, edad, peso y tiempo de engorde.\n• Aclarar si las 200 lb por sacrificio y el máximo de 300 lb corresponden a peso vivo, canal o carne vendible y cómo se pesaron.\n• Levantar el precio por libra y el valor de compra del animal por arroba, indicando fecha, mercado de referencia y modalidad de pago.\n• Registrar costos de pasto/alimentación, sal, suplemento, sanidad, mano de obra, sacrificio, empaque, frío y transporte.\n• Confirmar nombre y uso del insumo referido como “palmito” o concentrado y consultar su pertinencia técnica.\n• Inventariar el congelador doméstico, capacidad real, temperaturas, tiempos de conservación, consumo eléctrico y estado de la caja térmica.\n• Precisar qué significa “pilas” congeladas, tipo de bolsa, tiempos y temperatura de entregas en moto.\n• Verificar condiciones físicas del lugar de sacrificio, agua, limpieza, superficies, drenaje, ventilación, equipos y requisitos aplicables con entidad competente.\n• Documentar manejo/destino de sangre, vísceras, huesos, aguas de lavado y residuos de empaque.\n• Registrar plan sanitario, consultas y tratamientos; el productor afirma que procura no inyectar animales.\n• Confirmar protección, ubicación, calidad y caudal de nacederos, superficie/rotación de pasturas y mantenimiento realizado.\n• Precisar quiénes son los dos ayudantes, sus tareas, pagos, horarios, capacitación y elementos de protección."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "Unidad familiar de producción/engorde, sacrificio y venta directa de carne bovina. Nombre comercial: por confirmar.",
+    "tipo_actividad": "",
+    "ubicacion": "La entrevista se refiere a Sumapaz y a venta en la localidad; vereda, nombre de finca, dirección y coordenadas del sitio de producción y sacrificio: por confirmar.",
+    "coordenadas": "",
+    "producto_principal": "",
+    "estado_actual": "",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Producir y comercializar carne bovina directamente a la comunidad, con participación familiar y cuidado de los animales, fortaleciendo gradualmente la infraestructura, la conservación y la seguridad del proceso.",
+    "vision": "Contar con un establecimiento tipo carnicería/fama y herramientas adecuadas, como congeladores y sierra, ampliar las ventas y recibir capacitación técnica para mejorar la producción y comercialización.",
+    "valores": "El productor destaca trabajo familiar, honestidad y ofrecer carne de animales jóvenes y en buen estado a la comunidad."
+  },
+  "f03": {
+    "problema": "Proveer carne bovina a la comunidad de Sumapaz y a algunos compradores de Bogotá, con comercialización directa y menor dependencia de intermediarios.",
+    "solucion": "Cría/engorde y sacrificio de animales bovinos jóvenes; venta por libra, avisando la disponibilidad por WhatsApp y atendiendo pedidos.",
+    "diferencial": "El productor afirma seleccionar novillas o novillos jóvenes en buen estado y ofrecer el producto de manera honesta a su comunidad. Estas características corresponden a su relato y no a certificación sanitaria u orgánica.",
+    "valor_ambiental": "",
+    "valor_social": "",
+    "demostracion": ""
+  },
+  "f04": {
+    "fortalezas": "• Participación de Juan Camilo y sus padres; apoyo de dos personas durante el sacrificio.\n• Venta directa a la comunidad, familia y amigos, evitando intermediarios como objetivo declarado.\n• Uso de WhatsApp para informar y ofrecer el animal antes del sacrificio.\n• El productor refiere seleccionar animales jóvenes y en buen estado.\n• Nacederos de las fincas cercados y aseados, según el productor.",
+    "oportunidades": "• Adquirir sierra y ampliar capacidad de congelación para mejorar corte y conservación.\n• Recibir inducción de una persona con mayor experiencia en manejo, sacrificio, higiene y comercialización.\n• Fortalecer registros de animales, pesos, alimentación, costos, ventas y trazabilidad.\n• Atender una parte mayoritaria de la demanda local y explorar ventas urbanas con logística adecuada.\n• Planificar suplementación de verano y manejo de pasturas.",
+    "debilidades": "• El sacrificio se describe como casero, con instalación y condiciones técnicas pendientes de verificación.\n• Cortes manuales con hacha y bloque de madera; el productor indica que no quedan uniformes.\n• Capacidad limitada de congelación: conserva algo en un congelador doméstico y desea más equipos.\n• No cuenta con balance de gastos, peso/canal/rendimiento, margen ni registros de producción y ventas.\n• No se documentan protocolos sanitarios, cadena de frío, uso de bolsas, transporte o disposición de subproductos.",
+    "amenazas": "• En verano disminuyen pastos y capacidad de sostener ganado, según el productor.\n• Riesgos de golpes con animales y cortes con cuchillos/hacha durante sacrificio y desposte.\n• Interrupción de cadena de frío durante almacenamiento o transporte si la capacidad resulta insuficiente.\n• Variaciones de precios de la arroba y mercado urbano pueden afectar margen.\n• Manejo no caracterizado de sangre, vísceras, residuos y aguas de limpieza puede generar riesgos ambientales/sanitarios. Análisis inicial basado en la entrevista. Requiere visita técnica, sanitaria, ambiental y financiera antes de definir ampliaciones o inversiones."
+  },
+  "f05": [
+    {
+      "actor": "Hogares de la comunidad",
+      "perfil": "Familias y residentes que compran carne en la localidad. Número y perfil no informados.",
+      "ubicacion": "Localidad/comunidad de Sumapaz; vereda exacta por confirmar.",
+      "necesidad": "Compra de carne bovina por libra y pedidos según sacrificio.",
+      "frecuencia": "Aproximadamente cada 10 días, en relación con sacrificio; frecuencia de compra por hogar desconocida.",
+      "criterio": "Calidad percibida, disponibilidad, precio y confianza.",
+      "canal": "Venta directa, recogida o entrega."
+    },
+    {
+      "actor": "Familia y amigos",
+      "perfil": "Personas cercanas que compran el producto, según el productor.",
+      "ubicacion": "Comunidad local.",
+      "necesidad": "Carne bovina para consumo del hogar.",
+      "frecuencia": "Según disponibilidad y pedido.",
+      "criterio": "Confianza y conocimiento del productor.",
+      "canal": "Atención directa/WhatsApp."
+    },
+    {
+      "actor": "Compradores de Bogotá urbana",
+      "perfil": "Parte menor de las ventas llega a Bogotá, según relato.",
+      "ubicacion": "Bogotá urbana; destinos específicos por confirmar.",
+      "necesidad": "Carne por libras/pedido.",
+      "frecuencia": "Ocasional; no cuantificada.",
+      "criterio": "Precio, oportunidad y condiciones de transporte.",
+      "canal": "Entrega coordinada; ruta exacta por confirmar."
+    },
+    {
+      "actor": "Proveedores de ganado e insumos",
+      "perfil": "No se identifican proveedores ni fuentes de compra de los animales.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Bovinos, sal, suplementos y otros insumos.",
+      "frecuencia": "Según ciclo y necesidad.",
+      "criterio": "Estado del animal, precio por arroba, transporte y sanidad.",
+      "canal": "Compra directa o intermediada por confirmar."
+    }
+  ],
+  "f06": {
+    "necesidad": "Abastecimiento de carne bovina a la comunidad de Sumapaz y, ocasionalmente, a compradores de Bogotá urbana.",
+    "como_sabe": "",
+    "a_quien_afecta": "",
+    "evidencia": "El productor describe clientela local, familiar y amistosa que conoce la oferta y realiza pedidos después de ver el animal publicado.",
+    "oportunidad_organicos": "",
+    "cambio": "",
+    "dificultad": ""
+  },
+  "f07": [
+    {
+      "actor": "Familia productora",
+      "aporta": "El productor y sus padres participan; comparten trabajo y sostén de la unidad.",
+      "recibe": "Ingreso familiar y continuidad de la actividad.",
+      "trabajo": "Definir tareas por etapa, compras, registros y decisiones.",
+      "ambiental": "Participar en cuidado de nacederos, pasturas y manejo de residuos.",
+      "accion": "Acordar responsabilidades y conservar registros."
+    },
+    {
+      "actor": "Dos ayudantes de sacrificio",
+      "aporta": "Apoyo cuando se sacrifican animales; tareas y condiciones no detalladas.",
+      "recibe": "Pago por labor, monto y modalidad por confirmar.",
+      "trabajo": "Acordar funciones, elementos de protección, higiene y seguridad.",
+      "ambiental": "Aplicar manejo adecuado de subproductos y aguas residuales.",
+      "accion": "Capacitación y registro de jornadas."
+    },
+    {
+      "actor": "Clientes locales",
+      "aporta": "Demanda de carne de la comunidad, familia y amigos.",
+      "recibe": "Producto según disponibilidad y pedido.",
+      "trabajo": "Informar fecha, cortes, precio, peso, conservación y entrega.",
+      "ambiental": "Coordinar pedidos para evitar desplazamientos innecesarios.",
+      "accion": "Registrar clientes/ventas y retroalimentación."
+    },
+    {
+      "actor": "Asistencia técnica pecuaria/veterinaria",
+      "aporta": "Inducción sobre alimentación, sanidad, bienestar, pesaje y verano.",
+      "recibe": "Plan de mejora basado en diagnóstico.",
+      "trabajo": "Visitar finca y revisar manejo de animales y nacederos.",
+      "ambiental": "Orientar protección de agua, pastos y uso de subproductos.",
+      "accion": "Gestionar acompañamiento y registrar recomendaciones."
+    },
+    {
+      "actor": "Asistencia técnica en sacrificio/carne",
+      "aporta": "Orientación sobre instalaciones, higiene, cortes, frío, transporte, subproductos y requisitos aplicables.",
+      "recibe": "Mejor control de proceso y preparación para crecer.",
+      "trabajo": "Verificar con entidad competente las condiciones vigentes para la actividad, sin asumir certificación.",
+      "ambiental": "Definir gestión de sangre, vísceras, aguas y empaques.",
+      "accion": "Solicitar diagnóstico y plan de acciones."
+    },
+    {
+      "actor": "Proveedores de equipo",
+      "aporta": "Sierra, congeladores y posibles implementos de frío.",
+      "recibe": "Compra con especificación y garantía.",
+      "trabajo": "Comparar capacidad, consumo, limpieza, uso seguro y servicio técnico.",
+      "ambiental": "Evaluar consumo energético y disposición al final de vida útil.",
+      "accion": "Inventario de equipos y cotizaciones."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "Compradores fuera de la localidad.",
+    "resultado_ventas": "Se reporta venta ocasional; volumen, frecuencia y costos no indicados.",
+    "motivacion_ventas": "Precio y acceso a mercado, a confirmar con clientes.",
+    "evidencia_ventas": "Soportes de entrega/pago: por confirmar.",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Publicación del animal en WhatsApp\nRecompra local",
+    "quien_otro": "Comunidad y clientes conocidos.\nClientes de la misma comunidad, familia y amigos.",
+    "resultado_otro": "El productor publica videos del animal antes del sacrificio y ofrece la carne; cuantías de pedidos no registradas.\nEl productor refiere ventas habituales en localidad y una proporción aproximada del 85%.",
+    "motivacion_otro": "Confianza, conocimiento del estado del animal y sabor referido por el productor.\nCercanía, venta directa y calidad percibida.",
+    "evidencia_otro": "Mensajes y registros de pedidos podrían documentar aceptación; no se adjuntan soportes.\nRegistro de clientes, ventas o recompra: por implementar."
+  },
+  "f09": [
+    {
+      "producto": "Carne bovina por libra",
+      "descripcion": "Carne obtenida de novillas o novillos jóvenes; el productor afirma seleccionarlos en buen estado. Peso de animal, rendimiento, categorías y cortes no detallados.",
+      "unidad": "Libra, según la comercializaci ón relatada; peso por lote por confirmar.",
+      "insumos": "Bovinos, pasto, sal; desperdicios de casa/huerta como papa; suplementos por confirmar.",
+      "almacenamiento": "Sacrificio y corte en espacio familiar descrito como pequeño/casero; parte se conserva en congelador doméstico.",
+      "presentacion": "Bolsa plástica, según relato.",
+      "diferencial": "Venta directa, confianza local y publicación previa del animal. La descripción de “prácticamente orgánica” es afirmación del productor, no certificación."
+    },
+    {
+      "producto": "Subproductos de sacrificio",
+      "descripcion": "Sangre, vísceras, huesos u otros subproductos no se describen; cantidad y destino por identificar.",
+      "unidad": "No aplica o por confirmar.",
+      "insumos": "Generados durante sacrificio, si corresponden.",
+      "almacenamiento": "Manejo actual no documentado.",
+      "presentacion": "Destino y aprovechamiento por confirmar.",
+      "diferencial": "No se atribuye aprovechamiento no informado."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Manejo/selección del animal",
+      "unidades": "No se informa cantidad de bovinos por lote.",
+      "actividad": "El productor selecciona animales jóvenes en buen estado y los mantiene en pastoreo; tiempo de engorde por confirmar.",
+      "tiempo": "Por confirmar."
+    },
+    {
+      "bien": "Alimentación y cuidado",
+      "unidades": "Consumo por animal no medido.",
+      "actividad": "Pasto, sal y desperdicios de casa/huerta, como papa. El productor desea evaluar suplemento para verano.",
+      "tiempo": "Diaria; frecuencia exacta por confirmar."
+    },
+    {
+      "bien": "Publicación y pedidos",
+      "unidades": "Aproximadamente 200 lb por sacrificio referidas; unidad/etapa por validar.",
+      "actividad": "Publica un video del animal en WhatsApp, informa que será sacrificado y recibe pedidos.",
+      "tiempo": "Antes de cada sacrificio."
+    },
+    {
+      "bien": "Sacrificio",
+      "unidades": "Un animal aproximadamente cada 10 días, según relato.",
+      "actividad": "Se realiza en un pequeño espacio familiar descrito como matadero/planta casera, con ayuda de dos personas. Condiciones exactas por verificar.",
+      "tiempo": "Cada 10 días, según relato."
+    },
+    {
+      "bien": "Desposte/corte",
+      "unidades": "Se mencionan cortes; hoy usa hacha y bloque de madera.",
+      "actividad": "Obtiene carne para venta por libra; el productor indica que los cortes no quedan tan finos como con sierra.",
+      "tiempo": "Después del sacrificio."
+    },
+    {
+      "bien": "Conservación",
+      "unidades": "Parte del producto queda en un congelador doméstico; otra parte se vende el mismo día o sale por pedidos.",
+      "actividad": "Capacidad, temperatura, tiempo de almacenamiento y control de frío no informados.",
+      "tiempo": "Mismo día y almacenamiento parcial; duración por confirmar."
+    },
+    {
+      "bien": "Empaque y entrega",
+      "unidades": "Carne en bolsa plástica.",
+      "actividad": "El productor o un ayudante entrega en moto en una caja con pilas/paquetes congelados para trayectos lejanos. Tipo de contenedor y control térmico por confirmar.",
+      "tiempo": "Según pedido."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Bovinos",
+      "cantidad": "Novillas/novillos jóvenes; cantidad, origen, peso vivo, edad y precio no informados.",
+      "frecuencia": "Compra/ ingreso por lote; ciclo por confirmar.",
+      "proveedor": "Proveedor y procedencia por identificar.",
+      "toxicidad": "Revisar condición, identificación y sanidad con técnico/veterinario .",
+      "impacto": "Costo, flete y mortalidad no aportados.",
+      "manejo": "Registrar proveedor, fecha, peso y datos por animal/lote."
+    },
+    {
+      "insumo": "Pasto/potreros",
+      "cantidad": "Pastoreo; superficie y capacidad de carga no reportadas.",
+      "frecuencia": "Continuo/ según manejo; detalle por confirmar.",
+      "proveedor": "Fincas/ nacederos familiares, localización precisa pendiente.",
+      "toxicidad": "En verano disminuye el pasto.",
+      "impacto": "No se cuantifica costo.",
+      "manejo": "Registrar oferta, rotación y estado de potreros."
+    },
+    {
+      "insumo": "Sal ganadera",
+      "cantidad": "El productor menciona sal como parte del manejo.",
+      "frecuencia": "Cantidad y frecuencia no aportadas.",
+      "proveedor": "Proveedor no identificado.",
+      "toxicidad": "Composición y consumo por verificar con asesoría.",
+      "impacto": "Costo no informado.",
+      "manejo": "Registrar compras y suministro."
+    },
+    {
+      "insumo": "Desperdicios de casa/huerta",
+      "cantidad": "Se mencionan desperdicios, incluidos papas.",
+      "frecuencia": "Cantidad/ frecuencia por confirmar.",
+      "proveedor": "De casa/huerta familiar.",
+      "toxicidad": "Verificar pertinencia nutricional, conservación y calidad.",
+      "impacto": "Costo no informado.",
+      "manejo": "Consultar técnico pecuario y registrar uso."
+    },
+    {
+      "insumo": "“Palmito”/ concentrados para verano",
+      "cantidad": "Se sugiere como posible apoyo el “palmito” o concentrados; denominación exacta y uso real por aclarar.",
+      "frecuencia": "No definido.",
+      "proveedor": "Por identificar/cotiza r.",
+      "toxicidad": "No se confirma formulación ni recomendación técnica.",
+      "impacto": "No informado.",
+      "manejo": "Validar nombre del insumo, composición y ración antes de usar."
+    },
+    {
+      "insumo": "Agua de nacederos",
+      "cantidad": "El productor informa nacederos en las fincas, cercados y aseados.",
+      "frecuencia": "Consumo/ caudal/ calidad no medidos.",
+      "proveedor": "Fuentes de las fincas; ubicación y número por confirmar.",
+      "toxicidad": "Agua abundante según relato, incluso en verano; disponibilidad por verificar en visita.",
+      "impacto": "Menciona gasto de mano de obra en cercar, sanjear y cuidar el nacimiento.",
+      "manejo": "Mantener cercado, aseo y registro de fuentes."
+    },
+    {
+      "insumo": "Sierra de corte",
+      "cantidad": "Equipo solicitado; actualmente utiliza hacha y bloque de madera.",
+      "frecuencia": "Una por sitio/proceso; especificación por determinar.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Revisar seguridad, limpieza, potencia y mantenimiento.",
+      "impacto": "No informado.",
+      "manejo": "Definir instalación y protocolo seguro con apoyo técnico."
+    },
+    {
+      "insumo": "Congeladores",
+      "cantidad": "Tiene congelador doméstico en casa y desea ampliar capacidad.",
+      "frecuencia": "Cantidad/ capacidad por definir.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Verificar capacidad, consumo, temperatura y continuidad eléctrica.",
+      "impacto": "No informado.",
+      "manejo": "Registrar temperaturas y mantenimiento."
+    },
+    {
+      "insumo": "Bolsas y contenedor de entrega",
+      "cantidad": "Se usan bolsas plásticas; para entregas lejanas se menciona caja con elementos congelados.",
+      "frecuencia": "Por cada venta/pedido.",
+      "proveedor": "Proveedor por confirmar.",
+      "toxicidad": "Material, higiene, aislamiento y tiempos de conservación por evaluar.",
+      "impacto": "Costo no informado.",
+      "manejo": "Revisar empaque y transporte con asistencia técnica."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "",
+    "produccion_maxima": "",
+    "area": "",
+    "limitantes_prod": "",
+    "limitantes_amb": "",
+    "capacidad_instalada": "",
+    "capacidad_utilizada": "",
+    "misma_cantidad": "",
+    "alcanza_demanda": "",
+    "necesidad_sostenible": ""
+  },
+  "f12a": {
+    "estado_agua": "Fuentes de las fincas cercadas y aseadas, según el productor; refiere agua abundante.",
+    "limite_agua": "Caudal, calidad y consumo sin medir.",
+    "efecto_agua": "No cuantificado.",
+    "accion_agua": "Ubicar, registrar y mantener protección del nacimiento y conducción.",
+    "estado_fuentes": "",
+    "limite_fuentes": "",
+    "efecto_fuentes": "",
+    "accion_fuentes": "",
+    "estado_suelo": "Uso de pastoreo; superficie, erosión, pendientes y rotación no descritos.",
+    "limite_suelo": "No se aportan análisis de suelo ni capacidad de carga.",
+    "efecto_suelo": "No calculado.",
+    "accion_suelo": "Revisar cobertura, rotación, carga y puntos de concentración de animales.",
+    "estado_pendiente": "",
+    "limite_pendiente": "",
+    "efecto_pendiente": "",
+    "accion_pendiente": "",
+    "estado_clima": "El productor menciona exposición de animales al día y la noche, lluvia/frío; considera que afecta rendimiento, aunque no tanto como el verano.",
+    "limite_clima": "No hay registros de temperatura, lluvia o duración.",
+    "efecto_clima": "No medido.",
+    "accion_clima": "Registrar eventos y revisar refugio, sombra y manejo de lotes.",
+    "estado_bio": "",
+    "limite_bio": "",
+    "efecto_bio": "",
+    "accion_bio": "",
+    "estado_insumos": "",
+    "limite_insumos": "",
+    "efecto_insumos": "",
+    "accion_insumos": "",
+    "estado_residuos": "La instalación se describe como casera; manejo de sangre, vísceras y agua de lavado no queda explicado.",
+    "limite_residuos": "Volúmenes y destinos desconocidos.",
+    "efecto_residuos": "Por evaluar.",
+    "accion_residuos": "Caracterizar flujos y definir manejo con asistencia técnica/entidad competente."
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "movimientos": {
+      "si": true,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "El productor indica que toman medidas de protección y aseo; controles específicos no identificados.",
+      "mejora": "Definir manejo, contención y zonas de escape con orientación técnica."
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No se reportan pesos, ayudas ni pausas.",
+      "mejora": "Evaluar cargas y usar ayudas/levantamiento seguro; planear tareas compartidas."
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Productor, familia y ayudantes.",
+      "frec": "Antes y durante cada manejo/sacrificio.",
+      "evidencia": "Inducción y lista de verificación del área."
+    },
+    "2": {
+      "resp": "Productor y ayudantes.",
+      "frec": "Cada tarea; inspección periódica.",
+      "evidencia": "Revisión de herramientas, capacitación y almacenamiento seguro."
+    },
+    "3": {
+      "resp": "Productor/familia; apoyo técnico por gestionar.",
+      "frec": "Antes de cada jornada y al finalizar limpieza.",
+      "evidencia": "Lista de chequeo y evidencia de mantenimiento."
+    },
+    "4": {
+      "resp": "Productor y profesional técnico competente por gestionar.",
+      "frec": "Antes de cada jornada y según protocolo que se defina.",
+      "evidencia": "Procedimiento documentado y registro de capacitación."
+    },
+    "5": {
+      "resp": "Productor y ayudante de entregas.",
+      "frec": "Cada almacenamiento y traslado.",
+      "evidencia": "Registro de temperatura/tiempo y validación técnica."
+    },
+    "6": {
+      "resp": "Productor, familia y ayudantes.",
+      "frec": "Durante cada jornada.",
+      "evidencia": "Acuerdo de manejo y ayudas disponibles."
+    },
+    "7": {
+      "resp": "Productor y persona que realiza la entrega.",
+      "frec": "Antes de cada despacho.",
+      "evidencia": "Plan de carga, ruta y checklist de entrega."
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "1": {
+      "aplica": "Sí",
+      "detalles": "Aproximadamente 85% de las ventas se dirige a la localidad/comunidad, según el productor.",
+      "frec": "Cada sacrificio y pedidos.",
+      "resp": "Productor/familia."
+    },
+    "2": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "3": {
+      "aplica": "Sí",
+      "detalles": "Publica video del animal y anuncia disponibilidad antes del sacrificio.",
+      "frec": "Antes de cada sacrificio.",
+      "resp": "Productor."
+    },
+    "4": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "5": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "6": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "7": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f14": [
+    {
+      "producto": "Carne bovina por libra",
+      "costo": "No se cuenta con costo por animal, alimentación, sal, sanidad, sacrificio, mano de obra, empaque, frío y transporte.",
+      "margen": "No calculado.",
+      "pmin": "No calculable.",
+      "pmercado": "Precio se basa en mercado de Bogotá y otros sitios y en valor comercial de la arroba del animal; cifra por libra no informada.",
+      "logistica": "Incluye traslado de ganado/carne según caso; costos no separados.",
+      "precio": "Precio final por libra: por confirmar.",
+      "justificacion": "El productor calcula cuánto puede vender para obtener ganancia, sin balance disponible."
+    },
+    {
+      "producto": "Bovino para sacrificio",
+      "costo": "Valor de compra o costo de crianza por animal no reportado.",
+      "margen": "No calculado.",
+      "pmin": "No definido.",
+      "pmercado": "Se guía por el valor comercial de la arroba y precios de referencia.",
+      "logistica": "Compra y transporte por cuantificar.",
+      "precio": "No informado.",
+      "justificacion": "Peso vivo/canal y rendimiento deben validarse antes de fijar precio."
+    },
+    {
+      "producto": "Carne en entrega urbana",
+      "costo": "Empaque, caja, elementos congelados, combustible y tiempo no cuantificados.",
+      "margen": "No calculado.",
+      "pmin": "No definido.",
+      "pmercado": "Precio de venta urbana por confirmar.",
+      "logistica": "Costo de viaje por separado no aportado.",
+      "precio": "No informado.",
+      "justificacion": "La entrega depende de distancia y pedido."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Carne bovina - ventas locales",
+      "cantidad": "Sacrificio cada 10 días; se mencionan 200 lb, unidad/etapa por confirmar.",
+      "precio": "$ por libra no reportado.",
+      "ingresos": "No calculable.",
+      "pago": "No informado.",
+      "cliente": "Comunidad/familia/amigos de Sumapaz."
+    },
+    {
+      "producto": "Carne bovina - ventas a Bogotá",
+      "cantidad": "Porción ocasional de las ventas; cantidad no reportada.",
+      "precio": "Precio urbano usado como referencia, valor actual por confirmar.",
+      "ingresos": "No calculable.",
+      "pago": "No informado.",
+      "cliente": "Bogotá urbana; compradores específicos por confirmar."
+    },
+    {
+      "producto": "Meta futura: punto tipo fama/carnicería",
+      "cantidad": "No se fija capacidad de sacrificio o venta.",
+      "precio": "Por definir luego de diagnóstico y revisión de requisitos.",
+      "ingresos": "No proyectado.",
+      "pago": "Por negociar.",
+      "cliente": "Comunidad local y posibles compradores urbanos."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Mantener comunicación sobre disponibilidad, fecha de sacrificio, cortes, peso y precio; registrar pedidos antes del sacrificio.",
+      "med": "Estados/WhatsApp y trato directo.",
+      "frec": "Cada ciclo, aproximadamente cada 10 días.",
+      "resp": "Productor."
+    },
+    "1": {
+      "est": "Conservar venta directa y pedir retroalimentación sobre cortes, empaque, cantidad y entrega.",
+      "med": "WhatsApp/contacto personal.",
+      "frec": "Según pedido.",
+      "resp": "Productor/familia."
+    },
+    "2": {
+      "est": "Confirmar cantidades, ruta, conservación, horarios y costo de entrega antes de aceptar el pedido.",
+      "med": "WhatsApp/contacto directo.",
+      "frec": "Ocasional / por pedido.",
+      "resp": "Productor y persona de entrega."
+    },
+    "3": {
+      "est": "Publicar información del animal y registrar recompra, reclamos, cumplimiento y pago.",
+      "med": "WhatsApp y atención directa.",
+      "frec": "Cada ciclo.",
+      "resp": "Productor."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Carne bovina - recogida local",
+      "canal": "Pedidos se llevan o recogen según acuerdo; parte del producto se vende el mismo día.",
+      "tiempo": "En la fecha del sacrificio/venta; tiempo no medido.",
+      "transporte": "Cliente recoge o entrega local; medio específico por confirmar.",
+      "condicion": "Bolsa plástica; conservación previa en congelador doméstico para parte del producto. Condiciones/tiempos por validar.",
+      "capacidad": "Aprox. 200 lb reportadas, pero etapa de peso y volumen por despacho por confirmar.",
+      "costo": "No informado.",
+      "resp": "Productor/ familia."
+    },
+    {
+      "prod": "Carne bovina - entrega lejana",
+      "canal": "Entrega en moto dentro de una caja con elementos congelados (“pilas” según transcripción).",
+      "tiempo": "Depende de distancia; no se informa máximo de tiempo.",
+      "transporte": "Motocicleta del productor o ayudante.",
+      "condicion": "Revisar aislamiento, higiene, temperatura y tiempo con orientación técnica.",
+      "capacidad": "Por pedido; capacidad de caja no aportada.",
+      "costo": "Combustible/ tiempo no cuantificados .",
+      "resp": "Productor o uno de los ayudantes."
+    },
+    {
+      "prod": "Animales/ insumos",
+      "canal": "No se describe logística de ingreso de bovinos, sal o alimentos.",
+      "tiempo": "Por compra/abaste cimiento; frecuencia por confirmar.",
+      "transporte": "Medio no informado.",
+      "condicion": "Verificar bienestar, condiciones de traslado y almacenamiento de insumos.",
+      "capacidad": "No informada.",
+      "costo": "No informado.",
+      "resp": "Productor/ proveedor por confirmar."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Productor.",
+      "med": "Ficha física o digital; QR si se adopta.",
+      "frec": "Al iniciar y ante cambios.",
+      "evi": "Ficha predial y de unidad."
+    },
+    "1": {
+      "resp": "Productor/familia.",
+      "med": "Bitácora por animal/lote.",
+      "frec": "Cada ingreso.",
+      "evi": "Soportes y registro de pesaje."
+    },
+    "2": {
+      "resp": "Productor/familia.",
+      "med": "Planilla por lote.",
+      "frec": "Semanal/por compra.",
+      "evi": "Registro de insumos, pasturas y mantenimiento."
+    },
+    "3": {
+      "resp": "Productor/veterinario.",
+      "med": "Registro sanitario.",
+      "frec": "Cada evento.",
+      "evi": "Soporte veterinario/registro ."
+    },
+    "4": {
+      "resp": "Productor y ayudantes.",
+      "med": "Registro de sacrificio.",
+      "frec": "Cada sacrificio.",
+      "evi": "Pesaje por etapa y registro de rendimiento."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Equipo solicitado para lograr cortes más uniformes; actualmente se usa hacha y bloque de madera.",
+      "valunit": "Por cotizar.",
+      "cant": "Una o según volumen/diseño .",
+      "total": "No calculado.",
+      "req": "Revisar capacidad, guardas, instalación, limpieza, mantenimiento y capacitación.",
+      "fuente": "Necesidad prioritaria expresada; fuente de financiación por confirmar."
+    },
+    {
+      "desc": "El productor cuenta con congelador doméstico y desea ampliar capacidad.",
+      "valunit": "Por cotizar según volumen y frecuencia.",
+      "cant": "Número/ capacidad por definir.",
+      "total": "No calculado.",
+      "req": "Verificar consumo, temperatura, respaldo eléctrico, ventilación y limpieza.",
+      "fuente": "Necesidad prioritaria expresada."
+    },
+    {
+      "desc": "Se propone evaluar “palmito” o concentrados para verano; nombre/uso exacto por aclarar.",
+      "valunit": "Por cotizar tras asesoría.",
+      "cant": "Según carga animal y ración técnica.",
+      "total": "No calculado.",
+      "req": "Validar composición, almacenamiento, pertinencia y efecto ambiental.",
+      "fuente": "Necesidad sugerida en entrevista; no es práctica confirmada."
+    },
+    {
+      "desc": "El productor expresa interés en una persona con mayor conocimiento que brinde inducción.",
+      "valunit": "Por gestionar.",
+      "cant": "Jornada/visitas por definir.",
+      "total": "No calculado.",
+      "req": "Incluir sanidad, bienestar, sacrificio, cortes, frío, costos y bioseguridad.",
+      "fuente": "Acompañamiento institucional por gestionar."
+    },
+    {
+      "desc": "El productor aspira a contar con una fama/carnicería o lugar de trabajo con herramientas.",
+      "valunit": "Por diagnosticar.",
+      "cant": "Espacio y equipo por definir.",
+      "total": "No calculado.",
+      "req": "Verificar condiciones sanitarias, agua, drenaje, energía, superficies y requisitos aplicables.",
+      "fuente": "Meta de crecimiento; no es una obra especificada."
+    },
+    {
+      "desc": "Se reporta una caja con elementos congelados sobre moto para entregar lejos.",
+      "valunit": "Por revisar/cotiz ar.",
+      "cant": "Según rutas y carga.",
+      "total": "No calculado.",
+      "req": "Validar aislamiento, limpieza, seguridad de carga y control de temperatura.",
+      "fuente": "Equipo actual y estado por confirmar."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "El productor no lleva balance de valor del animal o costo de crianza.",
+      "val": "Por confirmar.",
+      "obs": "Registrar compra, peso, transporte y proveedor por lote."
+    },
+    {
+      "desc": "Pasto, sal y desperdicios de casa/huerta; cantidades y costos no calculados.",
+      "val": "Por confirmar.",
+      "obs": "Registrar consumo y costo; evaluar suplemento solo con orientación."
+    },
+    {
+      "desc": "Se pagan jornales para cercar, sanjear y cuidar nacederos, según relato.",
+      "val": "Sin monto/frecuencia.",
+      "obs": "Registrar labores, días y costos por finca."
+    },
+    {
+      "desc": "Dos personas colaboran cuando se sacrifica.",
+      "val": "Pago y frecuencia no informados.",
+      "obs": "Registrar jornada, funciones y remuneración."
+    },
+    {
+      "desc": "No se reportan compras ni plan; el productor dice que trata de no inyectar.",
+      "val": "Por confirmar.",
+      "obs": "Solicitar orientación y registrar toda intervención."
+    },
+    {
+      "desc": "Cuchillos, hacha, bloque y espacio casero.",
+      "val": "Costo de herramientas, mantenimiento y limpieza no informado.",
+      "obs": "Inventariar equipo/consumibles y medir tiempo."
+    },
+    {
+      "desc": "Un congelador doméstico; se solicitan más.",
+      "val": "Consumo, costo y mantenimiento no aportados.",
+      "obs": "Registrar uso, temperatura, cortes y daños."
+    },
+    {
+      "desc": "Bolsa plástica; caja y elementos congelados para entrega en moto.",
+      "val": "Costo de bolsas, frío, combustible y tiempo no informado.",
+      "obs": "Separar costo de entrega local/urbana."
+    },
+    {
+      "desc": "No calculable con información disponible.",
+      "val": "No determinado.",
+      "obs": "Faltan pesos, rendimiento, alimento, mano de obra, sanidad, servicios, empaque y transporte."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "No se describe cantidad o manejo actual.",
+      "manejo": "Pastoreo en finca; destino específico no indicado.",
+      "destino": "Por determinar.",
+      "resp": "Productor."
+    },
+    {
+      "cant": "No se mencionan cantidades ni destino.",
+      "manejo": "Manejo actual no aclarado en la entrevista.",
+      "destino": "Por determinar según diagnóstico.",
+      "resp": "Productor/ ayudantes."
+    },
+    {
+      "cant": "No se especifica volumen ni destino.",
+      "manejo": "No descrito.",
+      "destino": "Por determinar.",
+      "resp": "Productor/familia con apoyo técnico."
+    },
+    {
+      "cant": "Se entrega la carne en bolsa plástica.",
+      "manejo": "Cantidad por venta no cuantificada.",
+      "destino": "Venta/uso por cliente.",
+      "resp": "Productor."
+    },
+    {
+      "cant": "No se identifican productos o residuos asociados.",
+      "manejo": "No descrito.",
+      "destino": "Por confirmar.",
+      "resp": "Productor."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "Riesgo estacional reportado; duración/impacto no cuantificados.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar oferta, carga y condición animal; planificar rotación y suplemento con asistencia técnica.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Percepción favorable; sin medición de caudal/calidad.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Mantener protección y monitorear en época seca para detectar cambios.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "No se registran eventos ni efectos cuantificados.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Observar bienestar y peso; revisar sombra/refugio y manejo de lotes con técnico.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Capacidad y continuidad desconocidas.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar cortes/temperaturas y revisar capacidad de respuesta antes de aumentar almacenamiento.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar ruta/tiempos y tener alternativas de entrega ante demoras o afectación de vía.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Productivo",
+      "riesgo": "No hay inventario/pesos/consum os por lote.",
+      "causa": "Sin registros de peso vivo, canal, rendimiento o alimento.",
+      "consecuencia": "No se puede calcular capacidad ni planear ciclos.",
+      "nivel": "Alto para planeación; validar.",
+      "prev": "Implementar registros por animal y sacrificio.",
+      "resp": ""
+    },
+    {
+      "tipo": "Alimentación/ clima",
+      "riesgo": "El verano disminuye pastos y restringe carga animal.",
+      "causa": "Oferta forrajera estacional limitada según productor.",
+      "consecuencia": "Menor engorde o reducción de animales.",
+      "nivel": "Alto estacional referido.",
+      "prev": "Registrar pasto y evaluar suplemento/rotación.",
+      "resp": ""
+    },
+    {
+      "tipo": "Sanitario/ inocuidad",
+      "riesgo": "Procedencia, plan sanitario y condiciones de sacrificio no documentados.",
+      "causa": "Proceso casero y prácticas descritas de forma general.",
+      "consecuencia": "Riesgo de problemas sanitarios o de calidad del producto.",
+      "nivel": "Por evaluar.",
+      "prev": "Solicitar diagnóstico técnico y revisar requisitos vigentes.",
+      "resp": ""
+    },
+    {
+      "tipo": "Seguridad y salud",
+      "riesgo": "Golpes con animales, cortes con cuchillos/hacha y manipulación de piezas.",
+      "causa": "Riesgos reconocidos por el productor.",
+      "consecuencia": "Lesiones y suspensión de actividades.",
+      "nivel": "Medio/alto, frecuencia por confirmar.",
+      "prev": "Inducción, procedimientos y herramientas adecuadas.",
+      "resp": ""
+    },
+    {
+      "tipo": "Cadena de frío",
+      "riesgo": "Un congelador doméstico y caja con elementos congelados en moto; capacidad/temperatura no se registran.",
+      "causa": "Almacenamiento y transporte parcialmente descritos.",
+      "consecuencia": "Pérdida de conservación/calida d y devoluciones.",
+      "nivel": "Alto por validar.",
+      "prev": "Registrar tiempos y temperaturas; dimensionar equipos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Comercial/ financiero",
+      "riesgo": "Precio depende de mercado y valor de arroba; costos no balanceados.",
+      "causa": "Faltan gastos por animal, rendimiento, precio y flete.",
+      "consecuencia": "Margen desconocido; riesgo de vender por debajo del costo.",
+      "nivel": "Alto para decisiones de precio.",
+      "prev": "Registrar costos y precio por libra.",
+      "resp": ""
+    },
+    {
+      "tipo": "Logístico",
+      "riesgo": "Entrega urbana en moto con caja; costos, rutas y frío por confirmar.",
+      "causa": "Distancias variables y ayuda de un trabajador.",
+      "consecuencia": "Demora, daño del producto o riesgo vial.",
+      "nivel": "Medio/alto por validar.",
+      "prev": "Definir protocolo y registro de despachos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ambiental",
+      "riesgo": "Manejo de sangre, vísceras, aguas de limpieza y empaques no descrito.",
+      "causa": "No hay información suficiente.",
+      "consecuencia": "Posible afectación al suelo/agua si la gestión es inadecuada.",
+      "nivel": "Por evaluar.",
+      "prev": "Caracterizar flujos en visita.",
+      "resp": ""
+    },
+    {
+      "tipo": "Infraestructur a/equipos",
+      "riesgo": "Área familiar pequeña, herramienta de corte no especializada y congelación limitada.",
+      "causa": "Necesidades señaladas por el productor.",
+      "consecuencia": "Limita rendimiento, conservación y crecimiento.",
+      "nivel": "Alta, según prioridad expresada.",
+      "prev": "Diagnosticar, cotizar y priorizar equipos.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Levantar inventario, origen y pesos de los bovinos",
+      "componente": "Productivo",
+      "responsable": "Productor y familia.",
+      "tiempo": "Cada ingreso y pesaje por ciclo.",
+      "resultado": "Conocer capacidad, rendimiento y fechas."
+    },
+    {
+      "actividad": "Registrar sacrificio, canal/carne obtenida, ventas y pagos",
+      "componente": "Productivo/ comercial/ financiero",
+      "responsable": "Productor y dos ayudantes.",
+      "tiempo": "Cada sacrificio, aproximadamente cada 10 días.",
+      "resultado": "Aclarar 200–300 lb y calcular rendimiento/costos."
+    },
+    {
+      "actividad": "Solicitar inducción técnica en alimentación, sanidad y verano",
+      "componente": "Productivo/ sanitario",
+      "responsable": "Productor / técnico por gestionar.",
+      "tiempo": "Antes del siguiente ciclo o antes de verano.",
+      "resultado": "Orientación sobre pastos, suplemento y plan sanitario."
+    },
+    {
+      "actividad": "Diagnosticar el sitio de sacrificio y manejo de carne",
+      "componente": "Sanitario/ ambiental",
+      "responsable": "Productor, ayudantes y profesional competente.",
+      "tiempo": "Antes de ampliar o proyectar fama/carnicería.",
+      "resultado": "Identificar brechas del lugar, higiene, agua, residuos y frío."
+    },
+    {
+      "actividad": "Cotizar sierra y congeladores con especificaciones",
+      "componente": "Equipos/ seguridad",
+      "responsable": "Productor y proveedores.",
+      "tiempo": "Después del diagnóstico.",
+      "resultado": "Dimensionar equipos y costos."
+    },
+    {
+      "actividad": "Implementar registro de temperaturas y entregas",
+      "componente": "Cadena de frío/logística",
+      "responsable": "Productor y ayudante de reparto.",
+      "tiempo": "Cada almacenamiento/d espacho.",
+      "resultado": "Conocer tiempos, condiciones y rutas."
+    },
+    {
+      "actividad": "Documentar protección de nacederos y manejo de potreros",
+      "componente": "Ambiental/ productivo",
+      "responsable": "Productor y familia.",
+      "tiempo": "Inspección inicial y mantenimiento periódico.",
+      "resultado": "Mantener fuentes protegidas y observar pasturas."
+    },
+    {
+      "actividad": "Caracterizar subproductos y aguas de limpieza del sacrificio",
+      "componente": "Ambiental/ sanitario",
+      "responsable": "Productor/ ayudantes con apoyo técnico.",
+      "tiempo": "Durante visita y cada sacrificio.",
+      "resultado": "Definir manejo/destino apropiado."
+    },
+    {
+      "actividad": "Consolidar ventas locales y urbanas por canal",
+      "componente": "Comercial",
+      "responsable": "Productor.",
+      "tiempo": "Cada venta y revisión mensual.",
+      "resultado": "Conocer composición de ventas y rentabilidad."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Bovinos ingresados, origen, peso y fecha.",
+      "meta": "Línea base por levantar.",
+      "frecuencia": "Cada ingreso.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Peso vivo, canal y libras vendibles por sacrificio.",
+      "meta": "200 lb referidas; etapa/peso por confirmar.",
+      "frecuencia": "Cada sacrificio.",
+      "fuente": "",
+      "responsable": "Productor/ayudantes."
+    },
+    {
+      "indicador": "Días entre sacrificios y animales manejados.",
+      "meta": "Aprox. cada 10 días, según productor.",
+      "frecuencia": "Cada lote.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Libras vendidas por canal: comunidad/Bogotá.",
+      "meta": "Aprox. 85% local; porcentaje estimado por confirmar con registros.",
+      "frecuencia": "Cada venta y resumen mensual.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Costo por animal y por libra, precio y margen.",
+      "meta": "Sin balance.",
+      "frecuencia": "Cada ciclo y resumen mensual.",
+      "fuente": "",
+      "responsable": "Productor con apoyo."
+    },
+    {
+      "indicador": "Tratamientos, consultas y procedimientos veterinarios.",
+      "meta": "No documentados; productor refiere evitar inyecciones.",
+      "frecuencia": "Cada evento/lote.",
+      "fuente": "",
+      "responsable": "Productor/veterinario."
+    },
+    {
+      "indicador": "Estado/mantenimiento de nacederos y potreros.",
+      "meta": "Cercados/aseados según productor; medición pendiente.",
+      "frecuencia": "Mensual/estacional.",
+      "fuente": "",
+      "responsable": "Productor/familia."
+    },
+    {
+      "indicador": "Temperaturas, tiempo en congelador y tiempo de entrega.",
+      "meta": "No registrado.",
+      "frecuencia": "Cada despacho.",
+      "fuente": "",
+      "responsable": "Productor/ayudante."
+    },
+    {
+      "indicador": "Incidentes, cortes/golpes y capacitación.",
+      "meta": "Riesgos descritos; sin tasa registrada.",
+      "frecuencia": "Cada evento y revisión periódica.",
+      "fuente": "",
+      "responsable": "Productor y ayudantes."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Se conserva el nombre indicado por la usuaria: Juan Camilo Torres Hortua. La unidad combina cría/engorde bovino, sacrificio y comercialización directa, según el relato. No se presenta la carne como certificada “orgánica”; el productor la describe como prácticamente orgánica por evitar inyecciones, aspecto que no equivale a certificación.\n\nAlcance de la información: La actividad se realiza con apoyo de sus padres y dos personas que colaboran durante el sacrificio. Se sacrifica aproximadamente cada 10 días; las cifras de 200 y hasta 300 libras no indican con precisión si corresponden a peso vivo, canal o carne comercializada. Se dejan para confirmar junto con costos, requisitos técnicos, rendimiento y manejo de subproductos.\n\nEl proceso se registra de acuerdo con la narración. Los requisitos de higiene, temperaturas y condiciones del sacrificio y transporte deben verificarse con acompañamiento técnico competente.\n\nMatriz preliminar de riesgos de las labores descritas. En las columnas Alta, Media y Baja se indica el nivel de frecuencia; P/C = por confirmar. El productor identifica golpes con animales y cortes con cuchillos; refiere aseo y medidas de protección, sin detallar elementos o procedimientos.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se proyectan ventas mensuales numéricas: las cifras de libras no están definidas como peso vivo, canal o carne vendible y faltan precios, costos y registros por sacrificio.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nEl productor publica videos del animal en WhatsApp, pero no informa un sistema formal de trazabilidad, registros por lote o código QR.\n\nLas prioridades expresadas son sierra y congeladores; el suplemento para verano aparece como posible necesidad. Cantidades, especificaciones y presupuesto requieren visita/cotización.\n\nNo se calcula flujo de caja ni utilidad. Registrar cada sacrificio, peso por etapa, ventas, costos, pagos, transporte y saldo pendiente.\n\nLa entrevista no describe el manejo de subproductos o aguas del sacrificio. Se dejan como aspectos prioritarios para observar y validar, sin atribuir un destino actual.\n\nDIGITALES\n\n23. ¿Qué riesgos tiene su proyecto y cómo los mitigará?\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Confirmar identificación, contacto, fecha de entrevista, nombre de la unidad, vereda, finca y ubicación del sitio de sacrificio.\n• Precisar cuántos bovinos maneja, su procedencia, tenencia, edad, peso y tiempo de engorde.\n• Aclarar si las 200 lb por sacrificio y el máximo de 300 lb corresponden a peso vivo, canal o carne vendible y cómo se pesaron.\n• Levantar el precio por libra y el valor de compra del animal por arroba, indicando fecha, mercado de referencia y modalidad de pago.\n• Registrar costos de pasto/alimentación, sal, suplemento, sanidad, mano de obra, sacrificio, empaque, frío y transporte.\n• Confirmar nombre y uso del insumo referido como “palmito” o concentrado y consultar su pertinencia técnica.\n• Inventariar el congelador doméstico, capacidad real, temperaturas, tiempos de conservación, consumo eléctrico y estado de la caja térmica.\n• Precisar qué significa “pilas” congeladas, tipo de bolsa, tiempos y temperatura de entregas en moto.\n• Verificar condiciones físicas del lugar de sacrificio, agua, limpieza, superficies, drenaje, ventilación, equipos y requisitos aplicables con entidad competente.\n• Documentar manejo/destino de sangre, vísceras, huesos, aguas de lavado y residuos de empaque.\n• Registrar plan sanitario, consultas y tratamientos; el productor afirma que procura no inyectar animales.\n• Confirmar protección, ubicación, calidad y caudal de nacederos, superficie/rotación de pasturas y mantenimiento realizado.\n• Precisar quiénes son los dos ayudantes, sus tareas, pagos, horarios, capacitación y elementos de protección."
+}

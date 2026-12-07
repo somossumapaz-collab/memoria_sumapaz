@@ -1,0 +1,1607 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "Sin nombre comercial por el momento, según el productor. Se identifica descriptivamente como montallantas y taller de mecánica básica.",
+  "productora": "Carlos Andres Romero Baquero",
+  "vereda": "Vereda Peñaliza, Sumapaz",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "Sin nombre comercial por el momento, según el productor. Se identifica descriptivamente como montallantas y taller de mecánica básica."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": "Servicios de montallantas y mecánica básica para motos y vehículos livianos y pesados. También refiere uso ocasional de equipo de soldadura, sin detalle del servicio."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Vereda Peñaliza, Sumapaz. Dirección, predio, corregimiento exacto, área y coordenadas por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": "Cambio y reparación de llantas; cambios de aceite y kit de arrastre; revisión de fallas eléctricas y otros cambios básicos de repuestos según conocimiento y autorización del cliente."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": "Negocio en marcha desde hace aproximadamente 8-10 meses. Fecha de inicio, formalización y clasificación del impulso por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": "Creó el servicio para resolver dificultades de la comunidad de Peñaliza y alrededores. Destaca calidad, amabilidad, disponibilidad, autorización del cliente y garantía de los trabajos. La afluencia varía por semana; las principales brechas son energía, herramientas y conocimientos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Resolver necesidades de llantas y mecánica básica de la comunidad de Peñaliza y alrededores con atención amable, trabajo cuidadoso y acuerdos claros con cada cliente."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "En tres años quiere conformar una empresa, ampliar sedes hacia San Juan y llegar a Bogotá con servicios de calidad. También desea compartir conocimientos y capacitar, especialmente a jóvenes. Ruta y recursos no definidos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Amor por el trabajo, cumplimiento y responsabilidad. Destaca calidad, amabilidad y disponibilidad. La formulación se organiza sin atribuir valores institucionales ya formalizados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Buscan solucionar un problema del vehículo o la moto. El productor atribuye la aceptación a la calidad, amabilidad, disponibilidad y respuesta con garantía."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Acceso a montallantas y mecánica básica en la vereda, con posibilidad de asistencia en el lugar de la falla según disponibilidad. Consulta al cliente antes de intervenir o comprar repuestos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "Trabajo a la vista del cliente, explicación de opciones, autorización previa, facturas cuando compra repuestos y garantía relatada. Reconoce sus límites de conocimiento y evita comprometer trabajos que no ha realizado."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "Reutiliza llantas como materas y conserva tornillería que considera aprovechable. Guarda aceites y filtros usados en un recipiente dentro del taller procurando evitar derrames y acceso de animales; destino final no informado."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": "Atención a habitantes de Peñaliza y alrededores y participación de dos hermanos. La capacitación a jóvenes es una aspiración futura, sin programa implementado."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": "Relata agradecimientos y clientes que vuelven. Propone conservar órdenes de servicio, autorizaciones, facturas, garantías y registros de residuos; no se aportan estos soportes."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• Servicio local con 8-10 meses de funcionamiento y apoyo del hermano cuando el titular se ausenta.\n• Calidad, amabilidad, disponibilidad y garantía de trabajos según relato.\n• Diagnóstico, explicación y autorización del cliente antes de intervenir o comprar repuestos.\n• Servicio a domicilio y retorno de clientes; reconoce límites técnicos de su experiencia."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Definir y cotizar una planta eléctrica según cargas reales del taller y uso móvil previsto.\n• Adquirir herramientas pertinentes junto con capacitación para utilizarlas.\n• Explorar apoyo técnico y formación en la ciudad; proyecta expansión y formación de jóvenes.\n• Organizar registros de servicios, garantías, costos y manejo final de residuos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• Bajones eléctricos retrasan el compresor y trabajos; no dispone de planta según necesidad relatada.\n• Desmontaje manual con palancas y faltantes de herramientas y conocimientos especializados.\n• Sin nombre comercial, tarifario, inventario técnico o registros financieros aportados.\n• Afluencia variable y distancia que dificulta atraer clientes externos a la vereda."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• Variaciones de voltaje efectivamente relatadas, con esperas para atender clientes.\n• Invierno complica trabajo y desplazamientos a domicilio, aunque afirma que continúa prestando el servicio.\n• Potenciales daños, accidentes o fallas al intervenir vehículos; no se relatan siniestros ocurridos.\n• Riesgo potencial por almacenamiento de aceites y filtros si falla la contención; no se informa derrame ocurrido. FODA elaborado del relato. Las consecuencias potenciales no se presentan como hechos ocurridos. Las oportunidades son rutas por validar, no financiación o alianzas ya obtenidas."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "Solucionar fallas de llantas o mecánica básica en una zona rural donde considera complejo no contar con el servicio."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": "Recibe vehículos en taller y solicitudes de ayuda donde quedan inmovilizados. Refiere clientes que regresan por otros trabajos."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": "Comunidad de Peñaliza y alrededores, con motos y vehículos de distintos tamaños. Expansión a San Juan y Bogotá es aspiración futura."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": "Entrevista: agradecimientos, retorno de clientes y ejemplo de cuatro motos atendidas en un día la semana anterior. No se aportan órdenes, encuestas ni comprobantes."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": "Proximidad y asistencia en entorno rural, según disponibilidad. Reutilización de llantas y tornillería relatada; no acredita certificación ambiental."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": "No se presenta comparación temporal; varía la mezcla entre montallantas y mecánica y, con ello, el dinero recibido."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": "Distancia de algunos clientes, bajones eléctricos y faltantes de herramientas y conocimientos. No se atribuye una caída histórica de ventas no medida."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": "No determinada técnicamente: faltan tiempos por servicio, jornada, inventario, personal disponible y equipos."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": "Bajones eléctricos, faltantes de herramientas y conocimientos. No se compromete con trabajos que no conoce."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": "Invierno dificulta trabajo y domicilios; no refiere interrupción total. Uso de agua, suelo y residuos requiere verificación."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": "Bodega o taller, vitrina, compresor, palancas y equipo de soldadura referidos. Área y capacidades no informadas."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": "No calculable; clientes semanales observados no equivalen a capacidad máxima ni a servicios homogéneos."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": "No se aporta serie anual. La mezcla de montallantas y mecánica y la afluencia cambian por semanas o periodos."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": "Algunos trabajos esperan por energía y otros no se aceptan por falta de conocimiento. No cuantifica solicitudes sin atender."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": "Validar energía, herramientas, formación, seguridad, demanda y manejo de residuos antes de ampliar servicios o sedes."
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Se conserva el sentido de las respuestas y se distinguen hechos y propuestas. Los datos ausentes o ambiguos quedan “Por confirmar”, “Por cotizar” o “No determinado”. Nombre y entrevista 7 de Impulsos 2026 según la solicitud. La llamada presenta cortes y avisos de grabación; no se identifica una autorización verbal explícita. Fecha de entrevista, nivel y monto del impulso por confirmar.\n\nNecesidad prioritaria declarada: Planta eléctrica para atender las caídas de voltaje y apoyar servicios a domicilio. Solicita salidas de 110 y 220 V, sin potencia definida. También requiere máquina neumática para montallantas, rampa accionada por aire, llaves fijas, calibrador de válvulas, llaves transcritas “Thor” y capacitación. Cantidades y especificaciones por verificar.\n\nLa misión es propuesta para validación. La visión y los valores recogen lo expresado por el productor; la expansión y la formación de jóvenes son aspiraciones, no sedes o programas existentes.\n\nLa aceptación se basa en la experiencia relatada. No se atribuyen contratos, porcentajes de satisfacción, cobertura garantizada ni ventas constantes.\n\nSe organiza el proceso descrito sin validar la aptitud técnica de cada reparación. La autorización del cliente no sustituye la verificación profesional del método, el repuesto y la seguridad del trabajo.\n\nP/C = por confirmar. X = condición o peligro relatados, sin atribuir accidentes. Frecuencia no medida. Controles declarados: overoles en trabajos grandes, cuidado y orden de herramientas. No se acredita un conjunto completo de protección ni evaluación técnica.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nLos $500.000-$600.000 referidos como dinero mensual “libre” no son una tarifa ni ventas brutas. Forma de pago, impuestos y términos de garantía por confirmar.\n\nNo se proyectan meses multiplicando 8 clientes por cuatro semanas. Hay semanas con 1-2 y otras con 5, 7 u 8; cada servicio tiene distinto alcance. El dinero “libre” referido no se toma como utilidad contable verificada, ingreso fijo o base para calcular margen.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se atribuye transporte propio, cobertura ilimitada ni resolución garantizada el mismo día. La planta eléctrica también se plantea para apoyar servicio móvil; su viabilidad y traslado están por evaluar.\n\nNo se reportan QR, plataforma digital, catálogo o archivo organizado ya implementados. El formato se diligencia como ruta propuesta. La llamada de entrevista por WhatsApp no acredita un sistema comercial digital.\n\nLa expresión “compresor de más de 110 lb” no permite fijar litros, presión, potencia ni carga eléctrica. Tener salidas 110/220 V no define por sí solo la capacidad de una planta. Se requiere revisar placas y necesidades con apoyo competente antes de comprar.\n\nAño y periodo por confirmar. La unidad lleva aproximadamente 8-10 meses; no se conocen fechas. Los $500.000-$600.000 “libres” no se distribuyen como ingreso o balance de cada mes. Faltan cobros, costos, compras, garantías, inversiones y aportes; los vacíos no se reemplazan por cero.\n\nNo se atribuye reducción de emisiones al reuso de llantas o piezas sin datos. El respaldo eléctrico se evalúa por continuidad y necesidades reales; no se afirma que una planta reduzca consumo o huella.\n\nGuardar aceites y filtros no acredita su gestión final. Se documenta la práctica relatada sin certificar que el recipiente, la separación o la reutilización de piezas sean técnicamente adecuados.\n\nLas prácticas relatadas permiten identificar aspectos de mejora; no sustentan una calificación ambiental integral, certificación o balance regenerativo.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nConclusión: hay dificultad invernal declarada, sin pérdidas cuantificadas. No se atribuyen automáticamente al clima los bajones eléctricos ni la variación de clientes.\n\nAnálisis preliminar: niveles por validar con probabilidad, consecuencia y controles. Se distinguen dificultades relatadas de consecuencias potenciales; no se atribuyen siniestros o daños no informados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Documento, teléfono, correo, formalización, nombre comercial si lo define y datos del hermano; roles, dedicación y horarios.\n• Fecha de entrevista e inicio aproximado de 8-10 meses; autorización de grabación no explícita; nivel, monto y alcance del impulso.\n• Dirección, predio, tenencia, área y coordenadas del taller en Peñaliza; inventario, capacidad y estado de equipos.\n• Placas y datos eléctricos del compresor y soldadura; significado de “más de 110 lb”; voltaje real, cargas, arranque y simultaneidad.\n• Planta con salidas solicitadas de 110 y 220 V: potencia, tipo, combustible, uso móvil, instalación, mantenimiento y cotizaciones.\n• Tipo de máquina denominada “de despinchar”, rampa por aire, capacidades, compatibilidad con compresor y condiciones de uso.\n• Juegos y medidas de llaves fijas, denominación “Thor” y tipo/rango de calibrador de válvulas; cursos y formación requerida.\n• Tarifas por servicio, días abiertos, clientes y mezcla de trabajos por periodo; no se usa afluencia semanal como demanda constante.\n• Ventas brutas, dinero de repuestos, costos, trabajo familiar, desplazamiento, garantía, cobros y soporte de $500.000-$600.000 mensuales “libres”.\n• Proveedores y sector transcrito “del Mason”; marcas, referencias, fichas de consumibles, facturas y autorización de repuestos.\n• Denominación de discos transcritos “Clós”, alcance de revisión eléctrica, soldadura y demás intervenciones; formación y procedimientos.\n• Medio y costo de transporte a domicilios y ciudad; cobertura, cargas, tiempos y condiciones del sitio; ruta de respuesta en invierno.\n• Condiciones de garantía, duración, alcance y registro; la entrevista relata respuesta sin fijar un plazo formal.\n• Protección por tarea, apoyos de motos, compresor, herramientas, instalación eléctrica, botiquín y ruta de atención.\n• Origen y uso de agua, consumo eléctrico, eventos de bajón, entorno hídrico y condiciones del taller y animales cercanos.\n• Cantidad y destino de llantas, tornillería, aceites, filtros, envases y basura; características del recipiente y entrega final de residuos."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "Sin nombre comercial por el momento, según el productor. Se identifica descriptivamente como montallantas y taller de mecánica básica.",
+    "tipo_actividad": "Servicios de montallantas y mecánica básica para motos y vehículos livianos y pesados. También refiere uso ocasional de equipo de soldadura, sin detalle del servicio.",
+    "ubicacion": "Vereda Peñaliza, Sumapaz. Dirección, predio, corregimiento exacto, área y coordenadas por confirmar.",
+    "coordenadas": "",
+    "producto_principal": "Cambio y reparación de llantas; cambios de aceite y kit de arrastre; revisión de fallas eléctricas y otros cambios básicos de repuestos según conocimiento y autorización del cliente.",
+    "estado_actual": "Negocio en marcha desde hace aproximadamente 8-10 meses. Fecha de inicio, formalización y clasificación del impulso por confirmar.",
+    "descripcion_general": "Creó el servicio para resolver dificultades de la comunidad de Peñaliza y alrededores. Destaca calidad, amabilidad, disponibilidad, autorización del cliente y garantía de los trabajos. La afluencia varía por semana; las principales brechas son energía, herramientas y conocimientos."
+  },
+  "f02": {
+    "mision": "Resolver necesidades de llantas y mecánica básica de la comunidad de Peñaliza y alrededores con atención amable, trabajo cuidadoso y acuerdos claros con cada cliente.",
+    "vision": "En tres años quiere conformar una empresa, ampliar sedes hacia San Juan y llegar a Bogotá con servicios de calidad. También desea compartir conocimientos y capacitar, especialmente a jóvenes. Ruta y recursos no definidos.",
+    "valores": "Amor por el trabajo, cumplimiento y responsabilidad. Destaca calidad, amabilidad y disponibilidad. La formulación se organiza sin atribuir valores institucionales ya formalizados."
+  },
+  "f03": {
+    "problema": "Buscan solucionar un problema del vehículo o la moto. El productor atribuye la aceptación a la calidad, amabilidad, disponibilidad y respuesta con garantía.",
+    "solucion": "Acceso a montallantas y mecánica básica en la vereda, con posibilidad de asistencia en el lugar de la falla según disponibilidad. Consulta al cliente antes de intervenir o comprar repuestos.",
+    "diferencial": "Trabajo a la vista del cliente, explicación de opciones, autorización previa, facturas cuando compra repuestos y garantía relatada. Reconoce sus límites de conocimiento y evita comprometer trabajos que no ha realizado.",
+    "valor_ambiental": "Reutiliza llantas como materas y conserva tornillería que considera aprovechable. Guarda aceites y filtros usados en un recipiente dentro del taller procurando evitar derrames y acceso de animales; destino final no informado.",
+    "valor_social": "Atención a habitantes de Peñaliza y alrededores y participación de dos hermanos. La capacitación a jóvenes es una aspiración futura, sin programa implementado.",
+    "demostracion": "Relata agradecimientos y clientes que vuelven. Propone conservar órdenes de servicio, autorizaciones, facturas, garantías y registros de residuos; no se aportan estos soportes."
+  },
+  "f04": {
+    "fortalezas": "• Servicio local con 8-10 meses de funcionamiento y apoyo del hermano cuando el titular se ausenta.\n• Calidad, amabilidad, disponibilidad y garantía de trabajos según relato.\n• Diagnóstico, explicación y autorización del cliente antes de intervenir o comprar repuestos.\n• Servicio a domicilio y retorno de clientes; reconoce límites técnicos de su experiencia.",
+    "oportunidades": "• Definir y cotizar una planta eléctrica según cargas reales del taller y uso móvil previsto.\n• Adquirir herramientas pertinentes junto con capacitación para utilizarlas.\n• Explorar apoyo técnico y formación en la ciudad; proyecta expansión y formación de jóvenes.\n• Organizar registros de servicios, garantías, costos y manejo final de residuos.",
+    "debilidades": "• Bajones eléctricos retrasan el compresor y trabajos; no dispone de planta según necesidad relatada.\n• Desmontaje manual con palancas y faltantes de herramientas y conocimientos especializados.\n• Sin nombre comercial, tarifario, inventario técnico o registros financieros aportados.\n• Afluencia variable y distancia que dificulta atraer clientes externos a la vereda.",
+    "amenazas": "• Variaciones de voltaje efectivamente relatadas, con esperas para atender clientes.\n• Invierno complica trabajo y desplazamientos a domicilio, aunque afirma que continúa prestando el servicio.\n• Potenciales daños, accidentes o fallas al intervenir vehículos; no se relatan siniestros ocurridos.\n• Riesgo potencial por almacenamiento de aceites y filtros si falla la contención; no se informa derrame ocurrido. FODA elaborado del relato. Las consecuencias potenciales no se presentan como hechos ocurridos. Las oportunidades son rutas por validar, no financiación o alianzas ya obtenidas."
+  },
+  "f05": [
+    {
+      "actor": "Cliente directo",
+      "perfil": "Personas con motos o vehículos que requieren solución de llantas o mecánica básica.",
+      "ubicacion": "Peñaliza y alrededores.",
+      "necesidad": "Resolver falla y continuar su desplazamiento.",
+      "frecuencia": "Afluencia variable; recurrencia individual no medida.",
+      "criterio": "Solución, calidad, amabilidad y disponibilidad según relato.",
+      "canal": "Taller o domicilio; contacto por confirmar."
+    },
+    {
+      "actor": "Consumidor final",
+      "perfil": "Usuarios de motos y vehículos livianos o pesados.",
+      "ubicacion": "Vereda y otros lugares sin precisar.",
+      "necesidad": "Reparación o mantenimiento.",
+      "frecuencia": "Según necesidad; sin calendario.",
+      "criterio": "Confianza y respuesta percibida por el productor.",
+      "canal": "Atención directa."
+    },
+    {
+      "actor": "Comprador local",
+      "perfil": "Comunidad en general, principalmente conocida en la vereda.",
+      "ubicacion": "Peñaliza.",
+      "necesidad": "Acceso cercano al servicio.",
+      "frecuencia": "Hay semanas con 1-2 clientes y otras con 5, 7 u 8.",
+      "criterio": "Calidad y atención según percepción del productor.",
+      "canal": "Taller y asistencia externa."
+    },
+    {
+      "actor": "Comprador institucional",
+      "perfil": "No se reportan contratos o flotas institucionales.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Por identificar.",
+      "frecuencia": "Por confirmar.",
+      "criterio": "Requisitos por verificar si se gestiona.",
+      "canal": "No documentado."
+    },
+    {
+      "actor": "Tiendas / empresas / intermediarios",
+      "perfil": "No se identifican como compradores de servicios.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Por confirmar.",
+      "frecuencia": "Por confirmar.",
+      "criterio": "No determinado.",
+      "canal": "No documentado."
+    },
+    {
+      "actor": "Otro: cliente de fuera de la vereda",
+      "perfil": "Personas que conocen el taller; la distancia puede dificultar la visita.",
+      "ubicacion": "Origen y distancia no precisados.",
+      "necesidad": "Servicio y posible asistencia a domicilio.",
+      "frecuencia": "Sin desagregación.",
+      "criterio": "Disponibilidad y distancia.",
+      "canal": "Por acordar según ubicación y tiempo."
+    }
+  ],
+  "f06": {
+    "necesidad": "Solucionar fallas de llantas o mecánica básica en una zona rural donde considera complejo no contar con el servicio.",
+    "como_sabe": "Recibe vehículos en taller y solicitudes de ayuda donde quedan inmovilizados. Refiere clientes que regresan por otros trabajos.",
+    "a_quien_afecta": "Comunidad de Peñaliza y alrededores, con motos y vehículos de distintos tamaños. Expansión a San Juan y Bogotá es aspiración futura.",
+    "evidencia": "Entrevista: agradecimientos, retorno de clientes y ejemplo de cuatro motos atendidas en un día la semana anterior. No se aportan órdenes, encuestas ni comprobantes.",
+    "oportunidad_organicos": "Proximidad y asistencia en entorno rural, según disponibilidad. Reutilización de llantas y tornillería relatada; no acredita certificación ambiental.",
+    "cambio": "No se presenta comparación temporal; varía la mezcla entre montallantas y mecánica y, con ello, el dinero recibido.",
+    "dificultad": "Distancia de algunos clientes, bajones eléctricos y faltantes de herramientas y conocimientos. No se atribuye una caída histórica de ventas no medida."
+  },
+  "f07": [
+    {
+      "actor": "Vecinos / usuarios",
+      "aporta": "Solicitud del servicio y referencias por verificar.",
+      "recibe": "Solución a fallas.",
+      "trabajo": "Atención actual; cooperación formal no informada.",
+      "ambiental": "Por evaluar.",
+      "accion": "Registrar necesidades y cobertura."
+    },
+    {
+      "actor": "Asociación campesina",
+      "aporta": "Por confirmar.",
+      "recibe": "Por acordar.",
+      "trabajo": "No documentado.",
+      "ambiental": "Por definir.",
+      "accion": "Consultar interés sin atribuir membresía."
+    },
+    {
+      "actor": "Junta de Acción Comunal",
+      "aporta": "Por confirmar.",
+      "recibe": "Por acordar.",
+      "trabajo": "Posibilidad por explorar.",
+      "ambiental": "Por definir.",
+      "accion": "Identificar si resulta pertinente."
+    },
+    {
+      "actor": "Compradores locales",
+      "aporta": "Compra del servicio.",
+      "recibe": "Atención y garantía según relato.",
+      "trabajo": "Acordar trabajos y tiempos.",
+      "ambiental": "Manejo de piezas retiradas por validar.",
+      "accion": "Conservar autorización y registro de entrega."
+    },
+    {
+      "actor": "Ferias / espacios de divulgación",
+      "aporta": "Por confirmar.",
+      "recibe": "Por acordar.",
+      "trabajo": "Explorar solo si se ajusta al servicio.",
+      "ambiental": "Por evaluar.",
+      "accion": "Validar conveniencia y capacidad."
+    },
+    {
+      "actor": "Instituciones de apoyo",
+      "aporta": "Entrevista y análisis de opciones del impulso.",
+      "recibe": "Información de necesidades.",
+      "trabajo": "Tamaño de bolsa y entrega no definidos en el relato.",
+      "ambiental": "Acompañamiento por acordar.",
+      "accion": "Precisar solicitud técnica y formación."
+    },
+    {
+      "actor": "Talleres / formación en ciudad",
+      "aporta": "Capacitación potencial.",
+      "recibe": "Condiciones por acordar.",
+      "trabajo": "No hay convenio acreditado.",
+      "ambiental": "Formación en uso y residuos por explorar.",
+      "accion": "Identificar cursos, costos y alcance."
+    },
+    {
+      "actor": "Proveedores y hermano",
+      "aporta": "Repuestos, herramientas y continuidad de atención.",
+      "recibe": "Pago o reparto no informado.",
+      "trabajo": "Relaciones actuales sin nombres de proveedor ni roles completos.",
+      "ambiental": "Devolución o gestión de residuos por verificar.",
+      "accion": "Identificar proveedores y funciones."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "",
+    "resultado_ventas": "",
+    "motivacion_ventas": "",
+    "evidencia_ventas": "",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Atención y retorno\nExplicación durante el trabajo\nGarantía declarada\nAfluencia\nValidación propuesta",
+    "quien_otro": "Clientes de montallantas y mecánica.\nClientes presentes.\nClientes de trabajos realizados.\nUsuarios por semana.\nClientes actuales y potenciales.",
+    "resultado_otro": "Relata que agradecen y vuelven por otro trabajo.\nDice mostrar piezas, opciones y proceso y consultar cómo quedó.\nOfrece responder y acudir si falla, según relato.\nSemanas con 1-2 y otras con 5, 7 u 8; cuatro motos en un día como ejemplo.\nRegistrar servicio, opinión, repetición y respuesta a garantía.",
+    "motivacion_otro": "Satisfacción percibida por él, no medida.\nTransparencia y calidad según relato.\nConfianza; términos por precisar.\nDemanda variable; no es capacidad máxima técnica.\nPor levantar.",
+    "evidencia_otro": "Entrevista; sin encuesta.\nSin órdenes o autorizaciones anexas.\nNo se aporta política o caso documentado.\nRelato, sin serie de ventas.\nPlanilla por generar."
+  },
+  "f09": [
+    {
+      "producto": "Montallantas",
+      "descripcion": "Cambio y despinche de llantas de motos, livianos y pesados. Desmonta manualmente con palancas. Opciones de parche o taco según relato.",
+      "unidad": "Servicio; alcance por definir.",
+      "insumos": "Llantas, parches, tacos, pegante y compresor. Marcas y fichas no aportadas.",
+      "almacenamiento": "Parches, tacos y pegante en vitrina. Condiciones y compatibilidad por verificar.",
+      "presentacion": "Trabajo en taller o asistencia externa.",
+      "diferencial": "Explica y solicita autorización del cliente; ofrece garantía."
+    },
+    {
+      "producto": "Mecánica básica",
+      "descripcion": "Cambios de aceite, kit de arrastre, bandas, guayas y otros repuestos. Menciona discos de “Clós”, denominación por confirmar.",
+      "unidad": "Intervención por vehículo.",
+      "insumos": "Aceites y repuestos del cliente o comprados con su autorización.",
+      "almacenamiento": "Consulta calidad, compra con factura y coloca piezas según relato.",
+      "presentacion": "Servicio y piezas; valores sin desagregar.",
+      "diferencial": "Reconoce límites de conocimiento y evita comprometer trabajos desconocidos."
+    },
+    {
+      "producto": "Revisión eléctrica / soldadura",
+      "descripcion": "Refiere revisar cortos y uso ocasional de equipo de soldadura. Procedimientos y alcance no detallados.",
+      "unidad": "Trabajo por acordar.",
+      "insumos": "Equipos y materiales por inventariar.",
+      "almacenamiento": "Afectados por bajones de energía según relato.",
+      "presentacion": "Servicio sin ficha técnica aportada.",
+      "diferencial": "Alcance técnico por verificar."
+    },
+    {
+      "producto": "Asistencia y garantía",
+      "descripcion": "Valora situación y disponibilidad; a veces retira rueda, la lleva al taller y reinstala. Dice responder por trabajos.",
+      "unidad": "Desplazamie nto / atención.",
+      "insumos": "Herramientas y medio de traslado por precisar.",
+      "almacenamiento": "Carga, transporte y condiciones del sitio sin detalle.",
+      "presentacion": "A domicilio según disponibilidad.",
+      "diferencial": "En ocasiones resuelve esa tarde o noche; no es plazo fijo garantizado."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Recepción / diagnóstico",
+      "unidades": "Según solicitudes; sin agenda medida.",
+      "actividad": "1. Conversa con el cliente y evalúa falla, trabajo, herramientas y disponibilidad. En domicilio valora qué llevar.",
+      "tiempo": "Por confirmar."
+    },
+    {
+      "bien": "Autorización",
+      "unidades": "Por intervención.",
+      "actividad": "2. Explica opciones de servicio o repuesto y espera autorización. Compra en ciudad si se necesita y entrega factura, según relato.",
+      "tiempo": "Según compra y aprobación; sin plazo."
+    },
+    {
+      "bien": "Montallantas",
+      "unidades": "Cantidad por día variable.",
+      "actividad": "3. Ingresa vehículo, desmonta con palancas, muestra piezas, realiza cambio o reparación y vuelve a montar según lo relatado.",
+      "tiempo": "No medido."
+    },
+    {
+      "bien": "Reparación de llanta",
+      "unidades": "Por caso.",
+      "actividad": "4. Refiere elección de taco o parche, uso de pegante e inflado; secuencia y aptitud técnica por validar, sin convertir el relato en instrucción.",
+      "tiempo": "No medido."
+    },
+    {
+      "bien": "Mecánica básica",
+      "unidades": "Por trabajo autorizado.",
+      "actividad": "5. Cambia repuesto o realiza intervención dentro de su conocimiento; comunica otras piezas que observa y consulta al cliente.",
+      "tiempo": "Variable; sin registro."
+    },
+    {
+      "bien": "Entrega / garantía",
+      "unidades": "Por servicio.",
+      "actividad": "6. Consulta cómo quedó y ofrece garantía. En algunas asistencias reinstala rueda esa tarde o noche, según relato.",
+      "tiempo": "No se acredita plazo máximo."
+    },
+    {
+      "bien": "Residuos",
+      "unidades": "Cantidad por medir.",
+      "actividad": "7. Separa tornillería reutilizable, destina llantas a materas y guarda aceites y filtros en recipiente dentro del taller. Destino final por confirmar.",
+      "tiempo": "Frecuencia por confirmar."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Parches, tacos y pegante",
+      "cantidad": "Cantidad, marca y tipo por confirmar.",
+      "frecuencia": "Según servicio.",
+      "proveedor": "Sector transcrito “del Mason”; lugar y proveedor por confirmar.",
+      "toxicidad": "Caracterizar con información del producto.",
+      "impacto": "Envases, sobrantes y uso de adhesivo.",
+      "manejo": "Inventariar y revisar almacenamiento."
+    },
+    {
+      "insumo": "Llantas / repuestos",
+      "cantidad": "Según vehículo y autorización.",
+      "frecuencia": "Variable.",
+      "proveedor": "Los trae el cliente o los compra en ciudad.",
+      "toxicidad": "Según material y condición.",
+      "impacto": "Piezas retiradas y empaques.",
+      "manejo": "Registrar origen, uso y destino."
+    },
+    {
+      "insumo": "Aceites y filtros",
+      "cantidad": "Tipos y cantidades por confirmar.",
+      "frecuencia": "Según cambios.",
+      "proveedor": "Proveedor no identificado.",
+      "toxicidad": "Caracterizar según producto y residuo.",
+      "impacto": "Aceites y filtros usados.",
+      "manejo": "Verificar contención y ruta final."
+    },
+    {
+      "insumo": "Herramientas / compresor",
+      "cantidad": "Palancas manuales y compresor referidos; inventario por completar.",
+      "frecuencia": "Durante servicios.",
+      "proveedor": "Equipos existentes.",
+      "toxicidad": "No aplica como plaguicida.",
+      "impacto": "Consumo, mantenimiento y seguridad.",
+      "manejo": "Revisar placas, estado y consumo."
+    },
+    {
+      "insumo": "Energía",
+      "cantidad": "Voltaje, consumo y calidad por medir.",
+      "frecuencia": "Durante operación.",
+      "proveedor": "Enel, confirmado ante pregunta.",
+      "toxicidad": "No aplica como plaguicida.",
+      "impacto": "Consumo y fallas de continuidad.",
+      "manejo": "Registrar bajones y cargas."
+    },
+    {
+      "insumo": "Protección / limpieza",
+      "cantidad": "Overoles en trabajos grandes; otros elementos no informados.",
+      "frecuencia": "Uso según tarea; frecuencia sin medir.",
+      "proveedor": "Por identificar.",
+      "toxicidad": "Productos de limpieza por caracterizar.",
+      "impacto": "Elementos usados y residuos.",
+      "manejo": "Inventariar y revisar protección por tarea."
+    },
+    {
+      "insumo": "Dotación solicitada",
+      "cantidad": "Planta, máquina neumática, rampa, llaves y calibrador; cantidad por definir.",
+      "frecuencia": "Inversión propuesta.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según equipo y materiales.",
+      "impacto": "Energía, aire, eventual combustible y mantenimiento.",
+      "manejo": "Dimensionar y formar antes de comprar."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "",
+    "produccion_maxima": "No determinada técnicamente: faltan tiempos por servicio, jornada, inventario, personal disponible y equipos.",
+    "area": "",
+    "limitantes_prod": "Bajones eléctricos, faltantes de herramientas y conocimientos. No se compromete con trabajos que no conoce.",
+    "limitantes_amb": "Invierno dificulta trabajo y domicilios; no refiere interrupción total. Uso de agua, suelo y residuos requiere verificación.",
+    "capacidad_instalada": "Bodega o taller, vitrina, compresor, palancas y equipo de soldadura referidos. Área y capacidades no informadas.",
+    "capacidad_utilizada": "No calculable; clientes semanales observados no equivalen a capacidad máxima ni a servicios homogéneos.",
+    "misma_cantidad": "No se aporta serie anual. La mezcla de montallantas y mecánica y la afluencia cambian por semanas o periodos.",
+    "alcanza_demanda": "Algunos trabajos esperan por energía y otros no se aceptan por falta de conocimiento. No cuantifica solicitudes sin atender.",
+    "necesidad_sostenible": "Validar energía, herramientas, formación, seguridad, demanda y manejo de residuos antes de ampliar servicios o sedes."
+  },
+  "f12a": {
+    "estado_agua": "No se cuantifica uso; el entrevistador sugiere poca necesidad sin medición.",
+    "limite_agua": "Fuente y usos por confirmar.",
+    "efecto_agua": "No determinado.",
+    "accion_agua": "Separar usos de aseo, limpieza y servicio si existen.",
+    "estado_fuentes": "No descritas.",
+    "limite_fuentes": "Distancias y drenajes por verificar.",
+    "efecto_fuentes": "No determinado.",
+    "accion_fuentes": "Ubicar fuentes y manejo de líquidos.",
+    "estado_suelo": "Almacena aceite y filtros procurando evitar derrames.",
+    "limite_suelo": "Contención y destino final por verificar.",
+    "efecto_suelo": "Ampliación exige capacidad de manejo.",
+    "accion_suelo": "Revisar almacenamiento y ruta de residuos.",
+    "estado_pendiente": "Distancia dificulta llegada de algunos clientes.",
+    "limite_pendiente": "Ruta, terreno y transporte no descritos.",
+    "efecto_pendiente": "Sin cuantificación.",
+    "accion_pendiente": "Precisar cobertura, rutas y cargas.",
+    "estado_clima": "Invierno complica trabajo y domicilios.",
+    "limite_clima": "Condiciones del sitio y trayecto por verificar.",
+    "efecto_clima": "Tiempos sin medir.",
+    "accion_clima": "Acordar atención según condiciones.",
+    "estado_bio": "Hay animales alrededor del taller.",
+    "limite_bio": "Protección frente a acceso a aceites por verificar.",
+    "efecto_bio": "No determinado.",
+    "accion_bio": "Verificar almacenamiento y separación.",
+    "estado_insumos": "Enel con bajones; afecta compresor y soldadura.",
+    "limite_insumos": "Calidad del suministro y cargas sin medición.",
+    "efecto_insumos": "Limita continuidad y equipos futuros.",
+    "accion_insumos": "Diagnóstico eléctrico y dimensionamiento técnico.",
+    "estado_residuos": "Llantas a materas, tornillería reutilizada y aceites/filtros guardados.",
+    "limite_residuos": "Cantidades y rutas por confirmar.",
+    "efecto_residuos": "Debe acompañar crecimiento.",
+    "accion_residuos": "Caracterizar flujos y verificar destinos."
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No descritos.",
+      "mejora": "Verificar tareas y exposición."
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No descritos.",
+      "mejora": "Revisar higiene y residuos."
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No informado.",
+      "mejora": "Verificar entorno y domicilio."
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Animales cercanos; no relata incidente.",
+      "mejora": "Revisar entorno y separación."
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No evaluada.",
+      "mejora": "Revisar soldadura y trabajos con calor si aplican."
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No se describe control.",
+      "mejora": "Verificar tareas externas."
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Compresor presente; exposición no medida.",
+      "mejora": "Evaluar tareas y equipos."
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No caracterizados.",
+      "mejora": "Revisar limpieza y operación."
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Pegante y soldadura referidos; controles no descritos.",
+      "mejora": "Identificar productos y ambiente."
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No evaluado.",
+      "mejora": "Revisar tareas y exposición."
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Trabajo manual; sin evaluación.",
+      "mejora": "Observar puestos y domicilios."
+    },
+    "movimientos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Palancas manuales; frecuencia no medida.",
+      "mejora": "Revisar método y formación."
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Mueve ruedas; pesos y controles no descritos.",
+      "mejora": "Medir cargas y revisar ayudas."
+    },
+    "mecanico": {
+      "si": true,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Cuidado, overol en trabajos grandes; pide rampa para mayor seguridad.",
+      "mejora": "Revisar apoyos, equipos y método."
+    },
+    "locativo": {
+      "si": true,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Mantiene herramientas ordenadas según relato.",
+      "mejora": "Verificar circulación y almacenamiento."
+    },
+    "electrico": {
+      "si": true,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Espera a recuperar suministro; sin diagnóstico.",
+      "mejora": "Revisión competente y compatibilidad de equipos."
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Medio de traslado no informado.",
+      "mejora": "Verificar rutas, clima y carga."
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Productor, hermano y apoyo.",
+      "frec": "Inicial y por tarea.",
+      "evidencia": "Inventario y orientación."
+    },
+    "2": {
+      "resp": "Productor / apoyo competente.",
+      "frec": "Antes de uso y según revisión.",
+      "evidencia": "Lista / informe."
+    },
+    "3": {
+      "resp": "Productor y hermano / formador.",
+      "frec": "Antes de nuevas tareas.",
+      "evidencia": "Registro de formación."
+    },
+    "4": {
+      "resp": "Productor y hermano.",
+      "frec": "Cada jornada.",
+      "evidencia": "Lista y fotos."
+    },
+    "5": {
+      "resp": "Productor / apoyo.",
+      "frec": "Inicial y periódica.",
+      "evidencia": "Inventario y ruta."
+    },
+    "6": {
+      "resp": "Productor y hermano.",
+      "frec": "Cada evento.",
+      "evidencia": "Planilla."
+    },
+    "7": {
+      "resp": "Quien se desplace.",
+      "frec": "Cada solicitud.",
+      "evidencia": "Registro."
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "P/C",
+      "detalles": "No se reporta participación.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "1": {
+      "aplica": "Sí",
+      "detalles": "Atención en taller de Peñaliza.",
+      "frec": "Según demanda y disponibilidad.",
+      "resp": "Productor y hermano."
+    },
+    "2": {
+      "aplica": "P/C",
+      "detalles": "No se informa uso comercial.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "3": {
+      "aplica": "P/C",
+      "detalles": "La entrevista pasa a WhatsApp; no prueba que sea un canal de ventas.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "4": {
+      "aplica": "P/C",
+      "detalles": "No identifica distribución o contratos con terceros.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "5": {
+      "aplica": "P/C",
+      "detalles": "No se reportan contratos.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "6": {
+      "aplica": "P/C",
+      "detalles": "No se informa.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "7": {
+      "aplica": "Sí",
+      "detalles": "Asistencia donde se encuentre el vehículo, según valoración y tiempo disponible.",
+      "frec": "Por solicitud.",
+      "resp": "Productor / hermano; rol por precisar."
+    }
+  },
+  "f14": [
+    {
+      "producto": "Montallantas",
+      "costo": "Por confirmar.",
+      "margen": "No determinado.",
+      "pmin": "Por calcular.",
+      "pmercado": "No consultado.",
+      "logistica": "Por confirmar.",
+      "precio": "Variable; tarifa no informada.",
+      "justificacion": "El productor fija precio según el trabajo; un despinche es más económico que ciertos trabajos mecánicos según relato."
+    },
+    {
+      "producto": "Mecánica básica",
+      "costo": "Por confirmar.",
+      "margen": "No determinado.",
+      "pmin": "Por calcular.",
+      "pmercado": "No consultado.",
+      "logistica": "Compra de repuesto y traslado por precisar.",
+      "precio": "Por trabajo; sin valores.",
+      "justificacion": "Separar mano de obra, repuesto, consumibles y garantía."
+    },
+    {
+      "producto": "Domicilio",
+      "costo": "Por confirmar.",
+      "margen": "No determinado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Por confirmar.",
+      "logistica": "Ruta, tiempo y transporte sin costo.",
+      "precio": "Por confirmar.",
+      "justificacion": "No se informa tarifa de desplazamiento ni recargo."
+    },
+    {
+      "producto": "Repuestos",
+      "costo": "Factura cuando compra, según relato.",
+      "margen": "No determinado.",
+      "pmin": "Por calcular.",
+      "pmercado": "No comparado.",
+      "logistica": "Por confirmar.",
+      "precio": "Por confirmar.",
+      "justificacion": "Cliente autoriza opción; no se atribuye margen de reventa."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Montallantas",
+      "cantidad": "No determinada; afluencia semanal variable y sin desglose por servicio.",
+      "precio": "Tarifa por trabajo no informada.",
+      "ingresos": "No determinados.",
+      "pago": "Por confirmar.",
+      "cliente": "Comunidad / taller y domicilio."
+    },
+    {
+      "producto": "Mecánica básica",
+      "cantidad": "No determinada; mezcla y tiempos variables.",
+      "precio": "Por confirmar.",
+      "ingresos": "No determinados.",
+      "pago": "Por confirmar.",
+      "cliente": "Usuarios de motos y vehículos."
+    },
+    {
+      "producto": "Repuestos y consumibles",
+      "cantidad": "No se separan ventas de repuestos y mano de obra.",
+      "precio": "Por confirmar.",
+      "ingresos": "No determinados; evitar duplicar factura y servicio.",
+      "pago": "Por confirmar.",
+      "cliente": "Según autorización del cliente."
+    },
+    {
+      "producto": "Referencia económica declarada",
+      "cantidad": "No es cantidad de servicios.",
+      "precio": "No aplica como tarifa.",
+      "ingresos": "No equivale a ingreso bruto: refiere $500.000-$600.000 mensuales “libres”, a veces.",
+      "pago": "Cobros y egresos sin soporte.",
+      "cliente": "Resultado percibido; validar con registros."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Mantener explicación, autorización y revisión del resultado; documentar el acuerdo.",
+      "med": "Orden sencilla de servicio.",
+      "frec": "Cada intervención.",
+      "resp": "Productor y hermano."
+    },
+    "1": {
+      "est": "Precisar ubicación, falla, disponibilidad, alcance y costo antes de desplazarse.",
+      "med": "Contacto por confirmar.",
+      "frec": "Cada solicitud.",
+      "resp": "Quien atienda."
+    },
+    "2": {
+      "est": "Registrar trabajo, repuestos y observaciones; dar seguimiento acordado.",
+      "med": "Planilla y contacto autorizado.",
+      "frec": "Según servicio.",
+      "resp": "Productor."
+    },
+    "3": {
+      "est": "Aclarar y documentar condiciones, canal y respuesta; no inventar duración.",
+      "med": "Registro de servicio y garantía.",
+      "frec": "Cada caso.",
+      "resp": "Productor y hermano."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Servicio en taller",
+      "canal": "Entrega de vehículo intervenido.",
+      "tiempo": "Depende del trabajo y suministro; no fijado.",
+      "transporte": "Cliente llega; detalles no informados.",
+      "condicion": "Revisión y trabajo a la vista del cliente según relato.",
+      "capacidad": "No determinada.",
+      "costo": "Por confirmar.",
+      "resp": "Productor / hermano."
+    },
+    {
+      "prod": "Domicilio",
+      "canal": "Atención en sitio o retiro de rueda hacia taller y reinstalación.",
+      "tiempo": "A veces esa tarde o noche; no es plazo fijo.",
+      "transporte": "Medio y carga no descritos.",
+      "condicion": "Valora falla, herramientas y disponibilidad; condiciones del sitio por verificar.",
+      "capacidad": "Según tiempo y equipos; sin cifra.",
+      "costo": "Por calcular.",
+      "resp": "Quien atienda."
+    },
+    {
+      "prod": "Compra de repuestos",
+      "canal": "Ciudad a taller o servicio.",
+      "tiempo": "Según compra y autorización.",
+      "transporte": "No informado.",
+      "condicion": "Consulta opción original o genérica y trae factura, según relato.",
+      "capacidad": "Por confirmar.",
+      "costo": "Por confirmar.",
+      "resp": "Productor cuando gestiona compra."
+    },
+    {
+      "prod": "Garantía",
+      "canal": "Dice acudir donde esté el cliente si falla su trabajo.",
+      "tiempo": "Sin plazo o cobertura definidos.",
+      "transporte": "Por confirmar.",
+      "condicion": "Registrar causa, respuesta y alcance acordado.",
+      "capacidad": "Por confirmar.",
+      "costo": "No se separa costo.",
+      "resp": "Productor / hermano."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Productor.",
+      "med": "Ficha; QR opcional por validar.",
+      "frec": "Inicial y cambios.",
+      "evi": "Ficha aprobada."
+    },
+    "1": {
+      "resp": "Quien atienda.",
+      "med": "Papel o archivo sencillo.",
+      "frec": "Cada servicio.",
+      "evi": "Orden."
+    },
+    "2": {
+      "resp": "Productor / hermano.",
+      "med": "Registro y soporte de compra.",
+      "frec": "Cada cambio.",
+      "evi": "Factura / autorización."
+    },
+    "3": {
+      "resp": "Quien atienda.",
+      "med": "Ficha de entrega.",
+      "frec": "Cada intervención.",
+      "evi": "Registro."
+    },
+    "4": {
+      "resp": "Productor y hermano.",
+      "med": "Planilla y soportes.",
+      "frec": "Cada salida o gestión.",
+      "evi": "Registro."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Planta eléctrica, principal necesidad declarada.",
+      "valunit": "Por cotizar.",
+      "cant": "Por confirmar.",
+      "total": "Por cotizar.",
+      "req": "Desea 110 y 220 V; potencia, arranque, simultaneidad, combustible, instalación y uso móvil por evaluar.",
+      "fuente": "Impulso por evaluar; bolsa y monto no informados."
+    },
+    {
+      "desc": "Máquina que denomina “de despinchar”, trabaja con aire; precisar si es desmontadora.",
+      "valunit": "Por cotizar.",
+      "cant": "Por confirmar.",
+      "total": "Por cotizar.",
+      "req": "Tipo de llanta, capacidad, aire y energía requeridos; compatibilidad con compresor.",
+      "fuente": "Por confirmar."
+    },
+    {
+      "desc": "Rampa accionada por aire para comodidad y estabilidad de la moto.",
+      "valunit": "Por cotizar.",
+      "cant": "Por confirmar.",
+      "total": "Por cotizar.",
+      "req": "Capacidad, dimensiones, apoyos, seguridad y requerimiento de aire por definir.",
+      "fuente": "Por confirmar."
+    },
+    {
+      "desc": "Llaves fijas en tamaños por definir; llaves transcritas “Thor”, posible Torx por confirmar.",
+      "valunit": "Por cotizar.",
+      "cant": "Juegos, medidas y cantidades por confirmar.",
+      "total": "Por cotizar.",
+      "req": "Definir tareas y referencias; no se inventan medidas.",
+      "fuente": "Por confirmar."
+    },
+    {
+      "desc": "Calibrador de válvulas y capacitación en mecánica y equipos.",
+      "valunit": "Por cotizar.",
+      "cant": "Tipo, rango y cursos por definir.",
+      "total": "Por cotizar.",
+      "req": "Confirmar instrumento, contenidos, modalidad y costo.",
+      "fuente": "Por confirmar."
+    },
+    {
+      "desc": "Necesidades por priorizar según pertinencia y recursos.",
+      "valunit": "No determinado.",
+      "cant": "Por confirmar.",
+      "total": "Por cotizar.",
+      "req": "Inventario y dimensionamiento antes de ofertas comparables.",
+      "fuente": "No se acredita aprobación o entrega."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Uso de bodega o taller.",
+      "val": "Por confirmar.",
+      "obs": "Tenencia, arriendo o costo de uso no informados."
+    },
+    {
+      "desc": "Tiempo del productor y hermano.",
+      "val": "Por confirmar.",
+      "obs": "No se informa remuneración, reparto u horas; no se asigna costo cero."
+    },
+    {
+      "desc": "Parches, tacos, pegante y piezas.",
+      "val": "Por confirmar.",
+      "obs": "Faltan consumo y costo por servicio."
+    },
+    {
+      "desc": "Compras del productor o elementos traídos por cliente.",
+      "val": "Por confirmar.",
+      "obs": "Separar dinero de repuestos, mano de obra e inventario."
+    },
+    {
+      "desc": "Electricidad, compresor, herramientas y soldadura.",
+      "val": "Por confirmar.",
+      "obs": "Sin consumos o mantenimiento aportados; esperas por bajones no cuantificadas."
+    },
+    {
+      "desc": "Domicilios y compras en ciudad.",
+      "val": "Por confirmar.",
+      "obs": "Medio de transporte, tiempo, distancia y costo por precisar."
+    },
+    {
+      "desc": "Respuesta a fallas de trabajos.",
+      "val": "Por confirmar.",
+      "obs": "Declara garantía; no se mide costo o frecuencia."
+    },
+    {
+      "desc": "Gestión de aceites, filtros, llantas, piezas y protección por tarea.",
+      "val": "Por confirmar.",
+      "obs": "No se informa pago por disposición ni ingresos por residuos."
+    },
+    {
+      "desc": "Cursos, herramientas y eventual planta.",
+      "val": "Por cotizar.",
+      "obs": "Separar inversión de gastos de operación; no se acredita compra."
+    },
+    {
+      "desc": "Referencia de $500.000-$600.000 mensuales “libres”, a veces.",
+      "val": "No determinado con soportes.",
+      "obs": "No equivale a costo, venta bruta ni utilidad contable verificada."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "Por medir.",
+      "manejo": "Refiere reutilización como materas.",
+      "destino": "Materas según relato; lugar y receptor por confirmar.",
+      "resp": "Productor y hermano."
+    },
+    {
+      "cant": "Por medir.",
+      "manejo": "Guarda piezas que considera útiles y reutiliza algunas tuercas.",
+      "destino": "Recipiente y reuso en trabajos, según relato.",
+      "resp": "Productor / apoyo técnico."
+    },
+    {
+      "cant": "Volumen y peso por medir.",
+      "manejo": "Recipiente grande dentro de bodega, procurando evitar derrame y acceso de animales.",
+      "destino": "Almacenamiento actual; entrega final no descrita.",
+      "resp": "Productor y hermano."
+    },
+    {
+      "cant": "Tipos y cantidades por confirmar.",
+      "manejo": "No se detalla manejo.",
+      "destino": "Por verificar.",
+      "resp": "Productor y hermano."
+    },
+    {
+      "cant": "Sin cuantificación.",
+      "manejo": "Refiere caneca para basura.",
+      "destino": "Por confirmar.",
+      "resp": "Productor y hermano."
+    },
+    {
+      "cant": "Sin cantidad informada.",
+      "manejo": "No se informa disposición.",
+      "destino": "Por definir.",
+      "resp": "Productor / proveedor."
+    },
+    {
+      "cant": "No se describen flujos de la actividad.",
+      "manejo": "No se reporta compostaje.",
+      "destino": "No determinado.",
+      "resp": "Por acordar si aplica."
+    },
+    {
+      "cant": "No determinado.",
+      "manejo": "Reuso y almacenamiento relatados; sin soportes de destino final.",
+      "destino": "No se reporta venta de residuos.",
+      "resp": "Validación conjunta."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "Lluvia / invierno referido; nivel por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar eventos y condiciones.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Demoras o dificultad potencial.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Acordar atención según sitio y clima.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Revisar condiciones del espacio y ruta.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "No aplica.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Adaptar seguimiento a equipos, acceso y operación.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Verificar pertinencia antes de proponer reserva.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Separar problema de suministro y exposición al clima.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Productivo",
+      "riesgo": "Interrupción o espera por energía.",
+      "causa": "Bajones que afectan compresor y soldadura.",
+      "consecuencia": "Demoras efectivamente relatadas.",
+      "nivel": "Prioridad declarada; nivel por medir.",
+      "prev": "Diagnóstico de cargas y suministro.",
+      "resp": ""
+    },
+    {
+      "tipo": "Comercial",
+      "riesgo": "Afluencia irregular y distancia.",
+      "causa": "Semanas de 1-2 u otras de 5, 7 u 8 clientes.",
+      "consecuencia": "Ingreso variable y menor acceso.",
+      "nivel": "Por confirmar.",
+      "prev": "Registrar demanda y cobertura.",
+      "resp": ""
+    },
+    {
+      "tipo": "Técnico",
+      "riesgo": "Intervención fuera del conocimiento disponible.",
+      "causa": "Solicita formación; reconoce límites.",
+      "consecuencia": "Falla o daño potencial.",
+      "nivel": "Prioridad de verificación.",
+      "prev": "Formar y delimitar servicios.",
+      "resp": ""
+    },
+    {
+      "tipo": "Suministro",
+      "riesgo": "Repuesto no disponible o diferente al requerido.",
+      "causa": "Compras en ciudad o pieza del cliente.",
+      "consecuencia": "Demora o incompatibilidad potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Verificar referencia, origen y autorización.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ambiental",
+      "riesgo": "Derrame o destino inadecuado.",
+      "causa": "Aceites y filtros almacenados sin ruta final informada.",
+      "consecuencia": "Afectación potencial de entorno o animales.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Validar contención y entrega.",
+      "resp": ""
+    },
+    {
+      "tipo": "Climático",
+      "riesgo": "Invierno dificulta taller y domicilio.",
+      "causa": "Lluvia / invierno relatados.",
+      "consecuencia": "Trabajo más complejo; sin pérdida medida.",
+      "nivel": "Por confirmar.",
+      "prev": "Planear según condiciones.",
+      "resp": ""
+    },
+    {
+      "tipo": "Logístico",
+      "riesgo": "Desplazamiento o carga inadecuados.",
+      "causa": "Retira e instala ruedas; medio sin detalle.",
+      "consecuencia": "Demora, lesión o daño potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Revisar ruta, carga y herramientas.",
+      "resp": ""
+    },
+    {
+      "tipo": "Digital",
+      "riesgo": "Pérdida de datos si se implementan registros.",
+      "causa": "No informa sistema actual.",
+      "consecuencia": "Errores o falta de soporte potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Ordenar y respaldar archivo.",
+      "resp": ""
+    },
+    {
+      "tipo": "Organizativo",
+      "riesgo": "Disponibilidad y reparto sin definir.",
+      "causa": "Titular tiene otras obligaciones; hermano atiende.",
+      "consecuencia": "Sobrecarga o atención irregular potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Acordar turnos, roles y alcance.",
+      "resp": ""
+    },
+    {
+      "tipo": "Financiero",
+      "riesgo": "Compra incompatible o precio sin costeo.",
+      "causa": "Planta sin potencia y herramientas sin medidas; tarifas no aportadas.",
+      "consecuencia": "Gasto inadecuado o margen insuficiente potencial.",
+      "nivel": "Prioridad de verificación.",
+      "prev": "Especificar, cotizar y costear por servicio.",
+      "resp": ""
+    },
+    {
+      "tipo": "SST / garantía",
+      "riesgo": "Caída de moto, herramientas, energía o falla del trabajo.",
+      "causa": "Trabajo manual y controles sin evaluación.",
+      "consecuencia": "Lesión, daño o reclamación potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Verificar método, apoyo, protección y condiciones de garantía.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Validar identidad, nombre comercial si lo define, local, roles y horarios.",
+      "componente": "Estratégico.",
+      "responsable": "Productor / hermano / apoyo.",
+      "tiempo": "Inicial.",
+      "resultado": "Ficha validada."
+    },
+    {
+      "actividad": "Revisar placas, cargas, bajones y necesidad de planta 110/220 V.",
+      "componente": "Productivo / energía.",
+      "responsable": "Productor / técnico.",
+      "tiempo": "Antes de cotizar.",
+      "resultado": "Solicitud dimensionada."
+    },
+    {
+      "actividad": "Precisar máquina, rampa, llaves, calibrador y formación.",
+      "componente": "Productivo / SST.",
+      "responsable": "Productor / formador / proveedor.",
+      "tiempo": "Antes de compra.",
+      "resultado": "Dotación pertinente."
+    },
+    {
+      "actividad": "Obtener cotizaciones y verificar alcance del impulso.",
+      "componente": "Financiero.",
+      "responsable": "Productor / equipo de apoyo.",
+      "tiempo": "Según proceso.",
+      "resultado": "Presupuesto verificable."
+    },
+    {
+      "actividad": "Registrar servicios, tarifas, repuestos, gastos y dinero que queda.",
+      "componente": "Comercial / financiero.",
+      "responsable": "Productor y hermano.",
+      "tiempo": "Primer mes propuesto.",
+      "resultado": "Costeo y flujo reales."
+    },
+    {
+      "actividad": "Documentar autorización, entrega, garantía y domicilios.",
+      "componente": "Comercial / calidad.",
+      "responsable": "Quien atienda.",
+      "tiempo": "Cada servicio.",
+      "resultado": "Acuerdos claros."
+    },
+    {
+      "actividad": "Verificar seguridad y rutas de llantas, piezas, aceites y filtros.",
+      "componente": "Ambiental / SST.",
+      "responsable": "Productor / apoyo.",
+      "tiempo": "Revisión inicial.",
+      "resultado": "Mejoras pertinentes."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Servicios y tiempos por tipo.",
+      "meta": "Crear línea base; las referencias semanales variables no son una meta fija ni capacidad máxima.",
+      "frecuencia": "Cada atención.",
+      "fuente": "",
+      "responsable": "Productor y hermano."
+    },
+    {
+      "indicador": "Eventos de baja tensión y equipos especificados.",
+      "meta": "Medir cargas y validar planta y compatibilidad antes de comprar.",
+      "frecuencia": "Por evento / evaluación inicial.",
+      "fuente": "",
+      "responsable": "Productor / técnico."
+    },
+    {
+      "indicador": "Clientes, retorno y domicilios.",
+      "meta": "Registrar demanda y cobertura; no fijar crecimiento no acordado.",
+      "frecuencia": "Cada servicio / mes.",
+      "fuente": "",
+      "responsable": "Quien atienda."
+    },
+    {
+      "indicador": "Ventas brutas, egresos y saldo.",
+      "meta": "Separar repuestos y mano de obra; verificar referencia de $500.000-$600.000 “libres”.",
+      "frecuencia": "Mensual.",
+      "fuente": "",
+      "responsable": "Productor / hermano."
+    },
+    {
+      "indicador": "Llantas, piezas, aceite y filtros por destino.",
+      "meta": "Crear línea base y documentar rutas; sin porcentaje de reducción atribuido.",
+      "frecuencia": "Cada gestión.",
+      "fuente": "",
+      "responsable": "Productor y hermano."
+    },
+    {
+      "indicador": "Consumos atribuibles al servicio.",
+      "meta": "Identificar agua y registrar energía antes de fijar ahorro o calcular huellas.",
+      "frecuencia": "Mensual.",
+      "fuente": "",
+      "responsable": "Productor y hermano."
+    },
+    {
+      "indicador": "Condiciones revisadas y formación completada.",
+      "meta": "Validar plan por tarea e incorporar equipos con preparación pertinente.",
+      "frecuencia": "Inicial y seguimiento.",
+      "fuente": "",
+      "responsable": "Productor / apoyo."
+    },
+    {
+      "indicador": "Servicios con autorización, factura si aplica y garantía registrada.",
+      "meta": "Organizar archivo; digitalizar y usar QR solo si se acuerda.",
+      "frecuencia": "Cada intervención.",
+      "fuente": "",
+      "responsable": "Quien atienda."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Se conserva el sentido de las respuestas y se distinguen hechos y propuestas. Los datos ausentes o ambiguos quedan “Por confirmar”, “Por cotizar” o “No determinado”. Nombre y entrevista 7 de Impulsos 2026 según la solicitud. La llamada presenta cortes y avisos de grabación; no se identifica una autorización verbal explícita. Fecha de entrevista, nivel y monto del impulso por confirmar.\n\nNecesidad prioritaria declarada: Planta eléctrica para atender las caídas de voltaje y apoyar servicios a domicilio. Solicita salidas de 110 y 220 V, sin potencia definida. También requiere máquina neumática para montallantas, rampa accionada por aire, llaves fijas, calibrador de válvulas, llaves transcritas “Thor” y capacitación. Cantidades y especificaciones por verificar.\n\nLa misión es propuesta para validación. La visión y los valores recogen lo expresado por el productor; la expansión y la formación de jóvenes son aspiraciones, no sedes o programas existentes.\n\nLa aceptación se basa en la experiencia relatada. No se atribuyen contratos, porcentajes de satisfacción, cobertura garantizada ni ventas constantes.\n\nSe organiza el proceso descrito sin validar la aptitud técnica de cada reparación. La autorización del cliente no sustituye la verificación profesional del método, el repuesto y la seguridad del trabajo.\n\nP/C = por confirmar. X = condición o peligro relatados, sin atribuir accidentes. Frecuencia no medida. Controles declarados: overoles en trabajos grandes, cuidado y orden de herramientas. No se acredita un conjunto completo de protección ni evaluación técnica.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nLos $500.000-$600.000 referidos como dinero mensual “libre” no son una tarifa ni ventas brutas. Forma de pago, impuestos y términos de garantía por confirmar.\n\nNo se proyectan meses multiplicando 8 clientes por cuatro semanas. Hay semanas con 1-2 y otras con 5, 7 u 8; cada servicio tiene distinto alcance. El dinero “libre” referido no se toma como utilidad contable verificada, ingreso fijo o base para calcular margen.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se atribuye transporte propio, cobertura ilimitada ni resolución garantizada el mismo día. La planta eléctrica también se plantea para apoyar servicio móvil; su viabilidad y traslado están por evaluar.\n\nNo se reportan QR, plataforma digital, catálogo o archivo organizado ya implementados. El formato se diligencia como ruta propuesta. La llamada de entrevista por WhatsApp no acredita un sistema comercial digital.\n\nLa expresión “compresor de más de 110 lb” no permite fijar litros, presión, potencia ni carga eléctrica. Tener salidas 110/220 V no define por sí solo la capacidad de una planta. Se requiere revisar placas y necesidades con apoyo competente antes de comprar.\n\nAño y periodo por confirmar. La unidad lleva aproximadamente 8-10 meses; no se conocen fechas. Los $500.000-$600.000 “libres” no se distribuyen como ingreso o balance de cada mes. Faltan cobros, costos, compras, garantías, inversiones y aportes; los vacíos no se reemplazan por cero.\n\nNo se atribuye reducción de emisiones al reuso de llantas o piezas sin datos. El respaldo eléctrico se evalúa por continuidad y necesidades reales; no se afirma que una planta reduzca consumo o huella.\n\nGuardar aceites y filtros no acredita su gestión final. Se documenta la práctica relatada sin certificar que el recipiente, la separación o la reutilización de piezas sean técnicamente adecuados.\n\nLas prácticas relatadas permiten identificar aspectos de mejora; no sustentan una calificación ambiental integral, certificación o balance regenerativo.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nConclusión: hay dificultad invernal declarada, sin pérdidas cuantificadas. No se atribuyen automáticamente al clima los bajones eléctricos ni la variación de clientes.\n\nAnálisis preliminar: niveles por validar con probabilidad, consecuencia y controles. Se distinguen dificultades relatadas de consecuencias potenciales; no se atribuyen siniestros o daños no informados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Documento, teléfono, correo, formalización, nombre comercial si lo define y datos del hermano; roles, dedicación y horarios.\n• Fecha de entrevista e inicio aproximado de 8-10 meses; autorización de grabación no explícita; nivel, monto y alcance del impulso.\n• Dirección, predio, tenencia, área y coordenadas del taller en Peñaliza; inventario, capacidad y estado de equipos.\n• Placas y datos eléctricos del compresor y soldadura; significado de “más de 110 lb”; voltaje real, cargas, arranque y simultaneidad.\n• Planta con salidas solicitadas de 110 y 220 V: potencia, tipo, combustible, uso móvil, instalación, mantenimiento y cotizaciones.\n• Tipo de máquina denominada “de despinchar”, rampa por aire, capacidades, compatibilidad con compresor y condiciones de uso.\n• Juegos y medidas de llaves fijas, denominación “Thor” y tipo/rango de calibrador de válvulas; cursos y formación requerida.\n• Tarifas por servicio, días abiertos, clientes y mezcla de trabajos por periodo; no se usa afluencia semanal como demanda constante.\n• Ventas brutas, dinero de repuestos, costos, trabajo familiar, desplazamiento, garantía, cobros y soporte de $500.000-$600.000 mensuales “libres”.\n• Proveedores y sector transcrito “del Mason”; marcas, referencias, fichas de consumibles, facturas y autorización de repuestos.\n• Denominación de discos transcritos “Clós”, alcance de revisión eléctrica, soldadura y demás intervenciones; formación y procedimientos.\n• Medio y costo de transporte a domicilios y ciudad; cobertura, cargas, tiempos y condiciones del sitio; ruta de respuesta en invierno.\n• Condiciones de garantía, duración, alcance y registro; la entrevista relata respuesta sin fijar un plazo formal.\n• Protección por tarea, apoyos de motos, compresor, herramientas, instalación eléctrica, botiquín y ruta de atención.\n• Origen y uso de agua, consumo eléctrico, eventos de bajón, entorno hídrico y condiciones del taller y animales cercanos.\n• Cantidad y destino de llantas, tornillería, aceites, filtros, envases y basura; características del recipiente y entrega final de residuos."
+}

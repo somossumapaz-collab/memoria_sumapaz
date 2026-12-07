@@ -1,0 +1,1506 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "Expendio y venta de cerveza y otras bebidas - nombre comercial por confirmar; razón social, registro o nombre comercial: por confirmar.",
+  "productora": "Marco Quintero",
+  "vereda": "",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "Expendio y venta de cerveza y otras bebidas - nombre comercial por confirmar; razón social, registro o nombre comercial: por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Avenida de Nazareth, centro poblado de Nazareth. Localidad, dirección exacta, predio y referencia: por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Ofrecer bebidas a la comunidad de Nazareth mediante venta directa y por canasta/caja, con precios acordados localmente, abastecimiento organizado y atención acorde con la demanda."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "Consolidar un expendio organizado, con almacenamiento apropiado, control básico de inventario y ventas, y manejo responsable de envases y residuos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Atención directa, coordinación con otros tenderos y esfuerzo individual, inferidos del relato y sujetos a validación por el productor."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Disponibilidad local de cerveza y otras bebidas para personas del centro poblado que compran para llevar, incluso por canasta/caja."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Reventa de cerveza, jugos, gaseosa y aguardiente; abastecimiento referido desde Bogotá a través del proveedor identificado como Beto Bernal.\nAcceso a bebidas en el centro poblado y posibilidad de compra en cantidades de canasta/caja o, en ocasiones, individual."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "Modalidad de expendio para llevar y acuerdos de precios con otros tenderos; el productor no describe estrategias formales adicionales."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "Separación de botellas plásticas para reciclaje y retorno a canasta de ciertos envases de cerveza, según la entrevista. Alcance y receptor deben confirmarse."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• El productor lleva aproximadamente dos años con el negocio, según su respuesta.\n• Opera personalmente y conoce la modalidad de venta por canasta/caja.\n• Tiene identificado un proveedor, Beto Bernal, quien trae los productos desde Bogotá, según relato.\n• Ajusta precios por acuerdo con otros tenderos de la zona.\n• Refiere separación de botellas plásticas para reciclaje y devolución de envases de cerveza a la canasta."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Adquirir un congelador o equipo de frío con capacidad y condiciones acordes con las bebidas que comercializa.\n• Incorporar una mesa con asientos, como solicitó el productor, después de definir medidas y uso.\n• Implementar registro diario de compras, existencias, ventas por producto, precio y gastos.\n• Precisar si los envases de cerveza son retornables y fortalecer su control con el proveedor.\n• Caracterizar la demanda por canasta/caja y venta individual para ajustar inventario.\n• Revisar presentación del expendio, horarios y condiciones de almacenamiento en visita."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• No se aportan registros de ventas, inventario, compras, costos o utilidades.\n• No cuenta con congelador/equipo de frío suficiente, según refiere; indica que la cerveza puede quedar caliente.\n• No se identifican dimensiones, capacidad, estado de la instalación eléctrica ni requerimientos del congelador solicitado.\n• El productor trabaja solo y no se documentan horarios, días de atención o volumen de operaciones.\n• Precios de cerveza y otras bebidas no están confirmados por producto y presentación.\n• No se especifica el nombre formal, señalización o modalidad de funcionamiento del punto comercial."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• El aumento de temperatura puede afectar la condición de servicio de la cerveza; grado de afectación por medir.\n• Cambios en precio de compra, transporte o acuerdos locales podrían reducir el margen, pero no hay costos registrados para estimarlo.\n• La dependencia de un proveedor y el traslado desde Bogotá pueden afectar disponibilidad o costo; frecuencia y alternativas por confirmar.\n• Sin registros de inventario, el productor puede tener dificultad para anticipar agotamientos, vencimientos o pérdidas.\n• La manipulación de envases y la circulación de clientes requieren revisión preventiva; no se describieron incidentes en la entrevista. Análisis preliminar basado en la entrevista; validar mediante observación del punto de venta y registros básicos."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": "No establecida; requiere medir espacio, ventas, rotación, almacenamiento y capacidad de equipo."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Se conserva “Marco Quintero” como en la solicitud. Se describe una actividad de compra y reventa de bebidas, no una unidad de producción de bebidas. Los datos de ventas, precios, costos, equipos, permisos y horarios que no aparecen en la transcripción quedan por confirmar.\n\nNecesidades expresadas: El productor solicita un congelador y una mesa con asientos. Refiere que el clima puede dejar la cerveza caliente y que actualmente no cuenta con congelador. Cantidades, medidas, capacidad y especificaciones: por confirmar.\n\nMisión, visión y objetivo son formulaciones propuestas a partir de la entrevista; deben validarse con el productor.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nNo se calcula margen porque no hay costos de compra, cantidades por presentación, precios confirmados ni gastos logísticos desagregados.\n\nNo se proyectan ingresos mensuales: no se reportaron cantidades vendidas, precios completos, costos ni registros de pago.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nNecesidades expresadas por el productor. Las especificaciones, costos y procedencia de recursos deben validarse antes de definir una compra.\n\nLa referencia de $4.000 por cerveza no especifica presentación ni período y no permite calcular ingresos o flujo de caja.\n\nNo se atribuyen cantidades, certificaciones, destinos de reciclaje ni procedimientos que no se hayan descrito en la entrevista.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nDIGITALES\n\n23. ¿Qué riesgos tiene su proyecto y cómo los mitigará?\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Confirmar nombre formal del negocio, datos de contacto, dirección puntual y localidad administrativa.\n• Precisar si opera como expendio abierto, venta desde la vivienda u otra modalidad; el productor dice que vende para llevar y que no hay local convencional.\n• Confirmar horarios, días de atención y frecuencia de ventas individuales y por canasta/caja.\n• Identificar productos, marcas, presentaciones, cantidades, inventario y rotación.\n• Confirmar proveedor Beto Bernal, razón social, soportes, frecuencia, precios, transporte y proceso de entrega/retorno de envases.\n• Confirmar a qué bebida y presentación corresponde el valor de $4.000 mencionado y su vigencia.\n• Levantar precios de compra/venta y costos de transporte, servicios, limpieza, equipo y otros gastos.\n• Precisar qué envases de cerveza regresan a la canasta; la transcripción los denomina “cuchos”. Confirmar tipo, cantidades y acuerdo de retorno.\n• Confirmar ruta, frecuencia, materiales aceptados y destino de los plásticos que recoge la volqueta de la Alcaldía.\n• Precisar uso del agua del acueducto en el negocio y revisar consumo atribuible.\n• Definir capacidad y especificaciones del congelador según bebidas, instrucciones del fabricante, espacio, electricidad y consumo.\n• Precisar dimensiones, cantidad de asientos, ubicación y uso de la mesa solicitada.\n• Caracterizar almacenamiento, temperatura, iluminación, circulación, estiba y condiciones eléctricas en visita.\n• Confirmar si el negocio lleva facturas, registros, permisos o documentos asociados con la actividad y su estado.\n• Validar condiciones de seguridad y salud; el productor no refiere incidentes concretos en la entrevista."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "Expendio y venta de cerveza y otras bebidas - nombre comercial por confirmar; razón social, registro o nombre comercial: por confirmar.",
+    "tipo_actividad": "",
+    "ubicacion": "Avenida de Nazareth, centro poblado de Nazareth. Localidad, dirección exacta, predio y referencia: por confirmar.",
+    "coordenadas": "",
+    "producto_principal": "",
+    "estado_actual": "",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Ofrecer bebidas a la comunidad de Nazareth mediante venta directa y por canasta/caja, con precios acordados localmente, abastecimiento organizado y atención acorde con la demanda.",
+    "vision": "Consolidar un expendio organizado, con almacenamiento apropiado, control básico de inventario y ventas, y manejo responsable de envases y residuos.",
+    "valores": "Atención directa, coordinación con otros tenderos y esfuerzo individual, inferidos del relato y sujetos a validación por el productor."
+  },
+  "f03": {
+    "problema": "Disponibilidad local de cerveza y otras bebidas para personas del centro poblado que compran para llevar, incluso por canasta/caja.",
+    "solucion": "Reventa de cerveza, jugos, gaseosa y aguardiente; abastecimiento referido desde Bogotá a través del proveedor identificado como Beto Bernal.\nAcceso a bebidas en el centro poblado y posibilidad de compra en cantidades de canasta/caja o, en ocasiones, individual.",
+    "diferencial": "Modalidad de expendio para llevar y acuerdos de precios con otros tenderos; el productor no describe estrategias formales adicionales.",
+    "valor_ambiental": "Separación de botellas plásticas para reciclaje y retorno a canasta de ciertos envases de cerveza, según la entrevista. Alcance y receptor deben confirmarse.",
+    "valor_social": "",
+    "demostracion": ""
+  },
+  "f04": {
+    "fortalezas": "• El productor lleva aproximadamente dos años con el negocio, según su respuesta.\n• Opera personalmente y conoce la modalidad de venta por canasta/caja.\n• Tiene identificado un proveedor, Beto Bernal, quien trae los productos desde Bogotá, según relato.\n• Ajusta precios por acuerdo con otros tenderos de la zona.\n• Refiere separación de botellas plásticas para reciclaje y devolución de envases de cerveza a la canasta.",
+    "oportunidades": "• Adquirir un congelador o equipo de frío con capacidad y condiciones acordes con las bebidas que comercializa.\n• Incorporar una mesa con asientos, como solicitó el productor, después de definir medidas y uso.\n• Implementar registro diario de compras, existencias, ventas por producto, precio y gastos.\n• Precisar si los envases de cerveza son retornables y fortalecer su control con el proveedor.\n• Caracterizar la demanda por canasta/caja y venta individual para ajustar inventario.\n• Revisar presentación del expendio, horarios y condiciones de almacenamiento en visita.",
+    "debilidades": "• No se aportan registros de ventas, inventario, compras, costos o utilidades.\n• No cuenta con congelador/equipo de frío suficiente, según refiere; indica que la cerveza puede quedar caliente.\n• No se identifican dimensiones, capacidad, estado de la instalación eléctrica ni requerimientos del congelador solicitado.\n• El productor trabaja solo y no se documentan horarios, días de atención o volumen de operaciones.\n• Precios de cerveza y otras bebidas no están confirmados por producto y presentación.\n• No se especifica el nombre formal, señalización o modalidad de funcionamiento del punto comercial.",
+    "amenazas": "• El aumento de temperatura puede afectar la condición de servicio de la cerveza; grado de afectación por medir.\n• Cambios en precio de compra, transporte o acuerdos locales podrían reducir el margen, pero no hay costos registrados para estimarlo.\n• La dependencia de un proveedor y el traslado desde Bogotá pueden afectar disponibilidad o costo; frecuencia y alternativas por confirmar.\n• Sin registros de inventario, el productor puede tener dificultad para anticipar agotamientos, vencimientos o pérdidas.\n• La manipulación de envases y la circulación de clientes requieren revisión preventiva; no se describieron incidentes en la entrevista. Análisis preliminar basado en la entrevista; validar mediante observación del punto de venta y registros básicos."
+  },
+  "f05": [
+    {
+      "actor": "Compradores de bebidas para llevar",
+      "perfil": "Personas que llegan al punto y compran cerveza u otras bebidas.",
+      "ubicacion": "Centro poblado de Nazareth; ubicación exacta por confirmar.",
+      "necesidad": "Comprar bebidas sin desplazarse fuera del centro poblado.",
+      "frecuencia": "No informada.",
+      "criterio": "Disponibilidad, presentación, precio y temperatura de servicio.",
+      "canal": "Venta directa; cantidades individuales o por canasta/caja, según relato."
+    },
+    {
+      "actor": "Compradores por canasta/caja",
+      "perfil": "Clientes que retiran una canasta/caja y se van, según explicación del productor.",
+      "ubicacion": "Nazareth y alrededores; destinos por confirmar.",
+      "necesidad": "Abastecerse de varias unidades para llevar.",
+      "frecuencia": "Según demanda, sin registro.",
+      "criterio": "Precio acordado localmente y disponibilidad.",
+      "canal": "Compra en el expendio; modalidad de entrega por confirmar."
+    },
+    {
+      "actor": "Compradores individuales ocasionales",
+      "perfil": "Personas que pasan y compran una bebida, algunas veces en la noche, según entrevista.",
+      "ubicacion": "Centro poblado de Nazareth.",
+      "necesidad": "Compra individual ocasional.",
+      "frecuencia": "No cuantificada.",
+      "criterio": "Precio y disponibilidad.",
+      "canal": "Atención directa."
+    },
+    {
+      "actor": "Otros tenderos",
+      "perfil": "Tenderos con quienes el productor acuerda precios; no se confirma que sean clientes o aliados comerciales.",
+      "ubicacion": "Nazareth; personas y negocios por confirmar.",
+      "necesidad": "Coordinación de precios locales, según relato.",
+      "frecuencia": "Cuando revisan o acuerdan precios; frecuencia no indicada.",
+      "criterio": "Precios de referencia y condiciones locales.",
+      "canal": "Comunicación directa."
+    },
+    {
+      "actor": "Proveedor de bebidas",
+      "perfil": "Beto Bernal, identificado verbalmente como proveedor que trae productos desde Bogotá.",
+      "ubicacion": "Bogotá como origen referido; dirección y razón social por confirmar.",
+      "necesidad": "Abastecer cerveza y otras bebidas.",
+      "frecuencia": "Frecuencia y cantidades por confirmar.",
+      "criterio": "Precio, disponibilidad, transporte y presentación.",
+      "canal": "Entrega/compras; condiciones y documentos por verificar."
+    }
+  ],
+  "f06": {
+    "necesidad": "",
+    "como_sabe": "",
+    "a_quien_afecta": "",
+    "evidencia": "",
+    "oportunidad_organicos": "",
+    "cambio": "",
+    "dificultad": ""
+  },
+  "f07": [
+    {
+      "actor": "Productor",
+      "aporta": "Compra, organiza y vende bebidas; trabaja solo, según relato.",
+      "recibe": "Ingreso y continuidad de la actividad.",
+      "trabajo": "Llevar control de compras, existencias, ventas y costos.",
+      "ambiental": "Separar envases y coordinar su retorno/reciclaje.",
+      "accion": "Definir registros simples y revisar necesidades del negocio."
+    },
+    {
+      "actor": "Proveedor Beto Bernal",
+      "aporta": "Trae bebidas desde Bogotá, según el productor.",
+      "recibe": "Venta y relación comercial; condiciones por conocer.",
+      "trabajo": "Acordar pedido, precio, frecuencia, transporte y manejo de canastas/envases.",
+      "ambiental": "Coordinar devolución de envases retornables y empaques.",
+      "accion": "Registrar proveedor, compras y soportes."
+    },
+    {
+      "actor": "Otros tenderos",
+      "aporta": "Conversan y acuerdan precios de referencia, según entrevista.",
+      "recibe": "Referencia de precios locales.",
+      "trabajo": "Compartir información de precios sin presumir acuerdos adicionales.",
+      "ambiental": "Promover prácticas de retorno/reciclaje cuando corresponda.",
+      "accion": "Anotar producto, presentación y precio comparado."
+    },
+    {
+      "actor": "Clientes locales",
+      "aporta": "Compran bebidas para llevar, en canasta/caja o individualmente.",
+      "recibe": "Acceso local a bebidas.",
+      "trabajo": "Recoger comentarios y registrar demanda.",
+      "ambiental": "Informar sobre devolución de envases, si aplica.",
+      "accion": "Registrar ventas y consultas."
+    },
+    {
+      "actor": "Servicio de recolección municipal",
+      "aporta": "La volqueta de la Alcaldía recoge materiales que el productor separa para reciclaje, según su relato.",
+      "recibe": "Gestión de residuos; ruta y destino final por confirmar.",
+      "trabajo": "Confirmar material aceptado, frecuencia y condiciones de entrega.",
+      "ambiental": "Separar reciclables de residuos ordinarios.",
+      "accion": "Verificar ruta de recolección y registrar entregas."
+    },
+    {
+      "actor": "Asistencia técni ca/comercial",
+      "aporta": "Posible orientación en almacenamiento, inventario, seguridad y manejo ambiental.",
+      "recibe": "Acompañamiento de fortalecimiento.",
+      "trabajo": "Definir necesidad con el productor.",
+      "ambiental": "Revisar consumo energético y gestión de envases/residuos.",
+      "accion": "Consultar oferta; no se reporta compromiso aprobado."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "Personas que acuden al expendio.",
+    "resultado_ventas": "El productor refiere compras individuales y por canasta/caja; no hay cifras ni registros.",
+    "motivacion_ventas": "Disponibilidad local y modalidad para llevar.",
+    "evidencia_ventas": "Entrevista; verificar con registro de ventas.",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Acuerdos de precios\nPedidos por volumen\nCalidad/temperatura de bebida\nReciclaje/retorno de envases",
+    "quien_otro": "Otros tenderos de la zona.\nCompradores que llevan una canasta/caja, según explicación.\nEl productor menciona que la cerveza queda caliente por clima y falta de congelador.\nBotellas plásticas se separan y se entregan a la volqueta; envases de cerveza vuelven a canasta, según relato.",
+    "resultado_otro": "El productor manifiesta que acuerdan precios; no se documentan productos comparados o frecuencia.\nNo se aporta información de pedidos anticipados o clientes específicos.\nNo se aportan mediciones de temperatura, reclamos o devoluciones.\nNo hay conteo de materiales ni soporte de entrega.",
+    "motivacion_otro": "Referencia de precio local.\nCompra de varias unidades en una visita.\nConservación y condición de servicio podrían influir; verificar con clientes.\nAprovechamiento y retorno referidos; destino y tipo de envase por confirmar.",
+    "evidencia_otro": "Relato del productor; registrar producto, presentación y valor.\nValidar con registro de pedidos e inventario.\nPercepción expresada por el productor; no hay encuesta o soporte.\nVerificar ruta y llevar registro básico."
+  },
+  "f09": [
+    {
+      "producto": "Cerveza",
+      "descripcion": "Producto comprado a proveedor para reventa; marcas, presentación, volumen, características de almacenamiento y rotación por documentar.",
+      "unidad": "Unidad, botella/lata y volumen por confirmar.",
+      "insumos": "Compra a proveedor; presentación y costo por confirmar.",
+      "almacenamiento": "El productor indica que sin congelador puede quedar caliente; condición y necesidades de almacenamiento por bebida: confirmar.",
+      "presentacion": "Envases/canasta; retorno de envases de cerveza referido, confirmar tipo.",
+      "diferencial": "No se describe diferenciador técnico o marca propia."
+    },
+    {
+      "producto": "Jugos y gaseosa",
+      "descripcion": "Bebidas compradas para reventa; marcas, presentación y composición no informadas.",
+      "unidad": "Unidad/prese ntación por confirmar.",
+      "insumos": "Proveedor por confirmar.",
+      "almacenamiento": "Condiciones de almacenamiento según etiqueta y tipo de producto; no se precisan.",
+      "presentacion": "Empaque original del proveedor.",
+      "diferencial": "No reportado."
+    },
+    {
+      "producto": "Aguardiente",
+      "descripcion": "Bebida mencionada como parte de la oferta para reventa.",
+      "unidad": "Unidad/prese ntación por confirmar.",
+      "insumos": "Proveedor y condiciones de compra por confirmar.",
+      "almacenamiento": "Conservación según instrucciones del fabricante; no detallada en la entrevista.",
+      "presentacion": "Empaque original.",
+      "diferencial": "No reportado."
+    },
+    {
+      "producto": "Canasta/caja de bebidas",
+      "descripcion": "Modalidad de compra para llevar; cantidad y mezcla de bebidas varían o no se describen.",
+      "unidad": "Canasta/caja; unidades por confirmar.",
+      "insumos": "Inventario adquirido al proveedor.",
+      "almacenamiento": "Transporte por comprador o modalidad a confirmar.",
+      "presentacion": "Canasta; envases de cerveza podrían retornarse.",
+      "diferencial": "Conveniencia de compra en varias unidades, según explicación del productor."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Compra y recepción",
+      "unidades": "Por pedido; cantidades y fechas no informadas.",
+      "actividad": "El proveedor identificado como Beto Bernal trae bebidas desde Bogotá, según productor. Verificar cantidades, estado de producto y soportes.",
+      "tiempo": "Por confirmar."
+    },
+    {
+      "bien": "Almacenamiento",
+      "unidades": "Inventario y capacidad no documentados.",
+      "actividad": "El productor refiere no tener congelador y que la cerveza puede quedar caliente por el clima. Determinar condiciones requeridas por producto siguiendo instrucciones del fabricante.",
+      "tiempo": "Hasta la venta; tiempos por confirmar."
+    },
+    {
+      "bien": "Exhibición y venta",
+      "unidades": "Ventas individuales y por canasta/caja; volumen no registrado.",
+      "actividad": "Atención directa; el productor explica que el cliente puede llevarse una canasta/caja y que algunas ventas son individuales.",
+      "tiempo": "Horario no establecido; atención diurna/nocturna referida."
+    },
+    {
+      "bien": "Fijación de precios",
+      "unidades": "Precio por producto y presentación no documentado.",
+      "actividad": "El productor acuerda precios con otros tenderos. Se menciona cerveza a $4.000, unidad y vigencia por confirmar.",
+      "tiempo": "Al fijar precio y ante cambios de proveedor."
+    },
+    {
+      "bien": "Retorno de envases y residuos",
+      "unidades": "Cantidad por venta y material no cuantificados.",
+      "actividad": "Envases de cerveza vuelven a la canasta, según relato; plásticos se separan para reciclaje recogido por la volqueta y resto va a basura.",
+      "tiempo": "Por venta y según recolección; registrar."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Bebidas para reventa",
+      "cantidad": "Cerveza, jugos, gaseosa y aguardiente; cantidades no informadas.",
+      "frecuencia": "Por compra; frecuencia no registrada.",
+      "proveedor": "Proveedor identificado como Beto Bernal; trae producto desde Bogotá, según relato.",
+      "toxicidad": "Verificar factura, fecha, presentación, integridad y vencimiento si aplica.",
+      "impacto": "Inventario por medir.",
+      "manejo": "Envases, canastas y embalajes por caracterizar."
+    },
+    {
+      "insumo": "Transporte/acar reo",
+      "cantidad": "El proveedor trae bebidas desde Bogotá, según el productor.",
+      "frecuencia": "Por compra; frecuencia, trayecto y costo no informados.",
+      "proveedor": "Proveedor/trans portador por confirmar.",
+      "toxicidad": "Revisar condiciones de transporte y entrega.",
+      "impacto": "Combustible/servic io no cuantificado.",
+      "manejo": "Emisiones y embalajes por viaje por caracterizar."
+    },
+    {
+      "insumo": "Equipo de frío",
+      "cantidad": "Congelador solicitado; el productor dice no contar con uno.",
+      "frecuencia": "Uso durante almacenamie nto/venta; capacidad no especificada.",
+      "proveedor": "No identificado.",
+      "toxicidad": "Definir necesidad por tipo de bebida, temperatura indicada, capacidad y consumo eléctrico.",
+      "impacto": "Una unidad propuesta; dimensión por confirmar.",
+      "manejo": "Consumo energético y disposición al final de vida por prever."
+    },
+    {
+      "insumo": "Mesa y asientos",
+      "cantidad": "Necesidad mencionada por el productor.",
+      "frecuencia": "No aplica; cantidad/uso y medidas por definir.",
+      "proveedor": "Proveedor por identificar.",
+      "toxicidad": "Verificar estabilidad, material, espacio y condiciones de uso.",
+      "impacto": "Mesa y asientos; número por confirmar.",
+      "manejo": "Materiales y vida útil por considerar."
+    },
+    {
+      "insumo": "Agua",
+      "cantidad": "Servicio del acueducto mencionado; no se describe uso productivo.",
+      "frecuencia": "Consumo del negocio no identificado.",
+      "proveedor": "Acueducto.",
+      "toxicidad": "Registrar si se utiliza para limpieza o servicio.",
+      "impacto": "Volumen no medido.",
+      "manejo": "Consumo de recurso por caracterizar."
+    },
+    {
+      "insumo": "Limpieza e higiene",
+      "cantidad": "Productos y cantidades no descritos.",
+      "frecuencia": "Frecuencia no informada.",
+      "proveedor": "Por confirmar.",
+      "toxicidad": "Identificar productos y seguir etiquetas de uso.",
+      "impacto": "Por confirmar.",
+      "manejo": "Envases y aguas de limpieza por caracterizar."
+    },
+    {
+      "insumo": "Envases/canasta s",
+      "cantidad": "El productor refiere retorno de envases de cerveza a la canasta.",
+      "frecuencia": "Por venta/co mpra; número y tipo por confirmar.",
+      "proveedor": "Proveedor identificado verbalmente; proceso de retorno por verificar.",
+      "toxicidad": "Evitar roturas y mantener área de almacenamiento ordenada.",
+      "impacto": "Envases y canastas; cantidades no reportadas.",
+      "manejo": "Reutilización/retorno referido; verificar condiciones."
+    },
+    {
+      "insumo": "Empaques y residuos",
+      "cantidad": "Botellas plásticas separadas en bolsas; otros residuos van a basura.",
+      "frecuencia": "Según generación; no cuantificado.",
+      "proveedor": "Volqueta de la Alcaldía recoge reciclaje, según relato.",
+      "toxicidad": "Confirmar materiales aceptados y mantener separación limpia.",
+      "impacto": "Bolsas/reciclables por medir.",
+      "manejo": "Destino de una parte de residuos referido; ruta exacta por confirmar."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "",
+    "produccion_maxima": "No establecida; requiere medir espacio, ventas, rotación, almacenamiento y capacidad de equipo.",
+    "area": "",
+    "limitantes_prod": "",
+    "limitantes_amb": "",
+    "capacidad_instalada": "",
+    "capacidad_utilizada": "",
+    "misma_cantidad": "",
+    "alcanza_demanda": "",
+    "necesidad_sostenible": ""
+  },
+  "f12a": {
+    "estado_agua": "El productor indica que el agua proviene del acueducto.",
+    "limite_agua": "No se describe uso, consumo, almacenamiento ni limpieza asociado al negocio.",
+    "efecto_agua": "Consumo no atribuido ni medido.",
+    "accion_agua": "Registrar uso comercial y consumo si aplica.",
+    "estado_fuentes": "",
+    "limite_fuentes": "",
+    "efecto_fuentes": "",
+    "accion_fuentes": "",
+    "estado_suelo": "",
+    "limite_suelo": "",
+    "efecto_suelo": "",
+    "accion_suelo": "",
+    "estado_pendiente": "",
+    "limite_pendiente": "",
+    "efecto_pendiente": "",
+    "accion_pendiente": "",
+    "estado_clima": "El productor refiere que el clima hace que la cerveza quede caliente.",
+    "limite_clima": "No hay mediciones de temperatura, duración ni épocas críticas.",
+    "efecto_clima": "Impacto referido, no cuantificado.",
+    "accion_clima": "Registrar observaciones y requerimientos del fabricante por producto.",
+    "estado_bio": "Actividad comercial situada en el centro poblado de Nazareth.",
+    "limite_bio": "No se reportan impactos directos sobre suelo o biodiversidad.",
+    "efecto_bio": "Información insuficiente.",
+    "accion_bio": "Verificar condiciones del punto y gestión de residuos en visita.",
+    "estado_insumos": "",
+    "limite_insumos": "",
+    "efecto_insumos": "",
+    "accion_insumos": "",
+    "estado_residuos": "Botellas plásticas se separan en bolsas para reciclaje recogido por la volqueta, según productor.\nEl productor indica que el resto va a la basura.",
+    "limite_residuos": "Cantidades, materiales y destino final no verificados.\nTipo, peso y frecuencia no descritos.",
+    "efecto_residuos": "Aprovechamiento no cuantificado.\nNo hay línea base.",
+    "accion_residuos": "Confirmar ruta, materiales aceptados y registrar entregas.\nSeparar reciclables y confirmar recolección de ordinarios."
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "movimientos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No se relatan incidentes ni controles específicos.",
+      "mejora": "Verificar manipulación, estiba, roturas y disposición segura en visita."
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Productor.",
+      "frec": "Al recibir y almacenar producto.",
+      "evidencia": "Identificar condiciones indicadas para cada bebida; registrar inventario y fechas."
+    },
+    "2": {
+      "resp": "Productor.",
+      "frec": "Cada recepción y venta.",
+      "evidencia": "Observar estiba y traslado; mantener el área organizada; documentar orientación."
+    },
+    "3": {
+      "resp": "Productor.",
+      "frec": "Diaria, si aplica al punto.",
+      "evidencia": "Inspección visual de circulación, derrames e iluminación; lista sencilla."
+    },
+    "4": {
+      "resp": "Productor/proveedor por gestionar.",
+      "frec": "Antes de cotizar, instalar y operar.",
+      "evidencia": "Revisar capacidad, energía, conexión, ubicación y mantenimiento; conservar ficha técnica."
+    },
+    "5": {
+      "resp": "Productor.",
+      "frec": "Cada compra y venta; consolidación mensual propuesta.",
+      "evidencia": "Registrar producto, presentación, cantidad, precio, fecha, proveedor y gastos."
+    },
+    "6": {
+      "resp": "Productor.",
+      "frec": "En diagnóstico inicial y cuando cambie operación.",
+      "evidencia": "Precisar horario, recepción, manejo de efectivo y necesidades preventivas sin presumir incidentes."
+    },
+    "7": {
+      "resp": "Productor.",
+      "frec": "En cada venta/recolección.",
+      "evidencia": "Aclarar envases retornables, confirmar receptor de reciclaje y registrar cantidades."
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "P/C",
+      "detalles": "No se mencionan participaciones.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "1": {
+      "aplica": "Sí",
+      "detalles": "El productor recibe personas que compran bebidas para llevar; también algunas compras individuales.",
+      "frec": "Según demanda; no registrada.",
+      "resp": "Productor."
+    },
+    "2": {
+      "aplica": "P/C",
+      "detalles": "No se informa uso de pedidos digitales o redes.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "3": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "4": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "5": {
+      "aplica": "P/C",
+      "detalles": "No se reportan contratos institucionales ni ventas formales a mayoristas.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "6": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "7": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f14": [
+    {
+      "producto": "Cerveza",
+      "costo": "No se aportan costos por unidad/caja.",
+      "margen": "No calculado.",
+      "pmin": "El productor menciona un precio de $4.000, pero producto, presentación y vigencia por confirmar.",
+      "pmercado": "Acuerdo con otros tenderos, según relato; referencias específicas por registrar.",
+      "logistica": "Transporte desde Bogotá a través del proveedor, según entrevista; costo no detallado.",
+      "precio": "Por confirmar.",
+      "justificacion": "Registrar compra, presentación, unidades por canasta y precio efectivo."
+    },
+    {
+      "producto": "Jugos",
+      "costo": "No informado.",
+      "margen": "No calculado.",
+      "pmin": "Por confirmar.",
+      "pmercado": "No se aporta comparación.",
+      "logistica": "Transporte incluido en abastecimiento; asignación por producto desconocida.",
+      "precio": "Por confirmar.",
+      "justificacion": "Registrar costo y precio por presentación."
+    },
+    {
+      "producto": "Gaseosa",
+      "costo": "No informado.",
+      "margen": "No calculado.",
+      "pmin": "Por confirmar.",
+      "pmercado": "No se aporta comparación.",
+      "logistica": "Transporte incluido en abastecimiento; asignación por producto desconocida.",
+      "precio": "Por confirmar.",
+      "justificacion": "Registrar costo y precio por presentación."
+    },
+    {
+      "producto": "Aguardiente",
+      "costo": "No informado.",
+      "margen": "No calculado.",
+      "pmin": "Por confirmar.",
+      "pmercado": "No se aporta comparación.",
+      "logistica": "Transporte incluido en abastecimiento; asignación por producto desconocida.",
+      "precio": "Por confirmar.",
+      "justificacion": "Registrar costo y precio por presentación."
+    },
+    {
+      "producto": "Canasta/caja de bebidas",
+      "costo": "Costo y contenido dependen de mezcla y cantidades, por confirmar.",
+      "margen": "No calculado.",
+      "pmin": "No se precisa si se aplica precio por unidad o paquete.",
+      "pmercado": "Se acuerdan precios con otros tenderos, sin detalle de presentaciones.",
+      "logistica": "Costo de transporte por distribuir entre productos.",
+      "precio": "Por confirmar.",
+      "justificacion": "Comparar ingresos, compras y costos de entrega por paquete."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Cerveza",
+      "cantidad": "No se informa cantidad mensual; el productor vende por canasta/caja y algunas unidades individuales.",
+      "precio": "Precio de $4.000 mencionado, presentación y vigencia por confirmar.",
+      "ingresos": "No calculables.",
+      "pago": "No informado.",
+      "cliente": "Clientes del centro poblado; venta para llevar."
+    },
+    {
+      "producto": "Jugos, gaseosa y aguardiente",
+      "cantidad": "Productos mencionados en la oferta; cantidades no registradas.",
+      "precio": "Por confirmar.",
+      "ingresos": "No calculables.",
+      "pago": "No informado.",
+      "cliente": "Venta directa y por canasta/caja, mezcla por confirmar."
+    },
+    {
+      "producto": "Canasta/caja de bebidas",
+      "cantidad": "Contenido, número de unidades y frecuencia no especificados.",
+      "precio": "Por confirmar.",
+      "ingresos": "No calculables.",
+      "pago": "No informado.",
+      "cliente": "Compradores que se llevan el producto."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Mantener disponibilidad y atención directa; recoger comentarios sobre temperatura, precio y presentación.",
+      "med": "Atención en el punto; celular/redes no confirmados.",
+      "frec": "Por compra; registrar si se implementa.",
+      "resp": "Productor."
+    },
+    "1": {
+      "est": "Confirmar contenido, cantidad y precio antes de la venta; mantener control de envases si retornables.",
+      "med": "Contacto directo.",
+      "frec": "En cada compra.",
+      "resp": "Productor."
+    },
+    "2": {
+      "est": "Registrar producto y presentación preferidos, fecha y frecuencia.",
+      "med": "Atención directa y registro comercial sencillo.",
+      "frec": "Mensual propuesta.",
+      "resp": "Productor."
+    },
+    "3": {
+      "est": "Continuar consultando precios de manera ordenada, registrando producto y presentación comparable.",
+      "med": "Comunicación directa.",
+      "frec": "Cuando se actualicen precios.",
+      "resp": "Productor."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Bebidas vendidas en Nazareth",
+      "canal": "Compra directa y retiro por el cliente; entrega a domicilio no descrita.",
+      "tiempo": "Al momento de la compra; horario por confirmar.",
+      "transporte": "El cliente se lleva la bebida; transporte del negocio no informado.",
+      "condicion": "Almacenamiento acorde con indicaciones del producto; temperatura actual no controlada, según relata.",
+      "capacidad": "Por confirmar.",
+      "costo": "Costo de traslado del proveedor no desagreg ado.",
+      "resp": "Productor."
+    },
+    {
+      "prod": "Canasta/caja para llevar",
+      "canal": "El comprador toma o retira una canasta/caja y se va, según descripción.",
+      "tiempo": "En el momento de compra.",
+      "transporte": "Canasta/envases; detalles del retorno por confirmar.",
+      "condicion": "Revisar integridad de envases y condiciones de traslado.",
+      "capacidad": "Por confirmar.",
+      "costo": "No informado.",
+      "resp": "Productor."
+    },
+    {
+      "prod": "Recepción desde Bogotá",
+      "canal": "Proveedor identificado como Beto Bernal trae bebidas desde Bogotá.",
+      "tiempo": "Por compra; frecuencia no informada.",
+      "transporte": "Medio de transporte por confirmar.",
+      "condicion": "Verificar estado, embalaje y condiciones al recibir.",
+      "capacidad": "Carga/unidad es por confirmar.",
+      "costo": "Costo logístico por confirmar.",
+      "resp": "Proveedor/prod uctor, roles por precisar."
+    },
+    {
+      "prod": "Retorno/recicla je",
+      "canal": "Envases de cerveza volverían a la canasta; plástico se entrega a la volqueta, según relato.",
+      "tiempo": "Por venta y según frecuencia de recolección.",
+      "transporte": "Canasta/bolsas; manejo exacto por confirmar.",
+      "condicion": "Evitar rotura y separar materiales de residuos ordinarios.",
+      "capacidad": "Volumen por medir.",
+      "costo": "No informado.",
+      "resp": "Productor."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Productor.",
+      "med": "Cuaderno o planilla física.",
+      "frec": "Cada compra.",
+      "evi": "Registro de compras/soportes."
+    },
+    "1": {
+      "resp": "Productor.",
+      "med": "Kardex sencillo/cuaderno.",
+      "frec": "Cada recepción y revisión periódica.",
+      "evi": "Registro de inventario."
+    },
+    "2": {
+      "resp": "Productor.",
+      "med": "Libro de ventas.",
+      "frec": "Cada venta.",
+      "evi": "Registro comercial."
+    },
+    "3": {
+      "resp": "Productor.",
+      "med": "Lista sencilla.",
+      "frec": "Cuando cambien precios.",
+      "evi": "Comparativo local."
+    },
+    "4": {
+      "resp": "Productor.",
+      "med": "Bitácora sencilla.",
+      "frec": "Por entrega/recolec ción.",
+      "evi": "Registro de envases/residuos."
+    }
+  },
+  "f16": [
+    {
+      "desc": "El productor lo solicita porque no cuenta con congelador y refiere que la cerveza queda caliente. Tipo y necesidad por producto por validar.",
+      "valunit": "Por cotizar.",
+      "cant": "Una unidad propuesta; capacidad por definir.",
+      "total": "Por cotizar.",
+      "req": "Definir uso, capacidad, temperatura, energía, instalación, consumo, ventilación y garantía según bebidas a almacenar.",
+      "fuente": "Por gestionar/confirmar."
+    },
+    {
+      "desc": "Necesidad expresada por el productor. Medidas, material y uso previsto por precisar.",
+      "valunit": "Por cotizar.",
+      "cant": "Una mesa; cantidad de asientos por confirmar.",
+      "total": "Por cotizar.",
+      "req": "Verificar estabilidad, limpieza, dimensiones y seguridad.",
+      "fuente": "Por gestionar/confirmar."
+    },
+    {
+      "desc": "No se describen registros; herramienta sencilla propuesta.",
+      "valunit": "Bajo costo/por definir.",
+      "cant": "Una libreta/planilla.",
+      "total": "Por definir.",
+      "req": "Debe registrar compras, ventas, precios, existencias y envases de manera sencilla.",
+      "fuente": "Recursos propios o acompañamiento por gestionar."
+    },
+    {
+      "desc": "Se refiere devolución de envases de cerveza a la canasta; número y necesidad de reposición no informados.",
+      "valunit": "Por confirmar.",
+      "cant": "Según inventario y acuerdo con proveedor.",
+      "total": "Por confirmar.",
+      "req": "Verificar tipo de envase y responsabilidades de retorno.",
+      "fuente": "Por confirmar."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Cerveza, jugos, gaseosa y aguardiente; valores y cantidades no aportados.",
+      "val": "Por confirmar.",
+      "obs": "Registrar unidades, proveedor, presentación y costo por producto."
+    },
+    {
+      "desc": "Proveedor trae producto desde Bogotá, según relato.",
+      "val": "Por confirmar.",
+      "obs": "Separar costo de transporte por compra y modalidad."
+    },
+    {
+      "desc": "No se reportan recibos ni consumo del punto comercial.",
+      "val": "Por confirmar.",
+      "obs": "Consultar recibo y establecer proporción atribuible al negocio."
+    },
+    {
+      "desc": "Congelador requerido; actualmente no se identifica equipo existente.",
+      "val": "Por cotizar.",
+      "obs": "Estimar costo, consumo y mantenimiento después de definir capacidad."
+    },
+    {
+      "desc": "Acueducto mencionado; uso y gastos de limpieza no descritos.",
+      "val": "Por confirmar.",
+      "obs": "Identificar consumo y productos de aseo."
+    },
+    {
+      "desc": "Solicitud del productor; sin precio o especificaciones.",
+      "val": "Por cotizar.",
+      "obs": "Medir espacio, definir cantidad y solicitar cotización."
+    },
+    {
+      "desc": "Retorno de canastas/envases referido; bolsas de plástico y residuos ordinarios.",
+      "val": "Por confirmar.",
+      "obs": "Registrar depósitos, pérdidas, reemplazos y materiales separados."
+    },
+    {
+      "desc": "No hay datos para calcular costo unitario o margen.",
+      "val": "No determinado.",
+      "obs": "Registrar compras, transporte, energía, mermas y ventas por presentación."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "El productor indica que ciertos envases vuelven a la canasta; interpretar como retorno de envases, pendiente de confirmar.",
+      "manejo": "No cuantificado.",
+      "destino": "Retorno a proveedor/operador por confirmar.",
+      "resp": "Productor/prove edor."
+    },
+    {
+      "cant": "Se separan en bolsas y se entregan para reciclaje recogido por la volqueta, según entrevista.",
+      "manejo": "Cantidad y frecuencia no informadas.",
+      "destino": "Recolección municipal/volqueta según relato; destino final por confirmar.",
+      "resp": "Productor."
+    },
+    {
+      "cant": "El productor indica que el resto va a la basura.",
+      "manejo": "No cuantificado.",
+      "destino": "Recolección por confirmar.",
+      "resp": "Productor."
+    },
+    {
+      "cant": "No se especifica tipo ni manejo de empaques recibidos.",
+      "manejo": "Por confirmar.",
+      "destino": "Por confirmar.",
+      "resp": "Productor."
+    },
+    {
+      "cant": "No se describe consumo actual ni equipo de frío; congelador solicitado.",
+      "manejo": "No aplica.",
+      "destino": "Servicio eléctrico; no se reporta uso adicional actual.",
+      "resp": "Productor."
+    },
+    {
+      "cant": "Uso no descrito; agua de acueducto mencionada.",
+      "manejo": "No informado.",
+      "destino": "Por confirmar.",
+      "resp": "Productor."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "Afectación mencionada; temporada, magnitud y temperatura por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Verificar indicaciones de conservación por producto y evaluar un equipo de frío adecuado.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Uso y continuidad en el negocio no descritos.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Precisar uso y registrar interrupciones si ocurren.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Demanda eléctrica futura por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Dimensionar y comparar consumo, capacidad y ubicación antes de elegir el equipo.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Frecuencia, ruta y demoras por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar entregas, faltantes y costos; planificar compras según inventario.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Frecuencia y destino final no documentados.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Confirmar materiales y rutas, registrar envases devueltos y reciclables entregados.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Comercial/te mperatura",
+      "riesgo": "La cerveza puede quedar caliente por el clima; no hay congelador según productor.",
+      "causa": "Falta de equipo de frío y condiciones de almacenamiento no medidas.",
+      "consecuencia": "Menor aceptación o pérdida de calidad percibida; efecto no registrado.",
+      "nivel": "Por caracterizar.",
+      "prev": "Verificar requerimientos y almacenamiento por producto.",
+      "resp": ""
+    },
+    {
+      "tipo": "Inventario/a bastecimient o",
+      "riesgo": "No hay registros de ventas ni inventario; proveedor identificado por nombre.",
+      "causa": "Dependencia de abastecimiento desde Bogotá; frecuencia y alternativas no documentadas.",
+      "consecuencia": "Agotamientos, exceso de inventario o pérdidas por rotación.",
+      "nivel": "Por caracterizar.",
+      "prev": "Registrar compras, ventas, existencias y fechas.",
+      "resp": ""
+    },
+    {
+      "tipo": "Financiero/pr ecios",
+      "riesgo": "Precio de cerveza de $4.000 mencionado sin presentación; costos no registrados.",
+      "causa": "Precios se acuerdan con tenderos; margen desconocido.",
+      "consecuencia": "No es posible estimar rentabilidad.",
+      "nivel": "Incertidumbre alta.",
+      "prev": "Confirmar precio y registrar costo, transporte y gastos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Logística",
+      "riesgo": "Proveedor trae producto desde Bogotá.",
+      "causa": "Trayecto, transporte, frecuencia y costos desconocidos.",
+      "consecuencia": "Variación de disponibilidad y costo.",
+      "nivel": "Por confirmar.",
+      "prev": "Registrar entregas y gastos logísticos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Operación/ti empo",
+      "riesgo": "El productor opera solo; horario y jornadas no definidos.",
+      "causa": "No hay información sobre descansos o cobertura.",
+      "consecuencia": "Dependencia de una persona para atender y abastecer.",
+      "nivel": "Por caracterizar.",
+      "prev": "Definir horario y organizar registro de tareas/ventas.",
+      "resp": ""
+    },
+    {
+      "tipo": "Seguridad y salud",
+      "riesgo": "El productor no identifica riesgos concretos; condiciones de circulación y envases no evaluadas.",
+      "causa": "No se describen incidentes ni controles.",
+      "consecuencia": "Riesgo potencial por revisar en visita, sin incidentes reportados.",
+      "nivel": "Por valorar.",
+      "prev": "Inspeccionar condiciones y acordar medidas pertinentes.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ambiental/re siduos",
+      "riesgo": "Separa plástico, devuelve envases y dispone resto en basura, según relato.",
+      "causa": "Cantidades y destinos incompletos.",
+      "consecuencia": "Pérdida de materiales aprovechables o disposición incorrecta, por caracterizar.",
+      "nivel": "Por confirmar.",
+      "prev": "Registrar tipo, cantidad y destino; verificar ruta de recolección.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Confirmar datos del productor, unidad y ubicación.",
+      "componente": "Organizativo.",
+      "responsable": "Productor/equipo PMAPC.",
+      "tiempo": "Diagnóstico inicial.",
+      "resultado": "Ficha básica completa."
+    },
+    {
+      "actividad": "Inventariar bebidas, presentaciones y proveedor.",
+      "componente": "Comercial/abas tecimiento.",
+      "responsable": "Productor.",
+      "tiempo": "Próxima compra.",
+      "resultado": "Lista de inventario inicial."
+    },
+    {
+      "actividad": "Implementar control de inventario y ventas.",
+      "componente": "Financiero/com ercial.",
+      "responsable": "Productor.",
+      "tiempo": "Desde próxima compra y venta.",
+      "resultado": "Entradas, salidas, precios y gastos registrados."
+    },
+    {
+      "actividad": "Confirmar y cotizar equipo de frío.",
+      "componente": "Infraestructura /energía.",
+      "responsable": "Productor/proveed or técnico.",
+      "tiempo": "Antes de adquisición.",
+      "resultado": "Alternativa de equipo especificada."
+    },
+    {
+      "actividad": "Definir mesa y asientos.",
+      "componente": "Infraestructura.",
+      "responsable": "Productor/proveed or.",
+      "tiempo": "Antes de compra.",
+      "resultado": "Necesidad y cotización definidas."
+    },
+    {
+      "actividad": "Precisar precios y margen por producto.",
+      "componente": "Financiero.",
+      "responsable": "Productor.",
+      "tiempo": "En siguiente compra y revisión mensual.",
+      "resultado": "Margen estimable por producto."
+    },
+    {
+      "actividad": "Verificar manejo de envases y residuos.",
+      "componente": "Ambiental.",
+      "responsable": "Productor/proveed or/servicio de recolección.",
+      "tiempo": "En cada entrega/r ecolección.",
+      "resultado": "Rutas de retorno y reciclaje documentadas."
+    },
+    {
+      "actividad": "Revisar condiciones de seguridad y almacenamiento.",
+      "componente": "Seguridad/oper ativo.",
+      "responsable": "Productor/apoyo técnico por gestionar.",
+      "tiempo": "Visita inicial y seguimiento.",
+      "resultado": "Medidas preventivas pertinentes acordadas."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Ventas por producto y presentación, ventas por canasta/caja e individuales.",
+      "meta": "Crear línea base; fijar meta después de registrar.",
+      "frecuencia": "Por venta/mensual.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Entradas, existencias, salidas, fechas y faltantes por producto.",
+      "meta": "Registrar todas las compras y ventas.",
+      "frecuencia": "Cada movimiento/revisión semanal.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Costo de compra, transporte, precio de venta y margen.",
+      "meta": "Calcular tras completar datos por presentación.",
+      "frecuencia": "Por compra y mensual.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Observaciones sobre temperatura y condición de servicio.",
+      "meta": "Definir criterios según producto/proveedor; no fijar meta sin línea base.",
+      "frecuencia": "En revisión de inventario.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Equipo de frío y mesa con asientos: especificación, adquisición/instalación si procede.",
+      "meta": "Diagnosticar y cotizar; metas sujetas a decisión y recursos.",
+      "frecuencia": "Inicial y tras intervención.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Condiciones del punto, recepción, circulación y almacenamiento.",
+      "meta": "Levantar línea base y acordar acciones pertinentes.",
+      "frecuencia": "Visita y revisión periódica.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Envases retornados, plásticos separados y residuos ordinarios.",
+      "meta": "Registrar cantidades y destinos confirmados.",
+      "frecuencia": "Por movimiento/recole cción.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Entregas del proveedor, fechas, cantidades y costos logísticos.",
+      "meta": "Registrar para planificar pedidos.",
+      "frecuencia": "Por entrega/mensual.",
+      "fuente": "",
+      "responsable": "Productor."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Se conserva “Marco Quintero” como en la solicitud. Se describe una actividad de compra y reventa de bebidas, no una unidad de producción de bebidas. Los datos de ventas, precios, costos, equipos, permisos y horarios que no aparecen en la transcripción quedan por confirmar.\n\nNecesidades expresadas: El productor solicita un congelador y una mesa con asientos. Refiere que el clima puede dejar la cerveza caliente y que actualmente no cuenta con congelador. Cantidades, medidas, capacidad y especificaciones: por confirmar.\n\nMisión, visión y objetivo son formulaciones propuestas a partir de la entrevista; deben validarse con el productor.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nNo se calcula margen porque no hay costos de compra, cantidades por presentación, precios confirmados ni gastos logísticos desagregados.\n\nNo se proyectan ingresos mensuales: no se reportaron cantidades vendidas, precios completos, costos ni registros de pago.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nNecesidades expresadas por el productor. Las especificaciones, costos y procedencia de recursos deben validarse antes de definir una compra.\n\nLa referencia de $4.000 por cerveza no especifica presentación ni período y no permite calcular ingresos o flujo de caja.\n\nNo se atribuyen cantidades, certificaciones, destinos de reciclaje ni procedimientos que no se hayan descrito en la entrevista.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor; no constituyen compromisos ejecutados ni apoyos aprobados.\n\nDIGITALES\n\n23. ¿Qué riesgos tiene su proyecto y cómo los mitigará?\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Confirmar nombre formal del negocio, datos de contacto, dirección puntual y localidad administrativa.\n• Precisar si opera como expendio abierto, venta desde la vivienda u otra modalidad; el productor dice que vende para llevar y que no hay local convencional.\n• Confirmar horarios, días de atención y frecuencia de ventas individuales y por canasta/caja.\n• Identificar productos, marcas, presentaciones, cantidades, inventario y rotación.\n• Confirmar proveedor Beto Bernal, razón social, soportes, frecuencia, precios, transporte y proceso de entrega/retorno de envases.\n• Confirmar a qué bebida y presentación corresponde el valor de $4.000 mencionado y su vigencia.\n• Levantar precios de compra/venta y costos de transporte, servicios, limpieza, equipo y otros gastos.\n• Precisar qué envases de cerveza regresan a la canasta; la transcripción los denomina “cuchos”. Confirmar tipo, cantidades y acuerdo de retorno.\n• Confirmar ruta, frecuencia, materiales aceptados y destino de los plásticos que recoge la volqueta de la Alcaldía.\n• Precisar uso del agua del acueducto en el negocio y revisar consumo atribuible.\n• Definir capacidad y especificaciones del congelador según bebidas, instrucciones del fabricante, espacio, electricidad y consumo.\n• Precisar dimensiones, cantidad de asientos, ubicación y uso de la mesa solicitada.\n• Caracterizar almacenamiento, temperatura, iluminación, circulación, estiba y condiciones eléctricas en visita.\n• Confirmar si el negocio lleva facturas, registros, permisos o documentos asociados con la actividad y su estado.\n• Validar condiciones de seguridad y salud; el productor no refiere incidentes concretos en la entrevista."
+}

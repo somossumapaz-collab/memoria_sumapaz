@@ -1,0 +1,1559 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "Tienda Jeffrimar, nombre repetido en diálogo tras indicar inicialmente que no tenía nombre. Abastece productos de abarrotes; inventario de miscelánea por precisar.",
+  "productora": "Blanca Torres",
+  "vereda": "",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "Tienda Jeffrimar, nombre repetido en diálogo tras indicar inicialmente que no tenía nombre. Abastece productos de abarrotes; inventario de miscelánea por precisar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Caserío de la localidad de Sumapaz; nombre de vereda en pasaje confuso, por confirmar. Dirección, predio, área, coordenadas y tenencia sin dato. Tiene estantería."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Abastecer de abarrotes y otros productos a la comunidad del caserío y veredas, con atención cercana y precios acordes con compra y transporte. Síntesis por validar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "Manifiesta interés en ampliar la tienda y ofrecer más productos. La respuesta a visión de futuro no queda desarrollada; plazo y metas por definir."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Buena atención, trato cercano, precios valorados por clientes según su percepción, trabajo en pareja y organización de mercancía. Formulación por validar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Compra cotidiana de abarrotes por comunidad del caserío y habitantes de veredas. Mayor afluencia ligada al funcionamiento del colegio según la productora."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Tienda con arroz, panela, café y otros productos; compra en Fusa, recibe en carro, dispone en estantería y atiende venta local diaria."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "Buena atención y buenos precios, referidos como motivos para volver. No aporta encuesta, comparación de tarifas o indicadores de satisfacción."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "Refiere separación de plástico, vidrio, cartón y orgánicos, con recogida mensual de cartón/vidrio. Agua con tanque de reserva; consumos y destinos finales sin medición."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": "Abastecimiento cercano y trabajo de la productora con su esposo. No se cuantifican empleo, ahorro del comprador, número de clientes o ingresos familiares netos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": "Registrar compras, inventario, precios, ventas y devoluciones; consultar clientes. Verificar suministro de agua, reserva y manejo real de residuos antes de comunicar resultados ambientales."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• Aproximadamente doce años de trayectoria de la tienda.\n• Trabajo en pareja, clientela de la comunidad y de veredas.\n• Compras diarias y mayor afluencia cuando funciona el colegio.\n• Estantería existente, tanque de reserva y recogida mensual de cartón/vidrio referidos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Definir caja registradora y vitrina para miscelánea.\n• Revisar ampliación y variedad de productos con demanda real.\n• Registrar inventario, compras, ventas y costo de transporte.\n• Fortalecer seguimiento de precios, atención y rutas de residuos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• Cifras diarias sin unidad y referencia mensual sin separar entradas/gastos.\n• No se informa capacidad máxima, inventario, precios o costos completos.\n• Faltan dimensiones, fichas y presupuesto de bienes solicitados.\n• Ubicación exacta, nombre del esposo y registros por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• Dependencia de abastecimiento por carro desde Fusa.\n• Variación de clientela según actividad escolar.\n• Pérdidas, vencimientos o deterioro de mercancía por evaluar.\n• Condiciones de agua, almacenamiento y clima sin caracterización suficiente. Al inicio no identifica afectación climática ni riesgos personales. La pregunta posterior sobre invierno queda sin respuesta precisa; no se atribuyen inundación, cierre vial, accidente o enfermedad no relatados."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "Disponibilidad cercana de abarrotes y otros productos para compra cotidiana. Arroz, panela y café figuran entre lo que más vende; presentación/cantidad por cliente no descritas."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": "Refiere compras todos los días y más clientela durante funcionamiento del colegio. Señala buena atención y buenos precios; sin conteo o consulta independiente a compradores."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": "Comunidad local y habitantes de veredas. Surtido adicional/miscelánea por validar; no se aportan alianzas, pedidos institucionales o contratos con colegio."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": "Venta diaria expresada como «300, 350, 400», unidad por aclarar. Referencia mensual $3.000.000 sin separar ingreso, compra, gasto o saldo. No margen calculable."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": "Surtido y espacio por ampliar según percepción. Compra en Fusa y costo de traída considerado al calcular precios, sin flete o frecuencia de abastecimiento."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": "Compra diaria de comunidad y veredas; más clientela cuando funciona colegio. Calcula precio desde compra y traída, sin margen definido."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Entrevista 41 de Impulsos 2026, del 03/12/2026, por Ferney Martínez; autoriza grabación. Se usa Blanca Torres como en mensaje/archivo; en diálogo se identifica como Blanca Irma Torres Palomino. Vereda transcrita de forma confusa. Cifras diarias y referencia mensual sin conciliación.\n\nNecesidades declaradas: Caja registradora y vitrina para miscelánea. También expresa interés en ampliar la tienda y disponer de más productos. Se identifican dos bienes al cierre, sin tercera compra definida, medidas, modelo, precios, presupuesto o entrega aprobados.\n\nNo se presume registro mercantil, permisos, marca registrada, facturación o trazabilidad vigente. El nombre Jeffrimar y la identificación completa quedan documentados según la transcripción.\n\nLa frecuencia diaria no permite estimar número de ventas ni mensualizar las cifras. Se conserva «productos aromáticos» como expresión pendiente de precisar, sin convertirla en cultivo o producto específico.\n\nNo se interpreta buena atención como garantía de crecimiento ni se atribuyen clientes institucionales al colegio. La referencia comercial de aromáticos requiere verificar categoría y presentación.\n\nLa actividad descrita es comercio; no se inventan transformación de alimentos, cultivo, elaboración de aromáticas, cadena de frío, lavado o proceso industrial. Revisiones propuestas no son prácticas ya acreditadas.\n\nNo se mensualizan las cifras diarias ni se comparan como magnitudes confirmadas con $3.000.000. La caja y vitrina son solicitudes; no se promete aumento de ventas o control contable automático.\n\nP/C = por confirmar. Al preguntar por riesgos, enfermedad o accidente responde «no»; no identifica peligros concretos. Se proponen aspectos a evaluar, sin incidente, diagnóstico ni EPP inventados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su esposo; no corresponden a compromisos ya ejecutados.\n\nBuenos precios es percepción de la productora, sin estudio comparativo. No se convierte la diferencia entre compra y venta en utilidad neta ni se fija porcentaje de margen.\n\nLa pregunta mensual combina entradas y gastos, seguida por una sola cifra. No asignar $3.000.000 simultáneamente a ventas y costos, ni tratarlo como utilidad o meta de cada mes.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su esposo; no corresponden a compromisos ya ejecutados.\n\nNo se inventan vehículo propio, reparto en moto, domicilios, cadena de frío o vitrina refrigerada. El pasaje sobre carro/moto es confuso; solo se confirma traída en carro desde Fusa.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su esposo; no corresponden a compromisos ya ejecutados.\n\nNo se precisa si conserva soportes de proveedores ni si utiliza cuaderno, Excel, QR o sistema de caja. No se afirma ausencia absoluta de registros; la trazabilidad propuesta requiere acuerdo.\n\nNo se fija tamaño de vitrina, número de niveles, especificaciones de caja, energía, conectividad o monto de fortalecimiento. Los $3.000.000 mensuales no se convierten en inversión disponible.\n\nEntrevista 03/12/2026; periodo de la matriz por validar. No repetir $3.000.000 cada mes ni convertir «300, 350, 400» en caja mensual. Conciliar ventas, cobros, inventario y gastos reales.\n\nSeparar residuos y tener tanque no prueba reciclaje final, ahorro de agua, huella cero o desempeño regenerativo. No se aporta autoevaluación ambiental numérica.\n\nNo se afirma compostera, alimentación animal, operador autorizado, venta de reciclaje o reciclaje total. El término «productores» y el destino de orgánicos requieren aclaración.\n\nNo se asigna certificación, cumplimiento normativo, potabilidad, huella o puntaje regenerativo por percepción de atención o separación de residuos. Las calificaciones quedan por confirmar.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su esposo; no corresponden a compromisos ya ejecutados.\n\nNo se atribuye invierno como causa de cierre vial, humedad de alimentos o caída de ventas sin respuesta concreta. No se asigna capacidad adaptativa alta/media/baja ni litros de reserva supuestos.\n\nAnálisis preliminar: prioridades propuestas; probabilidad, severidad y controles pendientes de evaluación. No se relatan accidentes o enfermedades; los aspectos potenciales requieren verificación.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su esposo; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su esposo; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Blanca Torres, como mensaje y archivo; en diálogo se presenta como Blanca Irma Torres Palomino. Entrevista n.º 41 del 03/12/2026 por Ferney Martínez; autoriza grabación. Cédula, edad y contacto pendientes.\n• Tienda Jeffrimar, nombre repetido tras responder inicialmente que no tenía nombre de unidad. Grafía comercial/documentación por verificar; no se presume marca registrada.\n• Ubicación en caserío de Sumapaz; la vereda se transcribe de forma confusa. Confirmar vereda, dirección, predio, área, coordenadas y tenencia, sin trasladar ubicación de otra entrevista.\n• Aproximadamente doce años en la tienda. Historia inicial poco inteligible; no se reconstruye compra, herencia, fecha de fundación o adquisición. Trabaja con su esposo, cuyo nombre no es identificable; roles, horarios y pagos sin dato.\n• Arroz, panela, café y otros abarrotes. «Productos aromáticos» es la expresión del relato; confirmar categoría, presentación, marca y origen. No se presume huerta ni elaboración propia.\n• Comunidad del caserío y visitantes de veredas; compras diarias y mayor clientela cuando funciona el colegio. Sin nombres de clientes/colegio, cantidades, perfil preciso o contrato institucional.\n• Productos llegan de Fusa en carro; proveedor, transportador, propiedad del vehículo, ruta, frecuencia, flete, carga y recepción por precisar. Un pasaje carro/moto es confuso y no acredita reparto en moto.\n• Tiene estantería para colocar productos. Medidas, capacidad, condición, distribución, conservación, rotación y productos con necesidades especiales por verificar; no se inventan equipos de frío.\n• Dice «300, 350, 400» al preguntar por venta diaria: unidad monetaria por confirmar, sin convertir automáticamente en cientos de miles. No informa máximo vendido ni número de transacciones.\n• Referencia mensual de $3.000.000 tras pregunta conjunta de cuánto entra y cuánto gasta: precisar si corresponde a ventas, entradas, compra, gasto u otro alcance. No calcular utilidad o mensualizar cifras diarias.\n• Fija precios con base en valor de almacén y costo de traída; fórmula, margen, tarifas y demás gastos sin detalle. Atribuye fidelización a buena atención y buen precio, sin encuesta o comparación aportadas.\n• Al cierre identifica caja registradora y vitrina para miscelánea. Falta modelo, funciones, medidas, materiales, cantidad final, ubicación, traslado, montaje y cotización. No tercera compra o refrigeración de vitrina confirmadas.\n• Desea ampliar la tienda y tener más productos. Área, obra, surtido, demanda, capital disponible y orden de atención por validar; no se presenta ampliación aprobada ni aumento de ventas garantizado.\n• Agua viene de «la fuente» y tiene tanque de reserva. Origen exacto, prestador, calidad, tratamiento, consumo, litros, mantenimiento, autonomía y protección no descritos. No se afirma acueducto o captación de lluvia.\n• Refiere plástico, vidrio, cartón y orgánicos; cartón/vidrio recogidos a fin de mes. Confirmar separación, cantidades, receptor, cobro/pago y destino final por corriente; plástico y orgánicos con rutas pendientes.\n• Menciona «productores» que se llevan residuos en un pasaje ambiguo; no atribuir orgánicos a compostaje, alimentación animal, venta o receptor autorizado sin aclarar.\n• No reconoce riesgos personales o afectación climática concreta al inicio. Pregunta posterior sobre invierno queda sin respuesta precisa. No se inventan inundaciones, cierre vial, accidente, enfermedad o EPP.\n• No aporta calificación ambiental, huellas, consumos, trazabilidad digital o registros específicos. Pregunta sobre soportes de proveedores sin respuesta suficiente; no se afirma ausencia absoluta de anotaciones ni formalización."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "Tienda Jeffrimar, nombre repetido en diálogo tras indicar inicialmente que no tenía nombre. Abastece productos de abarrotes; inventario de miscelánea por precisar.",
+    "tipo_actividad": "",
+    "ubicacion": "Caserío de la localidad de Sumapaz; nombre de vereda en pasaje confuso, por confirmar. Dirección, predio, área, coordenadas y tenencia sin dato. Tiene estantería.",
+    "coordenadas": "",
+    "producto_principal": "",
+    "estado_actual": "",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Abastecer de abarrotes y otros productos a la comunidad del caserío y veredas, con atención cercana y precios acordes con compra y transporte. Síntesis por validar.",
+    "vision": "Manifiesta interés en ampliar la tienda y ofrecer más productos. La respuesta a visión de futuro no queda desarrollada; plazo y metas por definir.",
+    "valores": "Buena atención, trato cercano, precios valorados por clientes según su percepción, trabajo en pareja y organización de mercancía. Formulación por validar."
+  },
+  "f03": {
+    "problema": "Compra cotidiana de abarrotes por comunidad del caserío y habitantes de veredas. Mayor afluencia ligada al funcionamiento del colegio según la productora.",
+    "solucion": "Tienda con arroz, panela, café y otros productos; compra en Fusa, recibe en carro, dispone en estantería y atiende venta local diaria.",
+    "diferencial": "Buena atención y buenos precios, referidos como motivos para volver. No aporta encuesta, comparación de tarifas o indicadores de satisfacción.",
+    "valor_ambiental": "Refiere separación de plástico, vidrio, cartón y orgánicos, con recogida mensual de cartón/vidrio. Agua con tanque de reserva; consumos y destinos finales sin medición.",
+    "valor_social": "Abastecimiento cercano y trabajo de la productora con su esposo. No se cuantifican empleo, ahorro del comprador, número de clientes o ingresos familiares netos.",
+    "demostracion": "Registrar compras, inventario, precios, ventas y devoluciones; consultar clientes. Verificar suministro de agua, reserva y manejo real de residuos antes de comunicar resultados ambientales."
+  },
+  "f04": {
+    "fortalezas": "• Aproximadamente doce años de trayectoria de la tienda.\n• Trabajo en pareja, clientela de la comunidad y de veredas.\n• Compras diarias y mayor afluencia cuando funciona el colegio.\n• Estantería existente, tanque de reserva y recogida mensual de cartón/vidrio referidos.",
+    "oportunidades": "• Definir caja registradora y vitrina para miscelánea.\n• Revisar ampliación y variedad de productos con demanda real.\n• Registrar inventario, compras, ventas y costo de transporte.\n• Fortalecer seguimiento de precios, atención y rutas de residuos.",
+    "debilidades": "• Cifras diarias sin unidad y referencia mensual sin separar entradas/gastos.\n• No se informa capacidad máxima, inventario, precios o costos completos.\n• Faltan dimensiones, fichas y presupuesto de bienes solicitados.\n• Ubicación exacta, nombre del esposo y registros por confirmar.",
+    "amenazas": "• Dependencia de abastecimiento por carro desde Fusa.\n• Variación de clientela según actividad escolar.\n• Pérdidas, vencimientos o deterioro de mercancía por evaluar.\n• Condiciones de agua, almacenamiento y clima sin caracterización suficiente. Al inicio no identifica afectación climática ni riesgos personales. La pregunta posterior sobre invierno queda sin respuesta precisa; no se atribuyen inundación, cierre vial, accidente o enfermedad no relatados."
+  },
+  "f05": [
+    {
+      "actor": "Comunidad del caserío",
+      "perfil": "Compra abarrotes y productos cotidianos; cantidad sin dato.",
+      "ubicacion": "Caserío; vereda por confirmar.",
+      "necesidad": "Arroz, panela, café y surtido local.",
+      "frecuencia": "Diaria en el negocio.",
+      "criterio": "Buen precio y atención según productora.",
+      "canal": "Compra presencial en tienda."
+    },
+    {
+      "actor": "Habitantes de veredas",
+      "perfil": "Acuden a la tienda; sin listado o número.",
+      "ubicacion": "Veredas sin identificar.",
+      "necesidad": "Abastecimiento de productos de mercado.",
+      "frecuencia": "Sin frecuencia individual.",
+      "criterio": "Precio/atención referidos.",
+      "canal": "Venta local directa."
+    },
+    {
+      "actor": "Clientela vinculada al colegio",
+      "perfil": "Mayor afluencia cuando está el colegio; perfil sin precisar.",
+      "ubicacion": "Entorno escolar por identificar.",
+      "necesidad": "Productos concretos por consultar.",
+      "frecuencia": "Según actividad escolar.",
+      "criterio": "No consultado directamente.",
+      "canal": "Tienda; sin contrato institucional."
+    },
+    {
+      "actor": "Compradores de miscelánea",
+      "perfil": "Vitrina solicitada para exponer miscelánea.",
+      "ubicacion": "Entorno local por validar.",
+      "necesidad": "Surtido y exhibición por precisar.",
+      "frecuencia": "No cuantificada.",
+      "criterio": "Por consultar.",
+      "canal": "Venta presencial; línea por inventariar."
+    }
+  ],
+  "f06": {
+    "necesidad": "Disponibilidad cercana de abarrotes y otros productos para compra cotidiana. Arroz, panela y café figuran entre lo que más vende; presentación/cantidad por cliente no descritas.",
+    "como_sabe": "Refiere compras todos los días y más clientela durante funcionamiento del colegio. Señala buena atención y buenos precios; sin conteo o consulta independiente a compradores.",
+    "a_quien_afecta": "Comunidad local y habitantes de veredas. Surtido adicional/miscelánea por validar; no se aportan alianzas, pedidos institucionales o contratos con colegio.",
+    "evidencia": "Venta diaria expresada como «300, 350, 400», unidad por aclarar. Referencia mensual $3.000.000 sin separar ingreso, compra, gasto o saldo. No margen calculable.",
+    "oportunidad_organicos": "",
+    "cambio": "",
+    "dificultad": "Surtido y espacio por ampliar según percepción. Compra en Fusa y costo de traída considerado al calcular precios, sin flete o frecuencia de abastecimiento."
+  },
+  "f07": [
+    {
+      "actor": "Productora",
+      "aporta": "Experiencia y atención.",
+      "recibe": "Ingreso sin resultado neto calculado.",
+      "trabajo": "Inventario, venta y validación del plan.",
+      "ambiental": "Separación de residuos relatada.",
+      "accion": "Completar ficha y prioridades."
+    },
+    {
+      "actor": "Esposo",
+      "aporta": "Trabajo en tienda sin rol detallado.",
+      "recibe": "Condiciones sin dato.",
+      "trabajo": "Precisar funciones y horarios.",
+      "ambiental": "Manejo por caracterizar.",
+      "accion": "Confirmar nombre, tareas y pagos."
+    },
+    {
+      "actor": "Proveedores de Fusa",
+      "aporta": "Abastecimiento y precio de origen.",
+      "recibe": "Pago/condiciones por precisar.",
+      "trabajo": "Definir pedido, revisión y reposición.",
+      "ambiental": "Empaques y devoluciones por evaluar.",
+      "accion": "Identificar proveedor y soportes."
+    },
+    {
+      "actor": "Transportador / carro",
+      "aporta": "Traída desde Fusa.",
+      "recibe": "Flete no cuantificado.",
+      "trabajo": "Acordar ruta, tiempo y carga.",
+      "ambiental": "Viajes y materiales sin medición.",
+      "accion": "Registrar costo y recepción."
+    },
+    {
+      "actor": "Clientes locales",
+      "aporta": "Compras y percepción de servicio.",
+      "recibe": "Abarrotes y otros productos.",
+      "trabajo": "Consultar surtido y presentación.",
+      "ambiental": "Reducir pérdidas con demanda real.",
+      "accion": "Registrar necesidades y comentarios."
+    },
+    {
+      "actor": "Recolectores / productores",
+      "aporta": "Recogida de cartón/vidrio a fin de mes.",
+      "recibe": "Acuerdo/valor sin dato.",
+      "trabajo": "Precisar materiales y destino.",
+      "ambiental": "Aprovechamiento relatado, no verificado.",
+      "accion": "Identificar receptor y soporte."
+    },
+    {
+      "actor": "Equipo PMAPC / apoyo",
+      "aporta": "Organización de información y fichas.",
+      "recibe": "Validación de la productora.",
+      "trabajo": "Precisar caja, vitrina y presupuesto.",
+      "ambiental": "Revisar recursos y residuos.",
+      "accion": "Ferney Martínez realiza entrevista."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "",
+    "resultado_ventas": "",
+    "motivacion_ventas": "",
+    "evidencia_ventas": "",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Compras referidas\nPermanencia de clientes\nVariación de afluencia\nValidación propuesta",
+    "quien_otro": "Comunidad y habitantes de veredas.\nCompradores actuales.\nClientela relacionada con colegio.\nClientes y familia.",
+    "resultado_otro": "Hay compras diarias, sin conteo o valor validado.\nLa productora destaca precio y buena atención.\nMayor movimiento cuando funciona el colegio.\nRegistrar faltantes, pedidos, ventas y comentarios.",
+    "motivacion_otro": "Abastecimiento cotidiano.\nAtributos percibidos, no encuesta.\nProductos/perfil por consultar.\nAjustar surtido y exhibición a demanda.",
+    "evidencia_otro": "Testimonio, sin registro de ventas adjunto.\nSin tasa de recompra o satisfacción.\nSin calendario o diferencia cuantificada.\nFicha por implementar y validar."
+  },
+  "f09": [
+    {
+      "producto": "Arroz",
+      "descripcion": "Abarrote adquirido para reventa; marca/presentación sin inventario.",
+      "unidad": "Unidad, peso y empaque por confirmar.",
+      "insumos": "Mercancía de proveedor.",
+      "almacenamiento": "Estantería; condiciones por revisar.",
+      "presentacion": "Envase/peso sin dato.",
+      "diferencial": "Abastecimiento local; sin atributo técnico certificado."
+    },
+    {
+      "producto": "Panela",
+      "descripcion": "Producto de mercado mencionado entre los más vendidos.",
+      "unidad": "Presentación por confirmar.",
+      "insumos": "Producto comprado.",
+      "almacenamiento": "Estantería según relato general.",
+      "presentacion": "Sin unidad definida.",
+      "diferencial": "Precio/atención referidos."
+    },
+    {
+      "producto": "Café",
+      "descripcion": "Producto de mercado vendido en tienda.",
+      "unidad": "Peso/marca sin dato.",
+      "insumos": "Producto de proveedor.",
+      "almacenamiento": "Estado, rotación y condiciones por caracterizar.",
+      "presentacion": "Empaque no descrito.",
+      "diferencial": "Disponibilidad local."
+    },
+    {
+      "producto": "Otros abarrotes / aromáticos",
+      "descripcion": "Menciona «productos aromáticos»; categoría por aclarar.",
+      "unidad": "Unidades sin inventario.",
+      "insumos": "Mercancía de Fusa; origen por línea pendiente.",
+      "almacenamiento": "Disposición en estantería.",
+      "presentacion": "Por verificar.",
+      "diferencial": "No se presume elaboración propia."
+    },
+    {
+      "producto": "Miscelánea",
+      "descripcion": "Solicita vitrina para exhibir estos productos.",
+      "unidad": "Artículos/tamaños por inventariar.",
+      "insumos": "Surtido por precisar.",
+      "almacenamiento": "Vitrina futura por dimensionar.",
+      "presentacion": "Sin ficha actual.",
+      "diferencial": "Mejora de exhibición deseada."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Compra / pedido",
+      "unidades": "Surtido y cantidades sin registro aportado.",
+      "actividad": "1. Obtiene productos en Fusa; proveedor, selección, frecuencia y condiciones de compra por identificar.",
+      "tiempo": "Sin plazo informado."
+    },
+    {
+      "bien": "Transporte / recepción",
+      "unidades": "Sin capacidad de carga.",
+      "actividad": "2. Traen productos en carro. Costo de traída mencionado al fijar precio; ruta, recepción y responsable por precisar.",
+      "tiempo": "Sin tiempo medido."
+    },
+    {
+      "bien": "Almacenamiento / exhibición",
+      "unidades": "Inventario sin conteo.",
+      "actividad": "3. Coloca mercancía en estantería. Distribución, capacidad, condiciones y rotación por verificar.",
+      "tiempo": "Según llegada."
+    },
+    {
+      "bien": "Precio / atención",
+      "unidades": "Precio por artículo sin dato.",
+      "actividad": "4. Calcula desde precio de almacén y traída, sin fórmula o margen. Atribuye retorno a buenos precios y atención.",
+      "tiempo": "Sin tiempo por venta."
+    },
+    {
+      "bien": "Venta / entrega",
+      "unidades": "Compras diarias, sin unidades.",
+      "actividad": "5. Atiende a comunidad y visitantes de veredas; entrega en tienda. Forma de cobro, empaque y registros por confirmar.",
+      "tiempo": "Venta diaria referida."
+    },
+    {
+      "bien": "Residuos / seguimiento",
+      "unidades": "Sin kg por corriente.",
+      "actividad": "6. Separa plástico, vidrio, cartón y orgánicos. Cartón/vidrio recogidos al fin de mes; demás destinos y soportes pendientes.",
+      "tiempo": "Fin de mes para cartón/vidrio."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Mercancía de abarrotes",
+      "cantidad": "Arroz, panela, café y otros; unidades sin dato.",
+      "frecuencia": "Reposición por precisar.",
+      "proveedor": "Fusa; proveedor sin nombre.",
+      "toxicidad": "Según producto.",
+      "impacto": "Empaques, pérdidas y vencimientos posibles.",
+      "manejo": "Inventariar y revisar condición/rotación."
+    },
+    {
+      "insumo": "Aromáticos / miscelánea",
+      "cantidad": "Categorías y cantidades por confirmar.",
+      "frecuencia": "Sin frecuencia.",
+      "proveedor": "Proveedor por identificar.",
+      "toxicidad": "Según producto real.",
+      "impacto": "Envases y conservación por evaluar.",
+      "manejo": "Precisar ficha, uso y almacenamiento."
+    },
+    {
+      "insumo": "Transporte",
+      "cantidad": "Carro desde Fusa; carga sin dato.",
+      "frecuencia": "Por abastecimiento.",
+      "proveedor": "Transportador sin identificar.",
+      "toxicidad": "Según actividad.",
+      "impacto": "Combustible, empaques y manejo.",
+      "manejo": "Registrar viajes, flete y recepción."
+    },
+    {
+      "insumo": "Agua",
+      "cantidad": "De «la fuente»; consumo sin dato.",
+      "frecuencia": "Uso por caracterizar.",
+      "proveedor": "Fuente/prestador sin detalle.",
+      "toxicidad": "Calidad por evaluar.",
+      "impacto": "Consumo y efluentes sin medir.",
+      "manejo": "Identificar usos y condición de reserva."
+    },
+    {
+      "insumo": "Estantería",
+      "cantidad": "Existente; material/capacidad sin ficha.",
+      "frecuencia": "Uso habitual.",
+      "proveedor": "Sin dato.",
+      "toxicidad": "Según material.",
+      "impacto": "Mantenimiento, carga y residuos.",
+      "manejo": "Revisar distribución, estabilidad y limpieza."
+    },
+    {
+      "insumo": "Caja registradora",
+      "cantidad": "Solicitada, ficha/cantidad final pendientes.",
+      "frecuencia": "Inversión futura.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según equipo.",
+      "impacto": "Energía, consumibles y fin de vida.",
+      "manejo": "Definir funciones, espacio y mantenimiento."
+    },
+    {
+      "insumo": "Vitrina",
+      "cantidad": "Para miscelánea; medidas pendientes.",
+      "frecuencia": "Inversión futura.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según material.",
+      "impacto": "Vidrio, carga y mantenimiento.",
+      "manejo": "Dimensionar espacio, artículos y acceso."
+    },
+    {
+      "insumo": "Trabajo / limpieza",
+      "cantidad": "Productora y esposo; productos/herramientas sin detalle.",
+      "frecuencia": "Según labor.",
+      "proveedor": "Negocio familiar.",
+      "toxicidad": "Por inventariar.",
+      "impacto": "Contacto, cargas y caídas por evaluar.",
+      "manejo": "Caracterizar tareas y controles."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "",
+    "produccion_maxima": "",
+    "area": "",
+    "limitantes_prod": "",
+    "limitantes_amb": "",
+    "capacidad_instalada": "",
+    "capacidad_utilizada": "",
+    "misma_cantidad": "",
+    "alcanza_demanda": "Compra diaria de comunidad y veredas; más clientela cuando funciona colegio. Calcula precio desde compra y traída, sin margen definido.",
+    "necesidad_sostenible": ""
+  },
+  "f12a": {
+    "estado_agua": "Dice recibir agua de «la fuente».",
+    "limite_agua": "Origen, calidad y usos sin detalle.",
+    "efecto_agua": "Sin afectación cuantificada.",
+    "accion_agua": "Identificar fuente, usos y consumo.",
+    "estado_fuentes": "",
+    "limite_fuentes": "",
+    "efecto_fuentes": "",
+    "accion_fuentes": "",
+    "estado_suelo": "",
+    "limite_suelo": "",
+    "efecto_suelo": "",
+    "accion_suelo": "",
+    "estado_pendiente": "",
+    "limite_pendiente": "",
+    "efecto_pendiente": "",
+    "accion_pendiente": "",
+    "estado_clima": "Primero no identifica afectación; pregunta sobre invierno sin respuesta precisa.",
+    "limite_clima": "Sin evento, daño o fecha concretos.",
+    "efecto_clima": "No cuantificado.",
+    "accion_clima": "Consultar eventos reales antes de atribuir daños.",
+    "estado_bio": "",
+    "limite_bio": "",
+    "efecto_bio": "",
+    "accion_bio": "",
+    "estado_insumos": "",
+    "limite_insumos": "",
+    "efecto_insumos": "",
+    "accion_insumos": "",
+    "estado_residuos": "Plástico, vidrio, cartón y orgánicos.",
+    "limite_residuos": "Sin pesos o destinos completos.",
+    "efecto_residuos": "Sin balance de materiales.",
+    "accion_residuos": "Confirmar separación, receptor y ruta."
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Condiciones del local no descritas.",
+      "mejora": "Revisar según tarea y producto."
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Atención en tienda sin jornada descrita.",
+      "mejora": "Revisar puesto y organización."
+    },
+    "movimientos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Recepción y estantería; pesos sin dato.\nTrabajan productora y esposo, sin horarios.",
+      "mejora": "Caracterizar cargue y disposición.\nAcordar distribución y pausas pertinentes."
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Productora / esposo / apoyo.",
+      "frec": "Inicial y cambios.",
+      "evidencia": "Ficha / visita."
+    },
+    "2": {
+      "resp": "Productora / esposo / apoyo.",
+      "frec": "Inicial y reposición.",
+      "evidencia": "Lista de revisión."
+    },
+    "3": {
+      "resp": "Productora / apoyo pertinente.",
+      "frec": "Inicial y mantenimiento acordado.",
+      "evidencia": "Ficha / registro."
+    },
+    "4": {
+      "resp": "Productora / esposo / receptor.",
+      "frec": "Por gestión de residuos.",
+      "evidencia": "Registro / verificación."
+    },
+    "5": {
+      "resp": "Productora / proveedor / apoyo.",
+      "frec": "Antes de compra/instalación.",
+      "evidencia": "Ficha / recepción."
+    },
+    "6": {
+      "resp": "Productora / esposo / apoyo.",
+      "frec": "Inicial y cambios.",
+      "evidencia": "Acuerdos / contactos."
+    },
+    "7": {
+      "resp": "",
+      "frec": "",
+      "evidencia": ""
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "P/C",
+      "detalles": "No se identifica alianza al preguntar.",
+      "frec": "Por validar.",
+      "resp": "Por gestionar si procede."
+    },
+    "1": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "2": {
+      "aplica": "P/C",
+      "detalles": "No se informa uso comercial digital.",
+      "frec": "Sin dato.",
+      "resp": "Por confirmar."
+    },
+    "3": {
+      "aplica": "P/C",
+      "detalles": "No se informa uso comercial digital.",
+      "frec": "Sin dato.",
+      "resp": "Por confirmar."
+    },
+    "4": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "5": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "6": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "7": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f14": [
+    {
+      "producto": "Arroz / panela / café",
+      "costo": "Precio de almacén como referencia.",
+      "margen": "No informado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Sin comparación.",
+      "logistica": "Traída considerada, sin monto.",
+      "precio": "Sin tarifa por artículo.",
+      "justificacion": "Calcula desde compra y transporte; fórmula/margen por precisar."
+    },
+    {
+      "producto": "Otros abarrotes",
+      "costo": "Sin desglose por producto.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Sin dato.",
+      "logistica": "Por registrar.",
+      "precio": "Por confirmar.",
+      "justificacion": "Incluir compra, pérdidas, trabajo y gastos reales."
+    },
+    {
+      "producto": "Aromáticos / miscelánea",
+      "costo": "Categoría/unidad por identificar.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Sin dato.",
+      "logistica": "Sin desglose.",
+      "precio": "No informado.",
+      "justificacion": "Precisar producto antes de fijar precio o vitrina."
+    },
+    {
+      "producto": "Referencias de ventas",
+      "costo": "No son costo unitario.",
+      "margen": "No calculable.",
+      "pmin": "No aplica.",
+      "pmercado": "Sin dato.",
+      "logistica": "Sin dato.",
+      "precio": "«300, 350, 400».",
+      "justificacion": "Unidad diaria por confirmar; $3.000.000 mensual sin separar entradas/gastos."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Arroz / panela / café",
+      "cantidad": "Unidades por mes sin dato.",
+      "precio": "Por confirmar.",
+      "ingresos": "No desagregados.",
+      "pago": "Sin dato.",
+      "cliente": "Tienda / comunidad / veredas."
+    },
+    {
+      "producto": "Otros abarrotes / miscelánea",
+      "cantidad": "Inventario y rotación pendientes.",
+      "precio": "Por confirmar.",
+      "ingresos": "No determinados.",
+      "pago": "Sin dato.",
+      "cliente": "Venta presencial."
+    },
+    {
+      "producto": "Referencia diaria",
+      "cantidad": "«300, 350, 400»; unidad pendiente.",
+      "precio": "No precio de artículo.",
+      "ingresos": "Sin mensualizar.",
+      "pago": "No informada.",
+      "cliente": "Compras diarias."
+    },
+    {
+      "producto": "Referencia mensual",
+      "cantidad": "Sin número de productos.",
+      "precio": "No precio unitario.",
+      "ingresos": "$3.000.000, alcance contable por aclarar.",
+      "pago": "Sin dato.",
+      "cliente": "Negocio en conjunto."
+    },
+    {
+      "producto": "Actividad escolar",
+      "cantidad": "Mayor clientela, sin cuantificación.",
+      "precio": "Por producto.",
+      "ingresos": "Sin incremento calculado.",
+      "pago": "Sin dato.",
+      "cliente": "Clientela ligada al colegio."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Mantener atención cercana y consultar productos faltantes/preferidos.",
+      "med": "Conversación y registro sencillo.",
+      "frec": "Por atención/revisión.",
+      "resp": "Productora / esposo."
+    },
+    "1": {
+      "est": "Revisar precio por artículo, disponibilidad y comentarios.",
+      "med": "Registro de venta/observaciones.",
+      "frec": "Por reposición y venta.",
+      "resp": "Productora / esposo."
+    },
+    "2": {
+      "est": "Registrar variación real para ajustar surtido sin sobredimensionar compra.",
+      "med": "Calendario y control de inventario.",
+      "frec": "Según actividad escolar.",
+      "resp": "Productora / apoyo."
+    },
+    "3": {
+      "est": "Definir artículos y ubicar vitrina; validar presentación con clientes.",
+      "med": "Ficha y consulta local.",
+      "frec": "Antes de comprar y seguimiento.",
+      "resp": "Productora / proveedor."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Abastecimiento de Fusa",
+      "canal": "Productos llegan en carro.",
+      "tiempo": "Sin plazo informado.",
+      "transporte": "Tercero/propiedad sin dato.",
+      "condicion": "Acordar revisión de estado, cantidad y condiciones por producto.",
+      "capacidad": "Sin carga medida.",
+      "costo": "Traída sin valor.",
+      "resp": "Productora / proveedor / transportador."
+    },
+    {
+      "prod": "Venta en tienda",
+      "canal": "Compra presencial y entrega local.",
+      "tiempo": "Según atención.",
+      "transporte": "Desplazamiento del cliente, sin detalle.",
+      "condicion": "Verificar presentación, estado y rotación pertinentes.",
+      "capacidad": "Sin unidades por entrega.",
+      "costo": "Costos por registrar.",
+      "resp": "Productora / esposo."
+    },
+    {
+      "prod": "Caja registradora",
+      "canal": "Equipo futuro por cotizar.",
+      "tiempo": "Por acordar.",
+      "transporte": "Entrega/montaje por definir.",
+      "condicion": "Funciones y compatibilidad con local por validar.",
+      "capacidad": "Modelo/capacidad sin ficha.",
+      "costo": "No cotizado.",
+      "resp": "Productora / proveedor."
+    },
+    {
+      "prod": "Vitrina para miscelánea",
+      "canal": "Mobiliario futuro por dimensionar.",
+      "tiempo": "Por acordar.",
+      "transporte": "Traslado e instalación por evaluar.",
+      "condicion": "Medidas, vidrio/materiales, acceso y estabilidad por definir.",
+      "capacidad": "Sin tamaño o carga.",
+      "costo": "No cotizado.",
+      "resp": "Productora / proveedor / apoyo."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Productora / apoyo.",
+      "med": "Ficha; QR opcional por validar.",
+      "frec": "Inicial y cambios.",
+      "evi": "Ficha validada."
+    },
+    "1": {
+      "resp": "Productora / esposo.",
+      "med": "Registro y soporte por acordar.",
+      "frec": "Por compra.",
+      "evi": "Factura/recibo si disponible."
+    },
+    "2": {
+      "resp": "Productora / transportador.",
+      "med": "Ficha de recepción.",
+      "frec": "Por abastecimiento.",
+      "evi": "Registro / soporte."
+    },
+    "3": {
+      "resp": "Productora / esposo.",
+      "med": "Medio compatible con caja futura.",
+      "frec": "Por movimiento.",
+      "evi": "Planilla / cierre."
+    },
+    "4": {
+      "resp": "Productora / esposo / receptor.",
+      "med": "Ficha sencilla por implementar.",
+      "frec": "Por uso/gestión.",
+      "evi": "Registro / foto / soporte."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Equipo solicitado para atención/registro del negocio.",
+      "valunit": "Por cotizar.",
+      "cant": "Solicitud de una; ficha/cantidad final por validar.",
+      "total": "No determinado.",
+      "req": "Definir funciones, consumibles, energía, uso, mantenimiento y compatibilidad con sitio.",
+      "fuente": "Monto/apoyo por confirmar."
+    },
+    {
+      "desc": "Exhibición de artículos de miscelánea.",
+      "valunit": "Por cotizar.",
+      "cant": "Solicitud de una; medidas por confirmar.",
+      "total": "No determinado.",
+      "req": "Inventariar artículos y medir acceso/local; definir material, carga y seguridad. No refrigeración supuesta.",
+      "fuente": "Por gestionar."
+    },
+    {
+      "desc": "Desea ampliar tienda y tener más productos.",
+      "valunit": "Sin valor.",
+      "cant": "Área/unidades por definir.",
+      "total": "No determinado.",
+      "req": "Evaluar espacio, demanda y rotación antes de compra u obra; no construcción aprobada.",
+      "fuente": "Por evaluar."
+    },
+    {
+      "desc": "Traslado, ubicación y manejo de equipo/mobiliario por precisar.",
+      "valunit": "Sin cotización.",
+      "cant": "Alcance por acordar.",
+      "total": "No determinado.",
+      "req": "Revisar condiciones reales y necesidad de orientación de uso.",
+      "fuente": "Por definir."
+    },
+    {
+      "desc": "Al cierre identifica caja registradora y vitrina.",
+      "valunit": "Sin presupuesto integral.",
+      "cant": "Dos bienes; no tercera compra definida.",
+      "total": "No calculado.",
+      "req": "Fichas y orden de atención pendientes; ampliación/surtido como deseo adicional.",
+      "fuente": "Sin entrega o financiación aprobadas."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Arroz, panela, café, abarrotes y otros productos desde Fusa.",
+      "val": "Sin costo por compra/mes.",
+      "obs": "Separar inventario comprado de mercancía vendida y saldo."
+    },
+    {
+      "desc": "Considera costo de traída al calcular precios.",
+      "val": "Sin valor o frecuencia.",
+      "obs": "Identificar flete, responsable, ruta y carga real."
+    },
+    {
+      "desc": "Productora y esposo, sin salarios/horarios.",
+      "val": "Por valorar.",
+      "obs": "No asumir trabajo gratuito ni jornal específico."
+    },
+    {
+      "desc": "Fuente y tanque de reserva; otros servicios sin descripción.",
+      "val": "Sin costo informado.",
+      "obs": "Caracterizar uso, suministro y mantenimiento sin factura supuesta."
+    },
+    {
+      "desc": "Rotación, vencimientos y deterioro no cuantificados.",
+      "val": "Por registrar si aplica.",
+      "obs": "No se afirman pérdidas ya ocurridas."
+    },
+    {
+      "desc": "Estantería actual; caja/vitrina y ampliación futuras.",
+      "val": "Por cotizar/registrar.",
+      "obs": "Separar inversión, instalación y gasto recurrente."
+    },
+    {
+      "desc": "Respuesta de $3.000.000 a pregunta de cuánto entra y cuánto gasta.",
+      "val": "$3.000.000 de alcance por aclarar.",
+      "obs": "No es ingreso, gasto y utilidad simultáneos; solicitar desglose y periodo."
+    },
+    {
+      "desc": "Faltan ventas, inventario consumido, flete y gastos completos.",
+      "val": "No determinados.",
+      "obs": "No calcular margen con referencias diarias sin unidad."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "Sin peso.",
+      "manejo": "Refiere separación y recogida a fin de mes.",
+      "destino": "Recogido; aprovechamiento final por verificar.",
+      "resp": "Productora / esposo / receptor."
+    },
+    {
+      "cant": "Sin peso/unidades.",
+      "manejo": "Recogida mensual referida junto al cartón.",
+      "destino": "Receptor sin identificar.",
+      "resp": "Productora / receptor."
+    },
+    {
+      "cant": "Sin peso/tipo.",
+      "manejo": "Lo nombra entre residuos separados.",
+      "destino": "Por confirmar.",
+      "resp": "Productora / esposo / receptor."
+    },
+    {
+      "cant": "Sin cantidad/composición.",
+      "manejo": "Mención de productores que se llevan residuos en pasaje ambiguo.",
+      "destino": "Por aclarar.",
+      "resp": "Productora / receptor por identificar."
+    },
+    {
+      "cant": "No se informa generación o pérdida.",
+      "manejo": "Sin manejo descrito.",
+      "destino": "Por validar si aplica.",
+      "resp": "Productora / proveedor."
+    },
+    {
+      "cant": "Sin compra, consumo o reposición.",
+      "manejo": "Bienes solicitados.",
+      "destino": "Ruta futura por validar.",
+      "resp": "Productora / proveedor / apoyo."
+    },
+    {
+      "cant": "Sin balance de materiales.",
+      "manejo": "Separación y recogida parcial relatadas.",
+      "destino": "Por caracterizar.",
+      "resp": "Productora / esposo."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Consultar fechas, evento y efecto real antes de atribuir pérdida.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Caracterizar local, recepción y suministro según eventos efectivamente ocurridos.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Revisar exposición y conservación pertinente a productos/sitio.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Consultar cambios reales de compra, almacenamiento o entrega.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Verificar tanque, suministro, cuidado y consumo.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Definir medidas solo después de caracterizar riesgos reales.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Comercial",
+      "riesgo": "Variación de clientela.",
+      "causa": "Mayor afluencia cuando funciona colegio.",
+      "consecuencia": "Cambios de rotación/venta sin medir.",
+      "nivel": "Por evaluar.",
+      "prev": "Registrar demanda y calendario real.",
+      "resp": ""
+    },
+    {
+      "tipo": "Logístico",
+      "riesgo": "Abastecimiento sin caracterizar.",
+      "causa": "Carro desde Fusa; tiempos/flete sin dato.",
+      "consecuencia": "Interrupción potencial, no relatada.",
+      "nivel": "Por evaluar.",
+      "prev": "Identificar proveedor, ruta y frecuencia.",
+      "resp": ""
+    },
+    {
+      "tipo": "Inventario",
+      "riesgo": "Conservación o vencimientos.",
+      "causa": "Condiciones/rotación sin ficha.",
+      "consecuencia": "Pérdida potencial, no cuantificada.",
+      "nivel": "Por evaluar.",
+      "prev": "Revisar producto y registrar existencias.",
+      "resp": ""
+    },
+    {
+      "tipo": "Financiero",
+      "riesgo": "Cifras y margen no claros.",
+      "causa": "Diario sin unidad; mensual sin entradas/gastos.",
+      "consecuencia": "Proyección o compra inadecuada potencial.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Conciliar ventas, compras, flete y cobros.",
+      "resp": ""
+    },
+    {
+      "tipo": "Agua",
+      "riesgo": "Fuente y reserva sin caracterizar.",
+      "causa": "Origen, calidad, capacidad y mantenimiento sin dato.",
+      "consecuencia": "Condiciones de uso por evaluar.",
+      "nivel": "Por evaluar.",
+      "prev": "Identificar usos y revisar tanque.",
+      "resp": ""
+    },
+    {
+      "tipo": "Residuos",
+      "riesgo": "Destinos parciales o ambiguos.",
+      "causa": "Receptor y rutas sin soporte.",
+      "consecuencia": "Manejo inadecuado potencial.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Confirmar materiales, receptor y salida.",
+      "resp": ""
+    },
+    {
+      "tipo": "SST / local",
+      "riesgo": "Tareas y estantería sin evaluación.",
+      "causa": "No reconoce riesgos concretos.",
+      "consecuencia": "Accidente potencial, sin hecho informado.",
+      "nivel": "Por evaluar.",
+      "prev": "Observar puesto, cargas y circulación.",
+      "resp": ""
+    },
+    {
+      "tipo": "Dotación",
+      "riesgo": "Caja/vitrina no dimensionadas.",
+      "causa": "Sin función, medidas o cotización.",
+      "consecuencia": "Equipo/mobiliario incompatibles potenciales.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Medir local y cerrar fichas.",
+      "resp": ""
+    },
+    {
+      "tipo": "Clima / datos",
+      "riesgo": "Respuesta incompleta sobre invierno.",
+      "causa": "Sin evento concreto o pérdida descritos.",
+      "consecuencia": "Información insuficiente para decisión.",
+      "nivel": "Por confirmar.",
+      "prev": "Consultar hechos y registrar.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Completar identidad, esposo, vereda/dirección y ficha de Jeffrimar.",
+      "componente": "Caracterización.",
+      "responsable": "Productora / esposo / PMAPC.",
+      "tiempo": "Inicial.",
+      "resultado": "Datos confirmados."
+    },
+    {
+      "actividad": "Medir local y definir vitrina de miscelánea y caja registradora.",
+      "componente": "Dotación / espacio.",
+      "responsable": "Productora / proveedor / apoyo.",
+      "tiempo": "Antes de cotizar.",
+      "resultado": "Fichas compatibles."
+    },
+    {
+      "actividad": "Identificar proveedores de Fusa, flete, recepción y rotación.",
+      "componente": "Logística / inventario.",
+      "responsable": "Productora / esposo / proveedor.",
+      "tiempo": "Por compra/movimiento.",
+      "resultado": "Abastecimiento y existencias conocidos."
+    },
+    {
+      "actividad": "Aclarar cifras diarias y $3.000.000; separar compra, venta y gastos.",
+      "componente": "Finanzas.",
+      "responsable": "Productora / esposo / apoyo.",
+      "tiempo": "Antes de proyectar.",
+      "resultado": "Cifras conciliadas."
+    },
+    {
+      "actividad": "Caracterizar fuente, tanque y rutas de todos los residuos.",
+      "componente": "Ambiente / agua.",
+      "responsable": "Productora / receptor / apoyo.",
+      "tiempo": "Inicial y por gestión.",
+      "resultado": "Usos y destinos conocidos."
+    },
+    {
+      "actividad": "Consultar clientes y variación ligada al colegio; valorar surtido/ampliación.",
+      "componente": "Comercial.",
+      "responsable": "Productora / esposo / clientes.",
+      "tiempo": "Por revisión comercial.",
+      "resultado": "Demanda y alcance precisados."
+    },
+    {
+      "actividad": "Validar prioridades, presupuesto y alcance del impulso.",
+      "componente": "Seguimiento.",
+      "responsable": "Productora / equipo PMAPC.",
+      "tiempo": "Por acordar.",
+      "resultado": "Acuerdos concretos."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Clientes, frecuencia y productos demandados.",
+      "meta": "Registrar ventas reales y variación durante actividad escolar.",
+      "frecuencia": "Por venta/revisión.",
+      "fuente": "",
+      "responsable": "Productora / esposo."
+    },
+    {
+      "indicador": "Entradas, salidas, existencias y pérdidas.",
+      "meta": "Inventariar abarrotes, aromáticos y miscelánea por producto.",
+      "frecuencia": "Por movimiento.",
+      "fuente": "",
+      "responsable": "Productora / esposo."
+    },
+    {
+      "indicador": "Precio, compra, flete, gastos y cobros.",
+      "meta": "Aclarar «300, 350, 400» y referencia mensual $3.000.000; calcular con datos.",
+      "frecuencia": "Inicial y por movimiento.",
+      "fuente": "",
+      "responsable": "Productora / esposo / apoyo."
+    },
+    {
+      "indicador": "Funciones, medidas y fichas de caja/vitrina.",
+      "meta": "Validar dos bienes y cotización; no tercera compra inventada.",
+      "frecuencia": "Antes de comprar/instalar.",
+      "fuente": "",
+      "responsable": "Productora / proveedor / PMAPC."
+    },
+    {
+      "indicador": "Proveedor, ruta, viaje y recepción.",
+      "meta": "Caracterizar traída desde Fusa y costo real.",
+      "frecuencia": "Por abastecimiento.",
+      "fuente": "",
+      "responsable": "Productora / transportador."
+    },
+    {
+      "indicador": "Fuente, tanque, usos y materiales.",
+      "meta": "Precisar capacidad y rutas; registrar recogida mensual y demás destinos.",
+      "frecuencia": "Por uso/gestión.",
+      "fuente": "",
+      "responsable": "Productora / esposo / receptor."
+    },
+    {
+      "indicador": "Condiciones de tareas y eventos reales.",
+      "meta": "Evaluar local y preguntar afectación climática sin suponer incidentes.",
+      "frecuencia": "Inicial y cambios/eventos.",
+      "fuente": "",
+      "responsable": "Productora / apoyo."
+    },
+    {
+      "indicador": "Datos, prioridades y presupuesto validados.",
+      "meta": "Cerrar fichas y alcance de apoyo con la productora.",
+      "frecuencia": "Por gestión.",
+      "fuente": "",
+      "responsable": "Productora / PMAPC."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Entrevista 41 de Impulsos 2026, del 03/12/2026, por Ferney Martínez; autoriza grabación. Se usa Blanca Torres como en mensaje/archivo; en diálogo se identifica como Blanca Irma Torres Palomino. Vereda transcrita de forma confusa. Cifras diarias y referencia mensual sin conciliación.\n\nNecesidades declaradas: Caja registradora y vitrina para miscelánea. También expresa interés en ampliar la tienda y disponer de más productos. Se identifican dos bienes al cierre, sin tercera compra definida, medidas, modelo, precios, presupuesto o entrega aprobados.\n\nNo se presume registro mercantil, permisos, marca registrada, facturación o trazabilidad vigente. El nombre Jeffrimar y la identificación completa quedan documentados según la transcripción.\n\nLa frecuencia diaria no permite estimar número de ventas ni mensualizar las cifras. Se conserva «productos aromáticos» como expresión pendiente de precisar, sin convertirla en cultivo o producto específico.\n\nNo se interpreta buena atención como garantía de crecimiento ni se atribuyen clientes institucionales al colegio. La referencia comercial de aromáticos requiere verificar categoría y presentación.\n\nLa actividad descrita es comercio; no se inventan transformación de alimentos, cultivo, elaboración de aromáticas, cadena de frío, lavado o proceso industrial. Revisiones propuestas no son prácticas ya acreditadas.\n\nNo se mensualizan las cifras diarias ni se comparan como magnitudes confirmadas con $3.000.000. La caja y vitrina son solicitudes; no se promete aumento de ventas o control contable automático.\n\nP/C = por confirmar. Al preguntar por riesgos, enfermedad o accidente responde «no»; no identifica peligros concretos. Se proponen aspectos a evaluar, sin incidente, diagnóstico ni EPP inventados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su esposo; no corresponden a compromisos ya ejecutados.\n\nBuenos precios es percepción de la productora, sin estudio comparativo. No se convierte la diferencia entre compra y venta en utilidad neta ni se fija porcentaje de margen.\n\nLa pregunta mensual combina entradas y gastos, seguida por una sola cifra. No asignar $3.000.000 simultáneamente a ventas y costos, ni tratarlo como utilidad o meta de cada mes.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su esposo; no corresponden a compromisos ya ejecutados.\n\nNo se inventan vehículo propio, reparto en moto, domicilios, cadena de frío o vitrina refrigerada. El pasaje sobre carro/moto es confuso; solo se confirma traída en carro desde Fusa.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su esposo; no corresponden a compromisos ya ejecutados.\n\nNo se precisa si conserva soportes de proveedores ni si utiliza cuaderno, Excel, QR o sistema de caja. No se afirma ausencia absoluta de registros; la trazabilidad propuesta requiere acuerdo.\n\nNo se fija tamaño de vitrina, número de niveles, especificaciones de caja, energía, conectividad o monto de fortalecimiento. Los $3.000.000 mensuales no se convierten en inversión disponible.\n\nEntrevista 03/12/2026; periodo de la matriz por validar. No repetir $3.000.000 cada mes ni convertir «300, 350, 400» en caja mensual. Conciliar ventas, cobros, inventario y gastos reales.\n\nSeparar residuos y tener tanque no prueba reciclaje final, ahorro de agua, huella cero o desempeño regenerativo. No se aporta autoevaluación ambiental numérica.\n\nNo se afirma compostera, alimentación animal, operador autorizado, venta de reciclaje o reciclaje total. El término «productores» y el destino de orgánicos requieren aclaración.\n\nNo se asigna certificación, cumplimiento normativo, potabilidad, huella o puntaje regenerativo por percepción de atención o separación de residuos. Las calificaciones quedan por confirmar.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su esposo; no corresponden a compromisos ya ejecutados.\n\nNo se atribuye invierno como causa de cierre vial, humedad de alimentos o caída de ventas sin respuesta concreta. No se asigna capacidad adaptativa alta/media/baja ni litros de reserva supuestos.\n\nAnálisis preliminar: prioridades propuestas; probabilidad, severidad y controles pendientes de evaluación. No se relatan accidentes o enfermedades; los aspectos potenciales requieren verificación.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su esposo; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su esposo; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Blanca Torres, como mensaje y archivo; en diálogo se presenta como Blanca Irma Torres Palomino. Entrevista n.º 41 del 03/12/2026 por Ferney Martínez; autoriza grabación. Cédula, edad y contacto pendientes.\n• Tienda Jeffrimar, nombre repetido tras responder inicialmente que no tenía nombre de unidad. Grafía comercial/documentación por verificar; no se presume marca registrada.\n• Ubicación en caserío de Sumapaz; la vereda se transcribe de forma confusa. Confirmar vereda, dirección, predio, área, coordenadas y tenencia, sin trasladar ubicación de otra entrevista.\n• Aproximadamente doce años en la tienda. Historia inicial poco inteligible; no se reconstruye compra, herencia, fecha de fundación o adquisición. Trabaja con su esposo, cuyo nombre no es identificable; roles, horarios y pagos sin dato.\n• Arroz, panela, café y otros abarrotes. «Productos aromáticos» es la expresión del relato; confirmar categoría, presentación, marca y origen. No se presume huerta ni elaboración propia.\n• Comunidad del caserío y visitantes de veredas; compras diarias y mayor clientela cuando funciona el colegio. Sin nombres de clientes/colegio, cantidades, perfil preciso o contrato institucional.\n• Productos llegan de Fusa en carro; proveedor, transportador, propiedad del vehículo, ruta, frecuencia, flete, carga y recepción por precisar. Un pasaje carro/moto es confuso y no acredita reparto en moto.\n• Tiene estantería para colocar productos. Medidas, capacidad, condición, distribución, conservación, rotación y productos con necesidades especiales por verificar; no se inventan equipos de frío.\n• Dice «300, 350, 400» al preguntar por venta diaria: unidad monetaria por confirmar, sin convertir automáticamente en cientos de miles. No informa máximo vendido ni número de transacciones.\n• Referencia mensual de $3.000.000 tras pregunta conjunta de cuánto entra y cuánto gasta: precisar si corresponde a ventas, entradas, compra, gasto u otro alcance. No calcular utilidad o mensualizar cifras diarias.\n• Fija precios con base en valor de almacén y costo de traída; fórmula, margen, tarifas y demás gastos sin detalle. Atribuye fidelización a buena atención y buen precio, sin encuesta o comparación aportadas.\n• Al cierre identifica caja registradora y vitrina para miscelánea. Falta modelo, funciones, medidas, materiales, cantidad final, ubicación, traslado, montaje y cotización. No tercera compra o refrigeración de vitrina confirmadas.\n• Desea ampliar la tienda y tener más productos. Área, obra, surtido, demanda, capital disponible y orden de atención por validar; no se presenta ampliación aprobada ni aumento de ventas garantizado.\n• Agua viene de «la fuente» y tiene tanque de reserva. Origen exacto, prestador, calidad, tratamiento, consumo, litros, mantenimiento, autonomía y protección no descritos. No se afirma acueducto o captación de lluvia.\n• Refiere plástico, vidrio, cartón y orgánicos; cartón/vidrio recogidos a fin de mes. Confirmar separación, cantidades, receptor, cobro/pago y destino final por corriente; plástico y orgánicos con rutas pendientes.\n• Menciona «productores» que se llevan residuos en un pasaje ambiguo; no atribuir orgánicos a compostaje, alimentación animal, venta o receptor autorizado sin aclarar.\n• No reconoce riesgos personales o afectación climática concreta al inicio. Pregunta posterior sobre invierno queda sin respuesta precisa. No se inventan inundaciones, cierre vial, accidente, enfermedad o EPP.\n• No aporta calificación ambiental, huellas, consumos, trazabilidad digital o registros específicos. Pregunta sobre soportes de proveedores sin respuesta suficiente; no se afirma ausencia absoluta de anotaciones ni formalización."
+}

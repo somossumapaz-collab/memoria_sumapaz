@@ -1,0 +1,1579 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "Sin nombre comercial informado. Ornamentación y transformación de hierro: portones, puertas, ventanas, elementos de carga para fincas y reparación de implementos, incluidas surcadoras de tractor. Sin logo actual.",
+  "productora": "Gilberto Emidio Meneses",
+  "vereda": "Vereda La Unión - Sumapaz",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "Sin nombre comercial informado. Ornamentación y transformación de hierro: portones, puertas, ventanas, elementos de carga para fincas y reparación de implementos, incluidas surcadoras de tractor. Sin logo actual."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Vereda La Unión, Sumapaz. Trabaja en tercer piso de la casa, con almacenamiento clasificado y mesas elaboradas por él. Nombre del predio, dirección, área, coordenadas y tenencia por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Fabricar, reparar e instalar elementos metálicos para productores y fincas de la localidad, con trabajo familiar y atención cercana, verificando calidad, condiciones de operación y manejo de recursos. Síntesis por validar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "Capacitarse/certificarse, mejorar equipos y servicio, ampliar comercio y sostener ingreso familiar. Plazo, monto y metas de volumen no definidos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Aprendizaje, servicio al productor rural, compromiso de instalación, trabajo en pareja y aprovechamiento de recortes metálicos. Formulación por validar, sin atribuir certificaciones o garantías técnicas verificadas."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Fabricación/reparación local de elementos para fincas, vivienda y maquinaria agrícola, evitando que compradores deban gestionar todo en Bogotá según percepción del productor. Ahorro y demanda no cuantificados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Realiza piezas a medida, cortes, armado, soldadura, pulido y pintura con su esposa; a veces instala y termina en sitio. Materiales llegan desde Santa Librada por transportador, disponibilidad condiciona plazos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "Compromiso de buen trabajo, soldadura resistente e instalación final para satisfacción del cliente. Son atributos relatados, sin ensayo, norma, certificado o garantía documentada aportados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "Clasifica/guarda recortes de hierro y los vende por kilos para aportar recursos al emprendimiento; procura no desperdiciar agua. Cantidades, receptor y resultados ambientales sin medición."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": "Más de doce años de experiencia y trabajo con esposa en acabados; atiende necesidades de productores locales. No se cuantifican empleo adicional, salarios, ingreso neto o ahorro al cliente."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": "Registrar diseño, materiales, defectos, revisión de uniones, acabado, entrega, costo y satisfacción por trabajo. Verificar equipos, traslado, energía y gestión de recortes; no certificar resistencia por apariencia."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• Experiencia de más de doce años y conocimiento práctico de ornamentación rural.\n• Trabajo en pareja: productor arma/suelda y esposa apoya acabados.\n• Equipos básicos existentes, mesas propias y almacenamiento de material clasificado.\n• Encargos locales frecuentes, WhatsApp e ingreso por venta de recortes."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Formación/certificación y apoyo técnico por gestionar.\n• Precisar taladro de mesa, adecuación de soldadora y planta para campo.\n• Revisar acceso/cargas del tercer piso y suministro eléctrico.\n• Ampliar mercado local e institucional previa validación, con logo y costeo."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• Subida/bajada de material y productos desde tercer piso sin mecanismo.\n• Dependencia del tiempo del transportador desde Bogotá.\n• Faltan fichas, precios y capacitación formal; cifras económicas sin conciliar.\n• Instalación en campo depende de cables y acceso a energía."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• Inestabilidad eléctrica, con dos soldadoras dañadas según relato.\n• Lluvia dificulta acceso y trabajo expuesto; relata descargas eléctricas.\n• Rotura de disco ya ocurrió; cortes, proyección, humos y quemaduras por evaluar.\n• Retrasos de material pueden afectar entrega y relación con clientes. No se diagnostica lesión a partir de incidentes. Soldadura con defecto/grieta requiere revisión técnica; el uso de masilla/pintura no acredita resistencia o reparación de la unión."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "Soluciones metálicas para finca/vivienda y reparación de implementos. Requiere medidas y entrega según trabajo; especificaciones de material, carga o calidad por cliente no detalladas."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": "Refiere encargos frecuentes y que su compromiso de buen trabajo/instalación abre oportunidades. No se aporta encuesta, tasa de recompra, ensayos o registro de reclamaciones."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": "Productores/habitantes locales y usuarios de implementos. Alcaldía/colegios como oportunidad deseada, sin convenio o contrato acreditado. Recortes se venden a compradores sin identificar."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": "Valor mensual aproximado de actividad $6.000.000, variable y con base por ratificar. Ejemplo posterior de $3.000.000 y gastos/saldo no conciliados; no precio unitario o utilidad mensual verificada."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": "Atención local, trabajo a medida e instalación final. Ahorro al comprador, resistencia de soldadura y calidad son percepciones sin comparación o evaluación técnica adjuntas."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": "Tercer piso, dependencia del transporte de Bogotá, energía inestable y montaje en campo con cables. Lluvia dificulta acceso y expone a condiciones que requieren revisión antes de operar."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Entrevista 39 de Impulsos 2026, realizada el 03/12/2026 por Fernán Martínez, equipo de emprendimiento. Autoriza grabación. Se usa Gilberto Emidio Meneses, conforme al mensaje y archivo; posible apellido adicional transcrito por ratificar. Se conservan cifras variables y ejemplos económicos sin presentarlos como utilidad verificada.\n\nNecesidades declaradas: Capacitación/certificación y mejoramiento de equipos: taladro de mesa, adecuación del equipo de soldadura con manómetros/componentes por precisar, planta para instalar en campo y mecanismo seguro de subida/bajada de material. También revisión de suministro eléctrico y acceso a 220 V según compatibilidad del equipo. Sin precios, presupuesto o entrega aprobados.\n\nNo se presume registro mercantil, permiso o certificación existente. Buscar formación/título y logo es aspiración relatada. El espacio abierto no demuestra ausencia de humos o cumplimiento de condiciones técnicas.\n\nLos nombres locales de elementos de carga se transcriben de forma variable; confirmar denominación y uso antes de construir ficha o cotizar. No se convierten valores monetarios de actividad en número de piezas fabricadas.\n\nNo se deduce certificación de soldadura por aceptación de clientes. No hay logo actual; deseo de formalizar imagen no equivale a registro o marca ya implementados.\n\nLa propiedad y capacidad de cada equipo no se acreditan por el relato. No se inventan gas, voltaje actual, parámetros de soldadura, resistencia estructural o procedimiento de reparación.\n\nLa ventilación percibida y los EPP relatados no demuestran control suficiente de humos, ruido, electricidad o cargas. Las descargas y rotura de disco son hechos referidos que deben registrarse y evaluarse, sin inventar lesión.\n\nP/C = por confirmar. X marca peligro o incidente relatado, sin diagnóstico ni nivel técnico. Disco roto y descargas sin lesión informada; EPP del productor referidos, esposa por evaluar.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su esposa; no corresponden a compromisos ya ejecutados.\n\nCostear hierro, consumibles, discos, acabado, energía, trabajo de ambos, transporte, acceso al tercer piso, instalación, pérdidas y mantenimiento. No validar calidad por masilla/pintura ni calcular margen con cifras no conciliadas.\n\nNo se presenta $6.000.000 como utilidad, caja de cada mes o meta garantizada. El saldo declarado de $1.200.000 del otro ejemplo requiere conciliar materiales, traída, trabajo y demás costos antes de considerarlo resultado neto.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su esposa; no corresponden a compromisos ya ejecutados.\n\nLa planta solicitada no se presenta como existente ni se selecciona potencia/combustible. No se inventa vehículo propio o mecanismo de izaje instalado; las condiciones de seguridad deben revisarse antes de operar.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su esposa; no corresponden a compromisos ya ejecutados.\n\nUsa estados de WhatsApp y no tiene logo. Cuaderno, Excel, QR y contabilidad no se caracterizan; no se afirma ausencia absoluta de anotaciones. La trazabilidad y la imagen propuestas requieren acuerdo.\n\nFormación, equipos, movilidad de cargas y energía son necesidades distintas; requieren fichas y evaluación. No se promete que pasar a 220 V elimine daños o reduzca costo sin revisar red/equipo.\n\nLa entrevista es del 03/12/2026; año y movimientos de la matriz por confirmar. No se repiten $6.000.000 o el ejemplo de $3.000.000 cada mes sin soportes; ingresos de recortes y daños de equipos deben ubicarse en su periodo real.\n\nVender recortes por kg no cuantifica reducción de huella ni prueba reciclaje final. No hay calificación ambiental numérica; no se asignan puntajes a la percepción de buena ventilación o ahorro de agua.\n\nNo se asume que todos los residuos del taller sean reciclables ni que se manejen como recortes de hierro. Las pinturas, filtros y equipos requieren identificar composición, estado y uso real antes de definir ruta.\n\nLa ventilación abierta, los EPP y la venta de metal son prácticas relatadas; no certifican ausencia de contaminación, exposición controlada, cumplimiento o desempeño regenerativo.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su esposa; no corresponden a compromisos ya ejecutados.\n\nNo se fija voltaje actual, potencia de planta o capacidad de elevación desde pasajes imprecisos. La visita/evaluación debe preceder a decisiones de instalación o compra.\n\nAnálisis preliminar: prioridades de revisión propuestas; probabilidad, severidad y controles pendientes de evaluación. Se registran incidentes relatados y consecuencias potenciales sin inventar lesiones o diagnósticos.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su esposa; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su esposa; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Gilberto Emidio Meneses como mensaje y archivo. El nombre del diálogo parece añadir Mora, por ratificar. Entrevista n.º 39 del 03/12/2026, realizada por Fernán Martínez; autoriza grabación. Cédula, edad, contacto, nivel, monto y alcance pendientes.\n• La Unión, Sumapaz; taller en tercer piso de casa. Sin nombre comercial/logo. Predio, dirección, área, coordenadas y tenencia por confirmar; no se deduce propiedad de casa/equipos.\n• Más de doce años, aprendizaje práctico con equipo dejado por tercero, apoyo de videos/internet y sin capacitación formal recibida según relato. Desea formación/certificación, con SENA u otra entidad por gestionar.\n• Productor arma/suelda; esposa apoya pulido, masilla y pintura. Nombre transcrito Silita Palacios Guerrero por ratificar; funciones, horas, pagos y protección de ella sin detalle.\n• Portones, puertas, ventanas, elementos para carga rural y reparación de implementos/surcadoras. Denominación local de elementos de carga, medidas, materiales, uso y capacidades por verificar.\n• Hierro comprado en Santa Librada, Bogotá, con transportador tercero. Su disponibilidad causa retrasos según relato. Cliente o productor organiza/paga entrega final; rutas, vehículo y costos completos pendientes.\n• Tronzadora, soldadora, pulidora, taladro normal y mesas actuales, sin ficha/estado completo. Proceso transcrito «resistida» por aclarar; no definir MIG/TIG, gas, accesorios o parámetros por suposición.\n• Solicita taladro de mesa y adecuación de soldadura con manómetros/otros componentes; planta para instalar en campo y mecanismo para subir/bajar material. Sin modelo, cantidad final, precio, potencia, combustible, diseño o carga admisible.\n• En campo usa cables; no planta actual. Desea acceso a 220 V según equipo, pero tensión/disponibilidad actual se transcribe de forma ambigua. No prometer ahorro o resolver fallas solo con cambio de tensión.\n• Red inestable y dos soldadoras dañadas atribuidas a retornos/sobretensión. Recibos, diagnóstico, fechas, reparación/destino y valor de pérdida por verificar. Revisión competente antes de decisiones de equipo/red.\n• Refiere descargas al trabajar mojado a la intemperie y acceso difícil por lluvia; no lesión diagnosticada. Evaluar condiciones eléctricas y evitar operación expuesta a agua hasta revisión de manejo seguro.\n• Rotura de disco de unas 14 pulgadas: tipo/material/estado por aclarar; botas evitaron corte según relato. Registrar incidente y revisar equipo/disco/uso sin inventar accidente con lesión.\n• Máscara/filtros cambiados periódicamente, careta autosensible, peto de carnaza, chaqueta/pantalón jean, gafas, tapaoídos y botas punta de acero referidos. Sin marca/ficha o frecuencia exacta; guantes no mencionados.\n• Espacio abierto/ventilado según percepción, sin medición de humos/polvo o extracción caracterizada. Pintura/masilla y EPP de esposa por revisar. Acabado cosmético no acredita corrección/resistencia de una unión agrietada.\n• Refiere unos $6.000.000 de actividad mensual variable; base, vendidos/cobrados y costos por ratificar. No cantidad de piezas ni utilidad neta confirmadas.\n• Ejemplo de trabajo $3.000.000: material $1.200.000, referencia de traída $1.500.000 de alcance incierto y saldo dicho $1.200.000. No sumar/restar automáticamente ni inventar un rubro para conciliar; aclarar periodo y alcance.\n• Pedidos frecuentes, clientes locales, llamadas y estados de WhatsApp. Precio acordado por trabajo sin tarifa, forma de pago o plazos de cobro. Instituciones/colegios son aspiración, sin contratos vigentes aportados.\n• Agua recibida tratada según relato; origen transcrito impreciso, posiblemente referencia veredal por aclarar. Calidad, consumo y ahorro sin medición. No tanque o reúso informados.\n• Clasifica/guarda recortes de hierro y vende por kg; peso, precio, comprador y destino final desconocidos. Pintura, masilla, escoria, discos, filtros, efluentes y equipos dañados sin rutas completas.\n• No puntaje ambiental, huella, logo, título o sistema de cuentas descritos. Prioriza capacitación y mejores equipos para sostener familia; no tres compras cerradas ni paquete/fecha de entrega aprobados."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "Sin nombre comercial informado. Ornamentación y transformación de hierro: portones, puertas, ventanas, elementos de carga para fincas y reparación de implementos, incluidas surcadoras de tractor. Sin logo actual.",
+    "tipo_actividad": "",
+    "ubicacion": "Vereda La Unión, Sumapaz. Trabaja en tercer piso de la casa, con almacenamiento clasificado y mesas elaboradas por él. Nombre del predio, dirección, área, coordenadas y tenencia por confirmar.",
+    "coordenadas": "",
+    "producto_principal": "",
+    "estado_actual": "",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Fabricar, reparar e instalar elementos metálicos para productores y fincas de la localidad, con trabajo familiar y atención cercana, verificando calidad, condiciones de operación y manejo de recursos. Síntesis por validar.",
+    "vision": "Capacitarse/certificarse, mejorar equipos y servicio, ampliar comercio y sostener ingreso familiar. Plazo, monto y metas de volumen no definidos.",
+    "valores": "Aprendizaje, servicio al productor rural, compromiso de instalación, trabajo en pareja y aprovechamiento de recortes metálicos. Formulación por validar, sin atribuir certificaciones o garantías técnicas verificadas."
+  },
+  "f03": {
+    "problema": "Fabricación/reparación local de elementos para fincas, vivienda y maquinaria agrícola, evitando que compradores deban gestionar todo en Bogotá según percepción del productor. Ahorro y demanda no cuantificados.",
+    "solucion": "Realiza piezas a medida, cortes, armado, soldadura, pulido y pintura con su esposa; a veces instala y termina en sitio. Materiales llegan desde Santa Librada por transportador, disponibilidad condiciona plazos.",
+    "diferencial": "Compromiso de buen trabajo, soldadura resistente e instalación final para satisfacción del cliente. Son atributos relatados, sin ensayo, norma, certificado o garantía documentada aportados.",
+    "valor_ambiental": "Clasifica/guarda recortes de hierro y los vende por kilos para aportar recursos al emprendimiento; procura no desperdiciar agua. Cantidades, receptor y resultados ambientales sin medición.",
+    "valor_social": "Más de doce años de experiencia y trabajo con esposa en acabados; atiende necesidades de productores locales. No se cuantifican empleo adicional, salarios, ingreso neto o ahorro al cliente.",
+    "demostracion": "Registrar diseño, materiales, defectos, revisión de uniones, acabado, entrega, costo y satisfacción por trabajo. Verificar equipos, traslado, energía y gestión de recortes; no certificar resistencia por apariencia."
+  },
+  "f04": {
+    "fortalezas": "• Experiencia de más de doce años y conocimiento práctico de ornamentación rural.\n• Trabajo en pareja: productor arma/suelda y esposa apoya acabados.\n• Equipos básicos existentes, mesas propias y almacenamiento de material clasificado.\n• Encargos locales frecuentes, WhatsApp e ingreso por venta de recortes.",
+    "oportunidades": "• Formación/certificación y apoyo técnico por gestionar.\n• Precisar taladro de mesa, adecuación de soldadora y planta para campo.\n• Revisar acceso/cargas del tercer piso y suministro eléctrico.\n• Ampliar mercado local e institucional previa validación, con logo y costeo.",
+    "debilidades": "• Subida/bajada de material y productos desde tercer piso sin mecanismo.\n• Dependencia del tiempo del transportador desde Bogotá.\n• Faltan fichas, precios y capacitación formal; cifras económicas sin conciliar.\n• Instalación en campo depende de cables y acceso a energía.",
+    "amenazas": "• Inestabilidad eléctrica, con dos soldadoras dañadas según relato.\n• Lluvia dificulta acceso y trabajo expuesto; relata descargas eléctricas.\n• Rotura de disco ya ocurrió; cortes, proyección, humos y quemaduras por evaluar.\n• Retrasos de material pueden afectar entrega y relación con clientes. No se diagnostica lesión a partir de incidentes. Soldadura con defecto/grieta requiere revisión técnica; el uso de masilla/pintura no acredita resistencia o reparación de la unión."
+  },
+  "f05": [
+    {
+      "actor": "Productores agrícolas / fincas",
+      "perfil": "Necesitan elementos de carga, portones y reparaciones.",
+      "ubicacion": "Localidad Sumapaz, La Unión y destinos por precisar.",
+      "necesidad": "Piezas a medida para leña, papa, leche u otras labores.",
+      "frecuencia": "Encargos casi constantes, sin unidades.",
+      "criterio": "Utilidad, resistencia y servicio según relato.",
+      "canal": "Llamada/directo y estados de WhatsApp."
+    },
+    {
+      "actor": "Habitantes / propietarios",
+      "perfil": "Solicitan puertas, ventanas y accesos.",
+      "ubicacion": "Territorio local, sin listado de clientes.",
+      "necesidad": "Fabricación y a veces instalación.",
+      "frecuencia": "Por pedido.",
+      "criterio": "Diseño/precio negociados por trabajo.",
+      "canal": "Contacto directo y referencias de trabajos."
+    },
+    {
+      "actor": "Usuarios de maquinaria",
+      "perfil": "Reparación de implementos, incluidas surcadoras de tractor.",
+      "ubicacion": "Local, destinos sin detalle.",
+      "necesidad": "Reparación según avería.",
+      "frecuencia": "Sin periodicidad específica.",
+      "criterio": "Solución y calidad por verificar.",
+      "canal": "Consulta directa."
+    },
+    {
+      "actor": "Compradores de recortes",
+      "perfil": "Personas que compran hierro por kilos.",
+      "ubicacion": "Lugar/receptor sin identificar.",
+      "necesidad": "Material metálico seleccionado.",
+      "frecuencia": "Cuando acuden, sin frecuencia.",
+      "criterio": "Peso y precio por kg no informados.",
+      "canal": "Venta directa de recortes."
+    },
+    {
+      "actor": "Mercado institucional potencial",
+      "perfil": "Alcaldía, colegios u otras entidades mencionadas como aspiración.",
+      "ubicacion": "Localidad; sin contrato vigente.",
+      "necesidad": "Trabajos futuros por validar.",
+      "frecuencia": "No establecida.",
+      "criterio": "Requisitos y demanda por consultar.",
+      "canal": "Alianza/contratación por gestionar."
+    }
+  ],
+  "f06": {
+    "necesidad": "Soluciones metálicas para finca/vivienda y reparación de implementos. Requiere medidas y entrega según trabajo; especificaciones de material, carga o calidad por cliente no detalladas.",
+    "como_sabe": "Refiere encargos frecuentes y que su compromiso de buen trabajo/instalación abre oportunidades. No se aporta encuesta, tasa de recompra, ensayos o registro de reclamaciones.",
+    "a_quien_afecta": "Productores/habitantes locales y usuarios de implementos. Alcaldía/colegios como oportunidad deseada, sin convenio o contrato acreditado. Recortes se venden a compradores sin identificar.",
+    "evidencia": "Valor mensual aproximado de actividad $6.000.000, variable y con base por ratificar. Ejemplo posterior de $3.000.000 y gastos/saldo no conciliados; no precio unitario o utilidad mensual verificada.",
+    "oportunidad_organicos": "Atención local, trabajo a medida e instalación final. Ahorro al comprador, resistencia de soldadura y calidad son percepciones sin comparación o evaluación técnica adjuntas.",
+    "cambio": "",
+    "dificultad": "Tercer piso, dependencia del transporte de Bogotá, energía inestable y montaje en campo con cables. Lluvia dificulta acceso y expone a condiciones que requieren revisión antes de operar."
+  },
+  "f07": [
+    {
+      "actor": "Productor",
+      "aporta": "Experiencia práctica y equipos actuales.",
+      "recibe": "Ingreso familiar sin cuantificar.",
+      "trabajo": "Diseño, producción e instalación según pedido.",
+      "ambiental": "Clasificación de recortes y ahorro de agua relatados.",
+      "accion": "Registrar trabajo, costos y controles."
+    },
+    {
+      "actor": "Esposa",
+      "aporta": "Pulido, masilla, pintura y acabado.",
+      "recibe": "Condiciones/pagos sin detalle.",
+      "trabajo": "Roles y protección por tarea pendientes.",
+      "ambiental": "Residuos de acabado sin ruta descrita.",
+      "accion": "Precisar identidad, insumos y tareas."
+    },
+    {
+      "actor": "Clientes locales",
+      "aporta": "Pedidos, referencias y a veces transporte.",
+      "recibe": "Piezas, reparación e instalación.",
+      "trabajo": "Medidas, precio y entrega por acordar.",
+      "ambiental": "Transporte y uso por caracterizar.",
+      "accion": "Formalizar ficha y recepción por trabajo."
+    },
+    {
+      "actor": "Proveedor Santa Librada",
+      "aporta": "Material solicitado.",
+      "recibe": "Pago/costos por pedido.",
+      "trabajo": "Compra y disponibilidad por precisar.",
+      "ambiental": "Empaques, sobrantes y transporte.",
+      "accion": "Registrar compra y especificación."
+    },
+    {
+      "actor": "Transportador",
+      "aporta": "Movilidad Bogotá–territorio.",
+      "recibe": "Pago y condiciones por ratificar.",
+      "trabajo": "Su tiempo condiciona entregas.",
+      "ambiental": "Carga/combustible sin medición.",
+      "accion": "Acordar plazo, costo y manejo."
+    },
+    {
+      "actor": "Formación / apoyo",
+      "aporta": "Capacitación/certificación deseadas.",
+      "recibe": "Condiciones por gestionar.",
+      "trabajo": "No curso/certificado ya obtenido.",
+      "ambiental": "Proceso, SST y calidad por revisar.",
+      "accion": "Consultar oferta pertinente y requisitos."
+    },
+    {
+      "actor": "Alcaldía / colegios / equipo",
+      "aporta": "Oportunidad futura y validación de necesidades.",
+      "recibe": "Servicios por acordar.",
+      "trabajo": "Entrevista de Fernán Martínez; alcance pendiente.",
+      "ambiental": "Evaluación de recursos y equipos.",
+      "accion": "Validar fichas, prioridad y presupuesto."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "",
+    "resultado_ventas": "",
+    "motivacion_ventas": "",
+    "evidencia_ventas": "",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Encargos frecuentes\nCompromiso de instalación\nEstados de WhatsApp\nCalidad percibida\nValidación propuesta",
+    "quien_otro": "Clientes locales.\nCompradores de piezas/portones.\nPersonas que ven trabajos terminados.\nCompradores según relato del productor.\nClientes y órdenes futuras.",
+    "resultado_otro": "Refiere trabajo casi constante.\nProcura entregar hasta instalación final.\nLlaman solicitando algo similar.\nBusca soldadura resistente y satisfacción.\nRegistrar pedido, especificación, revisión, entrega y observación.",
+    "motivacion_otro": "Necesidad rural y confianza percibida.\nServicio y facilidad de acceso local.\nMuestra de trabajo realizado.\nConfianza y utilidad del trabajo.\nEvaluación con datos por generar.",
+    "evidencia_otro": "Sin conteo de órdenes o ventas.\nTestimonio, sin acta/garantía anexada.\nSin tasa de conversión o pedidos anexos.\nNo ensayo o certificación técnica.\nFicha/registro propuestos, no aplicados."
+  },
+  "f09": [
+    {
+      "producto": "Portones / puertas / ventanas",
+      "descripcion": "Fabricación a medida en hierro; diseño, perfil, espesor y acabado por pedido.",
+      "unidad": "Pieza/orden, sin cantidad.",
+      "insumos": "Hierro, soldadura y acabado por inventariar.",
+      "almacenamiento": "Material clasificado en tercer piso.",
+      "presentacion": "Entrega y a veces instalación en finca.",
+      "diferencial": "Servicio local y calidad percibida, sin ensayo."
+    },
+    {
+      "producto": "Elementos para carga rural",
+      "descripcion": "Soportes para cargar leña, papa, leche u otros; denominación transcrita variable.",
+      "unidad": "Pieza, medidas y carga por confirmar.",
+      "insumos": "Hierro y componentes sin ficha.",
+      "almacenamiento": "Fabricación/manipulación por caracterizar.",
+      "presentacion": "Uso rural según pedido.",
+      "diferencial": "Responde a necesidad campesina; capacidad de carga no validada."
+    },
+    {
+      "producto": "Reparación de implementos",
+      "descripcion": "Arreglos de surcadoras de tractor y otros elementos.",
+      "unidad": "Servicio/orden.",
+      "insumos": "Componentes y procedimiento según daño.",
+      "almacenamiento": "Evaluación del defecto por precisar.",
+      "presentacion": "Reparación y entrega acordadas.",
+      "diferencial": "Experiencia práctica, sin certificación técnica aportada."
+    },
+    {
+      "producto": "Recortes de hierro",
+      "descripcion": "Almacena, selecciona y vende sobrantes por kilos.",
+      "unidad": "Kg; precio sin dato.",
+      "insumos": "Recortes del trabajo.",
+      "almacenamiento": "Clasificados, sin peso o receptor identificado.",
+      "presentacion": "Venta directa cuando acuden compradores.",
+      "diferencial": "Aprovechamiento relatado, sin ahorro ambiental calculado."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Planeación / compra",
+      "unidades": "Por orden, unidades sin dato.",
+      "actividad": "1. Acuerda medidas, idea de plano y trabajo. Compra hierro en Santa Librada para que transportador lo traiga; disponibilidad de tercero afecta plazo.",
+      "tiempo": "Sin tiempo por trabajo."
+    },
+    {
+      "bien": "Recepción / manejo",
+      "unidades": "Material y pesos sin cuantificar.",
+      "actividad": "2. Sube al tercer piso de casa y almacena clasificado. Mesas hechas por él; no mecanismo de elevación/bajada descrito. Acceso y cargas por evaluar.",
+      "tiempo": "Según llegada."
+    },
+    {
+      "bien": "Corte / armado",
+      "unidades": "Según diseño.",
+      "actividad": "3. Usa tronzadora, pulidora y taladro normal; mide, corta y arma. Capacidades, discos, guardas y mantenimiento sin inventario técnico.",
+      "tiempo": "Sin duración medida."
+    },
+    {
+      "bien": "Soldadura",
+      "unidades": "Equipo actual, proceso exacto por ratificar.",
+      "actividad": "4. Suelda y ensambla; desea adecuar otras funciones con manómetros/componentes. Denominación transcrita «resistida» no fija proceso MIG/TIG u otro.",
+      "tiempo": "Según orden."
+    },
+    {
+      "bien": "Pulido / acabado",
+      "unidades": "Esposa apoya.",
+      "actividad": "5. Refiere pulido, masilla en defectos y pintura. Verificar uniones/defectos antes de acabado; masilla/pintura no se presentan como corrección técnica de soldadura agrietada.",
+      "tiempo": "Sin tiempos/productos."
+    },
+    {
+      "bien": "Entrega / instalación",
+      "unidades": "En algunos trabajos.",
+      "actividad": "6. Cliente aporta transporte o productor consigue tercero y paga. En finca lleva cables desde punto de energía; no planta actual. Lluvia/acceso y descargas relatadas requieren revisión.",
+      "tiempo": "Plazo por acordar."
+    },
+    {
+      "bien": "Residuos / seguimiento",
+      "unidades": "Recortes sin peso.",
+      "actividad": "7. Clasifica/guarda hierro y lo vende por kg. Procura satisfacción final; sin logo, control contable o registros de calidad descritos. Corrientes de acabado no caracterizadas.",
+      "tiempo": "Por trabajo/venta de recortes."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Hierro / perfiles",
+      "cantidad": "Cantidades y especificaciones por pedido.",
+      "frecuencia": "Según trabajo.",
+      "proveedor": "Santa Librada, proveedor sin identificar.",
+      "toxicidad": "Según material/proceso.",
+      "impacto": "Recortes, carga y transporte.",
+      "manejo": "Definir ficha y registrar compra/sobrantes."
+    },
+    {
+      "insumo": "Soldadura / consumibles",
+      "cantidad": "Proceso actual y productos por ratificar.",
+      "frecuencia": "Según operación.",
+      "proveedor": "Por identificar.",
+      "toxicidad": "Según ficha.",
+      "impacto": "Humos, escoria y envases.",
+      "manejo": "Inventariar uso real y evaluar exposición."
+    },
+    {
+      "insumo": "Discos / herramientas",
+      "cantidad": "Tronzadora, pulidora y taladro normal existentes.",
+      "frecuencia": "Uso/mantenimiento sin registro.",
+      "proveedor": "Por identificar.",
+      "toxicidad": "Según equipo.",
+      "impacto": "Proyección, ruido y residuos.",
+      "manejo": "Revisar compatibilidad/estado y controles."
+    },
+    {
+      "insumo": "Masilla / pintura",
+      "cantidad": "Productos, dosis y cantidades sin ficha.",
+      "frecuencia": "Por acabado.",
+      "proveedor": "Por identificar.",
+      "toxicidad": "Según etiqueta/ficha.",
+      "impacto": "Polvo, exposición, sobrantes y envases.",
+      "manejo": "Revisar uso, ventilación y destino real."
+    },
+    {
+      "insumo": "Energía / cables",
+      "cantidad": "Red inestable y cables para campo; tensión actual imprecisa.",
+      "frecuencia": "Según trabajo.",
+      "proveedor": "Servicio/proveedor por identificar.",
+      "toxicidad": "No aplica / riesgo por evaluar.",
+      "impacto": "Consumo, daños y exposición eléctrica.",
+      "manejo": "Evaluación competente de instalación y compatibilidad."
+    },
+    {
+      "insumo": "Agua / limpieza",
+      "cantidad": "Dice recibir agua tratada; origen transcrito impreciso.",
+      "frecuencia": "Sin consumo.",
+      "proveedor": "Fuente/nombre por ratificar.",
+      "toxicidad": "Calidad por verificar.",
+      "impacto": "Usos y efluentes sin describir.",
+      "manejo": "Caracterizar y medir; evitar desperdicio."
+    },
+    {
+      "insumo": "Equipos solicitados",
+      "cantidad": "Taladro de mesa, planta, adecuación soldadora y manejo de material.",
+      "frecuencia": "Inversión por evaluar.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según ficha/uso.",
+      "impacto": "Energía, carga, mantenimiento y residuos.",
+      "manejo": "Dimensionar con sitio, tarea y equipo existentes."
+    },
+    {
+      "insumo": "Protección / formación",
+      "cantidad": "Máscara/filtros, careta autosensible, peto, jean, gafas, oídos y botas punta de acero referidos.",
+      "frecuencia": "Filtros periódicos sin frecuencia exacta.",
+      "proveedor": "Marca/ficha sin dato.",
+      "toxicidad": "Según equipo.",
+      "impacto": "Residuos y exposición por tarea.",
+      "manejo": "Revisar compatibilidad y controles para ambos trabajadores."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "",
+    "produccion_maxima": "",
+    "area": "",
+    "limitantes_prod": "",
+    "limitantes_amb": "",
+    "capacidad_instalada": "",
+    "capacidad_utilizada": "",
+    "misma_cantidad": "",
+    "alcanza_demanda": "",
+    "necesidad_sostenible": ""
+  },
+  "f12a": {
+    "estado_agua": "Dice recibir agua tratada y procura economizar.",
+    "limite_agua": "Origen, calidad, usos y volumen sin dato.",
+    "efecto_agua": "Sin ahorro calculado.",
+    "accion_agua": "Caracterizar fuente y usos.",
+    "estado_fuentes": "",
+    "limite_fuentes": "",
+    "efecto_fuentes": "",
+    "accion_fuentes": "",
+    "estado_suelo": "",
+    "limite_suelo": "",
+    "efecto_suelo": "",
+    "accion_suelo": "",
+    "estado_pendiente": "",
+    "limite_pendiente": "",
+    "efecto_pendiente": "",
+    "accion_pendiente": "",
+    "estado_clima": "",
+    "limite_clima": "",
+    "efecto_clima": "",
+    "accion_clima": "",
+    "estado_bio": "",
+    "limite_bio": "",
+    "efecto_bio": "",
+    "accion_bio": "",
+    "estado_insumos": "Hierro de Santa Librada por tercero.",
+    "limite_insumos": "Disponibilidad y tiempo del transportador.",
+    "efecto_insumos": "Sin días o pérdidas medidos.",
+    "accion_insumos": "Registrar pedido, ruta, flete y plazo.",
+    "estado_residuos": "Vende recortes; otras corrientes sin describir.",
+    "limite_residuos": "Peso y receptor de metal no identificados.",
+    "efecto_residuos": "Sin balance ambiental.",
+    "accion_residuos": "Registrar recortes, pintura, filtros y destinos reales."
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Careta y gafas; exposición sin medir.",
+      "mejora": "Evaluar proceso y protección."
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Tronzadora/pulidora; tapaoídos relatados.",
+      "mejora": "Evaluar exposición y protección."
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Esposa hace acabado; fichas/EPP sin dato.",
+      "mejora": "Inventariar productos y tarea."
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Armado, pulido y montaje sin evaluación.",
+      "mejora": "Observar tareas y apoyos."
+    },
+    "movimientos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "cargas": {
+      "si": true,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Manejo al tercer piso sin mecanismo.\nCorriente en mojado y red inestable.",
+      "mejora": "Medir carga y revisar ruta.\nRevisión competente antes de operar expuesto."
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Acceso/cargas difíciles; piso sin detalle.",
+      "mejora": "Evaluar sitio y ruta completa."
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Productor / apoyo eléctrico competente.",
+      "frec": "Antes de operar en condición expuesta.",
+      "evidencia": "Evaluación / acuerdos."
+    },
+    "2": {
+      "resp": "Productor / apoyo competente.",
+      "frec": "Antes de uso y mantenimiento.",
+      "evidencia": "Registro de incidente / revisión."
+    },
+    "3": {
+      "resp": "Productor / esposa / apoyo competente.",
+      "frec": "Inicial y cambios.",
+      "evidencia": "Evaluación / ficha."
+    },
+    "4": {
+      "resp": "Productor / apoyo competente.",
+      "frec": "Antes de elegir solución.",
+      "evidencia": "Visita / diseño."
+    },
+    "5": {
+      "resp": "Esposa / productor / apoyo.",
+      "frec": "Por producto y tarea.",
+      "evidencia": "Inventario / evaluación."
+    },
+    "6": {
+      "resp": "Productor / proveedor / apoyo competente.",
+      "frec": "Antes de compra/instalación.",
+      "evidencia": "Ficha / informe."
+    },
+    "7": {
+      "resp": "Productor / esposa / apoyo.",
+      "frec": "Inicial y por evento.",
+      "evidencia": "Registro / acuerdos."
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "1": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "2": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "3": {
+      "aplica": "Sí",
+      "detalles": "Lo contactan para acordar trabajo.\nPublica trabajos y recibe solicitudes similares.",
+      "frec": "Por pedido.\nFrecuente según relato.",
+      "resp": "Productor.\nProductor."
+    },
+    "4": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "5": {
+      "aplica": "P/C",
+      "detalles": "Aspira a oportunidades, sin contrato acreditado.",
+      "frec": "Sin frecuencia actual.",
+      "resp": "Por gestionar."
+    },
+    "6": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "7": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f14": [
+    {
+      "producto": "Fabricación a medida",
+      "costo": "Material, trabajo y logística sin costo por pieza.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Sin precio comparable informado.",
+      "logistica": "Traída/entrega por precisar.",
+      "precio": "Acuerdo por trabajo.",
+      "justificacion": "Depende de medidas, material y alcance; no tarifa estándar aportada."
+    },
+    {
+      "producto": "Reparación / instalación",
+      "costo": "Mano de obra, insumos y energía sin desglose.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Sin tarifa aportada.",
+      "logistica": "Cliente o productor gestiona transporte.",
+      "precio": "Por acuerdo, sin valor unitario.",
+      "justificacion": "Incluir desplazamiento, montaje y condiciones reales."
+    },
+    {
+      "producto": "Ejemplo económico",
+      "costo": "Gastos/saldo sin conciliar.",
+      "margen": "No determinado.",
+      "pmin": "Por calcular.",
+      "pmercado": "No estudio.",
+      "logistica": "Traída $1.500.000, alcance incierto.",
+      "precio": "$3.000.000 de ejemplo.",
+      "justificacion": "Material y saldo dichos $1.200.000 cada uno: aclarar rubros/periodo, sin margen validado."
+    },
+    {
+      "producto": "Recortes de hierro",
+      "costo": "Costo/peso de sobrantes sin registro.",
+      "margen": "No calculado.",
+      "pmin": "Por acordar.",
+      "pmercado": "Precio/kg sin dato.",
+      "logistica": "Sin desglose.",
+      "precio": "Venta por kg, tarifa pendiente.",
+      "justificacion": "No sumar ingresos de recortes al margen del trabajo sin registro."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Actividad mensual referida",
+      "cantidad": "Sin número de piezas; flujo variable.",
+      "precio": "No precio unitario.",
+      "ingresos": "Unos $6.000.000 de valor de actividad, base contable por ratificar.",
+      "pago": "No informada.",
+      "cliente": "Clientes locales."
+    },
+    {
+      "producto": "Fabricación / reparación",
+      "cantidad": "Encargos casi constantes, sin conteo por línea.",
+      "precio": "Acuerdo por trabajo.",
+      "ingresos": "No proyección desagregada sustentada.",
+      "pago": "Por confirmar.",
+      "cliente": "Llamada / WhatsApp / directo."
+    },
+    {
+      "producto": "Trabajo ilustrativo",
+      "cantidad": "Referencia de $3.000.000, alcance/periodo por aclarar.",
+      "precio": "Valor de ejemplo.",
+      "ingresos": "No se suma automáticamente a los $6.000.000.",
+      "pago": "Por confirmar.",
+      "cliente": "Cliente no identificado."
+    },
+    {
+      "producto": "Recortes",
+      "cantidad": "Kg y frecuencia sin dato.",
+      "precio": "Precio/kg no informado.",
+      "ingresos": "No cuantificado.",
+      "pago": "Por confirmar.",
+      "cliente": "Compradores de metal."
+    },
+    {
+      "producto": "Mercado institucional futuro",
+      "cantidad": "Sin contratos o pedidos confirmados.",
+      "precio": "Por consultar.",
+      "ingresos": "No incluido como ingreso actual.",
+      "pago": "Por acordar.",
+      "cliente": "Alcaldía/colegios como posibilidad."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Registrar necesidad, medidas, material, precio, plazo y recepción del trabajo.",
+      "med": "Llamada/WhatsApp y ficha.",
+      "frec": "Cada pedido.",
+      "resp": "Productor / cliente."
+    },
+    "1": {
+      "est": "Acordar transporte, acceso, suministro seguro de energía y alcance de remates.",
+      "med": "Contacto previo y registro.",
+      "frec": "Antes de traslado.",
+      "resp": "Productor / cliente / apoyo pertinente."
+    },
+    "2": {
+      "est": "Revisar uniones/defectos y recoger observaciones después de entrega, sin certificar resistencia por apariencia.",
+      "med": "Ficha de revisión y recepción.",
+      "frec": "Por orden y seguimiento acordado.",
+      "resp": "Productor / esposa / apoyo competente."
+    },
+    "3": {
+      "est": "Definir nombre/logo y explorar oportunidades locales/institucionales con soportes pertinentes.",
+      "med": "Medio por acordar.",
+      "frec": "Durante revisión comercial.",
+      "resp": "Productor / apoyo."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Hierro desde Bogotá",
+      "canal": "Compra en Santa Librada y trae tercero.",
+      "tiempo": "Sin plazo fijo validado.",
+      "transporte": "Transportador según disponibilidad.",
+      "condicion": "Ficha, carga, sujeción y descarga por revisar.",
+      "capacidad": "Pesos/dimensiones sin dato.",
+      "costo": "Flete sin desglose.",
+      "resp": "Productor / proveedor / transportador."
+    },
+    {
+      "prod": "Manejo interno",
+      "canal": "Sube/baja desde tercer piso.",
+      "tiempo": "Sin tiempo medido.",
+      "transporte": "Método actual sin detalle.",
+      "condicion": "Evaluar acceso, estructura y solución de manejo con apoyo competente.",
+      "capacidad": "No capacidad de elevación validada.",
+      "costo": "Por evaluar/cotizar.",
+      "resp": "Productor / apoyo competente."
+    },
+    {
+      "prod": "Producto final",
+      "canal": "Cliente pone transporte o productor consigue/paga tercero.",
+      "tiempo": "Según pedido.",
+      "transporte": "Vehículo/ruta sin dato.",
+      "condicion": "Verificar dimensiones, protección, carga y recepción.",
+      "capacidad": "Por orden.",
+      "costo": "Por registrar.",
+      "resp": "Productor / cliente / tercero."
+    },
+    {
+      "prod": "Instalación en campo",
+      "canal": "Algunas fincas; cables para llevar energía.",
+      "tiempo": "Según acceso y condiciones.",
+      "transporte": "Traslado por acordar.",
+      "condicion": "Revisar energía, lluvia/humedad y montaje; planta futura por dimensionar.",
+      "capacidad": "Alcance por ficha.",
+      "costo": "Desplazamiento/energí a por costear.",
+      "resp": "Productor / cliente / apoyo competente."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Productor.",
+      "med": "Ficha; QR opcional por validar.",
+      "frec": "Inicial y cambios.",
+      "evi": "Ficha validada."
+    },
+    "1": {
+      "resp": "Productor / cliente.",
+      "med": "Registro por implementar.",
+      "frec": "Cada pedido.",
+      "evi": "Ficha / diseño."
+    },
+    "2": {
+      "resp": "Productor / esposa / apoyo competente.",
+      "med": "Ficha por trabajo.",
+      "frec": "Durante proceso y entrega.",
+      "evi": "Revisión / recepción."
+    },
+    "3": {
+      "resp": "Productor / esposa.",
+      "med": "Planilla por acordar.",
+      "frec": "Cada orden / periodo.",
+      "evi": "Recibos / costeo."
+    },
+    "4": {
+      "resp": "Productor / esposa / apoyo.",
+      "med": "Registro / evidencias.",
+      "frec": "Por evento y gestión.",
+      "evi": "Ficha / soporte."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Capacitación en oficio/calidad y certificación que desea, con SENA u otra entidad.",
+      "valunit": "Sin valor/curso definidos.",
+      "cant": "Alcance por acordar.",
+      "total": "No determinado.",
+      "req": "Precisar competencias, oferta y requisitos; no título ya obtenido o cupo aprobado.",
+      "fuente": "Por gestionar."
+    },
+    {
+      "desc": "Equipo que solicita para mejorar trabajo, distinto del taladro normal actual.",
+      "valunit": "Por cotizar.",
+      "cant": "Equipo solicitado; ficha/cantidad final por validar.",
+      "total": "No determinado.",
+      "req": "Capacidad, uso, precisión, energía, montaje y compatibilidad por definir.",
+      "fuente": "Sin monto o aprobación."
+    },
+    {
+      "desc": "Habilitar funciones del equipo; manómetros y otros componentes por identificar.",
+      "valunit": "Por cotizar.",
+      "cant": "Sin lista completa.",
+      "total": "No determinado.",
+      "req": "Revisar equipo/modelo y proceso actual/futuro antes de elegir; no asumir MIG/TIG o gas.",
+      "fuente": "Por evaluar."
+    },
+    {
+      "desc": "Generación de energía en instalaciones remotas.",
+      "valunit": "Por cotizar.",
+      "cant": "Una como necesidad; ficha pendiente.",
+      "total": "No determinado.",
+      "req": "Dimensionar con cargas reales, equipo, lugar, conexión, operación y mantenimiento. Sin potencia/combustible fijados.",
+      "fuente": "Por evaluar según recursos."
+    },
+    {
+      "desc": "Solución segura para subir/bajar tercer piso y revisión de suministro/acceso 220 V.",
+      "valunit": "Por evaluar/cotizar.",
+      "cant": "Mecanismo/intervención sin diseño.",
+      "total": "No determinado.",
+      "req": "Visita competente: pesos, acceso, sitio, estructura, red y protecciones. No capacidad/voltaje actual supuestos.",
+      "fuente": "Alcance por definir."
+    },
+    {
+      "desc": "Necesidades ampliadas; al cierre prioriza capacitarse y adquirir mejor equipo.",
+      "valunit": "Sin cotización integral.",
+      "cant": "Por ratificar.",
+      "total": "No calculado.",
+      "req": "No se fijan tres compras cerradas ni ahorro, capacidad o instalación aprobados.",
+      "fuente": "Monto, responsabilidad y entrega por confirmar."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "En ejemplo de trabajo de $3.000.000 refiere compra de material por $1.200.000.",
+      "val": "$1.200.000 de ejemplo, alcance/periodo por ratificar.",
+      "obs": "No costo fijo de todos los meses o productos."
+    },
+    {
+      "desc": "Menciona «a la traído como millón quinientos».",
+      "val": "$1.500.000 de referencia ambigua.",
+      "obs": "Aclarar si incluye material, es acumulado u otro rubro; no sumar ni restar automáticamente."
+    },
+    {
+      "desc": "Afirma que le queda alrededor de $1.200.000 en ese ejemplo.",
+      "val": "Resultado percibido, sin conciliación.",
+      "obs": "No utilidad neta verificada: material, traída y demás costos no cierran con información suficiente."
+    },
+    {
+      "desc": "Productor y esposa, sin horas o pagos aportados.",
+      "val": "Por valorar.",
+      "obs": "No asumir trabajo gratuito ni repartir gasto por piezas sin registro."
+    },
+    {
+      "desc": "Soldadura, discos, masilla, pintura y herramientas sin desglose.",
+      "val": "Por registrar.",
+      "obs": "Separar compra, consumo por trabajo, reposición y residuos."
+    },
+    {
+      "desc": "Servicio inestable y dos soldadoras dañadas atribuidas a retornos.",
+      "val": "Recibos/pérdida sin valor.",
+      "obs": "Revisión de causa/costo pendiente; no ahorro calculado por tensión futura."
+    },
+    {
+      "desc": "Entrega, cables, tercer piso, mantenimiento y posibles equipos.",
+      "val": "Por costear/cotizar.",
+      "obs": "Separar inversión de gasto recurrente e incluir manejo/traslado real."
+    },
+    {
+      "desc": "Unos $6.000.000 de actividad mensual variable, base por aclarar.",
+      "val": "No determinados.",
+      "obs": "No confundir valor de actividad, cobro, costo y saldo del ejemplo de $3.000.000."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "Sin kg informados.",
+      "manejo": "Clasifica, almacena y vende por kilos.",
+      "destino": "Compradores no identificados.",
+      "resp": "Productor / esposa / receptor por validar."
+    },
+    {
+      "cant": "Sin unidades o peso.",
+      "manejo": "Usa tronzadora/pulidora; relata rotura, sin ruta del residuo.",
+      "destino": "Por confirmar.",
+      "resp": "Productor / proveedor / apoyo."
+    },
+    {
+      "cant": "Consumibles y residuos sin inventario.",
+      "manejo": "No describe destino.",
+      "destino": "Por confirmar.",
+      "resp": "Productor / apoyo."
+    },
+    {
+      "cant": "Sin cantidad o composición.",
+      "manejo": "Acabado por esposa; destino de restos/envases no descrito.",
+      "destino": "Por verificar.",
+      "resp": "Productor / esposa / proveedor / apoyo."
+    },
+    {
+      "cant": "Cambia filtros periódicamente, sin unidades.",
+      "manejo": "No informa ruta posterior.",
+      "destino": "Por confirmar.",
+      "resp": "Productor / proveedor / apoyo."
+    },
+    {
+      "cant": "Dos soldadoras relatadas, sin inventario de estado.",
+      "manejo": "Daño atribuido a red; reparación/destino sin detalle.",
+      "destino": "Por verificar.",
+      "resp": "Productor / servicio competente."
+    },
+    {
+      "cant": "Usos, productos y descarga sin dato.",
+      "manejo": "Procura economizar, proceso de limpieza no descrito.",
+      "destino": "Por verificar.",
+      "resp": "Productor / esposa / apoyo."
+    },
+    {
+      "cant": "Sin balance integral.",
+      "manejo": "Valorización de recortes por venta; resto sin caracterizar.",
+      "destino": "Rutas por validar.",
+      "resp": "Productor / esposa / equipo."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar fechas, intensidad y efectos sin inventar eventos.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Evaluar condiciones antes de operar y separar clima de falla eléctrica con revisión competente.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Revisar sitio, equipos y controles para taller/campo con ambos trabajadores.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Caracterizar ajustes pertinentes a su operación, sin añadir línea agrícola.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Ratificar fuente, uso, calidad e infraestructura real.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "No presentar un equipo como solución suficiente a lluvia o riesgo eléctrico sin evaluar condiciones.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Eléctrico",
+      "riesgo": "Descargas y suministro inestable.",
+      "causa": "Trabajo mojado, cables y retornos de red según relato.",
+      "consecuencia": "Descargas ocurridas y dos equipos dañados; lesión no informada.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Evaluación competente y evitar condición expuesta a agua.",
+      "resp": ""
+    },
+    {
+      "tipo": "Seguridad / disco",
+      "riesgo": "Rotura y proyección.",
+      "causa": "Disco de unas 14 pulgadas, tipo/estado por verificar.",
+      "consecuencia": "Incidente ocurrido; botas evitaron corte según relato.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Revisar equipo, compatibilidad y uso.",
+      "resp": ""
+    },
+    {
+      "tipo": "Acceso / cargas",
+      "riesgo": "Manejo al tercer piso sin mecanismo.",
+      "causa": "Pesos, ruta y sitio sin evaluación.",
+      "consecuencia": "Lesión/daño o limitación de manejo potenciales.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Medir y diseñar solución competente.",
+      "resp": ""
+    },
+    {
+      "tipo": "Aire / acabado",
+      "riesgo": "Exposición a humos, polvo y productos.",
+      "causa": "Soldadura/pintura, sin medición; protección esposa sin dato.",
+      "consecuencia": "Afectación potencial, no enfermedad diagnosticada.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Evaluar tarea, ventilación y controles.",
+      "resp": ""
+    },
+    {
+      "tipo": "Calidad",
+      "riesgo": "Defectos de unión antes del acabado.",
+      "causa": "Refiere masilla en imperfecciones/grietas.",
+      "consecuencia": "Resistencia/servicio por evaluar.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Revisión técnica de uniones antes de pintar.",
+      "resp": ""
+    },
+    {
+      "tipo": "Logístico / comercial",
+      "riesgo": "Retraso de material y entrega.",
+      "causa": "Dependencia de transportador desde Bogotá.",
+      "consecuencia": "Incumplimiento de plazo potencial/relatado.",
+      "nivel": "Por evaluar.",
+      "prev": "Registrar suministro, pedido y plazo viable.",
+      "resp": ""
+    },
+    {
+      "tipo": "Financiero",
+      "riesgo": "Cifras de actividad/costo sin conciliar.",
+      "causa": "$6 millones variables y ejemplo $3 millones ambiguo.",
+      "consecuencia": "Utilidad/caja erróneas potenciales.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Separar órdenes, costos y cobros.",
+      "resp": ""
+    },
+    {
+      "tipo": "Dotación",
+      "riesgo": "Equipo/red o mecanismo incompatibles.",
+      "causa": "Fichas, potencia, proceso y cargas pendientes.",
+      "consecuencia": "Compra/instalación inadecuadas potenciales.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Evaluar sitio y compatibilidad técnica.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ambiental / datos",
+      "riesgo": "Rutas y registros incompletos.",
+      "causa": "Recortes vendidos; otras corrientes/soportes sin caracterizar.",
+      "consecuencia": "Impacto o información incorrecta potenciales.",
+      "nivel": "Por evaluar.",
+      "prev": "Medir y verificar destino/datos.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Completar identidad, esposa, unidad, predio, equipo y soportes; conservar fecha 03/12/2026.",
+      "componente": "Caracterización.",
+      "responsable": "Productor / esposa / equipo.",
+      "tiempo": "Inicial.",
+      "resultado": "Datos verificados."
+    },
+    {
+      "actividad": "Revisar descargas, red, tensión, daño de equipos y trabajo mojado con personal competente.",
+      "componente": "Electricidad / SST.",
+      "responsable": "Productor / apoyo eléctrico competente.",
+      "tiempo": "Antes de operar expuesto.",
+      "resultado": "Condiciones/controles definidos."
+    },
+    {
+      "actividad": "Registrar rotura de disco y evaluar corte, humos, acabado y protección de ambos.",
+      "componente": "Proceso / SST / calidad.",
+      "responsable": "Productor / esposa / apoyo competente.",
+      "tiempo": "Inicial y antes de uso.",
+      "resultado": "Proceso y controles acordados."
+    },
+    {
+      "actividad": "Medir acceso/cargas del tercer piso y definir mecanismo seguro si procede.",
+      "componente": "Manejo de material.",
+      "responsable": "Productor / apoyo competente.",
+      "tiempo": "Antes de compra/diseño.",
+      "resultado": "Solución compatible."
+    },
+    {
+      "actividad": "Gestionar capacitación y cerrar fichas de taladro, soldadura y planta.",
+      "componente": "Formación / dotación.",
+      "responsable": "Productor / proveedor / apoyo / equipo.",
+      "tiempo": "Por acordar; antes de cotizar.",
+      "resultado": "Necesidades técnicas precisas."
+    },
+    {
+      "actividad": "Conciliar órdenes, material, traída, resultado y caja; caracterizar agua/residuos.",
+      "componente": "Financiero / ambiental.",
+      "responsable": "Productor / esposa / apoyo.",
+      "tiempo": "Por trabajo/gestión.",
+      "resultado": "Costos y rutas sustentados."
+    },
+    {
+      "actividad": "Validar logística, prioridades, presupuesto y alcance del impulso.",
+      "componente": "Seguimiento.",
+      "responsable": "Productor / esposa / Fernán Martínez / equipo.",
+      "tiempo": "Por acordar.",
+      "resultado": "Plan y apoyo precisados."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Órdenes, material, medidas, tiempos y entrega.",
+      "meta": "Registrar piezas/servicios reales; no usar $6.000.000 como cantidad física o utilidad.",
+      "frecuencia": "Por orden y periodo.",
+      "fuente": "",
+      "responsable": "Productor / esposa."
+    },
+    {
+      "indicador": "Competencias y fichas de equipos.",
+      "meta": "Gestionar formación; precisar taladro de mesa, soldadura, planta, cargas y energía con evaluación.",
+      "frecuencia": "Antes de cotizar/instalar.",
+      "fuente": "",
+      "responsable": "Productor / proveedor / apoyo / equipo."
+    },
+    {
+      "indicador": "Incidentes, revisión de red y controles.",
+      "meta": "Documentar descargas, dos equipos dañados y disco roto; definir condiciones seguras con apoyo competente.",
+      "frecuencia": "Inicial y por evento.",
+      "fuente": "",
+      "responsable": "Productor / apoyo competente."
+    },
+    {
+      "indicador": "Diseño, unión revisada, acabado e instalación.",
+      "meta": "Revisar defectos antes de acabado; satisfacción no sustituye evaluación de resistencia.",
+      "frecuencia": "Por trabajo/entrega.",
+      "fuente": "",
+      "responsable": "Productor / esposa / apoyo competente."
+    },
+    {
+      "indicador": "Precio, costo, cobro y saldo por trabajo.",
+      "meta": "Conciliar ejemplo $3.000.000 y base de $6.000.000; separar materiales, transporte y trabajo familiar.",
+      "frecuencia": "Por orden/periodo.",
+      "fuente": "",
+      "responsable": "Productor / esposa / apoyo."
+    },
+    {
+      "indicador": "Traída, manejo tercer piso y entrega.",
+      "meta": "Registrar rutas, plazo, carga y responsable; dimensionar solución sin tonelaje supuesto.",
+      "frecuencia": "Por compra/traslado.",
+      "fuente": "",
+      "responsable": "Productor / transportador / apoyo."
+    },
+    {
+      "indicador": "Agua, energía, humos y corrientes/destinos.",
+      "meta": "Construir línea base; verificar recortes, acabado, filtros y equipos dañados sin reciclaje total supuesto.",
+      "frecuencia": "Por proceso/gestión.",
+      "fuente": "",
+      "responsable": "Productor / esposa / apoyo."
+    },
+    {
+      "indicador": "Datos, prioridades y alcance validados.",
+      "meta": "Mantener formación/equipos como necesidades expresadas; validar presupuesto sin prometer paquete completo.",
+      "frecuencia": "Por gestión.",
+      "fuente": "",
+      "responsable": "Productor / esposa / PMAPC."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Entrevista 39 de Impulsos 2026, realizada el 03/12/2026 por Fernán Martínez, equipo de emprendimiento. Autoriza grabación. Se usa Gilberto Emidio Meneses, conforme al mensaje y archivo; posible apellido adicional transcrito por ratificar. Se conservan cifras variables y ejemplos económicos sin presentarlos como utilidad verificada.\n\nNecesidades declaradas: Capacitación/certificación y mejoramiento de equipos: taladro de mesa, adecuación del equipo de soldadura con manómetros/componentes por precisar, planta para instalar en campo y mecanismo seguro de subida/bajada de material. También revisión de suministro eléctrico y acceso a 220 V según compatibilidad del equipo. Sin precios, presupuesto o entrega aprobados.\n\nNo se presume registro mercantil, permiso o certificación existente. Buscar formación/título y logo es aspiración relatada. El espacio abierto no demuestra ausencia de humos o cumplimiento de condiciones técnicas.\n\nLos nombres locales de elementos de carga se transcriben de forma variable; confirmar denominación y uso antes de construir ficha o cotizar. No se convierten valores monetarios de actividad en número de piezas fabricadas.\n\nNo se deduce certificación de soldadura por aceptación de clientes. No hay logo actual; deseo de formalizar imagen no equivale a registro o marca ya implementados.\n\nLa propiedad y capacidad de cada equipo no se acreditan por el relato. No se inventan gas, voltaje actual, parámetros de soldadura, resistencia estructural o procedimiento de reparación.\n\nLa ventilación percibida y los EPP relatados no demuestran control suficiente de humos, ruido, electricidad o cargas. Las descargas y rotura de disco son hechos referidos que deben registrarse y evaluarse, sin inventar lesión.\n\nP/C = por confirmar. X marca peligro o incidente relatado, sin diagnóstico ni nivel técnico. Disco roto y descargas sin lesión informada; EPP del productor referidos, esposa por evaluar.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su esposa; no corresponden a compromisos ya ejecutados.\n\nCostear hierro, consumibles, discos, acabado, energía, trabajo de ambos, transporte, acceso al tercer piso, instalación, pérdidas y mantenimiento. No validar calidad por masilla/pintura ni calcular margen con cifras no conciliadas.\n\nNo se presenta $6.000.000 como utilidad, caja de cada mes o meta garantizada. El saldo declarado de $1.200.000 del otro ejemplo requiere conciliar materiales, traída, trabajo y demás costos antes de considerarlo resultado neto.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su esposa; no corresponden a compromisos ya ejecutados.\n\nLa planta solicitada no se presenta como existente ni se selecciona potencia/combustible. No se inventa vehículo propio o mecanismo de izaje instalado; las condiciones de seguridad deben revisarse antes de operar.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su esposa; no corresponden a compromisos ya ejecutados.\n\nUsa estados de WhatsApp y no tiene logo. Cuaderno, Excel, QR y contabilidad no se caracterizan; no se afirma ausencia absoluta de anotaciones. La trazabilidad y la imagen propuestas requieren acuerdo.\n\nFormación, equipos, movilidad de cargas y energía son necesidades distintas; requieren fichas y evaluación. No se promete que pasar a 220 V elimine daños o reduzca costo sin revisar red/equipo.\n\nLa entrevista es del 03/12/2026; año y movimientos de la matriz por confirmar. No se repiten $6.000.000 o el ejemplo de $3.000.000 cada mes sin soportes; ingresos de recortes y daños de equipos deben ubicarse en su periodo real.\n\nVender recortes por kg no cuantifica reducción de huella ni prueba reciclaje final. No hay calificación ambiental numérica; no se asignan puntajes a la percepción de buena ventilación o ahorro de agua.\n\nNo se asume que todos los residuos del taller sean reciclables ni que se manejen como recortes de hierro. Las pinturas, filtros y equipos requieren identificar composición, estado y uso real antes de definir ruta.\n\nLa ventilación abierta, los EPP y la venta de metal son prácticas relatadas; no certifican ausencia de contaminación, exposición controlada, cumplimiento o desempeño regenerativo.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su esposa; no corresponden a compromisos ya ejecutados.\n\nNo se fija voltaje actual, potencia de planta o capacidad de elevación desde pasajes imprecisos. La visita/evaluación debe preceder a decisiones de instalación o compra.\n\nAnálisis preliminar: prioridades de revisión propuestas; probabilidad, severidad y controles pendientes de evaluación. Se registran incidentes relatados y consecuencias potenciales sin inventar lesiones o diagnósticos.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su esposa; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su esposa; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Gilberto Emidio Meneses como mensaje y archivo. El nombre del diálogo parece añadir Mora, por ratificar. Entrevista n.º 39 del 03/12/2026, realizada por Fernán Martínez; autoriza grabación. Cédula, edad, contacto, nivel, monto y alcance pendientes.\n• La Unión, Sumapaz; taller en tercer piso de casa. Sin nombre comercial/logo. Predio, dirección, área, coordenadas y tenencia por confirmar; no se deduce propiedad de casa/equipos.\n• Más de doce años, aprendizaje práctico con equipo dejado por tercero, apoyo de videos/internet y sin capacitación formal recibida según relato. Desea formación/certificación, con SENA u otra entidad por gestionar.\n• Productor arma/suelda; esposa apoya pulido, masilla y pintura. Nombre transcrito Silita Palacios Guerrero por ratificar; funciones, horas, pagos y protección de ella sin detalle.\n• Portones, puertas, ventanas, elementos para carga rural y reparación de implementos/surcadoras. Denominación local de elementos de carga, medidas, materiales, uso y capacidades por verificar.\n• Hierro comprado en Santa Librada, Bogotá, con transportador tercero. Su disponibilidad causa retrasos según relato. Cliente o productor organiza/paga entrega final; rutas, vehículo y costos completos pendientes.\n• Tronzadora, soldadora, pulidora, taladro normal y mesas actuales, sin ficha/estado completo. Proceso transcrito «resistida» por aclarar; no definir MIG/TIG, gas, accesorios o parámetros por suposición.\n• Solicita taladro de mesa y adecuación de soldadura con manómetros/otros componentes; planta para instalar en campo y mecanismo para subir/bajar material. Sin modelo, cantidad final, precio, potencia, combustible, diseño o carga admisible.\n• En campo usa cables; no planta actual. Desea acceso a 220 V según equipo, pero tensión/disponibilidad actual se transcribe de forma ambigua. No prometer ahorro o resolver fallas solo con cambio de tensión.\n• Red inestable y dos soldadoras dañadas atribuidas a retornos/sobretensión. Recibos, diagnóstico, fechas, reparación/destino y valor de pérdida por verificar. Revisión competente antes de decisiones de equipo/red.\n• Refiere descargas al trabajar mojado a la intemperie y acceso difícil por lluvia; no lesión diagnosticada. Evaluar condiciones eléctricas y evitar operación expuesta a agua hasta revisión de manejo seguro.\n• Rotura de disco de unas 14 pulgadas: tipo/material/estado por aclarar; botas evitaron corte según relato. Registrar incidente y revisar equipo/disco/uso sin inventar accidente con lesión.\n• Máscara/filtros cambiados periódicamente, careta autosensible, peto de carnaza, chaqueta/pantalón jean, gafas, tapaoídos y botas punta de acero referidos. Sin marca/ficha o frecuencia exacta; guantes no mencionados.\n• Espacio abierto/ventilado según percepción, sin medición de humos/polvo o extracción caracterizada. Pintura/masilla y EPP de esposa por revisar. Acabado cosmético no acredita corrección/resistencia de una unión agrietada.\n• Refiere unos $6.000.000 de actividad mensual variable; base, vendidos/cobrados y costos por ratificar. No cantidad de piezas ni utilidad neta confirmadas.\n• Ejemplo de trabajo $3.000.000: material $1.200.000, referencia de traída $1.500.000 de alcance incierto y saldo dicho $1.200.000. No sumar/restar automáticamente ni inventar un rubro para conciliar; aclarar periodo y alcance.\n• Pedidos frecuentes, clientes locales, llamadas y estados de WhatsApp. Precio acordado por trabajo sin tarifa, forma de pago o plazos de cobro. Instituciones/colegios son aspiración, sin contratos vigentes aportados.\n• Agua recibida tratada según relato; origen transcrito impreciso, posiblemente referencia veredal por aclarar. Calidad, consumo y ahorro sin medición. No tanque o reúso informados.\n• Clasifica/guarda recortes de hierro y vende por kg; peso, precio, comprador y destino final desconocidos. Pintura, masilla, escoria, discos, filtros, efluentes y equipos dañados sin rutas completas.\n• No puntaje ambiental, huella, logo, título o sistema de cuentas descritos. Prioriza capacitación y mejores equipos para sostener familia; no tres compras cerradas ni paquete/fecha de entrega aprobados."
+}

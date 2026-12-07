@@ -1,0 +1,1592 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "Sin nombre comercial en el momento de la entrevista. La Guayacana es el nombre del predio; no se presenta como marca registrada.",
+  "productora": "Jhon Albeiro Campos",
+  "vereda": "Vereda Los Ríos, Sumapaz",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "Sin nombre comercial en el momento de la entrevista. La Guayacana es el nombre del predio; no se presenta como marca registrada."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": "Ganadería de levante de novillos para carne, actualmente en pastoreo. No se acredita producción de leche ni actividad reproductiva propia."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Predio La Guayacana, vereda Los Ríos, Sumapaz, según relato. Dirección, corregimiento, área, tenencia y coordenadas por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": "Novillos destinados a sacrificio para carne. Reporta ocho animales; raza, edad, peso y condición individual por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": "Actividad en marcha desde hace más de 20 años, aproximadamente. Refiere cerca de tres años para llevar los animales a venta bajo pastoreo."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Desarrollar el levante de novillos para carne en La Guayacana con trabajo familiar, manejo responsable y comercialización acordada con compradores de Usme."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "Mejorar alimentación y evaluar corrales para favorecer el desarrollo del ganado y reducir el tiempo de levante, previa validación técnica y económica. No hay meta de tiempo o aumento del hato definida."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Responsabilidad en el manejo animal, colaboración familiar, trato transparente con compradores y cuidado del agua. No fueron enunciados expresamente como valores por el productor."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Abastecimiento de ganado destinado a carne para compradores relacionados con famas de Usme. No se cuantifica su demanda."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Levante de novillos en pastoreo y venta a dos contactos. El procesamiento se realiza en matadero/frigorífico, no se atribuye sacrificio propio."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "Experiencia de más de 20 años y relación con compradores conocidos. No aporta certificaciones, raza, pesos o atributos medidos para sustentar un diferencial adicional."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "Cuenta con quebrada y chorros en el predio. Protección, acceso del ganado y uso del agua por verificar; no se presume producción limpia o conservación certificada."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": "Actividad familiar con cinco personas mencionadas; alcance de participación y si incluye al productor por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": "Entrevista y relaciones comerciales relatadas. Se propone documentar inventario, pesos, alimentación, sanidad, ventas y uso del agua; soportes no aportados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• Más de 20 años de experiencia aproximada en la actividad.\n• Ocho novillos actuales y apoyo familiar de cinco personas mencionadas.\n• Dos contactos de comercialización en Usme y negociación de precio con comprador.\n• Disponibilidad de quebrada y chorros relatada; suficiencia y manejo sin medir."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Validar uso de silo y sales para el hato actual y especificar cantidades solicitadas.\n• Evaluar adecuación de corrales y eventual manejo semiestabulado antes de invertir.\n• Registrar pesos, alimentación, costos y ventas para medir el resultado de cada animal.\n• Organizar comunicación con compradores y apoyos mediante WhatsApp disponible."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• Ciclo cercano a tres años en pastoreo, considerado largo por el productor.\n• Faltan pesos, edades, consumos, áreas y registros económicos en la información recibida.\n• Solicitud de silo y sales sin peso por bulto ni especificación técnica.\n• Corrales y necesidades de adecuación sin diagnóstico, medidas o presupuesto."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• Variación de precios del ganado según mercado; menciona menor precio en verano.\n• Posible presión sobre forraje y agua en periodos secos, por evaluar en el predio.\n• Concentración de venta en dos compradores y costos de traslado sin cuantificar.\n• Riesgos potenciales del manejo bovino y residuos de medicamentos; no reporta accidentes o enfermedades recientes. Análisis basado en la entrevista. La ubicación frente a páramo, parques o áreas protegidas está por verificar. No se atribuyen afectaciones ambientales, incumplimientos o accidentes no relatados."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "Ganado destinado a carne. Pesos, condición, cantidad, calidad exigida y frecuencia de compra por confirmar con los contactos de Usme."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": "Relata ventas y alternancia entre dos compradores de famas de Usme. No presenta contratos, facturas o estudio de mercado."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": "Dos contactos actuales. Nuevos compradores y condiciones institucionales no han sido identificados en la entrevista."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": "Valor aproximado por cabeza vendido de $4.000.000-$4.500.000, sujeto a negociación y mercado. No aporta peso ni precio por kilogramo."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": "Experiencia y producción familiar. Ubicación exacta, accesos, costos y atributos ambientales pendientes de verificación."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": "Ocho novillos en pastoreo; alrededor de tres años de proceso para venta. Sin peso ganado o número vendido por periodo."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": "No determinada: faltan área útil, oferta forrajera, agua, pesos y capacidad de instalaciones. Ocho animales es inventario actual, no máximo sostenible."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": "Tiempo de levante considerado largo; solicita alimentación y adecuación de corrales. Efecto real de cada mejora por medir."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": "Disponibilidad de quebrada y chorros sin caudal; suelo y capacidad de carga sin evaluar. Ubicación ambiental por verificar."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": "Pastoreo y recursos del predio sin dimensiones. Corrales actuales, equipos y condición por verificar."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": "Ocho animales actuales; porcentaje de uso no calculable sin capacidad máxima."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": "Menciona relación de precios con verano; no aporta serie de producción, pesos o precios."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": "Dos compradores actuales; cantidad y demanda no medidas."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": "Validar alimentación, agua, manejo de corrales y costos antes de fijar crecimiento o reducción de ciclo."
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Se conserva el sentido de las respuestas y se distinguen hechos y propuestas. Datos ausentes: “Por confirmar”, “Por cotizar” o “No determinado”. Nombre y entrevista 11 de Impulsos 2026 según la solicitud; fecha de entrevista, nivel y monto por confirmar. No consta respuesta explícita de autorización de grabación. Los valores son aproximados declarados, sin soportes anexos.\n\nNecesidades declaradas: Alimentación y sales para ocho novillos: al cierre estima unos 200 bultos de silo y 12 de sal para tres meses. Antes menciona 240 bultos de silo y corrige a unos 200; peso por bulto, composición y pertinencia por validar. También menciona concentrado, medicamentos y adecuación de corrales, sin cantidades o especificación.\n\nMisión, visión y valores son formulaciones propuestas para validación. La intención de complementar alimento no acredita estabulación actual ni una reducción de ciclo garantizada.\n\nNo se informa encuesta, certificación, quejas ni devoluciones. No se presume demanda asegurada, aumento de peso o reducción del ciclo por la sola entrega de alimento.\n\nSecuencia organizada a partir del relato; no acredita reproducción propia, sacrificio en finca, sistema estabulado o un número de ventas por mes.\n\nP/C = por confirmar. Niega accidentes o enfermedades recientes relacionados con la actividad y afirma tomar precauciones al manejar ganado. No se detallan controles, EPP o frecuencia de exposición; no equivale a ausencia de peligros.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nLa diferencia entre compra y venta no es utilidad: faltan alimentación completa, trabajo, sanidad, transporte, procesamiento y otros costos del ciclo. No se fija margen ni tarifa vigente.\n\nEl ciclo aproximado de tres años no indica que venda ocho animales juntos ni autoriza dividir ese inventario entre meses. No se mensualizan ventas sin fechas, pesos y rotación reales.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se atribuye vehículo propio, flete incluido, matadero identificado o entrega de carne minorista. Las dos etapas relatadas pertenecen a una misma operación comercial.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nConfirma WhatsApp, sin acreditar QR, sistema digital o registros organizados. La herramienta y el uso comercial se validarán con el productor.\n\nDurante el cálculo verbal menciona 240 bultos de silo y cierra en unos 200. Se conserva la cifra final aproximada y la variación para confirmar; no se asignan kg/bulto, dosis, marca o disminución de ciclo.\n\nAño y periodos por confirmar. $500.000/mes es una estimación conjunta de sales y medicamentos, no un pago fechado para cada mes. No se distribuyen ventas, compras o inversión sin calendario ni se calcula balance con datos incompletos.\n\nNo se calcula huella a partir de ocho cabezas sin datos de manejo, consumo, duración y alcance. Alimentación complementaria y corrales pueden cambiar consumos y residuos; deben evaluarse antes de fijar metas de reducción.\n\nNo se presenta estiércol como compost elaborado o vendido, ni se atribuye reutilización de envases. Las propuestas requieren confirmar generación, material y destino.\n\nNo se asigna calificación integral por disponibilidad de agua o experiencia. La percepción de zona menos fría no determina ubicación fuera de áreas protegidas ni condiciones de intervención.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nConclusión: capacidad de adaptación no determinada. No se acredita sequía, escasez hídrica, daño en pasturas o ubicación fuera del páramo por el solo relato.\n\nAnálisis preliminar: niveles por validar con probabilidad, consecuencia y controles. Se distingue lo relatado de consecuencias potenciales; no se atribuyen daños o enfermedades no comprobados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Documento, contacto, correo y formalización de Jhon Albeiro Campos; no hay nombre comercial declarado.\n• Fecha de entrevista, alcance de autorización de grabación, nivel, monto y elegibilidad del impulso.\n• Predio La Guayacana, vereda Los Ríos: dirección, área, tenencia, coordenadas y ubicación frente a páramo o áreas protegidas.\n• Cinco personas familiares mencionadas: aclarar si incluyen al productor, nombres, roles, dedicación y organización.\n• Ocho novillos actuales: identificación, edades, razas, pesos, entradas, salidas y duración efectiva del levante.\n• Área de pastoreo, oferta forrajera, carga, condición de suelos, instalaciones y corrales actuales.\n• Silo: cifra inicial de 240 y cierre en unos 200 bultos para tres meses / ocho animales; confirmar cantidad, kg por bulto, composición, calidad y almacenamiento.\n• Sales: unos cuatro bultos/mes y 12 para tres meses; producto, peso, composición y pertinencia por validar técnicamente.\n• Concentrado, medicamentos y corrales: alcance diferenciado sin duplicar silo; productos, cantidades, medidas y presupuesto por definir.\n• Gasto conjunto estimado de $500.000/mes de sales y medicamentos: desglose y soportes; no duplicar por concepto.\n• Compra de animales menores de $2.000.000-$2.500.000 y venta de $4.000.000-$4.500.000/cabeza: fechas, pesos, cantidades, liquidación y demás costos.\n• Dos compradores de famas en Usme: nombres, requisitos, precio por kg si aplica, acuerdos, pago y calendario real.\n• Matadero/frigorífico, transportador, tarifas, responsable de cada etapa, pesaje de canal y entrega final.\n• Quebrada que atraviesa la finca y chorros: caudal, calidad, captación, continuidad, acceso del ganado y prácticas de cuidado.\n• Manejo de estiércol, empaques, productos veterinarios y otros residuos; no se informan rutas o aprovechamiento actual.\n• Precauciones de manejo bovino, protección, cargue, botiquín y ruta de atención; niega eventos recientes, sin evaluación de peligros.\n• Efectos reales del verano sobre precios, forraje o agua; no se relata daño climático específico.\n• WhatsApp disponible: confirmar contacto autorizado y uso comercial; registros, respaldo y pertinencia de QR por acordar."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "Sin nombre comercial en el momento de la entrevista. La Guayacana es el nombre del predio; no se presenta como marca registrada.",
+    "tipo_actividad": "Ganadería de levante de novillos para carne, actualmente en pastoreo. No se acredita producción de leche ni actividad reproductiva propia.",
+    "ubicacion": "Predio La Guayacana, vereda Los Ríos, Sumapaz, según relato. Dirección, corregimiento, área, tenencia y coordenadas por confirmar.",
+    "coordenadas": "",
+    "producto_principal": "Novillos destinados a sacrificio para carne. Reporta ocho animales; raza, edad, peso y condición individual por confirmar.",
+    "estado_actual": "Actividad en marcha desde hace más de 20 años, aproximadamente. Refiere cerca de tres años para llevar los animales a venta bajo pastoreo.",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Desarrollar el levante de novillos para carne en La Guayacana con trabajo familiar, manejo responsable y comercialización acordada con compradores de Usme.",
+    "vision": "Mejorar alimentación y evaluar corrales para favorecer el desarrollo del ganado y reducir el tiempo de levante, previa validación técnica y económica. No hay meta de tiempo o aumento del hato definida.",
+    "valores": "Responsabilidad en el manejo animal, colaboración familiar, trato transparente con compradores y cuidado del agua. No fueron enunciados expresamente como valores por el productor."
+  },
+  "f03": {
+    "problema": "Abastecimiento de ganado destinado a carne para compradores relacionados con famas de Usme. No se cuantifica su demanda.",
+    "solucion": "Levante de novillos en pastoreo y venta a dos contactos. El procesamiento se realiza en matadero/frigorífico, no se atribuye sacrificio propio.",
+    "diferencial": "Experiencia de más de 20 años y relación con compradores conocidos. No aporta certificaciones, raza, pesos o atributos medidos para sustentar un diferencial adicional.",
+    "valor_ambiental": "Cuenta con quebrada y chorros en el predio. Protección, acceso del ganado y uso del agua por verificar; no se presume producción limpia o conservación certificada.",
+    "valor_social": "Actividad familiar con cinco personas mencionadas; alcance de participación y si incluye al productor por confirmar.",
+    "demostracion": "Entrevista y relaciones comerciales relatadas. Se propone documentar inventario, pesos, alimentación, sanidad, ventas y uso del agua; soportes no aportados."
+  },
+  "f04": {
+    "fortalezas": "• Más de 20 años de experiencia aproximada en la actividad.\n• Ocho novillos actuales y apoyo familiar de cinco personas mencionadas.\n• Dos contactos de comercialización en Usme y negociación de precio con comprador.\n• Disponibilidad de quebrada y chorros relatada; suficiencia y manejo sin medir.",
+    "oportunidades": "• Validar uso de silo y sales para el hato actual y especificar cantidades solicitadas.\n• Evaluar adecuación de corrales y eventual manejo semiestabulado antes de invertir.\n• Registrar pesos, alimentación, costos y ventas para medir el resultado de cada animal.\n• Organizar comunicación con compradores y apoyos mediante WhatsApp disponible.",
+    "debilidades": "• Ciclo cercano a tres años en pastoreo, considerado largo por el productor.\n• Faltan pesos, edades, consumos, áreas y registros económicos en la información recibida.\n• Solicitud de silo y sales sin peso por bulto ni especificación técnica.\n• Corrales y necesidades de adecuación sin diagnóstico, medidas o presupuesto.",
+    "amenazas": "• Variación de precios del ganado según mercado; menciona menor precio en verano.\n• Posible presión sobre forraje y agua en periodos secos, por evaluar en el predio.\n• Concentración de venta en dos compradores y costos de traslado sin cuantificar.\n• Riesgos potenciales del manejo bovino y residuos de medicamentos; no reporta accidentes o enfermedades recientes. Análisis basado en la entrevista. La ubicación frente a páramo, parques o áreas protegidas está por verificar. No se atribuyen afectaciones ambientales, incumplimientos o accidentes no relatados."
+  },
+  "f05": [
+    {
+      "actor": "Cliente directo",
+      "perfil": "Dos compradores vinculados a famas; nombres y cantidad por compra no informados.",
+      "ubicacion": "Usme.",
+      "necesidad": "Ganado para abastecer carne.",
+      "frecuencia": "Según disponibilidad; sin calendario.",
+      "criterio": "Precio acordado y referencia de mercado. Otros criterios por confirmar.",
+      "canal": "Contacto directo; medio habitual por precisar."
+    },
+    {
+      "actor": "Consumidor final",
+      "perfil": "Personas que compran carne a las famas; perfil no identificado.",
+      "ubicacion": "Destino final por verificar.",
+      "necesidad": "Consumo de carne.",
+      "frecuencia": "No informada.",
+      "criterio": "No consultado al consumidor.",
+      "canal": "A través de comprador; no venta minorista propia descrita."
+    },
+    {
+      "actor": "Comprador local",
+      "perfil": "No se informa comprador en finca o en la vereda.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Por identificar.",
+      "frecuencia": "Por confirmar.",
+      "criterio": "Por confirmar.",
+      "canal": "No documentado."
+    },
+    {
+      "actor": "Comprador institucional",
+      "perfil": "No se reportan entidades o contratos.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Por identificar.",
+      "frecuencia": "Por confirmar.",
+      "criterio": "Requisitos por verificar si se gestiona.",
+      "canal": "No documentado."
+    },
+    {
+      "actor": "Famas / carnicerías",
+      "perfil": "Canal comercial relatado; dos contactos que alterna.",
+      "ubicacion": "Usme.",
+      "necesidad": "Recibir producto tras proceso y pesaje de canal.",
+      "frecuencia": "Sin número de ventas mensual.",
+      "criterio": "Negociación y precio de mercado; base de pesaje por aclarar.",
+      "canal": "Relación directa."
+    },
+    {
+      "actor": "Matadero / frigorífico",
+      "perfil": "Prestador de procesamiento y pesaje; no se acredita que compre el ganado.",
+      "ubicacion": "En destino de comercialización; entidad por identificar.",
+      "necesidad": "Procesar animales entregados en pie.",
+      "frecuencia": "Por cada operación; sin datos.",
+      "criterio": "Condiciones y tarifa por confirmar.",
+      "canal": "Coordinación operativa por precisar."
+    }
+  ],
+  "f06": {
+    "necesidad": "Ganado destinado a carne. Pesos, condición, cantidad, calidad exigida y frecuencia de compra por confirmar con los contactos de Usme.",
+    "como_sabe": "Relata ventas y alternancia entre dos compradores de famas de Usme. No presenta contratos, facturas o estudio de mercado.",
+    "a_quien_afecta": "Dos contactos actuales. Nuevos compradores y condiciones institucionales no han sido identificados en la entrevista.",
+    "evidencia": "Valor aproximado por cabeza vendido de $4.000.000-$4.500.000, sujeto a negociación y mercado. No aporta peso ni precio por kilogramo.",
+    "oportunidad_organicos": "Experiencia y producción familiar. Ubicación exacta, accesos, costos y atributos ambientales pendientes de verificación.",
+    "cambio": "",
+    "dificultad": ""
+  },
+  "f07": [
+    {
+      "actor": "Productores vecinos",
+      "aporta": "Por confirmar.",
+      "recibe": "Por acordar.",
+      "trabajo": "Posibilidad por explorar.",
+      "ambiental": "Por evaluar.",
+      "accion": "Consultar cooperación pertinente."
+    },
+    {
+      "actor": "Asociación campesina",
+      "aporta": "Por confirmar.",
+      "recibe": "Por acordar.",
+      "trabajo": "No documentado.",
+      "ambiental": "Por definir.",
+      "accion": "Verificar interés y vínculo."
+    },
+    {
+      "actor": "Familia",
+      "aporta": "Apoyo a la actividad.",
+      "recibe": "Beneficio familiar; reparto no informado.",
+      "trabajo": "Organización actual sin funciones descritas.",
+      "ambiental": "Tareas de agua y residuos por asignar.",
+      "accion": "Identificar participantes y responsabilidades."
+    },
+    {
+      "actor": "Compradores",
+      "aporta": "Compra y negociación.",
+      "recibe": "Ganado destinado a carne.",
+      "trabajo": "Relación comercial existente.",
+      "ambiental": "Trazabilidad de operación por organizar.",
+      "accion": "Registrar acuerdos, pesaje y pago."
+    },
+    {
+      "actor": "Matadero / frigorífico",
+      "aporta": "Sacrificio y entrega de canal para pesar, según relato.",
+      "recibe": "Pago o condiciones por confirmar.",
+      "trabajo": "Servicio por identificar.",
+      "ambiental": "Manejo de subproductos no informado.",
+      "accion": "Confirmar entidad, tarifas y soportes."
+    },
+    {
+      "actor": "Instituciones de apoyo",
+      "aporta": "Entrevista y evaluación de necesidades.",
+      "recibe": "Información del productor.",
+      "trabajo": "No se acredita impulso aprobado.",
+      "ambiental": "Validar ubicación y manejo de recursos.",
+      "accion": "Precisar silo, sal y alcance de corrales."
+    },
+    {
+      "actor": "Proveedores de insumos",
+      "aporta": "Silo, sales u otros insumos por cotizar.",
+      "recibe": "Pago; condiciones por acordar.",
+      "trabajo": "No hay compra de impulso acreditada.",
+      "ambiental": "Empaques y transporte por definir.",
+      "accion": "Definir presentación y ofertas comparables."
+    },
+    {
+      "actor": "Apoyo técnico / transporte",
+      "aporta": "Evaluación de alimentación, instalaciones y traslado.",
+      "recibe": "Condiciones por acordar.",
+      "trabajo": "Se propone gestión, no convenio existente.",
+      "ambiental": "Revisar agua, manejo animal y residuos.",
+      "accion": "Solicitar acompañamiento según necesidad."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "Dos compradores de Usme.",
+    "resultado_ventas": "Alterna venta entre uno y otro.",
+    "motivacion_ventas": "Ganado para carne; otros atributos por confirmar.",
+    "evidencia_ventas": "Transcripción; no facturas anexas.",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Experiencia productiva\nNegociación de precio\nPrecio por cabeza referido\nValidación propuesta",
+    "quien_otro": "Actividad propia y familiar.\nComprador y productor.\nOperaciones sin fecha o peso detallado.\nCompradores actuales y eventuales.",
+    "resultado_otro": "Más de 20 años aproximadamente.\nAcuerdan según referencia del mercado.\n$4.000.000-$4.500.000 aproximados.\nRegistrar peso, precio, cantidad, requisitos y satisfacción.",
+    "motivacion_otro": "No equivale por sí sola a aceptación medida.\nPrecio y condiciones por precisar.\nValor variable, sin tarifa vigente verificada.\nPor consultar.",
+    "evidencia_otro": "Relato, sin serie de ventas.\nSin acuerdo escrito aportado.\nSin liquidaciones o pesajes.\nFicha por generar."
+  },
+  "f09": [
+    {
+      "producto": "Novillos de levante",
+      "descripcion": "Ocho novillos actuales, destinados a carne. Raza, edad, sexo individual verificado y peso por registrar.",
+      "unidad": "Cabeza; kg de animal o canal por aclarar.",
+      "insumos": "Animal de reposición, pastoreo, sales, medicamentos y agua.",
+      "almacenamiento": "Pastoreo actual; manejo e instalaciones por verificar.",
+      "presentacion": "Entrega en pie para procesamiento externo.",
+      "diferencial": "Experiencia de más de 20 años; sin atributos certificados."
+    },
+    {
+      "producto": "Producto comercializado",
+      "descripcion": "Entrega animal vivo; matadero/frigorífico procesa, entrega canal para pesar y se entrega al famero.",
+      "unidad": "Base exacta de liquidación por confirmar.",
+      "insumos": "Servicios de traslado, procesamiento y pesaje sin detalle.",
+      "almacenamiento": "Tiempos, transporte y responsabilidades por acordar.",
+      "presentacion": "Canal posterior al proceso externo; no despiece propio descrito.",
+      "diferencial": "Relación con dos compradores de Usme."
+    },
+    {
+      "producto": "Ciclo de levante",
+      "descripcion": "Cerca de tres años en pastoreo según relato; edades de entrada y salida sin definir.",
+      "unidad": "Ciclo por animal.",
+      "insumos": "Forraje, sales y otros insumos según manejo real.",
+      "almacenamiento": "Desea evaluar complemento y corrales.",
+      "presentacion": "No es servicio independiente ofrecido.",
+      "diferencial": "Tiempo declarado; no productividad medida."
+    },
+    {
+      "producto": "Actividad no acreditada",
+      "descripcion": "La entrevista no confirma línea de leche, reproducción propia o venta minorista de cortes.",
+      "unidad": "No aplica a línea declarada.",
+      "insumos": "No informado.",
+      "almacenamiento": "Por verificar si existen otras actividades.",
+      "presentacion": "No se incorpora como producto actual.",
+      "diferencial": "Se conserva alcance de la actividad relatada."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Adquisición",
+      "unidades": "Reposición por definir.",
+      "actividad": "1. Adquiere animales menores por unos $2.000.000-$2.500.000/cabeza. Proveedor, edad y peso por confirmar.",
+      "tiempo": "Frecuencia no informada."
+    },
+    {
+      "bien": "Levante en pastoreo",
+      "unidades": "Ocho novillos actuales.",
+      "actividad": "2. Mantiene los animales en pastoreo; no describe estabulación actual. Área y rotación de potreros por verificar.",
+      "tiempo": "Alrededor de tres años para venta."
+    },
+    {
+      "bien": "Alimentación / sanidad",
+      "unidades": "Cuatro bultos de sal/mes estimados.",
+      "actividad": "3. Refiere uso de sales y medicamentos, con gasto conjunto mensual. No se detallan productos, dosis o plan sanitario.",
+      "tiempo": "Según manejo; sin calendario."
+    },
+    {
+      "bien": "Agua / seguimiento",
+      "unidades": "Consumo sin medir.",
+      "actividad": "4. Agua de quebrada y chorros; captación, acceso animal y seguimiento de peso por documentar.",
+      "tiempo": "Uso y medición por confirmar."
+    },
+    {
+      "bien": "Negociación",
+      "unidades": "Cabezas por venta no informadas.",
+      "actividad": "5. Acuerda precio con uno de dos compradores, según mercado. Refiere $4.000.000-$4.500.000 por cabeza.",
+      "tiempo": "Cuando realiza venta."
+    },
+    {
+      "bien": "Traslado / proceso",
+      "unidades": "Según operación.",
+      "actividad": "6. Entrega ganado en pie; matadero/frigorífico procesa, se pesa la canal y se entrega al comprador de la fama.",
+      "tiempo": "Tiempos y responsabilidades por precisar."
+    },
+    {
+      "bien": "Reposición / mejora",
+      "unidades": "Sin calendario de lotes.",
+      "actividad": "7. Adquisición posterior y evaluación de silo y corrales. Se plantea como intención de mejora, no manejo ya implementado.",
+      "tiempo": "Por definir con costos y técnica."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Animales de reposición",
+      "cantidad": "Cantidad por compra por confirmar.",
+      "frecuencia": "Según venta y recursos.",
+      "proveedor": "No identificado.",
+      "toxicidad": "No aplica como sustancia.",
+      "impacto": "Carga sobre suelo, agua y forraje.",
+      "manejo": "Definir capacidad del predio y registrar entradas."
+    },
+    {
+      "insumo": "Pasto / forraje",
+      "cantidad": "Área, oferta y consumo sin medir.",
+      "frecuencia": "Base actual permanente.",
+      "proveedor": "Pastoreo en predio.",
+      "toxicidad": "No determinada.",
+      "impacto": "Presión de pastoreo según carga.",
+      "manejo": "Evaluar suelo, oferta y rotación."
+    },
+    {
+      "insumo": "Silo solicitado",
+      "cantidad": "Unos 200 bultos para ocho animales / tres meses.",
+      "frecuencia": "Periodo estimado de solicitud.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según producto; sin ficha.",
+      "impacto": "Empaques, pérdidas, transporte.",
+      "manejo": "Validar peso, composición, almacenamiento y cantidad."
+    },
+    {
+      "insumo": "Sales",
+      "cantidad": "Unos cuatro bultos/mes; solicita 12 / tres meses.",
+      "frecuencia": "Mensual; trimestre propuesto.",
+      "proveedor": "No identificado.",
+      "toxicidad": "Ficha y composición por confirmar.",
+      "impacto": "Envases y manejo del insumo.",
+      "manejo": "Verificar producto, peso y uso técnico."
+    },
+    {
+      "insumo": "Medicamentos",
+      "cantidad": "Producto y cantidades no informados.",
+      "frecuencia": "Sin calendario.",
+      "proveedor": "No identificado.",
+      "toxicidad": "Según ficha; por confirmar.",
+      "impacto": "Envases, sobrantes y posibles punzantes.",
+      "manejo": "Definir manejo y ruta con apoyo competente."
+    },
+    {
+      "insumo": "Agua",
+      "cantidad": "Caudal y litros por medir.",
+      "frecuencia": "Según consumo.",
+      "proveedor": "Quebrada y chorros.",
+      "toxicidad": "Calidad por verificar.",
+      "impacto": "Captación y presión sobre fuente.",
+      "manejo": "Caracterizar uso y proteger fuente según evaluación."
+    },
+    {
+      "insumo": "Concentrado / corrales",
+      "cantidad": "Sin cantidades o medidas.",
+      "frecuencia": "Necesidades mencionadas.",
+      "proveedor": "Por definir y cotizar.",
+      "toxicidad": "Según insumo / material.",
+      "impacto": "Consumos, materiales y residuos si se ejecuta.",
+      "manejo": "Validar alcance y condiciones antes de compra."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "Ocho novillos en pastoreo; alrededor de tres años de proceso para venta. Sin peso ganado o número vendido por periodo.",
+    "produccion_maxima": "No determinada: faltan área útil, oferta forrajera, agua, pesos y capacidad de instalaciones. Ocho animales es inventario actual, no máximo sostenible.",
+    "area": "",
+    "limitantes_prod": "Tiempo de levante considerado largo; solicita alimentación y adecuación de corrales. Efecto real de cada mejora por medir.",
+    "limitantes_amb": "Disponibilidad de quebrada y chorros sin caudal; suelo y capacidad de carga sin evaluar. Ubicación ambiental por verificar.",
+    "capacidad_instalada": "Pastoreo y recursos del predio sin dimensiones. Corrales actuales, equipos y condición por verificar.",
+    "capacidad_utilizada": "Ocho animales actuales; porcentaje de uso no calculable sin capacidad máxima.",
+    "misma_cantidad": "Menciona relación de precios con verano; no aporta serie de producción, pesos o precios.",
+    "alcanza_demanda": "Dos compradores actuales; cantidad y demanda no medidas.",
+    "necesidad_sostenible": "Validar alimentación, agua, manejo de corrales y costos antes de fijar crecimiento o reducción de ciclo."
+  },
+  "f12a": {
+    "estado_agua": "Quebrada y chorros en predio.",
+    "limite_agua": "Caudal, calidad y continuidad sin medir.",
+    "efecto_agua": "No determinado.",
+    "accion_agua": "Caracterizar fuente y consumo.",
+    "estado_fuentes": "Quebrada atraviesa la finca.",
+    "limite_fuentes": "Distancia de manejo y acceso por verificar.",
+    "efecto_fuentes": "No determinado.",
+    "accion_fuentes": "Revisar entorno y formas de acceso.",
+    "estado_suelo": "Ocho novillos en pastoreo.",
+    "limite_suelo": "Área, estado y capacidad de carga sin evaluar.",
+    "efecto_suelo": "No medido.",
+    "accion_suelo": "Evaluar oferta y carga actual.",
+    "estado_pendiente": "Condiciones no descritas.",
+    "limite_pendiente": "Rutas y seguridad por verificar.",
+    "efecto_pendiente": "No medido.",
+    "accion_pendiente": "Reconocer acceso y logística.",
+    "estado_clima": "Percibe zona menos fría que páramo.",
+    "limite_clima": "No hay registro de clima o sequía.",
+    "efecto_clima": "Sin pérdida productiva cuantificada.",
+    "accion_clima": "Registrar eventos y efectos reales.",
+    "estado_bio": "No caracterizados.",
+    "limite_bio": "Ubicación frente a páramo o parques sin verificar.",
+    "efecto_bio": "No determinado.",
+    "accion_bio": "Verificar ubicación y entorno.",
+    "estado_insumos": "",
+    "limite_insumos": "",
+    "efecto_insumos": "",
+    "accion_insumos": "",
+    "estado_residuos": "Usa sales y medicamentos.",
+    "limite_residuos": "Manejo de estiércol y envases no descrito.",
+    "efecto_residuos": "Sin medida.",
+    "accion_residuos": "Caracterizar prácticas y ruta."
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Sin evaluación descrita.",
+      "mejora": "Revisar exposición por tarea."
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Contacto y manejo por verificar.",
+      "mejora": "Evaluar higiene y trabajo con animales."
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No informado.",
+      "mejora": "Reconocer condiciones del entorno."
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Precauciones generales relatadas.",
+      "mejora": "Verificar manejo y apoyos."
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Zona menos fría según percepción.",
+      "mejora": "Evaluar exposición real."
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Pastoreo; protección no detallada.",
+      "mejora": "Revisar tareas y protección pertinente."
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Sin fuente descrita.",
+      "mejora": "Verificar aplicabilidad."
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Manipulación de sales sin detalle.",
+      "mejora": "Verificar insumos y exposición."
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No descritos.",
+      "mejora": "Verificar aplicabilidad."
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Tareas no caracterizadas.",
+      "mejora": "Observar puesto y labores."
+    },
+    "movimientos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No medidos.",
+      "mejora": "Revisar tareas y frecuencia."
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Bultos y labores sin método descrito.",
+      "mejora": "Evaluar traslado y apoyo."
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Terreno e instalaciones sin evaluación.",
+      "mejora": "Revisar recorridos e instalaciones."
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No se describe fuente.",
+      "mejora": "Verificar aplicabilidad."
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Comercializa en Usme; transporte sin detalle.",
+      "mejora": "Evaluar cargue, traslado y recepción."
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Productor / familia / apoyo.",
+      "frec": "Inicial y por tarea.",
+      "evidencia": "Lista de tareas y controles."
+    },
+    "2": {
+      "resp": "Familia / apoyo técnico.",
+      "frec": "Inicial y antes de cambios.",
+      "evidencia": "Lista y revisión."
+    },
+    "3": {
+      "resp": "Familia / proveedor.",
+      "frec": "Cada entrega.",
+      "evidencia": "Acuerdo de manejo."
+    },
+    "4": {
+      "resp": "Productor / apoyo competente.",
+      "frec": "Antes de adquirir o usar.",
+      "evidencia": "Inventario y orientación."
+    },
+    "5": {
+      "resp": "Familia / apoyo.",
+      "frec": "Inicial y periódica.",
+      "evidencia": "Ruta y lista."
+    },
+    "6": {
+      "resp": "Familia / transportador.",
+      "frec": "Por operación.",
+      "evidencia": "Registro."
+    },
+    "7": {
+      "resp": "Productor y familia.",
+      "frec": "Antes de cada tarea.",
+      "evidencia": "Roles acordados."
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "P/C",
+      "detalles": "No reporta participación.",
+      "frec": "No informada.",
+      "resp": "Por confirmar."
+    },
+    "1": {
+      "aplica": "Sí",
+      "detalles": "Relación con dos compradores; entrega en pie y procesamiento externo.",
+      "frec": "Según venta; sin calendario.",
+      "resp": "Productor / familia."
+    },
+    "2": {
+      "aplica": "P/C",
+      "detalles": "No se informa uso comercial.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "3": {
+      "aplica": "P/C",
+      "detalles": "Confirma WhatsApp disponible; uso para pedidos o acuerdos por verificar.",
+      "frec": "Por confirmar.",
+      "resp": "Productor."
+    },
+    "4": {
+      "aplica": "Sí",
+      "detalles": "Dos contactos vinculados a famas de Usme.",
+      "frec": "Según operación.",
+      "resp": "Productor / compradores."
+    },
+    "5": {
+      "aplica": "P/C",
+      "detalles": "No se reportan contratos.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "6": {
+      "aplica": "P/C",
+      "detalles": "No se informa asociación o venta colectiva.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "7": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f14": [
+    {
+      "producto": "Novillo para venta",
+      "costo": "Compra menor: $2. 000.000-$2.500.00 0; faltan demás costos.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Variable; sin cotización vigente.",
+      "logistica": "Por confirmar.",
+      "precio": "$4.000.000-$4.500.000/cabeza, aproximados.",
+      "justificacion": "Acuerda con comprador según mercado; menciona menor precio en verano."
+    },
+    {
+      "producto": "Liquidación por peso",
+      "costo": "Costos de proceso por confirmar.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Precio/kg no aportado.",
+      "logistica": "Por confirmar.",
+      "precio": "Base de pago por aclarar.",
+      "justificacion": "Entrega en pie y refiere pesaje de canal; precisar cómo se liquida."
+    },
+    {
+      "producto": "Sales / medicamentos",
+      "costo": "Gasto conjunto: unos $500.000/mes.",
+      "margen": "No aplica como producto vendido.",
+      "pmin": "No aplica.",
+      "pmercado": "Por cotizar por insumo.",
+      "logistica": "Por confirmar.",
+      "precio": "No se comercializan como línea relatada.",
+      "justificacion": "Sin desglose, no permite asignar costo por animal o margen neto."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Novillos para carne",
+      "cantidad": "Por confirmar; inventario actual de ocho no equivale a ventas mensuales.",
+      "precio": "$4.000.000-$4.500.000/cabeza, referencia.",
+      "ingresos": "No determinados.",
+      "pago": "Por confirmar.",
+      "cliente": "Dos compradores de famas en Usme."
+    },
+    {
+      "producto": "Pesaje de canal",
+      "cantidad": "Peso y número de operaciones no informados.",
+      "precio": "Precio/kg por confirmar.",
+      "ingresos": "Sin proyección adicional.",
+      "pago": "Por confirmar.",
+      "cliente": "Parte de la misma venta; no duplicar."
+    },
+    {
+      "producto": "Reposición de animales",
+      "cantidad": "Cantidad y fecha por definir.",
+      "precio": "Compra: $2.000.000-$2.500.000/cabeza.",
+      "ingresos": "Es egreso, no ingreso.",
+      "pago": "Por confirmar.",
+      "cliente": "Proveedor no identificado."
+    },
+    {
+      "producto": "Mejora con alimento",
+      "cantidad": "Sin aumento de ventas cuantificado.",
+      "precio": "Por definir con datos reales.",
+      "ingresos": "No se proyecta crecimiento automático.",
+      "pago": "Por acordar.",
+      "cliente": "Compradores actuales / por validar."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Acordar disponibilidad, condiciones y base de pesaje antes de venta.",
+      "med": "Contacto directo; WhatsApp por validar.",
+      "frec": "Cada negociación.",
+      "resp": "Productor."
+    },
+    "1": {
+      "est": "Confirmar proceso, entrega, liquidación y responsabilidades.",
+      "med": "Acuerdo verificable.",
+      "frec": "Por operación.",
+      "resp": "Productor / comprador."
+    },
+    "2": {
+      "est": "Registrar y atender comentarios sobre operación y producto.",
+      "med": "Conversación y planilla.",
+      "frec": "Cuando se presente.",
+      "resp": "Productor / familia."
+    },
+    "3": {
+      "est": "Consultar requisitos y comparar condiciones sin prometer oferta fija.",
+      "med": "Contacto por definir.",
+      "frec": "Según gestión.",
+      "resp": "Productor."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Ganado en pie",
+      "canal": "Entrega para proceso y venta en Usme.",
+      "tiempo": "No informado.",
+      "transporte": "Medio y prestador no descritos.",
+      "condicion": "Condiciones de cargue, traslado y recepción por verificar.",
+      "capacidad": "Cabezas / viaje por confirmar.",
+      "costo": "Por confirmar.",
+      "resp": "Productor / prestador por precisar."
+    },
+    {
+      "prod": "Canal tras proceso",
+      "canal": "Entrega al famero luego de pesaje.",
+      "tiempo": "Por confirmar.",
+      "transporte": "Responsabilidad y recorrido por aclarar.",
+      "condicion": "Condiciones del proceso y entrega por documentar.",
+      "capacidad": "Peso no aportado.",
+      "costo": "Por confirmar.",
+      "resp": "Prestador / comprador, por acordar."
+    },
+    {
+      "prod": "Silo y sales solicitados",
+      "canal": "Entrega al predio por definir.",
+      "tiempo": "Por acordar.",
+      "transporte": "Proveedor / transportador por cotizar.",
+      "condicion": "Peso por bulto, integridad y almacenamiento por validar.",
+      "capacidad": "Unos 200 + 12 bultos / tres meses, estimados.",
+      "costo": "Por cotizar.",
+      "resp": "Familia / proveedor."
+    },
+    {
+      "prod": "Medicamentos / materiales",
+      "canal": "Compra y recepción por precisar.",
+      "tiempo": "Por definir.",
+      "transporte": "No informado.",
+      "condicion": "Según ficha e indicación pertinente.",
+      "capacidad": "Cantidad no definida.",
+      "costo": "Por cotizar.",
+      "resp": "Productor / proveedor."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Productor.",
+      "med": "Ficha; QR opcional por validar.",
+      "frec": "Inicial y cambios.",
+      "evi": "Ficha validada."
+    },
+    "1": {
+      "resp": "Familia / apoyo.",
+      "med": "Planilla sencilla.",
+      "frec": "Cada movimiento.",
+      "evi": "Registro."
+    },
+    "2": {
+      "resp": "Quien realiza tarea / apoyo competente.",
+      "med": "Planilla y soportes.",
+      "frec": "Por suministro o intervención.",
+      "evi": "Ficha y registro."
+    },
+    "3": {
+      "resp": "Productor.",
+      "med": "Archivo de operación.",
+      "frec": "Cada venta.",
+      "evi": "Liquidación / soporte."
+    },
+    "4": {
+      "resp": "Familia / apoyo.",
+      "med": "Ficha y mediciones.",
+      "frec": "Por periodo / gestión.",
+      "evi": "Registro."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Solicita silo; menciona maíz procesado y caña, sin ficha definida.",
+      "valunit": "Por cotizar.",
+      "cant": "Unos 200 bultos / tres meses / ocho novillos.",
+      "total": "Por cotizar.",
+      "req": "Peso, composición, calidad, manejo y cantidad por validar técnicamente.",
+      "fuente": "Impulso por evaluar; monto no informado."
+    },
+    {
+      "desc": "Producto y composición no definidos.",
+      "valunit": "Por cotizar.",
+      "cant": "12 bultos / tres meses; cuatro por mes estimados.",
+      "total": "Por cotizar.",
+      "req": "Validar tipo, peso y uso; no constituye recomendación de ración.",
+      "fuente": "Por confirmar."
+    },
+    {
+      "desc": "Adecuación mencionada para evaluar estabulación o semiestabulación.",
+      "valunit": "Por cotizar.",
+      "cant": "Sin área, materiales o cantidades.",
+      "total": "No determinado.",
+      "req": "Diagnóstico de instalaciones, agua, suelo, manejo y alcance antes de obra.",
+      "fuente": "Por definir."
+    },
+    {
+      "desc": "Mencionado como necesidad general; al detallar estima silo y sal.",
+      "valunit": "Por cotizar.",
+      "cant": "Sin cantidad diferenciada.",
+      "total": "No determinado.",
+      "req": "Aclarar si sustituye o complementa el silo; no duplicar solicitud.",
+      "fuente": "No aprobada."
+    },
+    {
+      "desc": "Necesidad general y gasto actual referido.",
+      "valunit": "Por cotizar según producto.",
+      "cant": "Sin producto o cantidad solicitada.",
+      "total": "No determinado.",
+      "req": "Definir necesidad con apoyo competente, ficha y manejo de residuos.",
+      "fuente": "No aprobada."
+    },
+    {
+      "desc": "Necesidades por especificar y cotizar.",
+      "valunit": "No determinado.",
+      "cant": "No sumar bultos de distinto producto como ración.",
+      "total": "Por cotizar.",
+      "req": "Validar viabilidad, elegibilidad y cantidades antes de comprar.",
+      "fuente": "Sin aprobación o entrega acreditada."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Compra de animal menor.",
+      "val": "$2.000.000-$2.500.000/cabeza, referencia.",
+      "obs": "No es costo mensual fijo; faltan fechas y cantidades."
+    },
+    {
+      "desc": "Gasto conjunto declarado.",
+      "val": "Unos $500.000/mes.",
+      "obs": "No desglosar como $500.000 por cada concepto ni duplicar."
+    },
+    {
+      "desc": "Unos cuatro bultos/mes, según estimación.",
+      "val": "Valor separado por confirmar.",
+      "obs": "Peso y tipo sin informar; contenido en gasto conjunto, si aplica."
+    },
+    {
+      "desc": "Pasto actual y complemento deseado.",
+      "val": "Por confirmar; silo por cotizar.",
+      "obs": "No se supone costo cero del pastoreo."
+    },
+    {
+      "desc": "Cinco personas mencionadas; total por aclarar.",
+      "val": "Por confirmar.",
+      "obs": "Funciones y horas no detalladas."
+    },
+    {
+      "desc": "Fuentes naturales y uso de predio.",
+      "val": "Por confirmar.",
+      "obs": "No se atribuye gratuidad ni valor de mantenimiento."
+    },
+    {
+      "desc": "Traslado a Usme, matadero y pesaje.",
+      "val": "Por confirmar.",
+      "obs": "Prestadores, pagador y tarifas sin detalle."
+    },
+    {
+      "desc": "Residuos, manejo y posibles pérdidas.",
+      "val": "Por confirmar.",
+      "obs": "No se informan pérdidas ni costos; no registrar cero."
+    },
+    {
+      "desc": "Silo, sales y corrales por especificar.",
+      "val": "Total y utilidad no determinados.",
+      "obs": "Separar compra de animales, operación e inversión; faltan datos del ciclo."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "Por medir.",
+      "manejo": "No descrito para el pastoreo actual.",
+      "destino": "Por verificar.",
+      "resp": "Familia / apoyo técnico."
+    },
+    {
+      "cant": "Uso actual de silo no acreditado.",
+      "manejo": "No informado.",
+      "destino": "Por definir.",
+      "resp": "Familia / proveedor."
+    },
+    {
+      "cant": "Cuatro bultos/mes estimados; kg de envase sin medir.",
+      "manejo": "No descrito.",
+      "destino": "Por verificar.",
+      "resp": "Familia / receptor."
+    },
+    {
+      "cant": "Unos 200 bultos solicitados; no entregados.",
+      "manejo": "Sin manejo actual informado.",
+      "destino": "Por definir.",
+      "resp": "Familia / proveedor."
+    },
+    {
+      "cant": "Productos y cantidades por identificar.",
+      "manejo": "No informado.",
+      "destino": "Por verificar.",
+      "resp": "Productor / apoyo competente."
+    },
+    {
+      "cant": "Generación no confirmada.",
+      "manejo": "No informado.",
+      "destino": "Por verificar si aplica.",
+      "resp": "Responsable por acordar."
+    },
+    {
+      "cant": "Obra y materiales sin definir.",
+      "manejo": "Sin ejecución acreditada.",
+      "destino": "Por definir.",
+      "resp": "Familia / ejecutor."
+    },
+    {
+      "cant": "No determinado.",
+      "manejo": "No se describen reciclaje o compostaje actuales.",
+      "destino": "Sin ruta informada.",
+      "resp": "Validación conjunta."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "No determinado.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar eventos y efectos reales.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Separar variación comercial de impacto productivo.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Evaluar exposición y medidas pertinentes.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "No presentar intención productiva como adaptación ya ejecutada.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Revisar continuidad y necesidad antes de proponer reserva.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Validar alimentación, agua y viabilidad de alternativas.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Productivo",
+      "riesgo": "Levante prolongado o ganancia de peso insuficiente.",
+      "causa": "Pastoreo con ciclo cercano a tres años; sin pesos.",
+      "consecuencia": "Menor rotación potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Registrar peso y evaluar alimentación.",
+      "resp": ""
+    },
+    {
+      "tipo": "Comercial",
+      "riesgo": "Variación de precio / concentración de compradores.",
+      "causa": "Mercado variable y dos contactos en Usme.",
+      "consecuencia": "Menor ingreso potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Comparar condiciones y documentar acuerdos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Insumos",
+      "riesgo": "Compra de alimento o sal sin especificación.",
+      "causa": "Bultos sin peso y producto sin ficha.",
+      "consecuencia": "Compra inadecuada o desperdicio potencial.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Validar cantidad y calidad antes de cotizar.",
+      "resp": ""
+    },
+    {
+      "tipo": "Sanitario",
+      "riesgo": "Problemas de manejo o salud animal.",
+      "causa": "Uso de medicamentos sin detalle en entrevista.",
+      "consecuencia": "Pérdida potencial; no enfermedad actual relatada.",
+      "nivel": "Por confirmar.",
+      "prev": "Documentar manejo y apoyo competente.",
+      "resp": ""
+    },
+    {
+      "tipo": "Hídrico",
+      "riesgo": "Presión o afectación de fuente.",
+      "causa": "Quebrada en finca; acceso animal no descrito.",
+      "consecuencia": "Cambio de disponibilidad o calidad potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Caracterizar usos y entorno.",
+      "resp": ""
+    },
+    {
+      "tipo": "Suelo",
+      "riesgo": "Presión de pastoreo o manejo de estiércol.",
+      "causa": "Carga y áreas sin evaluar; corrales deseados.",
+      "consecuencia": "Deterioro potencial no acreditado.",
+      "nivel": "Por confirmar.",
+      "prev": "Evaluar oferta, suelo y residuos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Climático",
+      "riesgo": "Variación de forraje, agua o precios.",
+      "causa": "Menciona verano respecto al precio.",
+      "consecuencia": "Impacto productivo sin determinar.",
+      "nivel": "Por confirmar.",
+      "prev": "Registrar eventos y recursos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Logístico",
+      "riesgo": "Traslado o entrega sin condiciones claras.",
+      "causa": "Transporte y proceso externo sin detalle.",
+      "consecuencia": "Demora, daño o costo potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Definir responsables, tiempos y costos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Digital",
+      "riesgo": "Pérdida de información si se organiza registro.",
+      "causa": "WhatsApp disponible; respaldo no informado.",
+      "consecuencia": "Falta de soporte potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Usar registro y copia adecuada.",
+      "resp": ""
+    },
+    {
+      "tipo": "Financiero",
+      "riesgo": "Confundir diferencia de precios con utilidad.",
+      "causa": "Faltan costos completos y calendario de ventas.",
+      "consecuencia": "Decisión de gasto sin margen real.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Costear ciclo y separar inversión.",
+      "resp": ""
+    },
+    {
+      "tipo": "SST",
+      "riesgo": "Golpes, caídas o esfuerzo en tareas ganaderas.",
+      "causa": "Manejo de animales y bultos por caracterizar.",
+      "consecuencia": "Lesión potencial; no accidente reciente relatado.",
+      "nivel": "Por confirmar.",
+      "prev": "Revisar tareas, instalaciones y apoyo.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Validar identidad, predio, roles y ubicación ambiental.",
+      "componente": "Estratégico / territorial.",
+      "responsable": "Productor / familia / apoyo.",
+      "tiempo": "Inicial.",
+      "resultado": "Ficha validada."
+    },
+    {
+      "actividad": "Caracterizar ocho novillos, pastoreo, agua y costos.",
+      "componente": "Productivo / ambiental.",
+      "responsable": "Familia / apoyo técnico.",
+      "tiempo": "Antes de propuesta técnica.",
+      "resultado": "Línea base."
+    },
+    {
+      "actividad": "Confirmar unos 200 bultos de silo y 12 de sal / tres meses.",
+      "componente": "Productivo / dotación.",
+      "responsable": "Productor / técnico.",
+      "tiempo": "Antes de cotizar.",
+      "resultado": "Cantidades pertinentes definidas."
+    },
+    {
+      "actividad": "Precisar corrales, concentrado y medicamentos mencionados.",
+      "componente": "Infraestructura / sanidad.",
+      "responsable": "Productor / apoyo competente.",
+      "tiempo": "Antes de adquirir o intervenir.",
+      "resultado": "Alcance definido."
+    },
+    {
+      "actividad": "Obtener cotizaciones y verificar alcance de impulso.",
+      "componente": "Financiero.",
+      "responsable": "Productor / equipo de apoyo.",
+      "tiempo": "Según proceso.",
+      "resultado": "Presupuesto verificable."
+    },
+    {
+      "actividad": "Registrar pesos, gastos, compras y acuerdos de venta.",
+      "componente": "Productivo / comercial.",
+      "responsable": "Productor / familia.",
+      "tiempo": "Primer periodo propuesto.",
+      "resultado": "Resultado y rotación conocidos."
+    },
+    {
+      "actividad": "Revisar tareas, fuentes, residuos y logística de Usme.",
+      "componente": "SST / ambiental / logístico.",
+      "responsable": "Familia / prestadores / apoyo.",
+      "tiempo": "Inicial y seguimiento.",
+      "resultado": "Manejo acordado."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Animales, pesos y duración de levante.",
+      "meta": "Registrar ocho actuales; validar ciclo cercano a tres años sin fijar reducción no sustentada.",
+      "frecuencia": "Inicial y seguimiento técnico.",
+      "fuente": "",
+      "responsable": "Familia / apoyo."
+    },
+    {
+      "indicador": "Solicitud con cantidad y ficha.",
+      "meta": "Validar unos 200 bultos de silo y 12 de sal para tres meses; kg/bulto y pertinencia pendientes.",
+      "frecuencia": "Antes de compra.",
+      "fuente": "",
+      "responsable": "Productor / técnico."
+    },
+    {
+      "indicador": "Ventas, pesos, precios y compradores.",
+      "meta": "Documentar cada operación y base de liquidación; no fijar venta mensual sin calendario.",
+      "frecuencia": "Cada venta.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Costos por ciclo y resultado.",
+      "meta": "Desglosar gasto conjunto de unos $500.000/mes y completar otros costos sin duplicar.",
+      "frecuencia": "Por periodo y por venta.",
+      "fuente": "",
+      "responsable": "Familia / apoyo."
+    },
+    {
+      "indicador": "Fuentes, suelo y residuos.",
+      "meta": "Caracterizar prácticas y acordar manejo verificable.",
+      "frecuencia": "Inicial y seguimiento.",
+      "fuente": "",
+      "responsable": "Familia / apoyo."
+    },
+    {
+      "indicador": "Consumo y datos de transporte / manejo.",
+      "meta": "Crear línea base antes de fijar reducción o calcular huellas.",
+      "frecuencia": "Por periodo.",
+      "fuente": "",
+      "responsable": "Productor / apoyo."
+    },
+    {
+      "indicador": "Tareas, controles e incidentes.",
+      "meta": "Documentar precauciones reales y revisar tareas; no se reportan eventos recientes.",
+      "frecuencia": "Inicial y por evento.",
+      "fuente": "",
+      "responsable": "Familia / apoyo."
+    },
+    {
+      "indicador": "Soportes y respaldo.",
+      "meta": "Organizar archivo; validar uso comercial de WhatsApp y QR opcional.",
+      "frecuencia": "Cada operación.",
+      "fuente": "",
+      "responsable": "Responsable por acordar."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Se conserva el sentido de las respuestas y se distinguen hechos y propuestas. Datos ausentes: “Por confirmar”, “Por cotizar” o “No determinado”. Nombre y entrevista 11 de Impulsos 2026 según la solicitud; fecha de entrevista, nivel y monto por confirmar. No consta respuesta explícita de autorización de grabación. Los valores son aproximados declarados, sin soportes anexos.\n\nNecesidades declaradas: Alimentación y sales para ocho novillos: al cierre estima unos 200 bultos de silo y 12 de sal para tres meses. Antes menciona 240 bultos de silo y corrige a unos 200; peso por bulto, composición y pertinencia por validar. También menciona concentrado, medicamentos y adecuación de corrales, sin cantidades o especificación.\n\nMisión, visión y valores son formulaciones propuestas para validación. La intención de complementar alimento no acredita estabulación actual ni una reducción de ciclo garantizada.\n\nNo se informa encuesta, certificación, quejas ni devoluciones. No se presume demanda asegurada, aumento de peso o reducción del ciclo por la sola entrega de alimento.\n\nSecuencia organizada a partir del relato; no acredita reproducción propia, sacrificio en finca, sistema estabulado o un número de ventas por mes.\n\nP/C = por confirmar. Niega accidentes o enfermedades recientes relacionados con la actividad y afirma tomar precauciones al manejar ganado. No se detallan controles, EPP o frecuencia de exposición; no equivale a ausencia de peligros.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nLa diferencia entre compra y venta no es utilidad: faltan alimentación completa, trabajo, sanidad, transporte, procesamiento y otros costos del ciclo. No se fija margen ni tarifa vigente.\n\nEl ciclo aproximado de tres años no indica que venda ocho animales juntos ni autoriza dividir ese inventario entre meses. No se mensualizan ventas sin fechas, pesos y rotación reales.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se atribuye vehículo propio, flete incluido, matadero identificado o entrega de carne minorista. Las dos etapas relatadas pertenecen a una misma operación comercial.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nConfirma WhatsApp, sin acreditar QR, sistema digital o registros organizados. La herramienta y el uso comercial se validarán con el productor.\n\nDurante el cálculo verbal menciona 240 bultos de silo y cierra en unos 200. Se conserva la cifra final aproximada y la variación para confirmar; no se asignan kg/bulto, dosis, marca o disminución de ciclo.\n\nAño y periodos por confirmar. $500.000/mes es una estimación conjunta de sales y medicamentos, no un pago fechado para cada mes. No se distribuyen ventas, compras o inversión sin calendario ni se calcula balance con datos incompletos.\n\nNo se calcula huella a partir de ocho cabezas sin datos de manejo, consumo, duración y alcance. Alimentación complementaria y corrales pueden cambiar consumos y residuos; deben evaluarse antes de fijar metas de reducción.\n\nNo se presenta estiércol como compost elaborado o vendido, ni se atribuye reutilización de envases. Las propuestas requieren confirmar generación, material y destino.\n\nNo se asigna calificación integral por disponibilidad de agua o experiencia. La percepción de zona menos fría no determina ubicación fuera de áreas protegidas ni condiciones de intervención.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nConclusión: capacidad de adaptación no determinada. No se acredita sequía, escasez hídrica, daño en pasturas o ubicación fuera del páramo por el solo relato.\n\nAnálisis preliminar: niveles por validar con probabilidad, consecuencia y controles. Se distingue lo relatado de consecuencias potenciales; no se atribuyen daños o enfermedades no comprobados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Documento, contacto, correo y formalización de Jhon Albeiro Campos; no hay nombre comercial declarado.\n• Fecha de entrevista, alcance de autorización de grabación, nivel, monto y elegibilidad del impulso.\n• Predio La Guayacana, vereda Los Ríos: dirección, área, tenencia, coordenadas y ubicación frente a páramo o áreas protegidas.\n• Cinco personas familiares mencionadas: aclarar si incluyen al productor, nombres, roles, dedicación y organización.\n• Ocho novillos actuales: identificación, edades, razas, pesos, entradas, salidas y duración efectiva del levante.\n• Área de pastoreo, oferta forrajera, carga, condición de suelos, instalaciones y corrales actuales.\n• Silo: cifra inicial de 240 y cierre en unos 200 bultos para tres meses / ocho animales; confirmar cantidad, kg por bulto, composición, calidad y almacenamiento.\n• Sales: unos cuatro bultos/mes y 12 para tres meses; producto, peso, composición y pertinencia por validar técnicamente.\n• Concentrado, medicamentos y corrales: alcance diferenciado sin duplicar silo; productos, cantidades, medidas y presupuesto por definir.\n• Gasto conjunto estimado de $500.000/mes de sales y medicamentos: desglose y soportes; no duplicar por concepto.\n• Compra de animales menores de $2.000.000-$2.500.000 y venta de $4.000.000-$4.500.000/cabeza: fechas, pesos, cantidades, liquidación y demás costos.\n• Dos compradores de famas en Usme: nombres, requisitos, precio por kg si aplica, acuerdos, pago y calendario real.\n• Matadero/frigorífico, transportador, tarifas, responsable de cada etapa, pesaje de canal y entrega final.\n• Quebrada que atraviesa la finca y chorros: caudal, calidad, captación, continuidad, acceso del ganado y prácticas de cuidado.\n• Manejo de estiércol, empaques, productos veterinarios y otros residuos; no se informan rutas o aprovechamiento actual.\n• Precauciones de manejo bovino, protección, cargue, botiquín y ruta de atención; niega eventos recientes, sin evaluación de peligros.\n• Efectos reales del verano sobre precios, forraje o agua; no se relata daño climático específico.\n• WhatsApp disponible: confirmar contacto autorizado y uso comercial; registros, respaldo y pertinencia de QR por acordar."
+}

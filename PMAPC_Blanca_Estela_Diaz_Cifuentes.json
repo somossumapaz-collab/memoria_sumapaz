@@ -1,0 +1,1609 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "No informa nombre comercial ni nombre de finca. Unidad identificada por la productora y sus líneas de lácteos y gallinas criollas.",
+  "productora": "Blanca Estela Diaz Cifuentes",
+  "vereda": "Sumapaz - vereda y finca por confirmar",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "No informa nombre comercial ni nombre de finca. Unidad identificada por la productora y sus líneas de lácteos y gallinas criollas."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": "Ganadería lechera con elaboración de queso y mantequilla, y cría de gallinas criollas con producción de huevos. No se reporta venta independiente de leche."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Proyecto PMAPC Sumapaz como contexto; refiere ventas en la misma localidad. Vereda, finca, dirección, área, coordenadas, tenencia y titularidad por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": "Desea crecer hacia una microempresa y contar con ingreso para el sustento. Prioriza en su relato dotación avícola y también solicita mejorar moldes/prensado y aprender a registrar gastos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Elaborar queso y mantequilla y producir huevos de gallinas criollas, cuidando calidad, atención y precio para contribuir al sustento de la productora y atender al mercado local."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "Crecer y llegar a tener una microempresa o negocio que permita manejar un ingreso para sostenerse. Plazo, escala, forma de organización y meta económica por definir."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Calidad, buena atención, responsabilidad y cobro de precios que considere adecuados. Se organizan a partir de sus respuestas; no fueron enumerados como lista formal de valores."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Suministro de queso al cliente que recoge en la localidad y de huevos a personas de la comunidad. Consumidor final del queso y demanda de mantequilla por caracterizar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Elabora queso, lo empaca en bolsa plástica transparente amarrada y lo guarda en nevera hasta su recogida. Produce huevos con gallinas criollas y declara elaboración de mantequilla."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "Destaca calidad del producto, buena atención y un precio acorde con referencias de otras empresas. Son criterios expresados por ella, sin comparación técnica o encuesta aportadas."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "Relata uso de suero para mantequilla y perros; cantidades, separación de corrientes y condiciones por verificar. Reproduce gallinas con sus propios huevos, sin sistema industrial descrito."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": "Es su único trabajo y fuente de sustento referidos. Busca crecer hacia un negocio propio; no se identifica personal contratado o ingreso mensual medido."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": "Se propone documentar lotes, producción, conservación, limpieza, ventas y destinos del suero. No aporta registros, certificaciones o resultados de calidad e inocuidad."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• Líneas de queso, mantequilla y huevos criollos declaradas.\n• Cliente de queso con recogida cada ocho días y compradores locales de huevos.\n• Describe filtrado, limpieza/desinfección y conservación del queso en nevera.\n• Valora calidad, atención y precio adecuado; manifiesta interés en capacitación."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Definir comederos y bebederos acordes con el inventario avícola real.\n• Evaluar moldes y prensadora para el proceso y lote de queso.\n• Organizar gastos, precios, producción y ventas mediante capacitación aceptada.\n• Separar huevos para venta, consumo y reproducción, y caracterizar la mantequilla."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• No lleva contabilidad formal ni informa costos o precios numéricos.\n• Cantidad de gallinas y unidad de la respuesta “3-4” huevos/cubetas sin precisar.\n• Producción de queso disminuyó; inventario y ciclos del hato sin registro aportado.\n• Dotación avícola actual limitada según su valoración y prensado en madera por evaluar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• Variación de leche por ciclo de vacas y crecimiento de terneros según relato.\n• Dependencia del cliente de recogida de queso, sin contrato o demanda documentados.\n• Exposición potencial de manos a repetición y cambios de temperatura en las tareas.\n• Riesgos potenciales de manejo de agua, alimentos, cloro y suero sin parámetros verificados. No refiere afectación climática concreta actual: describe pasto fresco, poco, sin estar muy seco o encharcado. La limpieza relatada no acredita inocuidad ni descarta riesgos; no se atribuye enfermedad o lesión diagnosticada."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "La productora considera centrales la calidad, la atención y un precio adecuado. Requisitos de presentación, peso, conservación y recepción por consultar con los compradores."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": "Refiere un cliente que recoge queso cada ocho días y personas locales que compran huevos. No aporta encuesta, registro de recompra, quejas o comparación de precios."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": "Cliente actual de queso y comunidad para huevos. Canal de mantequilla y otros posibles compradores por identificar; no se presupone expansión comercial."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": "Se guía por precios de otras empresas de la zona y evita cobrar más de lo que considera adecuado. No informa valores, costo unitario, margen o forma de pago."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": "Tradición del campo, gallinas criollas y uso de subproductos relatados. No se acredita certificación, producción orgánica o beneficio ambiental cuantificado."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": "Menor queso por disminución de leche según su explicación. Comederos y bebederos pequeños o insuficientes para crecer; logística de huevos y mantequilla por aclarar."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": "No determinada. Faltan litros, inventarios, equipos, tiempos, alimentación y conservación; casi 100 libras anteriores no acreditan un máximo técnico."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": "Pasto poco pero fresco, sin daño climático concreto declarado. Agua de acueducto; recursos, demanda y requisitos por verificar."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": "Colador/trapo, estufa, cuchara plástica, “galera” de madera y nevera; dotación avícola actual pequeña o limitada según ella. Capacidades por inventariar."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": "No calculable sin máximo verificado y unidades comparables; no usar cuatro vacas como producción total o sumar quesos, libras y huevos."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": "Actualmente ordeña cuatro vacas. Atribuye disminución a terneros grandes y vacas que dejaron de dar leche; inventario total y ciclos por registrar."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": "Evaluar ciclos, agua, manejo, dotación, conservación y demanda antes de ampliar. La reproducción natural de aves no determina tasa de crecimiento o postura garantizada."
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Nombre y entrevista 18 de Impulsos 2026 según la solicitud. La entrevistadora informa que es beneficiaria, sin monto o entrega acreditados. Se distinguen hechos y propuestas. La cantidad actual de queso es semanal; no se toma la cifra sugerida en la pregunta diaria como respuesta. Identificación, ubicación precisa, precios y unidad de huevos quedan por confirmar.\n\nNecesidades declaradas: Comederos y bebederos para gallinas, pues los actuales son pocos, pequeños o no adecuados según su valoración. También requiere moldes y prensadora para queso; relata prensado en una “galera” de madera. Agradece la opción de capacitación en gastos y precios. Cantidades, capacidades, especificaciones y orden final de inversión por validar.\n\nLa aspiración de microempresa no acredita formalización o salario establecido. El trabajo actual es individual; la disposición a colaborar no se registra como alianza o empleo ya acordados.\n\nLa percepción de calidad y la compra habitual no validan vida útil, inocuidad o rentabilidad. El mercado de mantequilla requiere caracterización específica; no se supone que comparte comprador o precio con el queso.\n\nSe registra el proceso relatado, sin recomendar dosis de cloro, receta, tratamiento térmico o dieta animal. “Licuado” no se reemplaza por cuajo sin confirmación; la conservación en nevera no demuestra vida útil o inocuidad.\n\nP/C = por confirmar. X = condición relatada, sin nivel de exposición evaluado. Menciona repetición de manos y contacto con caliente/frío al elaborar queso; no declara lesión o diagnóstico. Accidentes, EPP y controles específicos sin detalle.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nLa capacitación en gastos y precios fue ofrecida y agradecida, sin evidencia de ejecución. Comparar precios requiere igual unidad, calidad y condiciones; no se calcula rentabilidad sin valores monetarios completos.\n\nCálculo orientativo: 30 libras/semana × 4 semanas = 120 libras producidas bajo continuidad. Cuatro semanas no equivalen a todos los meses. No se asignan 30 huevos a una cubeta ni se cuentan huevos de consumo/cría como ventas.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nLa recogida del queso no se extiende automáticamente a huevos y mantequilla. No se atribuyen vehículo propio, transporte refrigerado, costo cero de entrega o conservación segura por ocho días.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nNo se acredita QR, etiqueta, plataforma o contabilidad formal. Verificar herramientas y facilitar registros sencillos antes de digitalizar; separar productos y evitar doble conteo entre leche, queso, mantequilla y suero.\n\nMenciona primero necesidades para gallinas y luego para queso, sin asignar presupuesto o número de bienes. No se añaden nidos, incubadoras, vacas, nevera o equipos de mantequilla como compras solicitadas.\n\nAño y periodos por confirmar. Las 120 libras de cuatro semanas son un escenario de producción, no ventas reales. No se calculan ingresos sin precios o con huevos de unidad ambigua, consumo y cría sin separar.\n\nNo se calculan huellas con cuatro vacas en ordeño, un número desconocido de gallinas o volúmenes supuestos. Separar recursos y subproductos evita duplicar impactos entre queso, mantequilla, huevos y destinos del suero.\n\nNo se valida técnicamente extracción de mantequilla, dieta para perros, compostaje o vertimientos. La práctica relatada requiere aclarar corrientes, cantidades, condiciones y destinos reales.\n\nNo se asigna calificación integral por calidad percibida, limpieza relatada o falta de queja climática. Agua, lácteos, aves, recursos y residuos necesitan verificación.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nConclusión: capacidad de adaptación no determinada. No se infieren sequía, inundación, pérdidas climáticas, riego o tanques solicitados. La ausencia de daño relatado no acredita riesgo climático cero.\n\nAnálisis preliminar: niveles por validar con probabilidad, consecuencia y controles. Se distinguen hechos relatados de efectos potenciales; no se atribuyen diagnósticos, inocuidad o pérdidas monetarias no comprobados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Nombre: Blanca Estela Diaz Cifuentes según solicitud y archivo. Cédula, teléfono, correo, formalización y demás datos de identificación no informados.\n• Vereda, finca, dirección, área, coordenadas y tenencia. Sumapaz corresponde al contexto del proyecto; no se atribuye una vereda específica.\n• Fecha de entrevista e inicio: refiere que no alcanza dos años de actividad. Beneficio informado por la entrevistadora; nivel, monto, alcance y entrega por confirmar.\n• Trabajo individual y único empleo referido; roles y eventual colaboración futura por acordar, sin personal contratado acreditado.\n• Cuatro vacas en ordeño actuales: inventario total, litros, frecuencia, método, ciclos y explicación de la disminución de leche por verificar.\n• Queso actual de aproximadamente 30 libras semanales, siete quesos de siete días y recogida cada ocho días: peso por pieza, días y cantidad vendida por registrar.\n• Referencia anterior de casi 100 libras: periodo exacto, duración y pesajes. No se toma como máximo técnico ni producción actual.\n• Tipo de queso, ingrediente transcrito como “licuado”, secuencia, temperaturas, tiempos, desuerado y rendimiento; sin receta técnica validada.\n• Colador, trapo, cuchara plástica, estufa y “galera” de madera: inventario, material, estado, prensado y capacidad.\n• Agua caliente y cloro: producto, concentración, procedimiento y aguas de lavado. No se valida la expresión “un poquito” como dosificación.\n• Bolsa transparente amarrada y nevera: capacidad, temperaturas, fechas, rotación, vida útil y condiciones de recogida.\n• Mantequilla del suero final salado según relato: aclarar corrientes, proceso, volumen, presentación, conservación, comprador y precio.\n• Gallinas criollas, pollitos y reproducción natural: inventario por etapa y huevos destinados a cría; no se acredita incubación industrial.\n• Huevos: respuesta “3-4” en contexto semanal de cubetas con unidad poco clara. Medir recolección, consumo, cría y venta sin convertir a 90 o 120 huevos.\n• Comederos y bebederos: dotación actual pequeña o limitada según ella, llanta/bebedero referido; número, capacidad y especificaciones requeridas.\n• Moldes y prensadora: cantidades, material, medidas y capacidad. Orden final de atención y presupuesto por validar.\n• Compradores de queso y huevos, canal de mantequilla, demanda, precios de referencia, costos, pagos y logística de cada línea.\n• Capacitación en gastos y precios: alternativa ofrecida y agradecida; programación, contenidos y ejecución pendientes.\n• Acueducto: prestador, calidad, continuidad y consumos. Chorritos cercanos: uso por gallinas solo supuesto, no observado; verificar entorno y manejo.\n• Suero a perros, excretas, envases, bolsas, aguas de lavado y merma: cantidades, condiciones y rutas. Evaluar repetición de manos y contacto caliente/frío sin diagnóstico inferido."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "No informa nombre comercial ni nombre de finca. Unidad identificada por la productora y sus líneas de lácteos y gallinas criollas.",
+    "tipo_actividad": "Ganadería lechera con elaboración de queso y mantequilla, y cría de gallinas criollas con producción de huevos. No se reporta venta independiente de leche.",
+    "ubicacion": "Proyecto PMAPC Sumapaz como contexto; refiere ventas en la misma localidad. Vereda, finca, dirección, área, coordenadas, tenencia y titularidad por confirmar.",
+    "coordenadas": "",
+    "producto_principal": "",
+    "estado_actual": "Desea crecer hacia una microempresa y contar con ingreso para el sustento. Prioriza en su relato dotación avícola y también solicita mejorar moldes/prensado y aprender a registrar gastos.",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Elaborar queso y mantequilla y producir huevos de gallinas criollas, cuidando calidad, atención y precio para contribuir al sustento de la productora y atender al mercado local.",
+    "vision": "Crecer y llegar a tener una microempresa o negocio que permita manejar un ingreso para sostenerse. Plazo, escala, forma de organización y meta económica por definir.",
+    "valores": "Calidad, buena atención, responsabilidad y cobro de precios que considere adecuados. Se organizan a partir de sus respuestas; no fueron enumerados como lista formal de valores."
+  },
+  "f03": {
+    "problema": "Suministro de queso al cliente que recoge en la localidad y de huevos a personas de la comunidad. Consumidor final del queso y demanda de mantequilla por caracterizar.",
+    "solucion": "Elabora queso, lo empaca en bolsa plástica transparente amarrada y lo guarda en nevera hasta su recogida. Produce huevos con gallinas criollas y declara elaboración de mantequilla.",
+    "diferencial": "Destaca calidad del producto, buena atención y un precio acorde con referencias de otras empresas. Son criterios expresados por ella, sin comparación técnica o encuesta aportadas.",
+    "valor_ambiental": "Relata uso de suero para mantequilla y perros; cantidades, separación de corrientes y condiciones por verificar. Reproduce gallinas con sus propios huevos, sin sistema industrial descrito.",
+    "valor_social": "Es su único trabajo y fuente de sustento referidos. Busca crecer hacia un negocio propio; no se identifica personal contratado o ingreso mensual medido.",
+    "demostracion": "Se propone documentar lotes, producción, conservación, limpieza, ventas y destinos del suero. No aporta registros, certificaciones o resultados de calidad e inocuidad."
+  },
+  "f04": {
+    "fortalezas": "• Líneas de queso, mantequilla y huevos criollos declaradas.\n• Cliente de queso con recogida cada ocho días y compradores locales de huevos.\n• Describe filtrado, limpieza/desinfección y conservación del queso en nevera.\n• Valora calidad, atención y precio adecuado; manifiesta interés en capacitación.",
+    "oportunidades": "• Definir comederos y bebederos acordes con el inventario avícola real.\n• Evaluar moldes y prensadora para el proceso y lote de queso.\n• Organizar gastos, precios, producción y ventas mediante capacitación aceptada.\n• Separar huevos para venta, consumo y reproducción, y caracterizar la mantequilla.",
+    "debilidades": "• No lleva contabilidad formal ni informa costos o precios numéricos.\n• Cantidad de gallinas y unidad de la respuesta “3-4” huevos/cubetas sin precisar.\n• Producción de queso disminuyó; inventario y ciclos del hato sin registro aportado.\n• Dotación avícola actual limitada según su valoración y prensado en madera por evaluar.",
+    "amenazas": "• Variación de leche por ciclo de vacas y crecimiento de terneros según relato.\n• Dependencia del cliente de recogida de queso, sin contrato o demanda documentados.\n• Exposición potencial de manos a repetición y cambios de temperatura en las tareas.\n• Riesgos potenciales de manejo de agua, alimentos, cloro y suero sin parámetros verificados. No refiere afectación climática concreta actual: describe pasto fresco, poco, sin estar muy seco o encharcado. La limpieza relatada no acredita inocuidad ni descarta riesgos; no se atribuye enfermedad o lesión diagnosticada."
+  },
+  "f05": [
+    {
+      "actor": "Cliente de queso",
+      "perfil": "Un cliente que recoge queso de la localidad; nombre y pedido sin detalle.",
+      "ubicacion": "Localidad referida; destino final por confirmar.",
+      "necesidad": "Queso; uso o reventa por precisar.",
+      "frecuencia": "Recogida cada ocho días.",
+      "criterio": "Calidad y precio según la productora.",
+      "canal": "Recogida relatada; punto exacto por confirmar."
+    },
+    {
+      "actor": "Compradores de huevos",
+      "perfil": "Personas de la misma localidad; número y cantidades sin registro.",
+      "ubicacion": "Comunidad local.",
+      "necesidad": "Huevos de gallinas criollas.",
+      "frecuencia": "No informada por cliente.",
+      "criterio": "Calidad, atención y precio según ella.",
+      "canal": "Venta local; entrega sin respuesta clara."
+    },
+    {
+      "actor": "Comprador de mantequilla",
+      "perfil": "No identifica cliente o canal específico.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Por consultar.",
+      "frecuencia": "No informada.",
+      "criterio": "Por confirmar.",
+      "canal": "Producto declarado, comercialización por aclarar."
+    },
+    {
+      "actor": "Consumidor final del queso",
+      "perfil": "No se caracteriza por separado del cliente que recoge.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Consumo de queso.",
+      "frecuencia": "No medida.",
+      "criterio": "No consultado directamente.",
+      "canal": "Relación con comprador por aclarar."
+    },
+    {
+      "actor": "Comprador institucional",
+      "perfil": "No se reportan contratos de entidades.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Por identificar.",
+      "frecuencia": "Por confirmar.",
+      "criterio": "Requisitos por verificar si se gestiona.",
+      "canal": "No documentado."
+    },
+    {
+      "actor": "Consumo del hogar",
+      "perfil": "Reserva huevos para consumo propio; cantidad sin medir.",
+      "ubicacion": "Hogar.",
+      "necesidad": "Alimentación propia.",
+      "frecuencia": "Sin registro.",
+      "criterio": "Decisión de consumo.",
+      "canal": "No se cuenta como venta; separar huevos para cría."
+    }
+  ],
+  "f06": {
+    "necesidad": "La productora considera centrales la calidad, la atención y un precio adecuado. Requisitos de presentación, peso, conservación y recepción por consultar con los compradores.",
+    "como_sabe": "Refiere un cliente que recoge queso cada ocho días y personas locales que compran huevos. No aporta encuesta, registro de recompra, quejas o comparación de precios.",
+    "a_quien_afecta": "Cliente actual de queso y comunidad para huevos. Canal de mantequilla y otros posibles compradores por identificar; no se presupone expansión comercial.",
+    "evidencia": "Se guía por precios de otras empresas de la zona y evita cobrar más de lo que considera adecuado. No informa valores, costo unitario, margen o forma de pago.",
+    "oportunidad_organicos": "Tradición del campo, gallinas criollas y uso de subproductos relatados. No se acredita certificación, producción orgánica o beneficio ambiental cuantificado.",
+    "cambio": "",
+    "dificultad": "Menor queso por disminución de leche según su explicación. Comederos y bebederos pequeños o insuficientes para crecer; logística de huevos y mantequilla por aclarar."
+  },
+  "f07": [
+    {
+      "actor": "Productora",
+      "aporta": "Trabajo y manejo de la unidad.",
+      "recibe": "Sustento; ingreso no medido.",
+      "trabajo": "Trabaja sola actualmente.",
+      "ambiental": "Manejo de recursos por caracterizar.",
+      "accion": "Organizar tareas, registros y necesidades."
+    },
+    {
+      "actor": "Cliente de queso",
+      "aporta": "Compra y recogida referidas.",
+      "recibe": "Queso en bolsa.",
+      "trabajo": "Cada ocho días, según relato.",
+      "ambiental": "Condiciones de traslado y empaque por verificar.",
+      "accion": "Documentar peso, precio, pago y recepción."
+    },
+    {
+      "actor": "Comunidad",
+      "aporta": "Demanda y relación comercial.",
+      "recibe": "Huevos criollos.",
+      "trabajo": "Cantidades y frecuencia por registrar.",
+      "ambiental": "Empaques y entrega por conocer.",
+      "accion": "Consultar demanda y presentación."
+    },
+    {
+      "actor": "Persona emprendedora",
+      "aporta": "Trabajo y compromiso por acordar.",
+      "recibe": "Condiciones futuras por definir.",
+      "trabajo": "La productora expresa disposición; sin aliado identificado.",
+      "ambiental": "Por evaluar.",
+      "accion": "Acordar roles solo si se concreta."
+    },
+    {
+      "actor": "Otras empresas",
+      "aporta": "Información de mercado que consulta informalmente.",
+      "recibe": "No se informa intercambio.",
+      "trabajo": "Sin alianza acreditada.",
+      "ambiental": "Sin aporte ambiental declarado.",
+      "accion": "Registrar referencias comparables de precio."
+    },
+    {
+      "actor": "Equipo PMAPC",
+      "aporta": "Alternativas de dotación y capacitación.",
+      "recibe": "Información de la unidad.",
+      "trabajo": "Comunica beneficio; sin entrega acreditada.",
+      "ambiental": "Evaluar agua, proceso y residuos.",
+      "accion": "Definir bienes y capacitación pertinente."
+    },
+    {
+      "actor": "Proveedores",
+      "aporta": "Comederos, bebederos, moldes y prensa por definir.",
+      "recibe": "Pago o acuerdo por establecer.",
+      "trabajo": "Sin cotizaciones aportadas.",
+      "ambiental": "Materiales, limpieza y mantenimiento.",
+      "accion": "Cotizar según inventario y proceso."
+    },
+    {
+      "actor": "Apoyo técnico / acueducto",
+      "aporta": "Evaluación de recursos y condiciones.",
+      "recibe": "Condiciones por acordar.",
+      "trabajo": "Agua de acueducto referida; sin prestador identificado.",
+      "ambiental": "Caracterizar suministro y manejo.",
+      "accion": "Validar acompañamiento y datos del servicio."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "Cliente que recoge.\nPersonas de la comunidad.",
+    "resultado_ventas": "Recogida cada ocho días relatada.\nCompras locales referidas.",
+    "motivacion_ventas": "Calidad según percepción de la productora.\nCalidad y atención según ella.",
+    "evidencia_ventas": "Entrevista; sin pedidos o recibos anexos.\nSin cantidades o frecuencia por cliente.",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Seguimiento informal\nReferencia de precios\nValidación propuesta",
+    "quien_otro": "Relación con compradores.\nOtras empresas de la zona.\nCompradores de cada producto.",
+    "resultado_otro": "Identifica calidad y atención para que vuelvan.\nSe guía por sus precios.\nRegistrar demanda, peso, precio, recepción y opinión.",
+    "motivacion_otro": "Criterios expresados por la productora.\nCobro que considere adecuado.\nPor consultar.",
+    "evidencia_otro": "Sin encuesta o registro de satisfacción.\nNo identifica empresas o valores.\nFicha por generar."
+  },
+  "f09": [
+    {
+      "producto": "Leche bovina",
+      "descripcion": "Cuatro vacas en ordeño actuales. Litros y frecuencia no informados; método de ordeño no especificado.",
+      "unidad": "Litros por medir.",
+      "insumos": "Hato y alimentación por caracterizar.",
+      "almacenamiento": "Filtra para proceso de queso; tiempos por registrar.",
+      "presentacion": "Transformación propia; venta separada no reportada.",
+      "diferencial": "Base láctea de la unidad."
+    },
+    {
+      "producto": "Queso",
+      "descripcion": "Aproximadamente 30 libras semanales actuales. Tipo, composición y rendimiento por confirmar.",
+      "unidad": "Libra según relato; peso por pieza por registrar.",
+      "insumos": "Leche y adición transcrita como “licuado”, por aclarar.",
+      "almacenamiento": "Relata prensado y al día siguiente empaque y nevera. Sin temperaturas o vida útil validadas.",
+      "presentacion": "Bolsa plástica transparente amarrada.",
+      "diferencial": "Calidad percibida y recogida cada ocho días."
+    },
+    {
+      "producto": "Mantequilla",
+      "descripcion": "Dice obtenerla del suero salado final del apriete del queso; proceso exacto por aclarar.",
+      "unidad": "Cantidad y unidad sin dato.",
+      "insumos": "Corriente que denomina suero salado.",
+      "almacenamiento": "Separación, proceso, conservación y destino no detallados.",
+      "presentacion": "No informada.",
+      "diferencial": "Producto declarado; sin ficha o evaluación aportadas."
+    },
+    {
+      "producto": "Huevos criollos",
+      "descripcion": "Gallinas criollas con reproducción mediante sus huevos. Cantidad de aves sin aproximación clara.",
+      "unidad": "Respuesta “3-4” en contexto de cubetas semanales; unidad por confirmar.",
+      "insumos": "Manejo y alimentación no descritos.",
+      "almacenamiento": "Reserva huevos para consumo y cría; almacenamiento por verificar.",
+      "presentacion": "Presentación de venta no confirmada.",
+      "diferencial": "Producción criolla según relato; sin certificación."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Obtención / filtrado",
+      "unidades": "Leche de cuatro vacas en ordeño; litros por medir.",
+      "actividad": "1. Obtiene leche y la cuela con colador y trapito para retener partículas. Método de ordeño y parámetros no informados.",
+      "tiempo": "Frecuencia y tiempo por confirmar."
+    },
+    {
+      "bien": "Cuajada / desuerado",
+      "unidades": "Base de 30 libras semanales de queso, por registrar.",
+      "actividad": "2. Añade lo transcrito como “licuado”, calienta sobre estufa y, cuando corta, parte con cuchara plástica y retira suero. Adición, orden y parámetros por aclarar.",
+      "tiempo": "Sin tiempos o temperaturas."
+    },
+    {
+      "bien": "Molde / prensado",
+      "unidades": "Lote y peso por pieza sin dato.",
+      "actividad": "3. Relata uso de molde/trapo y prensado en “galera” de madera. Lava con agua caliente y algo de cloro y desinfecta superficie diariamente, según dice; sin parámetros validados.",
+      "tiempo": "Prensado hasta el día siguiente según relato."
+    },
+    {
+      "bien": "Empaque / frío / venta",
+      "unidades": "Habla de siete quesos de siete días; peso variable por verificar.",
+      "actividad": "4. Al día siguiente desmolda según se entiende del relato, empaca en bolsa transparente amarrada y guarda en nevera para recogida por cliente.",
+      "tiempo": "Recogida cada ocho días."
+    },
+    {
+      "bien": "Mantequilla / suero",
+      "unidades": "Sin volumen informado.",
+      "actividad": "5. Dice sacar mantequilla del suero salado final y destinar suero a perros. Separación de corrientes, transformación y condiciones por precisar.",
+      "tiempo": "Sin dato."
+    },
+    {
+      "bien": "Gallinas / huevos",
+      "unidades": "Inventario y unidad “3-4” semanales por aclarar.",
+      "actividad": "6. Cuida gallinas criollas, reproduce con huevos, reserva parte para consumo y vende localmente. Bebedero en llanta referido; comederos y bebederos actuales limitados.",
+      "tiempo": "Manejo habitual; tiempos sin registro."
+    },
+    {
+      "bien": "Registros propuestos",
+      "unidades": "Separar cada línea y destino.",
+      "actividad": "7. Registrar leche, queso, mantequilla, huevos, consumo, cría, ventas y residuos. Agradece propuesta de capacitación en gastos.",
+      "tiempo": "Propuesta por validar."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Leche / alimentación bovina",
+      "cantidad": "Cuatro vacas en ordeño; litros, dieta y cantidades sin dato.",
+      "frecuencia": "Según manejo; por precisar.",
+      "proveedor": "Unidad productiva; proveedores sin dato.",
+      "toxicidad": "Según insumo.",
+      "impacto": "Consumo de recursos y envases.",
+      "manejo": "Caracterizar entradas y manejo."
+    },
+    {
+      "insumo": "Adición para cuajada",
+      "cantidad": "Transcrita como “licuado”; producto y cantidad por confirmar.",
+      "frecuencia": "Por elaboración.",
+      "proveedor": "Por identificar.",
+      "toxicidad": "Ficha por verificar.",
+      "impacto": "Envases y efluentes por evaluar.",
+      "manejo": "Identificar producto antes de especificar."
+    },
+    {
+      "insumo": "Agua",
+      "cantidad": "Acueducto para queso y gallinas, según relato.",
+      "frecuencia": "Continuidad sin detalle.",
+      "proveedor": "Prestador no identificado.",
+      "toxicidad": "Calidad sin soporte.",
+      "impacto": "Consumo y aguas de limpieza.",
+      "manejo": "Medir y verificar suministro y usos."
+    },
+    {
+      "insumo": "Cloro / limpieza",
+      "cantidad": "Dice “un poquito”; producto y concentración sin dato.",
+      "frecuencia": "Lava/desinfecta superficie a diario.",
+      "proveedor": "No informado.",
+      "toxicidad": "Según producto y ficha.",
+      "impacto": "Exposición y efluentes potenciales.",
+      "manejo": "Verificar procedimiento con apoyo competente."
+    },
+    {
+      "insumo": "Trapo / molde / bolsa",
+      "cantidad": "Material y cantidad por inventariar; madera y bolsa transparente referidas.",
+      "frecuencia": "Por elaboración y empaque.",
+      "proveedor": "Sin proveedor identificado.",
+      "toxicidad": "Según material y uso.",
+      "impacto": "Limpieza y residuos.",
+      "manejo": "Caracterizar aptitud, estado y ruta."
+    },
+    {
+      "insumo": "Comederos / bebederos",
+      "cantidad": "Sin número, capacidad o inventario avícola.",
+      "frecuencia": "Dotación por evaluar.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según material.",
+      "impacto": "Agua, alimento y limpieza.",
+      "manejo": "Definir cantidad según aves y manejo."
+    },
+    {
+      "insumo": "Moldes / prensadora",
+      "cantidad": "Sin cantidad, material, medidas o capacidad.",
+      "frecuencia": "Inversión por evaluar.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según equipo.",
+      "impacto": "Materiales, limpieza y mantenimiento.",
+      "manejo": "Definir ficha según lote y proceso."
+    },
+    {
+      "insumo": "Gallinas / energía / otros",
+      "cantidad": "Alimento avícola, combustible y energía no detallados.",
+      "frecuencia": "Por confirmar.",
+      "proveedor": "Por identificar.",
+      "toxicidad": "Según recurso.",
+      "impacto": "Consumos y residuos por caracterizar.",
+      "manejo": "Inventariar prácticas y cantidades."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "",
+    "produccion_maxima": "No determinada. Faltan litros, inventarios, equipos, tiempos, alimentación y conservación; casi 100 libras anteriores no acreditan un máximo técnico.",
+    "area": "",
+    "limitantes_prod": "",
+    "limitantes_amb": "Pasto poco pero fresco, sin daño climático concreto declarado. Agua de acueducto; recursos, demanda y requisitos por verificar.",
+    "capacidad_instalada": "Colador/trapo, estufa, cuchara plástica, “galera” de madera y nevera; dotación avícola actual pequeña o limitada según ella. Capacidades por inventariar.",
+    "capacidad_utilizada": "No calculable sin máximo verificado y unidades comparables; no usar cuatro vacas como producción total o sumar quesos, libras y huevos.",
+    "misma_cantidad": "Actualmente ordeña cuatro vacas. Atribuye disminución a terneros grandes y vacas que dejaron de dar leche; inventario total y ciclos por registrar.",
+    "alcanza_demanda": "",
+    "necesidad_sostenible": "Evaluar ciclos, agua, manejo, dotación, conservación y demanda antes de ampliar. La reproducción natural de aves no determina tasa de crecimiento o postura garantizada."
+  },
+  "f12a": {
+    "estado_agua": "Acueducto para queso y gallinas.",
+    "limite_agua": "Calidad, continuidad, volumen y prestador sin dato.",
+    "efecto_agua": "No determinado.",
+    "accion_agua": "Verificar suministro y medir usos.",
+    "estado_fuentes": "",
+    "limite_fuentes": "",
+    "efecto_fuentes": "",
+    "accion_fuentes": "",
+    "estado_suelo": "Dice que hay poco pasto, fresco.",
+    "limite_suelo": "Área, oferta y condición sin diagnóstico.",
+    "efecto_suelo": "Sin medición.",
+    "accion_suelo": "Caracterizar recursos y manejo.",
+    "estado_pendiente": "",
+    "limite_pendiente": "",
+    "efecto_pendiente": "",
+    "accion_pendiente": "",
+    "estado_clima": "",
+    "limite_clima": "",
+    "efecto_clima": "",
+    "accion_clima": "",
+    "estado_bio": "Ubicación precisa no informada.",
+    "limite_bio": "Área, tenencia y entorno por verificar.",
+    "efecto_bio": "No determinado.",
+    "accion_bio": "Validar datos del sitio.",
+    "estado_insumos": "",
+    "limite_insumos": "",
+    "efecto_insumos": "",
+    "accion_insumos": "",
+    "estado_residuos": "Suero para mantequilla y perros, según relato.",
+    "limite_residuos": "Corrientes, volúmenes y manejo incompletos.",
+    "efecto_residuos": "No cuantificado.",
+    "accion_residuos": "Caracterizar productos y destinos."
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Manejo bovino y avícola sin evaluación específica.",
+      "mejora": "Caracterizar exposición y tareas."
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Leche, queso, huevos y suero; limpieza relatada sin parámetros.",
+      "mejora": "Evaluar higiene y manejo."
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No se describen eventos o exposición.",
+      "mejora": "Reconocer entorno y controles."
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Bovinos, gallinas y perros mencionados.",
+      "mejora": "Revisar interacción y protección pertinente."
+    },
+    "temperatura": {
+      "si": true,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Manos entre caliente y frío según relato.",
+      "mejora": "Evaluar tarea, contacto y apoyos."
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No se caracteriza jornada o exposición.",
+      "mejora": "Observar tareas y entorno."
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No se identifica fuente.",
+      "mejora": "Verificar aplicabilidad."
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Alimentos e insumos sin detalle de manejo.",
+      "mejora": "Identificar exposición real."
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Usa estufa; combustible y ventilación sin dato.",
+      "mejora": "Verificar fuente y condiciones."
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Ordeño, elaboración y labores avícolas sin evaluación.",
+      "mejora": "Observar tareas y puesto."
+    },
+    "movimientos": {
+      "si": true,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Identifica repetición de manos en la elaboración.",
+      "mejora": "Evaluar frecuencia, esfuerzo y apoyos."
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Pesos y método de manipulación sin dato.",
+      "mejora": "Caracterizar carga y recorrido."
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No describe superficies o eventos.",
+      "mejora": "Revisar accesos y recorridos."
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Nevera referida; conexión y mantenimiento sin dato.",
+      "mejora": "Verificar instalación y condición."
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Cliente recoge queso; entrega de otros productos por aclarar.",
+      "mejora": "Precisar movimientos y responsabilidades."
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Productora / apoyo competente.",
+      "frec": "Inicial y cambios.",
+      "evidencia": "Lista de tareas."
+    },
+    "2": {
+      "resp": "Productora / apoyo competente.",
+      "frec": "Por tarea y revisión.",
+      "evidencia": "Evaluación de tarea."
+    },
+    "3": {
+      "resp": "Productora / técnico.",
+      "frec": "Antes de ajuste y por revisión.",
+      "evidencia": "Ficha y acuerdos."
+    },
+    "4": {
+      "resp": "Productora / apoyo competente.",
+      "frec": "Antes de uso o cambio.",
+      "evidencia": "Fichas y procedimiento revisado."
+    },
+    "5": {
+      "resp": "Productora / apoyo competente.",
+      "frec": "Cada labor.",
+      "evidencia": "Prácticas y registro."
+    },
+    "6": {
+      "resp": "Productora / técnico / proveedor.",
+      "frec": "Antes de uso o instalación.",
+      "evidencia": "Inventario y lista."
+    },
+    "7": {
+      "resp": "Productora / apoyo.",
+      "frec": "Inicial y por evento.",
+      "evidencia": "Ruta, lista y registros."
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "P/C",
+      "detalles": "No informa participación específica.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "1": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "2": {
+      "aplica": "P/C",
+      "detalles": "No se reporta uso comercial.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "3": {
+      "aplica": "P/C",
+      "detalles": "Medio de pedidos no informado.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "4": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "5": {
+      "aplica": "P/C",
+      "detalles": "No se reportan contratos con entidades.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "6": {
+      "aplica": "P/C",
+      "detalles": "Dispuesta a colaborar, sin organización o canal colectivo acreditados.",
+      "frec": "No definida.",
+      "resp": "Por acordar si se concreta."
+    },
+    "7": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f14": [
+    {
+      "producto": "Queso / libra o pieza",
+      "costo": "Por calcular.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Consulta otras empresas; sin valores.",
+      "logistica": "Por confirmar.",
+      "precio": "No informa cifra.",
+      "justificacion": "Se guía por precios de referencia y evita cobrar más de lo que considera adecuado; falta costeo."
+    },
+    {
+      "producto": "Huevos / unidad de venta",
+      "costo": "Sin unidad y costo confirmados.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Sin valores comparables.",
+      "logistica": "Por confirmar.",
+      "precio": "Por confirmar.",
+      "justificacion": "Aclarar presentación y separar venta, autoconsumo y cría antes de fijar precio."
+    },
+    {
+      "producto": "Mantequilla",
+      "costo": "Sin volumen o costo por presentación.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "No informado.",
+      "logistica": "Por confirmar.",
+      "precio": "Por confirmar.",
+      "justificacion": "Caracterizar producto, proceso y venta; no asignar precio del queso o ingreso ficticio al suero."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Queso actual",
+      "cantidad": "Producción aproximada: 30 libras semanales. Venta mensual no determinada sin registros.",
+      "precio": "No informado.",
+      "ingresos": "No determinados.",
+      "pago": "Por confirmar.",
+      "cliente": "Un cliente recoge cada ocho días."
+    },
+    {
+      "producto": "Escenario de queso",
+      "cantidad": "120 libras en cuatro semanas solo si sostiene 30 por semana. Es producción condicional, no venta mensual real.",
+      "precio": "Por confirmar.",
+      "ingresos": "No se calcula sin precio y ventas.",
+      "pago": "Por confirmar.",
+      "cliente": "Demanda y peso por recogida por verificar."
+    },
+    {
+      "producto": "Referencia anterior",
+      "cantidad": "Casi 100 libras cuando producía más; periodo y duración por verificar. No se suma a la producción actual.",
+      "precio": "No informado.",
+      "ingresos": "No determinados.",
+      "pago": "Por confirmar.",
+      "cliente": "Misma línea de queso."
+    },
+    {
+      "producto": "Huevos criollos",
+      "cantidad": "Respuesta “3-4” en contexto semanal; unidad por confirmar. Consumo y cría sin cantidades.",
+      "precio": "No informado.",
+      "ingresos": "No determinados.",
+      "pago": "Por confirmar.",
+      "cliente": "Comunidad local."
+    },
+    {
+      "producto": "Mantequilla",
+      "cantidad": "Volumen, frecuencia y presentación no informados.",
+      "precio": "No informado.",
+      "ingresos": "No determinados.",
+      "pago": "Por confirmar.",
+      "cliente": "Comprador y canal por aclarar."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Acordar peso, calidad esperada, recogida, precio y pago; registrar novedades.",
+      "med": "Contacto directo y soporte.",
+      "frec": "Cada recogida.",
+      "resp": "Productora / cliente."
+    },
+    "1": {
+      "est": "Consultar cantidad y presentación; organizar disponibilidad tras consumo y cría.",
+      "med": "Contacto local por precisar.",
+      "frec": "Cada venta.",
+      "resp": "Productora."
+    },
+    "2": {
+      "est": "Identificar demanda, presentación y condiciones antes de comprometer volumen.",
+      "med": "Contacto por gestionar.",
+      "frec": "Según gestión.",
+      "resp": "Productora / apoyo."
+    },
+    "3": {
+      "est": "Registrar lote, fecha y novedad; conservar buena atención para seguimiento.",
+      "med": "Conversación y planilla.",
+      "frec": "Cuando se presente.",
+      "resp": "Productora."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Queso",
+      "canal": "Un cliente recoge en la localidad.",
+      "tiempo": "No informado.",
+      "transporte": "Medio y responsable del recorrido por confirmar.",
+      "condicion": "Bolsa transparente amarrada y nevera según relato; verificar tiempos y recepción.",
+      "capacidad": "30 libras semanales actuales; carga por salida sin dato.",
+      "costo": "Por confirmar.",
+      "resp": "Productora / cliente."
+    },
+    {
+      "prod": "Huevos",
+      "canal": "Venta a personas de la comunidad.",
+      "tiempo": "Por acordar.",
+      "transporte": "Pregunta general de entrega sin respuesta clara.",
+      "condicion": "Revisar recolección, selección, almacenamiento y presentación.",
+      "capacidad": "Unidad y cantidad vendida por confirmar.",
+      "costo": "Por confirmar.",
+      "resp": "Productora / comprador."
+    },
+    {
+      "prod": "Mantequilla",
+      "canal": "Canal y entrega no detallados.",
+      "tiempo": "Por definir.",
+      "transporte": "No informado.",
+      "condicion": "Caracterizar proceso, conservación y presentación.",
+      "capacidad": "Sin volumen informado.",
+      "costo": "Por confirmar.",
+      "resp": "Productora; otros por precisar."
+    },
+    {
+      "prod": "Dotación / insumos",
+      "canal": "Recepción de compras por definir.",
+      "tiempo": "Por acordar.",
+      "transporte": "Medio y entrega por cotizar.",
+      "condicion": "Ajustar a fichas y condiciones del predio.",
+      "capacidad": "Sin cantidades aprobadas.",
+      "costo": "Por cotizar.",
+      "resp": "Productora / proveedor."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Productora.",
+      "med": "Ficha; QR opcional por validar.",
+      "frec": "Inicial y cambios.",
+      "evi": "Ficha validada."
+    },
+    "1": {
+      "resp": "Productora / apoyo por acordar.",
+      "med": "Planilla sencilla.",
+      "frec": "Por ordeño y movimiento.",
+      "evi": "Registro."
+    },
+    "2": {
+      "resp": "Productora / apoyo competente.",
+      "med": "Ficha por lote.",
+      "frec": "Cada elaboración.",
+      "evi": "Planilla y soportes."
+    },
+    "3": {
+      "resp": "Productora.",
+      "med": "Registro separado de huevos.",
+      "frec": "Diario y por destino.",
+      "evi": "Planilla."
+    },
+    "4": {
+      "resp": "Productora / apoyo.",
+      "med": "Archivo por operación.",
+      "frec": "Cada venta / periodo.",
+      "evi": "Recibo / registro."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Solicita mejorar dotación para gallinas; actuales pequeños o limitados según ella.",
+      "valunit": "Por cotizar.",
+      "cant": "Sin inventario de aves, número o capacidad.",
+      "total": "No determinado.",
+      "req": "Definir tipo, material, acceso, limpieza y uso según manejo real.",
+      "fuente": "Impulso por evaluar; monto no informado."
+    },
+    {
+      "desc": "Solicita bebederos; refiere agua en una llanta/bebedero.",
+      "valunit": "Por cotizar.",
+      "cant": "Número y capacidad por definir.",
+      "total": "No determinado.",
+      "req": "Evaluar suministro, limpieza, instalación y dotación existente.",
+      "fuente": "Sin compra o entrega acreditada."
+    },
+    {
+      "desc": "Necesidad confirmada al cierre.",
+      "valunit": "Por cotizar.",
+      "cant": "Sin cantidad, material, forma o capacidad.",
+      "total": "No determinado.",
+      "req": "Precisar peso por pieza, proceso y limpieza; evaluar uso de madera.",
+      "fuente": "Según alcance por confirmar."
+    },
+    {
+      "desc": "Necesidad aceptada al consultar sobre queso.",
+      "valunit": "Por cotizar.",
+      "cant": "Equipo, medidas y capacidad por definir.",
+      "total": "No determinado.",
+      "req": "Definir lote, operación, seguridad y mantenimiento.",
+      "fuente": "Sin especificación o presupuesto aprobados."
+    },
+    {
+      "desc": "Gastos, registro de producción, costos y fijación de precios.",
+      "valunit": "Por confirmar.",
+      "cant": "Sesiones, duración y modalidad por acordar.",
+      "total": "No determinado.",
+      "req": "Adaptar a trabajo individual y separar líneas y destinos.",
+      "fuente": "Alternativa ofrecida y agradecida, no ejecutada."
+    },
+    {
+      "desc": "Dotación avícola y de queso, más capacitación por validar.",
+      "valunit": "No determinado.",
+      "cant": "Sin cantidades o fichas cerradas.",
+      "total": "Por cotizar.",
+      "req": "Orden final y alcance por acordar con la productora.",
+      "fuente": "Beneficio informado en entrevista; nivel, monto y entrega por confirmar."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Cuatro vacas en ordeño; recursos y dieta sin detalle.",
+      "val": "Por confirmar.",
+      "obs": "No se atribuye costo cero a leche propia o pasto."
+    },
+    {
+      "desc": "Gallinas criollas con reproducción natural y consumo de huevos.",
+      "val": "Por confirmar.",
+      "obs": "Inventario, alimento y cantidades por registrar."
+    },
+    {
+      "desc": "La productora trabaja sola.",
+      "val": "Por confirmar.",
+      "obs": "Registrar horas y trabajo propio sin suponer gratuidad."
+    },
+    {
+      "desc": "Insumos, uso de suero y transformación por caracterizar.",
+      "val": "Por confirmar.",
+      "obs": "Aclarar adición “licuado” y separar costos compartidos."
+    },
+    {
+      "desc": "Cloro, trapos, agua y bolsa plástica transparente.",
+      "val": "Por confirmar.",
+      "obs": "Sin producto, consumo, número o costo informado."
+    },
+    {
+      "desc": "Acueducto, estufa y nevera referidos.",
+      "val": "Por confirmar.",
+      "obs": "No se informa tarifa, fuente de calor o consumo."
+    },
+    {
+      "desc": "Cliente recoge queso; logística de otras líneas no clara.",
+      "val": "Por confirmar.",
+      "obs": "No se supone costo cero ni flete a cargo definido."
+    },
+    {
+      "desc": "Suero a mantequilla/perros; huevos para consumo y cría.",
+      "val": "Por confirmar.",
+      "obs": "No contar todos los huevos como venta ni el suero como insumo sin costo."
+    },
+    {
+      "desc": "Comederos, bebederos, moldes, prensa y capacitación por definir.",
+      "val": "Total y utilidad no determinados.",
+      "obs": "No lleva contabilidad como tal; separar inversión y operación antes de calcular."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "Cantidad y condición por precisar.",
+      "manejo": "Dice que de él obtiene mantequilla.",
+      "destino": "Mantequilla según relato; venta por aclarar.",
+      "resp": "Productora / apoyo técnico."
+    },
+    {
+      "cant": "Por medir.",
+      "manejo": "Lo destina a perros, según relata.",
+      "destino": "Perros mencionados.",
+      "resp": "Productora / apoyo competente."
+    },
+    {
+      "cant": "Por medir.",
+      "manejo": "Destino y manejo no descritos.",
+      "destino": "Por verificar.",
+      "resp": "Productora / apoyo."
+    },
+    {
+      "cant": "Material y cantidad sin dato.",
+      "manejo": "Bolsa transparente para queso; empaque de huevos no confirmado.",
+      "destino": "Por verificar.",
+      "resp": "Productora / proveedor / receptor."
+    },
+    {
+      "cant": "Producto y volumen por identificar.",
+      "manejo": "Limpieza y desinfección relatadas.",
+      "destino": "Por verificar.",
+      "resp": "Productora / apoyo competente."
+    },
+    {
+      "cant": "Estado y cantidades por inventariar.",
+      "manejo": "Uso en prensado, filtrado y bebedero referido.",
+      "destino": "Por verificar.",
+      "resp": "Productora / técnico / proveedor."
+    },
+    {
+      "cant": "Sin medición.",
+      "manejo": "No describe destino o disposición.",
+      "destino": "Por verificar si se generan.",
+      "resp": "Productora / apoyo."
+    },
+    {
+      "cant": "No determinado.",
+      "manejo": "Usos de suero relatados; sin balance integral.",
+      "destino": "Rutas por verificar.",
+      "resp": "Validación conjunta."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar condiciones y consultar antecedentes concretos.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "No determinado.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Separar ciclos productivos y variación climática observada.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Evaluar manejo pertinente según recursos reales.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar manejo y motivos de cada cambio.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Verificar continuidad, capacidad y necesidad real.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Definir acciones técnicas con validación de la productora.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Productivo bovino",
+      "riesgo": "Menor leche y queso relatados.",
+      "causa": "Ciclo de vacas y terneros según explicación de la productora.",
+      "consecuencia": "Menor oferta actual; impacto económico sin medir.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Registrar hato, ciclos, litros y queso.",
+      "resp": ""
+    },
+    {
+      "tipo": "Productivo avícola",
+      "riesgo": "Producción y destinos sin registro.",
+      "causa": "Aves sin conteo y huevos para venta, consumo y cría.",
+      "consecuencia": "Oferta o proyección incorrectas potenciales.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Contar aves y separar destinos de huevos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Calidad / conservación",
+      "riesgo": "Lácteos sin parámetros verificados.",
+      "causa": "Prensado en madera, limpieza y nevera relatados.",
+      "consecuencia": "Deterioro o afectación potencial.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Evaluar proceso, materiales y conservación.",
+      "resp": ""
+    },
+    {
+      "tipo": "Químico / SST",
+      "riesgo": "Uso de cloro y contacto térmico.",
+      "causa": "Producto y concentración sin dato; manos caliente/frío.",
+      "consecuencia": "Exposición o lesión potencial, no diagnosticada.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Revisar procedimiento, tareas y protección.",
+      "resp": ""
+    },
+    {
+      "tipo": "Biomecánico",
+      "riesgo": "Repetición de manos referida.",
+      "causa": "Trabajo individual en lácteos y aves.",
+      "consecuencia": "Molestia o lesión potencial sin diagnóstico.",
+      "nivel": "Por confirmar.",
+      "prev": "Evaluar frecuencia, posturas y cargas.",
+      "resp": ""
+    },
+    {
+      "tipo": "Comercial",
+      "riesgo": "Dependencia del cliente de queso.",
+      "causa": "Un cliente que recoge; sin acuerdo aportado.",
+      "consecuencia": "Cambio de salida o ingreso potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Registrar comprador, pedido, precio y recepción.",
+      "resp": ""
+    },
+    {
+      "tipo": "Financiero",
+      "riesgo": "Costos y precios sin registros.",
+      "causa": "No lleva contabilidad formal y usa referencias ajenas.",
+      "consecuencia": "Precio o utilidad estimados de forma errónea.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Capacitar y registrar costos por línea.",
+      "resp": ""
+    },
+    {
+      "tipo": "Dotación",
+      "riesgo": "Equipos sin ficha o cantidades.",
+      "causa": "No hay conteo de aves o capacidad de lote.",
+      "consecuencia": "Compra insuficiente o inadecuada potencial.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Definir inventario y especificaciones.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ambiental / hídrico",
+      "riesgo": "Recursos y destinos incompletos.",
+      "causa": "Agua sin medición; suero, excretas y lavado sin balance.",
+      "consecuencia": "Manejo inadecuado potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Identificar usos, cantidades y rutas.",
+      "resp": ""
+    },
+    {
+      "tipo": "Climático",
+      "riesgo": "Vulnerabilidad sin caracterizar.",
+      "causa": "No refiere daño actual ni aporta historial.",
+      "consecuencia": "Afectación futura potencial, no medida.",
+      "nivel": "Por confirmar.",
+      "prev": "Registrar condiciones y recursos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Organizativo / digital",
+      "riesgo": "Registros y respaldo no aportados.",
+      "causa": "Trabajo individual y datos de producción aproximados.",
+      "consecuencia": "Pérdida de información o doble conteo potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Acordar registro sencillo y copia.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Validar documento, contacto, ubicación y fecha de inicio.",
+      "componente": "Estratégico / territorial.",
+      "responsable": "Productora / apoyo.",
+      "tiempo": "Inicial.",
+      "resultado": "Identificación y base verificadas."
+    },
+    {
+      "actividad": "Contar hato y aves; medir leche, queso, mantequilla y huevos por destino.",
+      "componente": "Productivo.",
+      "responsable": "Productora / apoyo técnico.",
+      "tiempo": "Antes de proyección.",
+      "resultado": "Capacidad real caracterizada."
+    },
+    {
+      "actividad": "Definir comederos, bebederos, moldes y prensa según operación.",
+      "componente": "Dotación.",
+      "responsable": "Productora / proveedor / apoyo técnico.",
+      "tiempo": "Antes de cotizar.",
+      "resultado": "Solicitud precisa y pertinente."
+    },
+    {
+      "actividad": "Cotizar bienes y verificar alcance del impulso.",
+      "componente": "Financiero.",
+      "responsable": "Productora / equipo de apoyo.",
+      "tiempo": "Según proceso.",
+      "resultado": "Presupuesto verificable."
+    },
+    {
+      "actividad": "Programar formación y registrar gastos, precios, ventas y pagos.",
+      "componente": "Comercial / financiero.",
+      "responsable": "Productora / equipo de apoyo.",
+      "tiempo": "Por acordar y próximo periodo.",
+      "resultado": "Costeo y resultados conocidos."
+    },
+    {
+      "actividad": "Evaluar proceso, limpieza, madera, conservación, agua y suero.",
+      "componente": "Productivo / ambiental.",
+      "responsable": "Productora / apoyo competente.",
+      "tiempo": "Inicial y seguimiento.",
+      "resultado": "Manejo caracterizado."
+    },
+    {
+      "actividad": "Evaluar tareas, recogida de queso y entrega de otras líneas.",
+      "componente": "SST / logístico.",
+      "responsable": "Productora / apoyo / cliente.",
+      "tiempo": "Inicial y antes de ampliar.",
+      "resultado": "Acciones viables con evidencia."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Vacas en ordeño, litros y peso por producto.",
+      "meta": "Verificar cuatro vacas actuales, 30 libras semanales, referencia anterior y producción de mantequilla sin doble conteo.",
+      "frecuencia": "Cada ordeño / elaboración.",
+      "fuente": "",
+      "responsable": "Productora / apoyo."
+    },
+    {
+      "indicador": "Aves y huevos por destino.",
+      "meta": "Aclarar unidad “3-4” y separar producción, venta, consumo y cría.",
+      "frecuencia": "Diario y por destino.",
+      "fuente": "",
+      "responsable": "Productora."
+    },
+    {
+      "indicador": "Fichas y cantidades definidas.",
+      "meta": "Definir comederos y bebederos según aves y moldes/prensa según lote, antes de cotizar.",
+      "frecuencia": "Antes de inversión.",
+      "fuente": "",
+      "responsable": "Productora / apoyo técnico."
+    },
+    {
+      "indicador": "Proceso, conservación y tareas.",
+      "meta": "Evaluar limpieza, madera, cloro, frío, repetición y contacto térmico sin presumir seguridad comprobada.",
+      "frecuencia": "Por tarea / operación.",
+      "fuente": "",
+      "responsable": "Productora / apoyo competente."
+    },
+    {
+      "indicador": "Peso, precio, comprador y pago.",
+      "meta": "Documentar recogida cada ocho días y ventas de otras líneas por unidad real.",
+      "frecuencia": "Cada venta / recogida.",
+      "fuente": "",
+      "responsable": "Productora."
+    },
+    {
+      "indicador": "Costo completo y registros aplicados.",
+      "meta": "Acordar capacitación y completar valores monetarios antes de calcular utilidad o caja.",
+      "frecuencia": "Según formación y periodo.",
+      "fuente": "",
+      "responsable": "Productora / equipo de apoyo."
+    },
+    {
+      "indicador": "Agua, energía, suero y residuos.",
+      "meta": "Crear línea base por producto y destino; distinguir ciclos bovinos de daño climático no confirmado.",
+      "frecuencia": "Por periodo y evento.",
+      "fuente": "",
+      "responsable": "Productora / apoyo."
+    },
+    {
+      "indicador": "Lotes, soportes y respaldo.",
+      "meta": "Organizar registro sencillo y copia; QR solo si se acuerda y es viable.",
+      "frecuencia": "Cada operación.",
+      "fuente": "",
+      "responsable": "Responsable por acordar."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Nombre y entrevista 18 de Impulsos 2026 según la solicitud. La entrevistadora informa que es beneficiaria, sin monto o entrega acreditados. Se distinguen hechos y propuestas. La cantidad actual de queso es semanal; no se toma la cifra sugerida en la pregunta diaria como respuesta. Identificación, ubicación precisa, precios y unidad de huevos quedan por confirmar.\n\nNecesidades declaradas: Comederos y bebederos para gallinas, pues los actuales son pocos, pequeños o no adecuados según su valoración. También requiere moldes y prensadora para queso; relata prensado en una “galera” de madera. Agradece la opción de capacitación en gastos y precios. Cantidades, capacidades, especificaciones y orden final de inversión por validar.\n\nLa aspiración de microempresa no acredita formalización o salario establecido. El trabajo actual es individual; la disposición a colaborar no se registra como alianza o empleo ya acordados.\n\nLa percepción de calidad y la compra habitual no validan vida útil, inocuidad o rentabilidad. El mercado de mantequilla requiere caracterización específica; no se supone que comparte comprador o precio con el queso.\n\nSe registra el proceso relatado, sin recomendar dosis de cloro, receta, tratamiento térmico o dieta animal. “Licuado” no se reemplaza por cuajo sin confirmación; la conservación en nevera no demuestra vida útil o inocuidad.\n\nP/C = por confirmar. X = condición relatada, sin nivel de exposición evaluado. Menciona repetición de manos y contacto con caliente/frío al elaborar queso; no declara lesión o diagnóstico. Accidentes, EPP y controles específicos sin detalle.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nLa capacitación en gastos y precios fue ofrecida y agradecida, sin evidencia de ejecución. Comparar precios requiere igual unidad, calidad y condiciones; no se calcula rentabilidad sin valores monetarios completos.\n\nCálculo orientativo: 30 libras/semana × 4 semanas = 120 libras producidas bajo continuidad. Cuatro semanas no equivalen a todos los meses. No se asignan 30 huevos a una cubeta ni se cuentan huevos de consumo/cría como ventas.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nLa recogida del queso no se extiende automáticamente a huevos y mantequilla. No se atribuyen vehículo propio, transporte refrigerado, costo cero de entrega o conservación segura por ocho días.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nNo se acredita QR, etiqueta, plataforma o contabilidad formal. Verificar herramientas y facilitar registros sencillos antes de digitalizar; separar productos y evitar doble conteo entre leche, queso, mantequilla y suero.\n\nMenciona primero necesidades para gallinas y luego para queso, sin asignar presupuesto o número de bienes. No se añaden nidos, incubadoras, vacas, nevera o equipos de mantequilla como compras solicitadas.\n\nAño y periodos por confirmar. Las 120 libras de cuatro semanas son un escenario de producción, no ventas reales. No se calculan ingresos sin precios o con huevos de unidad ambigua, consumo y cría sin separar.\n\nNo se calculan huellas con cuatro vacas en ordeño, un número desconocido de gallinas o volúmenes supuestos. Separar recursos y subproductos evita duplicar impactos entre queso, mantequilla, huevos y destinos del suero.\n\nNo se valida técnicamente extracción de mantequilla, dieta para perros, compostaje o vertimientos. La práctica relatada requiere aclarar corrientes, cantidades, condiciones y destinos reales.\n\nNo se asigna calificación integral por calidad percibida, limpieza relatada o falta de queja climática. Agua, lácteos, aves, recursos y residuos necesitan verificación.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nConclusión: capacidad de adaptación no determinada. No se infieren sequía, inundación, pérdidas climáticas, riego o tanques solicitados. La ausencia de daño relatado no acredita riesgo climático cero.\n\nAnálisis preliminar: niveles por validar con probabilidad, consecuencia y controles. Se distinguen hechos relatados de efectos potenciales; no se atribuyen diagnósticos, inocuidad o pérdidas monetarias no comprobados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Nombre: Blanca Estela Diaz Cifuentes según solicitud y archivo. Cédula, teléfono, correo, formalización y demás datos de identificación no informados.\n• Vereda, finca, dirección, área, coordenadas y tenencia. Sumapaz corresponde al contexto del proyecto; no se atribuye una vereda específica.\n• Fecha de entrevista e inicio: refiere que no alcanza dos años de actividad. Beneficio informado por la entrevistadora; nivel, monto, alcance y entrega por confirmar.\n• Trabajo individual y único empleo referido; roles y eventual colaboración futura por acordar, sin personal contratado acreditado.\n• Cuatro vacas en ordeño actuales: inventario total, litros, frecuencia, método, ciclos y explicación de la disminución de leche por verificar.\n• Queso actual de aproximadamente 30 libras semanales, siete quesos de siete días y recogida cada ocho días: peso por pieza, días y cantidad vendida por registrar.\n• Referencia anterior de casi 100 libras: periodo exacto, duración y pesajes. No se toma como máximo técnico ni producción actual.\n• Tipo de queso, ingrediente transcrito como “licuado”, secuencia, temperaturas, tiempos, desuerado y rendimiento; sin receta técnica validada.\n• Colador, trapo, cuchara plástica, estufa y “galera” de madera: inventario, material, estado, prensado y capacidad.\n• Agua caliente y cloro: producto, concentración, procedimiento y aguas de lavado. No se valida la expresión “un poquito” como dosificación.\n• Bolsa transparente amarrada y nevera: capacidad, temperaturas, fechas, rotación, vida útil y condiciones de recogida.\n• Mantequilla del suero final salado según relato: aclarar corrientes, proceso, volumen, presentación, conservación, comprador y precio.\n• Gallinas criollas, pollitos y reproducción natural: inventario por etapa y huevos destinados a cría; no se acredita incubación industrial.\n• Huevos: respuesta “3-4” en contexto semanal de cubetas con unidad poco clara. Medir recolección, consumo, cría y venta sin convertir a 90 o 120 huevos.\n• Comederos y bebederos: dotación actual pequeña o limitada según ella, llanta/bebedero referido; número, capacidad y especificaciones requeridas.\n• Moldes y prensadora: cantidades, material, medidas y capacidad. Orden final de atención y presupuesto por validar.\n• Compradores de queso y huevos, canal de mantequilla, demanda, precios de referencia, costos, pagos y logística de cada línea.\n• Capacitación en gastos y precios: alternativa ofrecida y agradecida; programación, contenidos y ejecución pendientes.\n• Acueducto: prestador, calidad, continuidad y consumos. Chorritos cercanos: uso por gallinas solo supuesto, no observado; verificar entorno y manejo.\n• Suero a perros, excretas, envases, bolsas, aguas de lavado y merma: cantidades, condiciones y rutas. Evaluar repetición de manos y contacto caliente/frío sin diagnóstico inferido."
+}

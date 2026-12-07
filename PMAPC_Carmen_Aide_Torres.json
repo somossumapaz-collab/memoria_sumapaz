@@ -1,0 +1,1542 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "Tienda Carmencita, nombre referido en el registro leído y confirmado en el diálogo. La actividad inscrita y descrita es restaurante y comidas rápidas; no inventario de tienda informado.",
+  "productora": "Carmen Aidé Torres",
+  "vereda": "",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "Tienda Carmencita, nombre referido en el registro leído y confirmado en el diálogo. La actividad inscrita y descrita es restaurante y comidas rápidas; no inventario de tienda informado."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Tunal Alto, caserío Tunal Alto. Refiere disponer de lote para ampliar; no soporte de propiedad, nombre del predio, dirección, área, coordenadas o condiciones de tenencia aportados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Preparar y ofrecer alimentos en Tienda Carmencita, aprovechando la experiencia de la titular y organizando espacio, equipos, conservación y manejo de recursos para sostener la actividad. Síntesis por validar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "Ampliar el restaurante y mejorar su cocina, estufa, menaje y refrigeración propia. Horizonte, inversión total y aumento de oferta por confirmar; cobertura del proyecto no garantizada."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Constancia, trabajo, servicio y cuidado del establecimiento, a partir de su trayectoria y relato de sustento. Formulación por validar; no certificaciones o resultados sanitarios atribuidos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Servicio de restaurante y comidas rápidas en Tunal Alto. Tipos de clientes, motivos de compra, menú y demanda por caracterizar; no se atribuyen segmentos sin dato."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Preparación y venta de alimentos desde una cocina pequeña con estufa doméstica y nevera prestada. Proceso por receta, cantidad, empaque y conservación no descritos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "18 años de experiencia y valoración positiva de la actividad por la titular. No se describen platos distintivos, comparación de calidad, precio o pruebas de aceptación."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "Separa residuos y entrega parte a recolección; lleva residuos de comida a cerditos. No se acredita reciclaje efectivo de todo, aptitud alimentaria o ausencia de vertimientos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": "La titular relata que el restaurante le permitió sacar adelante a sus hijos tras enviudar. Personal actual, empleos, pagos y beneficios económicos no cuantificados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": "Registrar menú, raciones, pedidos, precios, ventas, costos y condiciones de servicio. Levantar espacio, equipos, agua y rutas de residuos para definir mejoras compatibles."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• 18 años de trayectoria y continuidad de la actividad en distintos sitios.\n• Valor social de sustento familiar relatado por la titular.\n• Establecimiento identificado como Tienda Carmencita en Tunal Alto.\n• Energía y acueducto referidos; nevera disponible en préstamo y separación de residuos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Precisar alcance de infraestructura con el equipo que habría visitado y tomado fotos.\n• Evaluar estufa industrial, menaje y nevera propia sin omitir ninguna solicitud.\n• Medir cocina y validar compatibilidad antes de comprar o ampliar.\n• Organizar registros de oferta, clientes, costos y residuos para mejorar gestión."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• Cocina descrita como muy pequeña, de tablita, con espacio de trabajo limitado.\n• Estufa doméstica de cuatro puestos; busca una industrial y mejorar menaje.\n• Dependencia de nevera prestada y disponibilidad de recursos para ampliar.\n• Sin dimensiones, datos operativos, costos o cantidades finales de dotación."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• Limitación presupuestal del proyecto y posible alcance distinto del equipo de infraestructura.\n• Compra incompatible o intervención no evaluada por falta de medidas y fichas.\n• Pérdidas o incidentes potenciales si conservación, circulación o uso de equipos son insuficientes.\n• Continuidad del préstamo de nevera y condiciones de servicios por confirmar. Las amenazas operativas son aspectos propuestos para evaluar, no incidentes o pérdidas demostrados. Clima, accidentes, enfermedades laborales y continuidad de servicios no se exploran en el diálogo."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "No se pregunta. Se refiere restaurante y comidas rápidas, pero faltan menú, presentación, porciones, requisitos y motivos de compra."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": "La titular valora positivamente el resultado del restaurante durante su trayectoria. No se aportan recompra, satisfacción, pedidos o volúmenes para medir aceptación actual."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": "Sin identificación de clientes actuales o potenciales. No se presume atención a turistas, colegios, trabajadores o domicilios."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": "18 años de experiencia; etapa actual de unos dos años y medio. Cocina pequeña con cuatro puestos domésticos y nevera prestada; sin raciones o capacidad técnica."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": "Necesita ampliar cocina y dotación. Cobertura de infraestructura limitada según entrevistadora; posible coordinación con otro equipo por aclarar."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Entrevista 49 de Impulsos 2026. Se usa Carmen Aidé Torres como indica la usuaria. Se conservan 18 años de trayectoria y unos dos años y medio de la etapa actual, sin reducirlos al registro inicial de 12 meses. No hay cantidades de comidas, precios, ventas o costos aportados.\n\nNecesidades declaradas: Se registran cuatro: infraestructura, estufa industrial, menaje y nevera propia. Aproximadamente 1.000 bloques y 35 bultos de cemento son estimaciones relatadas, no cantidades técnicas aprobadas. Cobertura y asignación pendientes; no se garantiza infraestructura, equipo o entrega.\n\nSe mantienen cuatro necesidades aunque inicialmente se pidieron tres. Las cantidades de obra provienen de lo que le dijeron a la titular; deben verificarse con medición y alcance técnico antes de cotizar.\n\nLa visita futura de la profesional y la invitación a un tinto no se registran como pedidos o clientes. WhatsApp aparece como contacto de acompañamiento, no como canal de ventas confirmado.\n\nSe distingue la valoración de la titular de una evaluación de mercado. No se atribuyen clientes recurrentes, número de platos o crecimiento de ventas que el diálogo no aporta.\n\nNo se inventan menú, receta, combustible de estufa, cadena de frío verificada o venta por WhatsApp. La ampliación y estufa industrial son solicitudes; no mejoras ya ejecutadas.\n\nDos puestos industriales se mencionan como opción, mientras cuatro puestos describen la estufa doméstica existente. No se fija configuración de compra ni se valida que quepa sin medición.\n\nP/C = por confirmar. No se consultan accidentes o enfermedades laborales sufridos. Los peligros son aspectos propuestos para evaluación del restaurante; no diagnósticos ni niveles de severidad asignados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la titular; no corresponden a compromisos ya ejecutados.\n\nNo se inventan precio por plato, costo de materiales, porcentaje de utilidad o ingreso. Separar inversión propuesta, costos de operación y gastos personales antes de valorar resultado económico.\n\nDieciocho años de trayectoria y unos dos años y medio de etapa actual no permiten calcular ventas mensuales. Se requieren registros, precios, días efectivos y costos; no se monetiza la dotación como ingreso.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la titular; no corresponden a compromisos ya ejecutados.\n\nLa titular menciona su carro al hablar de gastos personales; no se registra como vehículo de domicilios o transporte del negocio. No se presume montaje de estufa mediante demolición de una pared.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la titular; no corresponden a compromisos ya ejecutados.\n\nWhatsApp se identifica como comunicación con la profesional, no como registro de ventas. No se informa cuaderno, sistema digital o QR concreto; la trazabilidad propuesta no se presenta como instalada.\n\nNo se elimina la solicitud de infraestructura por la limitación presupuestal ni se la presenta como aprobada. Enero se menciona como intención de entrega, sin año confirmado; visita a mitad de mes también es tentativa.\n\nFecha y periodo de la matriz por confirmar. No se asignan precios, ventas o inversión propia sin montos. Separar préstamo de nevera, dotación solicitada y gastos personales de los movimientos del restaurante.\n\nSeparar residuos y entregarlos a recolección no acredita reciclaje total ni reducción de huella medida. No se asignan consumos o ahorros al cambio de estufa o nevera sin ficha y datos reales.\n\nNo se prescribe alimentar cerditos con residuos ni se presume cocción, tratamiento, compostaje o ausencia de vertimientos. La nevera prestada no se trata como residuo propio o equipo desechable.\n\nNo se atribuye certificación, aprovechamiento total o desempeño regenerativo por separar residuos. El agua de acueducto no se presume de calidad verificada sin datos de prestación y uso.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la titular; no corresponden a compromisos ya ejecutados.\n\nAusencia de información climática no significa ausencia de afectaciones. No se asigna capacidad adaptativa alta/media/baja ni se convierte mejora de infraestructura en medida climática aprobada.\n\nAnálisis preliminar: prioridades propuestas; probabilidad, severidad y controles pendientes de evaluación. Se distingue información ausente de daño, incumplimiento o incidente comprobados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la titular; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la titular; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Carmen Aidé Torres, según solicitud; entrevista n.º 49 de Impulsos 2026. En el diálogo se dirigen a doña Carmen/Carmencita. Cédula, edad, contacto, fecha y autorización explícita de grabación no identificables.\n• Tienda Carmencita, restaurante y comidas rápidas en Tunal Alto, caserío Tunal Alto. Dirección, predio, área, coordenadas y tenencia pendientes. Refiere lote para ampliar, sin soporte de propiedad aportado.\n• 18 años de restaurante en total; antes en otro sitio al frente. Etapa actual retomada/más fija de unos dos años y medio. No se limita la antigüedad a los 12 meses del registro leído al inicio.\n• Relata que sostuvo a sus hijos tras enviudar. No se afirma que hijos o familiares trabajen actualmente en el restaurante. Personal, funciones, jornadas, pagos y horarios por caracterizar.\n• Cocina muy pequeña de tablita, estufa doméstica de cuatro puestos, mesa como mesón, loza y canastillas del mercado. Estado, dimensiones, flujo, ventilación, energía de cocción y condiciones de proceso por revisar.\n• Primera necesidad: infraestructura para ampliar, cerrar lote y echar piso. Aprox. 1.000 bloques y 35 bultos de cemento son cifras que le dijeron, no cantidades técnicas verificadas. Sin peso por bulto, planos, medidas o presupuesto.\n• La entrevistadora advierte recursos reducidos y limitación para cubrir obra, pero registra la solicitud y plantea evaluarla/consultar otro equipo. No se elimina la necesidad ni se presenta como ayuda aprobada.\n• La titular refiere visita y fotos de personas de la alcaldía; no se adjuntan soportes y la profesional no confirma componente o asignación. Verificar informe, responsables, alcance y posibles apoyos antes de comprometer obra.\n• Segunda necesidad: estufa industrial. Actual de cuatro puestos domésticos; menciona una industrial incluso de dos puestos como opción. Número final de puestos, combustible, medidas, energía e instalación por definir; no demolición de pared aprobada.\n• Tercera necesidad: menaje, loza, ollas y utensilios. Sin inventario completo, materiales, medidas o cantidades; deben definirse con menú y operación reales.\n• Cuarta necesidad añadida: nevera propia. Actualmente tiene una prestada por el comité de mujeres, no carece de refrigerador. Capacidad, tipo, estado, uso, consumo y condiciones del préstamo por verificar; no se cambia a congelador.\n• Agua del acueducto de la junta, no nacedero, y energía disponibles. Calidad, continuidad, consumo, capacidad y condiciones de conexión por caracterizar; la expresión coloquial usada no prueba una conexión irregular.\n• Residuos de comida a cerditos y separación de bolsas, cartón y vidrio con recogida por volqueta de basura. Cantidad, selección, conservación, aptitud del uso animal y destino final sin dato; no se afirma reciclaje total o ausencia de vertimientos.\n• Menú, recetas, porciones, clientes, pedidos, precios, ventas, cobro y costos no informados. WhatsApp aparece como contacto de acompañamiento, no canal comercial confirmado; el carro se menciona en gastos personales, no como vehículo de domicilios.\n• Disponibilidad de inversión propia condicionada a recursos tras gastos personales referidos. No se atribuye diagnóstico ni se cargan tratamiento personal o arreglo de carro a costos del restaurante sin vínculo acreditado.\n• Profesional nombrada «Paolita/Paulita»; nombre completo y cargo por confirmar. Intención de visita a mitad de mes y entrega en enero, sin fecha/año o garantía; se requiere validar presupuesto y alcance de las cuatro necesidades.\n• Clima, suelo, biodiversidad, reserva de agua y accidentes/enfermedades laborales no se exploran. No se asignan eventos, diagnósticos, huellas o calificaciones ambientales. Acciones y responsables del plan son propuestas por validar."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "Tienda Carmencita, nombre referido en el registro leído y confirmado en el diálogo. La actividad inscrita y descrita es restaurante y comidas rápidas; no inventario de tienda informado.",
+    "tipo_actividad": "",
+    "ubicacion": "Tunal Alto, caserío Tunal Alto. Refiere disponer de lote para ampliar; no soporte de propiedad, nombre del predio, dirección, área, coordenadas o condiciones de tenencia aportados.",
+    "coordenadas": "",
+    "producto_principal": "",
+    "estado_actual": "",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Preparar y ofrecer alimentos en Tienda Carmencita, aprovechando la experiencia de la titular y organizando espacio, equipos, conservación y manejo de recursos para sostener la actividad. Síntesis por validar.",
+    "vision": "Ampliar el restaurante y mejorar su cocina, estufa, menaje y refrigeración propia. Horizonte, inversión total y aumento de oferta por confirmar; cobertura del proyecto no garantizada.",
+    "valores": "Constancia, trabajo, servicio y cuidado del establecimiento, a partir de su trayectoria y relato de sustento. Formulación por validar; no certificaciones o resultados sanitarios atribuidos."
+  },
+  "f03": {
+    "problema": "Servicio de restaurante y comidas rápidas en Tunal Alto. Tipos de clientes, motivos de compra, menú y demanda por caracterizar; no se atribuyen segmentos sin dato.",
+    "solucion": "Preparación y venta de alimentos desde una cocina pequeña con estufa doméstica y nevera prestada. Proceso por receta, cantidad, empaque y conservación no descritos.",
+    "diferencial": "18 años de experiencia y valoración positiva de la actividad por la titular. No se describen platos distintivos, comparación de calidad, precio o pruebas de aceptación.",
+    "valor_ambiental": "Separa residuos y entrega parte a recolección; lleva residuos de comida a cerditos. No se acredita reciclaje efectivo de todo, aptitud alimentaria o ausencia de vertimientos.",
+    "valor_social": "La titular relata que el restaurante le permitió sacar adelante a sus hijos tras enviudar. Personal actual, empleos, pagos y beneficios económicos no cuantificados.",
+    "demostracion": "Registrar menú, raciones, pedidos, precios, ventas, costos y condiciones de servicio. Levantar espacio, equipos, agua y rutas de residuos para definir mejoras compatibles."
+  },
+  "f04": {
+    "fortalezas": "• 18 años de trayectoria y continuidad de la actividad en distintos sitios.\n• Valor social de sustento familiar relatado por la titular.\n• Establecimiento identificado como Tienda Carmencita en Tunal Alto.\n• Energía y acueducto referidos; nevera disponible en préstamo y separación de residuos.",
+    "oportunidades": "• Precisar alcance de infraestructura con el equipo que habría visitado y tomado fotos.\n• Evaluar estufa industrial, menaje y nevera propia sin omitir ninguna solicitud.\n• Medir cocina y validar compatibilidad antes de comprar o ampliar.\n• Organizar registros de oferta, clientes, costos y residuos para mejorar gestión.",
+    "debilidades": "• Cocina descrita como muy pequeña, de tablita, con espacio de trabajo limitado.\n• Estufa doméstica de cuatro puestos; busca una industrial y mejorar menaje.\n• Dependencia de nevera prestada y disponibilidad de recursos para ampliar.\n• Sin dimensiones, datos operativos, costos o cantidades finales de dotación.",
+    "amenazas": "• Limitación presupuestal del proyecto y posible alcance distinto del equipo de infraestructura.\n• Compra incompatible o intervención no evaluada por falta de medidas y fichas.\n• Pérdidas o incidentes potenciales si conservación, circulación o uso de equipos son insuficientes.\n• Continuidad del préstamo de nevera y condiciones de servicios por confirmar. Las amenazas operativas son aspectos propuestos para evaluar, no incidentes o pérdidas demostrados. Clima, accidentes, enfermedades laborales y continuidad de servicios no se exploran en el diálogo."
+  },
+  "f05": [
+    {
+      "actor": "Cliente actual",
+      "perfil": "No se describe perfil o listado de compradores.",
+      "ubicacion": "Establecimiento en Tunal Alto; origen de clientes sin dato.",
+      "necesidad": "Restaurante/comidas rápidas; menú por confirmar.",
+      "frecuencia": "Sin dato.",
+      "criterio": "Criterios de compra no consultados.",
+      "canal": "Canal de atención por caracterizar."
+    },
+    {
+      "actor": "Consumidor final",
+      "perfil": "No caracterizado en la entrevista.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Plato, porción, presentación y uso sin detalle.",
+      "frecuencia": "Sin dato.",
+      "criterio": "Por consultar.",
+      "canal": "Modalidad de servicio por confirmar."
+    },
+    {
+      "actor": "Potenciales compradores",
+      "perfil": "Ampliación deseada, sin nuevos segmentos identificados.",
+      "ubicacion": "Mercado por validar.",
+      "necesidad": "Oferta y requisitos por consultar.",
+      "frecuencia": "Sin demanda cuantificada.",
+      "criterio": "Por validar con clientes.",
+      "canal": "Medios por acordar."
+    },
+    {
+      "actor": "Comité de mujeres",
+      "perfil": "Facilita nevera según relato; no se identifica como comprador.",
+      "ubicacion": "Sin ubicación específica.",
+      "necesidad": "Condiciones del préstamo por precisar.",
+      "frecuencia": "No aplica como venta.",
+      "criterio": "No aplica.",
+      "canal": "Relación de apoyo existente."
+    }
+  ],
+  "f06": {
+    "necesidad": "No se pregunta. Se refiere restaurante y comidas rápidas, pero faltan menú, presentación, porciones, requisitos y motivos de compra.",
+    "como_sabe": "La titular valora positivamente el resultado del restaurante durante su trayectoria. No se aportan recompra, satisfacción, pedidos o volúmenes para medir aceptación actual.",
+    "a_quien_afecta": "Sin identificación de clientes actuales o potenciales. No se presume atención a turistas, colegios, trabajadores o domicilios.",
+    "evidencia": "18 años de experiencia; etapa actual de unos dos años y medio. Cocina pequeña con cuatro puestos domésticos y nevera prestada; sin raciones o capacidad técnica.",
+    "oportunidad_organicos": "",
+    "cambio": "",
+    "dificultad": "Necesita ampliar cocina y dotación. Cobertura de infraestructura limitada según entrevistadora; posible coordinación con otro equipo por aclarar."
+  },
+  "f07": [
+    {
+      "actor": "Titular",
+      "aporta": "Experiencia y decisiones.",
+      "recibe": "Resultado económico sin cuantificar.",
+      "trabajo": "Validar prioridades y operación actual.",
+      "ambiental": "Separa residuos según relato.",
+      "accion": "Completar ficha y registros."
+    },
+    {
+      "actor": "Equipo de trabajo",
+      "aporta": "Por caracterizar.",
+      "recibe": "Condiciones por confirmar.",
+      "trabajo": "Definir funciones y jornadas reales.",
+      "ambiental": "Limpieza y uso de recursos por evaluar.",
+      "accion": "No atribuir trabajo actual a los hijos."
+    },
+    {
+      "actor": "Comité de mujeres",
+      "aporta": "Nevera prestada.",
+      "recibe": "Condiciones no descritas.",
+      "trabajo": "Precisar préstamo, estado y continuidad.",
+      "ambiental": "Energía y mantenimiento por revisar.",
+      "accion": "Validar necesidad de nevera propia."
+    },
+    {
+      "actor": "Proveedor de estufa / menaje",
+      "aporta": "Equipo industrial y utensilios por definir.",
+      "recibe": "Precio/condiciones por acordar.",
+      "trabajo": "Medir espacio y levantar inventario.",
+      "ambiental": "Energía, limpieza y materiales por evaluar.",
+      "accion": "Ficha compatible; puestos sin cerrar."
+    },
+    {
+      "actor": "Equipo de infraestructura",
+      "aporta": "Posibles datos y evaluación de obra.",
+      "recibe": "Alcance por confirmar.",
+      "trabajo": "Verificar visita, medidas y componente del proyecto.",
+      "ambiental": "Residuos/materiales de obra por evaluar.",
+      "accion": "No asignación o intervención aprobadas."
+    },
+    {
+      "actor": "Recolección / junta",
+      "aporta": "Servicios según relato.",
+      "recibe": "Condiciones por confirmar.",
+      "trabajo": "Identificar responsables y rutas reales.",
+      "ambiental": "Agua, separación y disposición final.",
+      "accion": "Confirmar prestación y destinos."
+    },
+    {
+      "actor": "Profesional / PMAPC",
+      "aporta": "Registro de necesidades y evaluación con equipo.",
+      "recibe": "Validación con titular.",
+      "trabajo": "Revisar cuatro necesidades y presupuesto.",
+      "ambiental": "Caracterizar espacio, agua y residuos.",
+      "accion": "Sin entrega o visita garantizadas."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "",
+    "resultado_ventas": "",
+    "motivacion_ventas": "",
+    "evidencia_ventas": "",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Valoración de trayectoria\nEtapa actual\nVisita y fotos referidas\nValidación propuesta",
+    "quien_otro": "Titular de Tienda Carmencita.\nTitular.\nEquipo que habría visitado.\nTitular y clientes por identificar.",
+    "resultado_otro": "Considera que el restaurante ha dado buen resultado.\nUnos dos años y medio en etapa retomada/más fija.\nTitular afirma que vieron cocina y tomaron fotos.\nRegistrar menú, ventas, pedidos y comentarios.",
+    "motivacion_otro": "Sustento familiar relatado.\nContinuidad, no demanda cuantificada.\nCaracterización de espacio, no validación comercial.\nAjustar oferta y dotación a datos reales.",
+    "evidencia_otro": "Testimonio, sin registro de ventas.\nSin historial operativo aportado.\nNo se adjuntan fotos o informe.\nFicha por implementar y validar."
+  },
+  "f09": [
+    {
+      "producto": "Servicio de restaurante",
+      "descripcion": "Preparación y venta de alimentos; platos y recetas no descritos.",
+      "unidad": "Plato/porción por confirmar.",
+      "insumos": "Ingredientes, agua, energía y utensilios por inventariar.",
+      "almacenamiento": "Nevera prestada; condiciones y temperaturas sin dato.",
+      "presentacion": "Servicio, empaque y tamaño sin ficha.",
+      "diferencial": "Experiencia declarada de 18 años."
+    },
+    {
+      "producto": "Comidas rápidas",
+      "descripcion": "Actividad inscrita mencionada por titular.",
+      "unidad": "Unidad/porción por confirmar.",
+      "insumos": "Productos e insumos sin identificar.",
+      "almacenamiento": "Conservación por caracterizar.",
+      "presentacion": "Menú y preparación sin detalle.",
+      "diferencial": "No atributos comparativos aportados."
+    },
+    {
+      "producto": "Otros productos de tienda",
+      "descripcion": "Nombre Tienda Carmencita, sin surtido descrito.",
+      "unidad": "Por confirmar.",
+      "insumos": "No inventario de mercancías.",
+      "almacenamiento": "Por confirmar.",
+      "presentacion": "No línea adicional acreditada.",
+      "diferencial": "No venta de productos específicos supuesta."
+    },
+    {
+      "producto": "Dotación existente",
+      "descripcion": "Estufa doméstica cuatro puestos, mesa/mesón, loza, canastillas y nevera prestada.",
+      "unidad": "Inventario sin cantidades completas.",
+      "insumos": "Cocina pequeña de tablita.",
+      "almacenamiento": "Estado y uso por revisar.",
+      "presentacion": "No ficha de capacidad técnica.",
+      "diferencial": "Base para evaluar necesidades; no producto vendido."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Compra / recepción",
+      "unidades": "Ingredientes, cantidades y proveedores sin dato.",
+      "actividad": "1. Se observan referencias a canastillas del mercado y loza en mesa/mesón; abastecimiento, recepción y control por caracterizar.",
+      "tiempo": "Frecuencia y tiempos pendientes."
+    },
+    {
+      "bien": "Almacenamiento",
+      "unidades": "Nevera prestada por comité de mujeres.",
+      "actividad": "2. Dispone de refrigerador en préstamo; capacidad, uso, temperatura, separación y mantenimiento no descritos. Solicita uno propio.",
+      "tiempo": "Sin registros de tiempo/temperatura."
+    },
+    {
+      "bien": "Preparación / cocción",
+      "unidades": "Sin raciones, recetas o producción por día.",
+      "actividad": "3. Trabaja en cocina muy pequeña de tablita con estufa doméstica de cuatro puestos; desea industrial, menaje y ampliación. Proceso por receta pendiente.",
+      "tiempo": "Horarios y duración sin dato."
+    },
+    {
+      "bien": "Servicio / venta",
+      "unidades": "Restaurante y comidas rápidas sin menú o tarifas.",
+      "actividad": "4. Modalidad de atención, pedidos, entrega, porciones, cobro y personal no se describen en la entrevista.",
+      "tiempo": "Por confirmar."
+    },
+    {
+      "bien": "Residuos de alimentos",
+      "unidades": "Sin peso o composición.",
+      "actividad": "5. Lleva residuos de comida a cerditos. Origen, selección, conservación y aptitud del uso sin detalle; no se prescribe alimentación.",
+      "tiempo": "Frecuencia pendiente."
+    },
+    {
+      "bien": "Separación / servicios",
+      "unidades": "Bolsas, cartón y vidrio referidos.",
+      "actividad": "6. Separa y refiere recogida por volqueta de basura. Agua del acueducto de la junta y energía disponibles; calidad, consumos y demás corrientes por caracterizar.",
+      "tiempo": "Rutas y periodicidad por confirmar."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Ingredientes",
+      "cantidad": "Tipos, cantidades y presentaciones sin dato.",
+      "frecuencia": "Por confirmar.",
+      "proveedor": "Proveedores sin identificar.",
+      "toxicidad": "Según producto.",
+      "impacto": "Conservación, envases y residuos.",
+      "manejo": "Levantar inventario y recetas reales."
+    },
+    {
+      "insumo": "Agua",
+      "cantidad": "Acueducto de la junta según respuesta.",
+      "frecuencia": "Consumo/continuidad sin medir.",
+      "proveedor": "Junta/prestador por identificar.",
+      "toxicidad": "Calidad por evaluar.",
+      "impacto": "Consumo, lavado y efluentes.",
+      "manejo": "Verificar fuente, conexión, usos y calidad."
+    },
+    {
+      "insumo": "Energía",
+      "cantidad": "Confirma disponibilidad.",
+      "frecuencia": "Consumo sin dato.",
+      "proveedor": "Prestador sin identificar.",
+      "toxicidad": "Según uso/equipo.",
+      "impacto": "Operación y demanda futura.",
+      "manejo": "Revisar capacidad antes de dotación."
+    },
+    {
+      "insumo": "Estufa industrial",
+      "cantidad": "Desea sustituir doméstica de cuatro puestos; menciona opción de dos industriales.",
+      "frecuencia": "Solicitud futura.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según equipo/energía.",
+      "impacto": "Energía, calor, limpieza y materiales.",
+      "manejo": "Medir sitio y definir puestos/combustible."
+    },
+    {
+      "insumo": "Menaje",
+      "cantidad": "Loza, ollas y utensilios solicitados.",
+      "frecuencia": "Según inventario real.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según material/uso.",
+      "impacto": "Duración, limpieza y disposición.",
+      "manejo": "Definir tipos, medidas y cantidades."
+    },
+    {
+      "insumo": "Nevera propia",
+      "cantidad": "Actual prestada por comité de mujeres.",
+      "frecuencia": "Solicitud añadida al cierre.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según equipo.",
+      "impacto": "Energía, conservación y mantenimiento.",
+      "manejo": "Definir volumen/uso y compatibilidad."
+    },
+    {
+      "insumo": "Bloques / cemento",
+      "cantidad": "Aprox. 1.000 bloques y 35 bultos para cerramiento/piso según estimación relatada.",
+      "frecuencia": "Obra deseada.",
+      "proveedor": "Por evaluar/cotizar.",
+      "toxicidad": "Según material/uso.",
+      "impacto": "Obra, cargas y residuos por evaluar.",
+      "manejo": "Medir y validar alcance con equipo competente."
+    },
+    {
+      "insumo": "Higiene / empaque",
+      "cantidad": "Productos actuales no descritos.",
+      "frecuencia": "Por tarea, sin ficha.",
+      "proveedor": "Por confirmar.",
+      "toxicidad": "Según producto/uso.",
+      "impacto": "Envases, limpieza y efluentes.",
+      "manejo": "Caracterizar uso y necesidad real."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "",
+    "produccion_maxima": "",
+    "area": "",
+    "limitantes_prod": "",
+    "limitantes_amb": "",
+    "capacidad_instalada": "",
+    "capacidad_utilizada": "",
+    "misma_cantidad": "",
+    "alcanza_demanda": "",
+    "necesidad_sostenible": ""
+  },
+  "f12a": {
+    "estado_agua": "Acueducto de la junta.",
+    "limite_agua": "Sin calidad, consumo o continuidad.",
+    "efecto_agua": "No efecto medido.",
+    "accion_agua": "Identificar prestación y usos.",
+    "estado_fuentes": "",
+    "limite_fuentes": "",
+    "efecto_fuentes": "",
+    "accion_fuentes": "",
+    "estado_suelo": "",
+    "limite_suelo": "",
+    "efecto_suelo": "",
+    "accion_suelo": "",
+    "estado_pendiente": "",
+    "limite_pendiente": "",
+    "efecto_pendiente": "",
+    "accion_pendiente": "",
+    "estado_clima": "No explorados en el diálogo.",
+    "limite_clima": "Sin eventos, restricciones o datos.",
+    "efecto_clima": "No determinado.",
+    "accion_clima": "Caracterizar sin inventar afectaciones.",
+    "estado_bio": "",
+    "limite_bio": "",
+    "efecto_bio": "",
+    "accion_bio": "",
+    "estado_insumos": "",
+    "limite_insumos": "",
+    "efecto_insumos": "",
+    "accion_insumos": "",
+    "estado_residuos": "Comida a cerditos y separación de bolsas/cartón/vidrio.",
+    "limite_residuos": "Sin cantidades, manejo o destino final.",
+    "efecto_residuos": "Beneficio no medido.",
+    "accion_residuos": "Revisar rutas y aptitud del manejo real."
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Cocina pequeña, mesa como mesón.",
+      "mejora": "Revisar espacio, tiempos y maniobras."
+    },
+    "movimientos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Menaje y canastillas; pesos sin dato.",
+      "mejora": "Medir tareas y cargas."
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Titular / equipo real / apoyo competente.",
+      "frec": "Inicial y cambios.",
+      "evidencia": "Ficha / acuerdos."
+    },
+    "2": {
+      "resp": "Titular / apoyo competente.",
+      "frec": "Antes de definir mejoras.",
+      "evidencia": "Visita / croquis."
+    },
+    "3": {
+      "resp": "Titular / apoyo técnico.",
+      "frec": "Antes de elegir equipos.",
+      "evidencia": "Ficha / evaluación."
+    },
+    "4": {
+      "resp": "Titular / proveedor / apoyo competente.",
+      "frec": "Antes de compra/montaje.",
+      "evidencia": "Fichas / revisión."
+    },
+    "5": {
+      "resp": "Titular / apoyo competente.",
+      "frec": "Inicial y seguimiento.",
+      "evidencia": "Inventario / evaluación."
+    },
+    "6": {
+      "resp": "Titular / equipo competente / apoyo.",
+      "frec": "Antes de intervenir y por revisión.",
+      "evidencia": "Acuerdos / contactos."
+    },
+    "7": {
+      "resp": "",
+      "frec": "",
+      "evidencia": ""
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "P/C",
+      "detalles": "Canales no consultados ni descritos.",
+      "frec": "Sin dato.",
+      "resp": "Por confirmar."
+    },
+    "1": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "2": {
+      "aplica": "P/C",
+      "detalles": "WhatsApp se menciona solo como contacto con profesional; no prueba canal de ventas.",
+      "frec": "Por confirmar.",
+      "resp": "Por validar."
+    },
+    "3": {
+      "aplica": "P/C",
+      "detalles": "WhatsApp se menciona solo como contacto con profesional; no prueba canal de ventas.",
+      "frec": "Por confirmar.",
+      "resp": "Por validar."
+    },
+    "4": {
+      "aplica": "Sí",
+      "detalles": "Actividad de restaurante y comidas rápidas referida; modalidad exacta por precisar.\nNombre Tienda Carmencita sin surtido de mercancías informado.",
+      "frec": "Horarios y ventas sin dato.\nSin dato.",
+      "resp": "Titular / equipo por caracterizar.\nPor confirmar."
+    },
+    "5": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "6": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "7": {
+      "aplica": "P/C",
+      "detalles": "Nombre Tienda Carmencita sin surtido de mercancías informado.",
+      "frec": "Sin dato.",
+      "resp": "Por confirmar."
+    }
+  },
+  "f14": [
+    {
+      "producto": "Platos del restaurante",
+      "costo": "Sin receta o costo por porción.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Sin referencia.",
+      "logistica": "Sin desglose.",
+      "precio": "No informado.",
+      "justificacion": "Menú, porción, insumos y precio no consultados."
+    },
+    {
+      "producto": "Comidas rápidas",
+      "costo": "Sin producto o costo unitario.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Sin dato.",
+      "logistica": "Por confirmar.",
+      "precio": "No informado.",
+      "justificacion": "No se atribuyen hamburguesas, fritos u otros productos específicos sin inventario."
+    },
+    {
+      "producto": "Ampliación de oferta",
+      "costo": "Capacidad/demanda sin ficha.",
+      "margen": "No calculado.",
+      "pmin": "Por validar.",
+      "pmercado": "Sin estudio.",
+      "logistica": "Por evaluar.",
+      "precio": "Sin tarifa.",
+      "justificacion": "Ampliar cocina no implica ventas o margen garantizados."
+    },
+    {
+      "producto": "Fortalecimiento",
+      "costo": "Obra, estufa, menaje y nevera sin cotizar.",
+      "margen": "No aplica.",
+      "pmin": "No aplica.",
+      "pmercado": "Sin oferta.",
+      "logistica": "Por evaluar.",
+      "precio": "Sin presupuesto.",
+      "justificacion": "Cantidades de obra son estimaciones relatadas; cobertura y asignación por evaluar."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Restaurante",
+      "cantidad": "Sin raciones, días u horarios cuantificados.",
+      "precio": "No informado.",
+      "ingresos": "No determinados.",
+      "pago": "Medio/plazo sin dato.",
+      "cliente": "Clientes por caracterizar."
+    },
+    {
+      "producto": "Comidas rápidas",
+      "cantidad": "Sin unidades o menú por periodo.",
+      "precio": "No informado.",
+      "ingresos": "No determinados.",
+      "pago": "Por confirmar.",
+      "cliente": "Sin perfil de comprador."
+    },
+    {
+      "producto": "Otros productos de tienda",
+      "cantidad": "Sin línea o volumen acreditados.",
+      "precio": "Sin tarifa.",
+      "ingresos": "No proyectados.",
+      "pago": "Por confirmar.",
+      "cliente": "Surtido por aclarar."
+    },
+    {
+      "producto": "Aumento por ampliación/dotación",
+      "cantidad": "Sin meta o capacidad técnica definida.",
+      "precio": "Por validar.",
+      "ingresos": "No proyectados.",
+      "pago": "Por acordar.",
+      "cliente": "Demanda y alcance por validar."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Registrar platos, pedidos, precio, frecuencia y comentarios.",
+      "med": "Contacto de servicio y ficha por acordar.",
+      "frec": "Por venta/consulta.",
+      "resp": "Titular / equipo / comprador."
+    },
+    "1": {
+      "est": "Consultar presentación, porción y condiciones esperadas.",
+      "med": "Medio por definir con clientes.",
+      "frec": "Durante validación comercial.",
+      "resp": "Titular / cliente."
+    },
+    "2": {
+      "est": "Validar demanda antes de ampliar oferta o prometer nuevas capacidades.",
+      "med": "Medios por acordar.",
+      "frec": "Según revisión comercial.",
+      "resp": "Titular / apoyo."
+    },
+    "3": {
+      "est": "Acordar atención a consultas y registrar respuestas a observaciones reales.",
+      "med": "Canal comercial por validar.",
+      "frec": "Por gestión.",
+      "resp": "Titular / equipo real."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Insumos / mercado",
+      "canal": "Abastecimiento del restaurante por caracterizar.",
+      "tiempo": "Tiempo sin informar.",
+      "transporte": "Vehículo/ruta no definidos.",
+      "condicion": "Revisar recepción, conservación y almacenamiento.",
+      "capacidad": "Cantidades reales pendientes.",
+      "costo": "Por registrar.",
+      "resp": "Titular / proveedor."
+    },
+    {
+      "prod": "Alimentos preparados",
+      "canal": "Atención en restaurante; otros medios sin dato.",
+      "tiempo": "Sin tiempos de servicio.",
+      "transporte": "No domicilio confirmado.",
+      "condicion": "Caracterizar preparación, porciones, conservación y entrega.",
+      "capacidad": "Raciones por medir.",
+      "costo": "Sin desglose.",
+      "resp": "Titular / equipo real."
+    },
+    {
+      "prod": "Estufa / menaje / nevera",
+      "canal": "Compra propuesta, sin asignación.",
+      "tiempo": "Por acordar.",
+      "transporte": "Entrega/montaje por definir.",
+      "condicion": "Ficha, medidas, servicios y operación compatibles.",
+      "capacidad": "Unidades/capacidades pendientes.",
+      "costo": "Por cotizar.",
+      "resp": "Titular / proveedor / PMAPC."
+    },
+    {
+      "prod": "Materiales de obra",
+      "canal": "Aprox. 1.000 bloques y 35 bultos relatados.",
+      "tiempo": "Sin cronograma aprobado.",
+      "transporte": "Acceso, carga y entrega por evaluar.",
+      "condicion": "Medición, alcance y manejo de materiales/residuos por validar.",
+      "capacidad": "Estimaciones, no cantidades técnicas aprobadas.",
+      "costo": "Sin presupuesto.",
+      "resp": "Titular / equipo competente."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Titular / profesional acompañante.",
+      "med": "Ficha; QR opcional por validar.",
+      "frec": "Inicial y cambios.",
+      "evi": "Ficha validada."
+    },
+    "1": {
+      "resp": "Titular / equipo por caracterizar.",
+      "med": "Registro sencillo por acordar.",
+      "frec": "Por producto/lote.",
+      "evi": "Inventario / ficha."
+    },
+    "2": {
+      "resp": "Titular / comprador.",
+      "med": "Planilla y soportes disponibles.",
+      "frec": "Por movimiento.",
+      "evi": "Registro / recibo."
+    },
+    "3": {
+      "resp": "Titular / comité / apoyo.",
+      "med": "Inventario y condiciones del préstamo.",
+      "frec": "Inicial y cambios.",
+      "evi": "Ficha / acuerdo."
+    },
+    "4": {
+      "resp": "Titular / apoyo competente.",
+      "med": "Croquis y registro.",
+      "frec": "Por uso/gestión.",
+      "evi": "Ficha / evaluación."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Primera necesidad: ampliar, cerrar lote y echar piso; cocina pequeña.",
+      "valunit": "Por evaluar/cotizar.",
+      "cant": "Aprox. 1.000 bloques y 35 bultos de cemento relatados.",
+      "total": "No determinado.",
+      "req": "Validar área, diseño, cantidades, materiales, alcance y equipo responsable; no intervención aprobada.",
+      "fuente": "Cobertura limitada; revisión pendiente."
+    },
+    {
+      "desc": "Segunda necesidad; sustituir doméstica cuatro puestos.",
+      "valunit": "Por cotizar.",
+      "cant": "Puestos, tamaño y energía por definir; menciona dos como opción.",
+      "total": "No determinado.",
+      "req": "Medir espacio, verificar servicios, operación e instalación compatible.",
+      "fuente": "Sin modelo o asignación aprobados."
+    },
+    {
+      "desc": "Tercera necesidad: loza, ollas y utensilios.",
+      "valunit": "Por cotizar.",
+      "cant": "Inventario, unidades y medidas pendientes.",
+      "total": "No determinado.",
+      "req": "Definir según menú, capacidad y estado de recursos existentes.",
+      "fuente": "Sujeto a evaluación."
+    },
+    {
+      "desc": "Cuarta necesidad añadida; actual prestada por comité de mujeres.",
+      "valunit": "Por cotizar.",
+      "cant": "Capacidad, tipo y unidades por validar.",
+      "total": "No determinado.",
+      "req": "Revisar uso, espacio, energía, conservación y condiciones del préstamo.",
+      "fuente": "Sin entrega confirmada."
+    },
+    {
+      "desc": "Se conservan las cuatro solicitudes y su secuencia declarada.",
+      "valunit": "Sin presupuesto integral.",
+      "cant": "No paquete de tres compras cerrado.",
+      "total": "No calculado.",
+      "req": "Profesional advierte presupuesto reducido; consultará alcance con equipo, incluida posible ayuda de otro componente.",
+      "fuente": "Sin financiación o entrega garantizadas."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Menú, recetas y cantidades sin dato.",
+      "val": "Sin valores.",
+      "obs": "Registrar compra, consumo y costo por porción."
+    },
+    {
+      "desc": "Personas, funciones y jornadas sin informar.",
+      "val": "Sin pagos o tiempos.",
+      "obs": "No atribuir empleo a hijos ni gratuidad de labores."
+    },
+    {
+      "desc": "Acueducto de la junta y energía confirmados.",
+      "val": "Sin consumo o facturas.",
+      "obs": "Registrar usos y costo real."
+    },
+    {
+      "desc": "Equipo facilitado por comité de mujeres.",
+      "val": "Sin condiciones de préstamo.",
+      "obs": "Precisar mantenimiento, energía y continuidad; no costo cero supuesto."
+    },
+    {
+      "desc": "Dotación actual parcial y mejoras solicitadas.",
+      "val": "Sin desglose.",
+      "obs": "Separar operación, mantenimiento y nueva inversión."
+    },
+    {
+      "desc": "Estimaciones de bloques y cemento, sin área o presupuesto.",
+      "val": "Por evaluar/cotizar.",
+      "obs": "Validar alcance y costos técnicos; no precio de obra inventado."
+    },
+    {
+      "desc": "Dice que ampliaría según dinero disponible tras gastos personales y de su carro.",
+      "val": "Sin monto para negocio.",
+      "obs": "Tratamiento personal y arreglo del vehículo no se cargan como costos del restaurante sin vínculo acreditado."
+    },
+    {
+      "desc": "Considera que el restaurante le ha dado buen resultado.",
+      "val": "No determinado.",
+      "obs": "Sin ventas y costos no se verifica utilidad, margen o capacidad de inversión."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "Sin peso/composición.",
+      "manejo": "Los lleva para cerditos.",
+      "destino": "Animales según relato.",
+      "resp": "Titular / apoyo competente."
+    },
+    {
+      "cant": "Sin cantidad o material específico.",
+      "manejo": "Las separa; refiere recogida con basura.",
+      "destino": "Por confirmar.",
+      "resp": "Titular / prestador por identificar."
+    },
+    {
+      "cant": "Sin cantidad.",
+      "manejo": "Refiere separación y recolección por volqueta.",
+      "destino": "Final por confirmar.",
+      "resp": "Titular / apoyo."
+    },
+    {
+      "cant": "No se describen en la entrevista.",
+      "manejo": "Generación y manejo por confirmar.",
+      "destino": "Por confirmar.",
+      "resp": "Titular / apoyo competente."
+    },
+    {
+      "cant": "Sin volumen/productos.",
+      "manejo": "No manejo descrito.",
+      "destino": "Por confirmar.",
+      "resp": "Titular / equipo / apoyo."
+    },
+    {
+      "cant": "Generación futura condicionada a intervención.",
+      "manejo": "No obra o sustitución ejecutada confirmadas.",
+      "destino": "Por evaluar si procede.",
+      "resp": "Titular / equipo competente."
+    },
+    {
+      "cant": "Sin balance de residuos.",
+      "manejo": "Hay separación y uso en animales referidos.",
+      "destino": "Por caracterizar.",
+      "resp": "Titular / apoyo competente."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Consultar hechos y condiciones del sitio.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Distinguir limitación de espacio de afectación climática.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Caracterizar ambiente, conservación y condiciones reales.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar motivos y ajustes reales si existen.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Caracterizar abastecimiento antes de proponer reserva.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Evaluar necesidades sin atribuir beneficio climático a dotación.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Espacio / infraestructura",
+      "riesgo": "Cocina muy pequeña y de tablita.",
+      "causa": "Ampliación deseada sin medidas/diseño.",
+      "consecuencia": "Capacidad y condiciones por verificar.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Medir y observar operación.",
+      "resp": ""
+    },
+    {
+      "tipo": "Equipos / energía",
+      "riesgo": "Sustitución de estufa sin configuración definida.",
+      "causa": "Doméstica cuatro puestos; industrial propuesta.",
+      "consecuencia": "Compra/instalación incompatible potencial.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Validar espacio, energía y ficha.",
+      "resp": ""
+    },
+    {
+      "tipo": "Conservación",
+      "riesgo": "Dependencia de nevera prestada.",
+      "causa": "Comité de mujeres la facilita; condiciones sin dato.",
+      "consecuencia": "Continuidad y manejo por verificar.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Revisar estado, uso y acuerdo.",
+      "resp": ""
+    },
+    {
+      "tipo": "Producto / higiene",
+      "riesgo": "Menú, proceso y limpieza sin ficha.",
+      "causa": "Restaurante y comidas rápidas sin caracterización completa.",
+      "consecuencia": "Condiciones del producto por evaluar.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Levantar proceso e inventario.",
+      "resp": ""
+    },
+    {
+      "tipo": "Agua / residuos",
+      "riesgo": "Calidad, uso en animales y rutas finales sin dato.",
+      "causa": "Acueducto, separación y volqueta referidos.",
+      "consecuencia": "Manejo/impacto por evaluar.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Caracterizar servicios y corrientes.",
+      "resp": ""
+    },
+    {
+      "tipo": "SST / organización",
+      "riesgo": "Tareas y protección sin observación.",
+      "causa": "Cocina, cargas, utensilios y equipo futuro.",
+      "consecuencia": "Daño potencial; no incidente relatado.",
+      "nivel": "Por evaluar.",
+      "prev": "Precisar equipo, funciones y condiciones.",
+      "resp": ""
+    },
+    {
+      "tipo": "Financiero / obra",
+      "riesgo": "Estimaciones sin presupuesto o alcance aprobado.",
+      "causa": "Aprox. 1.000 bloques y 35 bultos relatados.",
+      "consecuencia": "Compra o compromiso sobredimensionados.",
+      "nivel": "Por evaluar.",
+      "prev": "Medir, validar cantidades y cotizar si procede.",
+      "resp": ""
+    },
+    {
+      "tipo": "Comercial / datos",
+      "riesgo": "Oferta, demanda y resultado sin cifras.",
+      "causa": "Valoración positiva de trayectoria, sin ventas/costos.",
+      "consecuencia": "Proyección no sustentada si se inventan volúmenes.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Registrar menú, clientes, ventas y costos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Asignación / coordinación",
+      "riesgo": "Confusión posible entre componentes del proyecto.",
+      "causa": "Visita de otro equipo referida; cobertura limitada.",
+      "consecuencia": "Expectativa de ayuda no garantizada.",
+      "nivel": "Por confirmar.",
+      "prev": "Verificar responsables y cuatro solicitudes.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Completar identidad documental, fecha, ubicación, tenencia y equipo de trabajo.",
+      "componente": "Caracterización.",
+      "responsable": "Titular / profesional acompañante.",
+      "tiempo": "Inicial.",
+      "resultado": "Ficha de Tienda Carmencita validada."
+    },
+    {
+      "actividad": "Medir cocina/lote y verificar informe, fotos y componente de infraestructura.",
+      "componente": "Infraestructura.",
+      "responsable": "Titular / equipo competente / acompañamiento.",
+      "tiempo": "Antes de cotizar/intervenir.",
+      "resultado": "Alcance y cantidades técnicamente definidos."
+    },
+    {
+      "actividad": "Definir estufa industrial y menaje compatibles con espacio y servicio.",
+      "componente": "Dotación.",
+      "responsable": "Titular / proveedor / apoyo técnico.",
+      "tiempo": "Antes de comprar/montar.",
+      "resultado": "Puestos, energía, tipos y cantidades validados."
+    },
+    {
+      "actividad": "Revisar nevera prestada y definir propia según uso, espacio y energía.",
+      "componente": "Conservación.",
+      "responsable": "Titular / comité de mujeres / proveedor.",
+      "tiempo": "Inicial y antes de compra.",
+      "resultado": "Continuidad y necesidad de equipo precisadas."
+    },
+    {
+      "actividad": "Caracterizar menú, procesos, agua, energía y rutas de residuos.",
+      "componente": "Operación / ambiente.",
+      "responsable": "Titular / equipo real / apoyo competente.",
+      "tiempo": "Inicial y seguimiento.",
+      "resultado": "Manejo real y necesidades identificados."
+    },
+    {
+      "actividad": "Registrar clientes, porciones, precio, costos y cobro por periodo.",
+      "componente": "Comercial / finanzas.",
+      "responsable": "Titular / equipo por caracterizar.",
+      "tiempo": "Por movimiento.",
+      "resultado": "Base para gestión y proyección."
+    },
+    {
+      "actividad": "Validar las cuatro necesidades, presupuesto y comunicación de asignación.",
+      "componente": "Seguimiento.",
+      "responsable": "Titular / profesional / equipos PMAPC.",
+      "tiempo": "Por acordar.",
+      "resultado": "Acuerdos concretos sin ayuda supuesta."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Menú, recetas, raciones, horarios y personas.",
+      "meta": "Caracterizar capacidad actual sin inferirla desde antigüedad o puestos.",
+      "frecuencia": "Inicial y por cambio.",
+      "fuente": "",
+      "responsable": "Titular / equipo real."
+    },
+    {
+      "indicador": "Clientes, precio, ventas, costo y cobro.",
+      "meta": "Consolidar datos del negocio y separar gastos personales.",
+      "frecuencia": "Por movimiento.",
+      "fuente": "",
+      "responsable": "Titular / apoyo."
+    },
+    {
+      "indicador": "Medidas, alcance, cantidades y componente responsable.",
+      "meta": "Verificar estimaciones de bloques/cemento y posibles apoyos.",
+      "frecuencia": "Antes de cotizar/intervenir.",
+      "fuente": "",
+      "responsable": "Titular / equipo competente."
+    },
+    {
+      "indicador": "Ficha, dimensiones, energía, utensilios y cantidades.",
+      "meta": "Definir dotación compatible sin configuración supuesta.",
+      "frecuencia": "Antes de compra y por cambio.",
+      "fuente": "",
+      "responsable": "Titular / proveedor / apoyo."
+    },
+    {
+      "indicador": "Estado, uso y préstamo de nevera.",
+      "meta": "Precisar necesidad y capacidad de nevera propia.",
+      "frecuencia": "Inicial y revisión.",
+      "fuente": "",
+      "responsable": "Titular / comité / apoyo."
+    },
+    {
+      "indicador": "Fuente, uso, cantidades y destinos reales.",
+      "meta": "Evaluar manejo sin afirmar reciclaje total o aptitud alimentaria.",
+      "frecuencia": "Por uso/gestión.",
+      "fuente": "",
+      "responsable": "Titular / apoyo competente."
+    },
+    {
+      "indicador": "Funciones, jornadas y condiciones por tarea.",
+      "meta": "Observar y acordar medidas pertinentes.",
+      "frecuencia": "Inicial y cambios.",
+      "fuente": "",
+      "responsable": "Titular / equipo / apoyo."
+    },
+    {
+      "indicador": "Cuatro solicitudes y alcance de financiación.",
+      "meta": "Validar presupuesto, componente y fechas sin prometer entrega.",
+      "frecuencia": "Por gestión.",
+      "fuente": "",
+      "responsable": "Titular / profesional / PMAPC."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Entrevista 49 de Impulsos 2026. Se usa Carmen Aidé Torres como indica la usuaria. Se conservan 18 años de trayectoria y unos dos años y medio de la etapa actual, sin reducirlos al registro inicial de 12 meses. No hay cantidades de comidas, precios, ventas o costos aportados.\n\nNecesidades declaradas: Se registran cuatro: infraestructura, estufa industrial, menaje y nevera propia. Aproximadamente 1.000 bloques y 35 bultos de cemento son estimaciones relatadas, no cantidades técnicas aprobadas. Cobertura y asignación pendientes; no se garantiza infraestructura, equipo o entrega.\n\nSe mantienen cuatro necesidades aunque inicialmente se pidieron tres. Las cantidades de obra provienen de lo que le dijeron a la titular; deben verificarse con medición y alcance técnico antes de cotizar.\n\nLa visita futura de la profesional y la invitación a un tinto no se registran como pedidos o clientes. WhatsApp aparece como contacto de acompañamiento, no como canal de ventas confirmado.\n\nSe distingue la valoración de la titular de una evaluación de mercado. No se atribuyen clientes recurrentes, número de platos o crecimiento de ventas que el diálogo no aporta.\n\nNo se inventan menú, receta, combustible de estufa, cadena de frío verificada o venta por WhatsApp. La ampliación y estufa industrial son solicitudes; no mejoras ya ejecutadas.\n\nDos puestos industriales se mencionan como opción, mientras cuatro puestos describen la estufa doméstica existente. No se fija configuración de compra ni se valida que quepa sin medición.\n\nP/C = por confirmar. No se consultan accidentes o enfermedades laborales sufridos. Los peligros son aspectos propuestos para evaluación del restaurante; no diagnósticos ni niveles de severidad asignados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la titular; no corresponden a compromisos ya ejecutados.\n\nNo se inventan precio por plato, costo de materiales, porcentaje de utilidad o ingreso. Separar inversión propuesta, costos de operación y gastos personales antes de valorar resultado económico.\n\nDieciocho años de trayectoria y unos dos años y medio de etapa actual no permiten calcular ventas mensuales. Se requieren registros, precios, días efectivos y costos; no se monetiza la dotación como ingreso.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la titular; no corresponden a compromisos ya ejecutados.\n\nLa titular menciona su carro al hablar de gastos personales; no se registra como vehículo de domicilios o transporte del negocio. No se presume montaje de estufa mediante demolición de una pared.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la titular; no corresponden a compromisos ya ejecutados.\n\nWhatsApp se identifica como comunicación con la profesional, no como registro de ventas. No se informa cuaderno, sistema digital o QR concreto; la trazabilidad propuesta no se presenta como instalada.\n\nNo se elimina la solicitud de infraestructura por la limitación presupuestal ni se la presenta como aprobada. Enero se menciona como intención de entrega, sin año confirmado; visita a mitad de mes también es tentativa.\n\nFecha y periodo de la matriz por confirmar. No se asignan precios, ventas o inversión propia sin montos. Separar préstamo de nevera, dotación solicitada y gastos personales de los movimientos del restaurante.\n\nSeparar residuos y entregarlos a recolección no acredita reciclaje total ni reducción de huella medida. No se asignan consumos o ahorros al cambio de estufa o nevera sin ficha y datos reales.\n\nNo se prescribe alimentar cerditos con residuos ni se presume cocción, tratamiento, compostaje o ausencia de vertimientos. La nevera prestada no se trata como residuo propio o equipo desechable.\n\nNo se atribuye certificación, aprovechamiento total o desempeño regenerativo por separar residuos. El agua de acueducto no se presume de calidad verificada sin datos de prestación y uso.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la titular; no corresponden a compromisos ya ejecutados.\n\nAusencia de información climática no significa ausencia de afectaciones. No se asigna capacidad adaptativa alta/media/baja ni se convierte mejora de infraestructura en medida climática aprobada.\n\nAnálisis preliminar: prioridades propuestas; probabilidad, severidad y controles pendientes de evaluación. Se distingue información ausente de daño, incumplimiento o incidente comprobados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la titular; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la titular; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Carmen Aidé Torres, según solicitud; entrevista n.º 49 de Impulsos 2026. En el diálogo se dirigen a doña Carmen/Carmencita. Cédula, edad, contacto, fecha y autorización explícita de grabación no identificables.\n• Tienda Carmencita, restaurante y comidas rápidas en Tunal Alto, caserío Tunal Alto. Dirección, predio, área, coordenadas y tenencia pendientes. Refiere lote para ampliar, sin soporte de propiedad aportado.\n• 18 años de restaurante en total; antes en otro sitio al frente. Etapa actual retomada/más fija de unos dos años y medio. No se limita la antigüedad a los 12 meses del registro leído al inicio.\n• Relata que sostuvo a sus hijos tras enviudar. No se afirma que hijos o familiares trabajen actualmente en el restaurante. Personal, funciones, jornadas, pagos y horarios por caracterizar.\n• Cocina muy pequeña de tablita, estufa doméstica de cuatro puestos, mesa como mesón, loza y canastillas del mercado. Estado, dimensiones, flujo, ventilación, energía de cocción y condiciones de proceso por revisar.\n• Primera necesidad: infraestructura para ampliar, cerrar lote y echar piso. Aprox. 1.000 bloques y 35 bultos de cemento son cifras que le dijeron, no cantidades técnicas verificadas. Sin peso por bulto, planos, medidas o presupuesto.\n• La entrevistadora advierte recursos reducidos y limitación para cubrir obra, pero registra la solicitud y plantea evaluarla/consultar otro equipo. No se elimina la necesidad ni se presenta como ayuda aprobada.\n• La titular refiere visita y fotos de personas de la alcaldía; no se adjuntan soportes y la profesional no confirma componente o asignación. Verificar informe, responsables, alcance y posibles apoyos antes de comprometer obra.\n• Segunda necesidad: estufa industrial. Actual de cuatro puestos domésticos; menciona una industrial incluso de dos puestos como opción. Número final de puestos, combustible, medidas, energía e instalación por definir; no demolición de pared aprobada.\n• Tercera necesidad: menaje, loza, ollas y utensilios. Sin inventario completo, materiales, medidas o cantidades; deben definirse con menú y operación reales.\n• Cuarta necesidad añadida: nevera propia. Actualmente tiene una prestada por el comité de mujeres, no carece de refrigerador. Capacidad, tipo, estado, uso, consumo y condiciones del préstamo por verificar; no se cambia a congelador.\n• Agua del acueducto de la junta, no nacedero, y energía disponibles. Calidad, continuidad, consumo, capacidad y condiciones de conexión por caracterizar; la expresión coloquial usada no prueba una conexión irregular.\n• Residuos de comida a cerditos y separación de bolsas, cartón y vidrio con recogida por volqueta de basura. Cantidad, selección, conservación, aptitud del uso animal y destino final sin dato; no se afirma reciclaje total o ausencia de vertimientos.\n• Menú, recetas, porciones, clientes, pedidos, precios, ventas, cobro y costos no informados. WhatsApp aparece como contacto de acompañamiento, no canal comercial confirmado; el carro se menciona en gastos personales, no como vehículo de domicilios.\n• Disponibilidad de inversión propia condicionada a recursos tras gastos personales referidos. No se atribuye diagnóstico ni se cargan tratamiento personal o arreglo de carro a costos del restaurante sin vínculo acreditado.\n• Profesional nombrada «Paolita/Paulita»; nombre completo y cargo por confirmar. Intención de visita a mitad de mes y entrega en enero, sin fecha/año o garantía; se requiere validar presupuesto y alcance de las cuatro necesidades.\n• Clima, suelo, biodiversidad, reserva de agua y accidentes/enfermedades laborales no se exploran. No se asignan eventos, diagnósticos, huellas o calificaciones ambientales. Acciones y responsables del plan son propuestas por validar."
+}

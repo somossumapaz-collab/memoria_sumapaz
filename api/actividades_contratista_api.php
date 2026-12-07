@@ -52,6 +52,18 @@ function jsonResponse($data, int $code = 200): void {
     exit;
 }
 
+// Polyfill seguro para entornos locales sin extension mbstring habilitada
+if (!function_exists('mb_strlen')) {
+    function mb_strlen(string $str, ?string $encoding = null): int {
+        return strlen(preg_replace('/[\x80-\xBF]/', '', $str) ?? $str);
+    }
+}
+if (!function_exists('mb_substr')) {
+    function mb_substr(string $str, int $start, ?int $length = null, ?string $encoding = null): string {
+        return $length === null ? substr($str, $start) : substr($str, $start, $length);
+    }
+}
+
 // Helper para sanear texto seguro
 function cleanStr(?string $val, int $maxLen = 255): string {
     if ($val === null) return '';
@@ -517,7 +529,7 @@ try {
             $requirioTransporte = !empty($input['requirio_transporte']) ? 1 : 0;
             $formatoTransporte = !empty($input['formato_transporte_diligenciado']) ? 1 : 0;
             $detalleTransporte = cleanStr($input['detalle_transporte'] ?? '', 255);
-            $desarrollo = cleanStr($input['desarrollo_conclusiones'] ?? '', 10000);
+            $desarrollo = cleanStr($input['desarrollo_conclusiones'] ?? '', 200000);
             $casoHola = cleanStr($input['caso_hola'] ?? '70103', 50);
 
             // Consecutivo único y seguro de acta (basado en el máximo existente para evitar colisiones si se eliminan actas)

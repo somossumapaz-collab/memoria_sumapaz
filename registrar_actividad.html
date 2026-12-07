@@ -517,6 +517,50 @@
         
         <div id="notice-msg" class="notice-box"></div>
 
+        <!-- ASISTENTE DE REUNIÓN VIRTUAL (MEET / TEAMS) -->
+        <section class="card" id="card-reunion-virtual" style="padding: 1rem 1.25rem;">
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.5rem;">
+                <div>
+                    <h3 style="margin:0; border:none; padding:0; font-size:1rem;">
+                        <span>Asistente de Reunión Virtual (Meet / Teams)</span>
+                    </h3>
+                    <p class="muted" style="font-size: 0.82rem; margin: 0.2rem 0 0 0;">
+                        Capture su reunión para tomar pantallazos automáticos cada 5 minutos y redactar el borrador del acta al finalizar.
+                    </p>
+                </div>
+                <span class="tag" id="rv-estado-badge">Listo</span>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:0.55rem; align-items:center; margin-top:0.75rem;">
+                <button type="button" id="btn-rv-iniciar" class="btn btn-primary btn-sm" onclick="iniciarReunionVirtual()">Iniciar Reunión</button>
+                <button type="button" id="btn-rv-pantallazo" class="btn btn-outline btn-sm" onclick="tomarPantallazoReunion(false)" disabled>Tomar Pantallazo</button>
+                <button type="button" id="btn-rv-finalizar" class="btn btn-primary btn-sm" onclick="finalizarYTranscribirReunion()" disabled style="background:#0F5132; border-color:#0F5132;">Finalizar y Redactar Acta</button>
+                <label for="rv-incluir-mic" style="display:inline-flex; align-items:center; gap:0.4rem; margin:0 0 0 0.35rem; font-size:0.82rem; font-weight:500; cursor:pointer; color:var(--text-main);">
+                    <input type="checkbox" id="rv-incluir-mic" checked style="width:15px; height:15px;">
+                    Incluir mi micrófono
+                </label>
+                <button type="button" id="btn-rv-subir-audio" class="btn btn-outline btn-sm" onclick="document.getElementById('rv-input-audio-archivo').click()" style="margin-left:auto;">Subir audio</button>
+                <input type="file" id="rv-input-audio-archivo" accept="audio/*,video/webm,video/mp4,.mp3,.wav,.m4a,.ogg,.webm" multiple style="display:none;" onchange="transcribirArchivoSubido(event)">
+                <a id="btn-rv-descargar-audio" class="btn btn-outline btn-sm" style="display:none; text-decoration:none;" download="reunion_grabada.webm">Descargar Audio</a>
+            </div>
+
+            <div id="rv-panel-activo" style="display:none; margin-top:0.85rem; padding-top:0.85rem; border-top:1px solid var(--border);">
+                <div style="display:flex; flex-wrap:wrap; gap:0.9rem; align-items:center;">
+                    <video id="rv-video-preview" autoplay muted playsinline style="width:160px; border-radius:var(--radius-sm); border:1px solid var(--border); background:#0F172A; aspect-ratio:16/9; object-fit:contain;"></video>
+                    <div style="flex:1; min-width:220px; display:flex; flex-direction:column; gap:0.3rem; font-size:0.83rem;">
+                        <div>
+                            <strong>Tiempo:</strong> <span id="rv-timer" style="font-variant-numeric:tabular-nums; font-weight:700;">00:00:00</span>
+                            <span style="margin:0 0.45rem; color:var(--border);">|</span>
+                            <strong>Pantallazos:</strong> <span id="rv-shot-count">0</span>
+                            <span class="muted" style="font-size:0.78rem;">(automáticos cada 5 min)</span>
+                        </div>
+                        <div id="rv-audio-info" class="muted" style="font-size:0.8rem;">Grabando audio de la reunión...</div>
+                        <div id="rv-transcripcion-estado" style="font-size:0.82rem; color:var(--text-main); font-weight:500;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <form id="form-acta" onsubmit="guardarActividad(event)">
             
             <!-- PASO 1: RESPONSABLE Y PROYECTO -->
@@ -532,7 +576,7 @@
                 <div class="form-grid">
                     <div class="form-group">
                         <label for="contratista_documento">Cédula del Responsable <span class="req">*</span></label>
-                        <input type="text" id="contratista_documento" class="form-control" placeholder="Número de documento" required onblur="buscarContratistaResponsable()">
+                        <input type="text" id="contratista_documento" class="form-control" placeholder="Número de documento" required oninput="buscarContratistaResponsableDebounce()" onblur="buscarContratistaResponsable()" onkeydown="if(event.key==='Enter'){event.preventDefault();buscarContratistaResponsable();}">
                         <span class="form-help">Autocompleta nombre, dependencia y proyectos.</span>
                     </div>
 
@@ -550,7 +594,7 @@
                 <div class="form-grid">
                     <div class="form-group" style="grid-column: span 2;">
                         <label for="proyecto_id">Proyecto de Inversión Asociado <span class="req">*</span></label>
-                        <select id="proyecto_id" class="form-control" required>
+                        <select id="proyecto_id" class="form-control" required onchange="guardarResponsableCache()">
                             <option value="">Seleccione el proyecto de inversión...</option>
                         </select>
                         <span class="form-help">Muestra prioritariamente los proyectos asignados al contratista responsable.</span>
@@ -655,6 +699,14 @@
                     <span>3. Participantes y Asistentes a la Reunión</span>
                     <button type="button" class="btn btn-outline btn-sm" onclick="abrirModalParticipante()">+ Agregar Participante</button>
                 </h3>
+
+                <div style="display:grid; grid-template-columns: 140px 1.2fr 1fr 1fr auto; gap:0.5rem; margin-bottom:0.85rem; padding:0.75rem; background:#F8FAFC; border:1px solid var(--border); border-radius:var(--radius-sm); align-items:center;">
+                    <input type="text" id="quick_part_doc" class="form-control" placeholder="Cédula (opcional)" style="padding:0.45rem 0.6rem; font-size:0.82rem;">
+                    <input type="text" id="quick_part_nombre" class="form-control" placeholder="Nombres y apellidos completos" style="padding:0.45rem 0.6rem; font-size:0.82rem;">
+                    <input type="text" id="quick_part_entidad" class="form-control" placeholder="Entidad / Dependencia" value="Alcaldía Local de Sumapaz" style="padding:0.45rem 0.6rem; font-size:0.82rem;">
+                    <input type="text" id="quick_part_cargo" class="form-control" placeholder="Cargo / Rol" value="Asistente virtual" style="padding:0.45rem 0.6rem; font-size:0.82rem;">
+                    <button type="button" class="btn btn-outline btn-sm" onclick="agregarParticipanteRapido()">+ Agregar Rápido</button>
+                </div>
 
                 <div class="table-wrap">
                     <table id="tabla-participantes">
@@ -873,14 +925,53 @@
         let hasSignedPart = false;
         let partExistingFirmaUrl = null;
 
-        document.addEventListener('DOMContentLoaded', () => {
+        document.addEventListener('DOMContentLoaded', async () => {
             const hoy = new Date().toISOString().split('T')[0];
             document.getElementById('fecha').value = hoy;
 
             initCanvasPart();
-            cargarProyectos();
+            await cargarProyectos();
             cargarVeredas();
+            restaurarResponsableCache();
         });
+
+        function guardarResponsableCache() {
+            try {
+                const data = {
+                    documento: (document.getElementById('contratista_documento')?.value || '').trim(),
+                    nombre: (document.getElementById('nombre_responsable')?.value || '').trim(),
+                    dependencia: (document.getElementById('dependencia')?.value || '').trim(),
+                    proyecto_id: (document.getElementById('proyecto_id')?.value || '').trim(),
+                    caso_hola: (document.getElementById('caso_hola')?.value || '').trim()
+                };
+                if (data.documento) {
+                    localStorage.setItem('sumapaz_acta_responsable', JSON.stringify(data));
+                }
+            } catch (e) {}
+        }
+
+        async function restaurarResponsableCache() {
+            try {
+                const raw = localStorage.getItem('sumapaz_acta_responsable');
+                if (!raw) return;
+                const saved = JSON.parse(raw);
+                if (!saved || !saved.documento) return;
+
+                document.getElementById('contratista_documento').value = saved.documento;
+                if (saved.nombre) document.getElementById('nombre_responsable').value = saved.nombre;
+                if (saved.dependencia) document.getElementById('dependencia').value = saved.dependencia;
+                if (saved.caso_hola) document.getElementById('caso_hola').value = saved.caso_hola;
+
+                await buscarContratistaResponsable(true);
+
+                if (saved.proyecto_id) {
+                    const sel = document.getElementById('proyecto_id');
+                    if (sel && Array.from(sel.options).some(o => o.value === String(saved.proyecto_id))) {
+                        sel.value = saved.proyecto_id;
+                    }
+                }
+            } catch (e) {}
+        }
 
         function setModalidad(mod) {
             document.querySelectorAll('.modalidad-btn').forEach(b => b.classList.remove('active'));
@@ -952,7 +1043,17 @@
             }
         }
 
-        async function buscarContratistaResponsable() {
+        let respDocDebounceTimer = null;
+        function buscarContratistaResponsableDebounce() {
+            clearTimeout(respDocDebounceTimer);
+            const doc = (document.getElementById('contratista_documento').value || '').trim();
+            if (doc.length < 5) return;
+            respDocDebounceTimer = setTimeout(() => {
+                buscarContratistaResponsable(false);
+            }, 450);
+        }
+
+        async function buscarContratistaResponsable(silencioso = false) {
             const doc = (document.getElementById('contratista_documento').value || '').trim();
             if (!doc || doc.length < 4) return;
 
@@ -994,10 +1095,15 @@
                         renderTablaParticipantes();
                     }
 
-                    mostrarAviso(`Contratista responsable cargado: ${contratistaActual.nombres_apellidos}`, 'success');
+                    guardarResponsableCache();
+                    if (!silencioso) {
+                        mostrarAviso(`Contratista responsable cargado: ${contratistaActual.nombres_apellidos}`, 'success');
+                    }
                 } else {
                     renderSelectProyectos(proyectosGlobales);
-                    mostrarAviso('Cédula no encontrada en el registro de contratistas. Puede completar sus datos manualmente o inscribirse en la pestaña superior.', 'error');
+                    if (!silencioso) {
+                        mostrarAviso('Cédula no encontrada en el registro de contratistas. Puede completar sus datos manualmente o inscribirse en la pestaña superior.', 'error');
+                    }
                 }
             } catch (e) {
                 console.error(e);
@@ -1503,7 +1609,7 @@
                     compromisos.push({
                         numero: idx + 1,
                         actividad: act,
-                        responsable: resp || document.getElementById('nombre_responsable').value.trim(),
+                        responsable: resp || 'Equipo Técnico',
                         fecha_entrega: fechaEnt || null
                     });
                 }
@@ -1575,6 +1681,1037 @@
                 .replace(/>/g, '&gt;')
                 .replace(/"/g, '&quot;')
                 .replace(/'/g, '&#039;');
+        }
+
+        // ============================================================
+        // ASISTENTE DE REUNIÓN VIRTUAL (MEET / TEAMS)
+        // ============================================================
+        const RV_INTERVALO_MINUTOS = 5;
+        const RV_WHISPER_MODEL = 'onnx-community/whisper-large-v3-turbo';
+        const RV_AUDIO_SEGMENT_MINUTES = 15;
+        let rvDisplayStream = null;
+        let rvMicStream = null;
+        let rvAudioCtx = null;
+        let rvMixedStream = null;
+        let rvChosenMime = '';
+        let rvMediaRecorder = null;
+        let rvAudioChunks = [];
+        let rvAudioSegments = [];
+        let rvTranscribedParts = [];
+        let rvSegmentIndex = 0;
+        let rvTranscriptionQueue = Promise.resolve();
+        let rvAudioSegmentInterval = null;
+        let rvTimerInterval = null;
+        let rvScreenshotInterval = null;
+        let rvStartTime = null;
+        let rvShotCount = 0;
+        let rvLastAudioBlobUrl = null;
+        let rvWhisperWorker = null;
+
+        function agregarParticipanteRapido() {
+            const docInput = document.getElementById('quick_part_doc');
+            const nombreInput = document.getElementById('quick_part_nombre');
+            const entidadInput = document.getElementById('quick_part_entidad');
+            const cargoInput = document.getElementById('quick_part_cargo');
+
+            const nombre = (nombreInput.value || '').trim();
+            if (!nombre) {
+                mostrarAviso('Escriba el nombre completo del participante para agregarlo.', 'error');
+                nombreInput.focus();
+                return;
+            }
+
+            const doc = (docInput.value || '').trim() || ('VIRTUAL-' + (listaParticipantes.length + 1));
+            const participante = {
+                tipo_documento: 'CC',
+                numero_documento: doc,
+                nombres_apellidos: nombre,
+                nombre_identitario: '',
+                entidad_dependencia: (entidadInput.value || '').trim() || 'Alcaldía Local de Sumapaz',
+                cargo: (cargoInput.value || '').trim() || 'Asistente virtual',
+                tipo_vinculacion: 'Asistente',
+                correo: '',
+                telefono: '',
+                firma_digital: ''
+            };
+
+            const idxExistente = listaParticipantes.findIndex(p => p.numero_documento === doc);
+            if (idxExistente >= 0) {
+                listaParticipantes[idxExistente] = participante;
+            } else {
+                listaParticipantes.push(participante);
+            }
+            renderTablaParticipantes();
+            docInput.value = '';
+            nombreInput.value = '';
+            nombreInput.focus();
+        }
+
+        function formatearTiempo(ms) {
+            const totalSec = Math.floor(ms / 1000);
+            const h = String(Math.floor(totalSec / 3600)).padStart(2, '0');
+            const m = String(Math.floor((totalSec % 3600) / 60)).padStart(2, '0');
+            const s = String(totalSec % 60).padStart(2, '0');
+            return `${h}:${m}:${s}`;
+        }
+
+        async function iniciarReunionVirtual() {
+            if (!navigator.mediaDevices || !navigator.mediaDevices.getDisplayMedia) {
+                mostrarAviso('Este navegador no soporta captura de pantalla y audio. Use Chrome o Edge actualizado.', 'error');
+                return;
+            }
+
+            try {
+                rvDisplayStream = await navigator.mediaDevices.getDisplayMedia({
+                    video: { frameRate: { ideal: 10, max: 15 } },
+                    audio: true
+                });
+            } catch (err) {
+                mostrarAviso('Captura cancelada o no autorizada por el usuario.', 'error');
+                return;
+            }
+
+            const videoEl = document.getElementById('rv-video-preview');
+            videoEl.srcObject = rvDisplayStream;
+
+            const audioTracksDisplay = rvDisplayStream.getAudioTracks();
+            const incluirMic = document.getElementById('rv-incluir-mic').checked;
+
+            if (incluirMic) {
+                try {
+                    rvMicStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+                } catch (err) {
+                    console.warn('No se pudo acceder al micrófono:', err);
+                    rvMicStream = null;
+                }
+            }
+
+            const audioTracksMic = rvMicStream ? rvMicStream.getAudioTracks() : [];
+            let mixedStream = null;
+
+            if (audioTracksDisplay.length > 0 || audioTracksMic.length > 0) {
+                rvAudioCtx = new (window.AudioContext || window.webkitAudioContext)();
+                const dest = rvAudioCtx.createMediaStreamDestination();
+                if (audioTracksDisplay.length > 0) {
+                    const srcDisp = rvAudioCtx.createMediaStreamSource(new MediaStream([audioTracksDisplay[0]]));
+                    srcDisp.connect(dest);
+                }
+                if (audioTracksMic.length > 0) {
+                    const srcMic = rvAudioCtx.createMediaStreamSource(new MediaStream([audioTracksMic[0]]));
+                    srcMic.connect(dest);
+                }
+                mixedStream = dest.stream;
+                document.getElementById('rv-audio-info').textContent =
+                    `Pestaña/Sistema: ${audioTracksDisplay.length > 0 ? 'Sí' : 'No'} | Micrófono: ${audioTracksMic.length > 0 ? 'Sí' : 'No'}`;
+            } else {
+                document.getElementById('rv-audio-info').textContent = 'Sin pista de audio detectada (marque "Compartir audio" al elegir la pestaña).';
+            }
+
+            rvAudioChunks = [];
+            rvAudioSegments = [];
+            rvTranscribedParts = [];
+            rvSegmentIndex = 0;
+            rvTranscriptionQueue = Promise.resolve();
+            rvMixedStream = mixedStream;
+
+            if (rvMixedStream) {
+                const mimeCandidates = ['audio/webm;codecs=opus', 'audio/webm', 'audio/ogg;codecs=opus'];
+                rvChosenMime = mimeCandidates.find(m => MediaRecorder.isTypeSupported(m)) || '';
+                iniciarNuevoSegmentoGrabacion();
+
+                clearInterval(rvAudioSegmentInterval);
+                rvAudioSegmentInterval = setInterval(() => {
+                    rotarSegmentoGrabacion();
+                }, RV_AUDIO_SEGMENT_MINUTES * 60 * 1000);
+            }
+
+            // Si el usuario detiene la compartición desde la barra del navegador
+            const vTrack = rvDisplayStream.getVideoTracks()[0];
+            if (vTrack) {
+                vTrack.onended = () => {
+                    if (rvMediaRecorder && rvMediaRecorder.state !== 'inactive') {
+                        finalizarYTranscribirReunion();
+                    }
+                };
+            }
+
+            // Autocompletar hora de inicio si está vacía
+            const horaInicioEl = document.getElementById('hora_inicio');
+            if (horaInicioEl && !horaInicioEl.value) {
+                const now = new Date();
+                horaInicioEl.value = String(now.getHours()).padStart(2, '0') + ':' + String(now.getMinutes()).padStart(2, '0');
+            }
+
+            rvShotCount = 0;
+            rvStartTime = Date.now();
+            document.getElementById('rv-shot-count').textContent = '0';
+            document.getElementById('rv-timer').textContent = '00:00:00';
+            document.getElementById('rv-transcripcion-estado').textContent = 'Grabando reunión en curso...';
+
+            clearInterval(rvTimerInterval);
+            rvTimerInterval = setInterval(() => {
+                document.getElementById('rv-timer').textContent = formatearTiempo(Date.now() - rvStartTime);
+            }, 1000);
+
+            clearInterval(rvScreenshotInterval);
+            rvScreenshotInterval = setInterval(() => {
+                tomarPantallazoReunion(true);
+            }, RV_INTERVALO_MINUTOS * 60 * 1000);
+
+            document.getElementById('rv-estado-badge').textContent = 'Grabando';
+            document.getElementById('rv-panel-activo').style.display = 'block';
+            document.getElementById('btn-rv-iniciar').disabled = true;
+            document.getElementById('btn-rv-pantallazo').disabled = false;
+            document.getElementById('btn-rv-finalizar').disabled = false;
+            document.getElementById('btn-rv-descargar-audio').style.display = 'none';
+        }
+
+        function tomarPantallazoReunion(esAutomatico = false) {
+            const videoEl = document.getElementById('rv-video-preview');
+            if (!videoEl || !videoEl.videoWidth || !videoEl.videoHeight) {
+                if (!esAutomatico) {
+                    mostrarAviso('Aún no hay señal de video disponible para capturar el pantallazo.', 'error');
+                }
+                return;
+            }
+
+            const maxW = 1280;
+            const scale = Math.min(1, maxW / videoEl.videoWidth);
+            const canvas = document.createElement('canvas');
+            canvas.width = Math.round(videoEl.videoWidth * scale);
+            canvas.height = Math.round(videoEl.videoHeight * scale);
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(videoEl, 0, 0, canvas.width, canvas.height);
+
+            const base64 = canvas.toDataURL('image/jpeg', 0.78);
+            const horaStr = new Date().toLocaleTimeString('es-CO', { hour12: false }).replace(/:/g, '-');
+            const label = esAutomatico ? `Pantallazo automático ${horaStr}` : `Pantallazo manual ${horaStr}`;
+            const sizeKb = Math.round((base64.length * 3) / 4 / 1024);
+
+            listaFotosBase64.push({ archivo: base64, descripcion: label });
+            rvShotCount += 1;
+            document.getElementById('rv-shot-count').textContent = String(rvShotCount);
+
+            const grid = document.getElementById('preview-fotos-grid');
+            const card = document.createElement('div');
+            card.className = 'photo-thumb-card';
+            card.innerHTML = `
+                <img src="${base64}" alt="Pantallazo de reunión">
+                <div class="photo-thumb-info" title="${escapeHtml(label)}">
+                    ${escapeHtml(label)} (${sizeKb} KB)
+                </div>
+                <button type="button" class="btn-remove-photo" title="Quitar pantallazo">&times;</button>
+            `;
+            card.querySelector('.btn-remove-photo').onclick = function() {
+                const idx = listaFotosBase64.findIndex(f => f.archivo === base64);
+                if (idx >= 0) listaFotosBase64.splice(idx, 1);
+                card.remove();
+            };
+            grid.appendChild(card);
+        }
+
+        function iniciarNuevoSegmentoGrabacion() {
+            if (!rvMixedStream) return;
+            const recOpts = { audioBitsPerSecond: 32000 };
+            if (rvChosenMime) recOpts.mimeType = rvChosenMime;
+
+            const segNum = ++rvSegmentIndex;
+            const segChunks = [];
+            const recorder = new MediaRecorder(rvMixedStream, recOpts);
+
+            recorder.ondataavailable = (ev) => {
+                if (ev.data && ev.data.size > 0) segChunks.push(ev.data);
+            };
+            recorder.onstop = () => {
+                if (segChunks.length === 0) return;
+                const segBlob = new Blob(segChunks, { type: rvChosenMime || 'audio/webm' });
+                if (segBlob.size >= 1000) {
+                    rvAudioSegments.push({ num: segNum, blob: segBlob });
+                    if (rvLastAudioBlobUrl) URL.revokeObjectURL(rvLastAudioBlobUrl);
+                    rvLastAudioBlobUrl = URL.createObjectURL(segBlob);
+                    const dlBtn = document.getElementById('btn-rv-descargar-audio');
+                    if (dlBtn) {
+                        dlBtn.href = rvLastAudioBlobUrl;
+                        dlBtn.download = `reunion_parte_${segNum}.webm`;
+                        dlBtn.style.display = 'inline-flex';
+                    }
+                    encolarSegmentoParaTranscripcion(segBlob, segNum);
+                }
+            };
+
+            rvMediaRecorder = recorder;
+            recorder.start(2000);
+        }
+
+        function rotarSegmentoGrabacion() {
+            if (!rvMixedStream || !rvMediaRecorder || rvMediaRecorder.state === 'inactive') return;
+            const prevRecorder = rvMediaRecorder;
+            // Inicia de inmediato el siguiente segmento antes o justo al detener el anterior para no perder audio
+            iniciarNuevoSegmentoGrabacion();
+            try {
+                prevRecorder.stop();
+            } catch (e) {
+                console.warn('Error rotando segmento:', e);
+            }
+        }
+
+        function encolarSegmentoParaTranscripcion(segBlob, segNum) {
+            rvTranscriptionQueue = rvTranscriptionQueue.then(async () => {
+                const estadoEl = document.getElementById('rv-transcripcion-estado');
+                const estaGrabando = rvMediaRecorder && rvMediaRecorder.state !== 'inactive';
+                if (estadoEl) {
+                    estadoEl.textContent = estaGrabando
+                        ? `Grabando reunión... Transcribiendo parte ${segNum} en segundo plano...`
+                        : `Transcribiendo parte ${segNum} de ${rvAudioSegments.length}...`;
+                }
+                try {
+                    const txt = await transcribirSoloBlobATexto(segBlob);
+                    if (txt) rvTranscribedParts.push(txt);
+                    if (estadoEl) {
+                        estadoEl.textContent = estaGrabando
+                            ? `Grabando reunión... (Partes transcritas en vivo: ${rvTranscribedParts.length})`
+                            : `Parte ${segNum} transcrita.`;
+                    }
+                } catch (err) {
+                    console.error(`Error transcribiendo parte ${segNum}:`, err);
+                }
+            });
+        }
+
+        function limpiarBuclesWhisper(texto) {
+            if (!texto) return '';
+            // 1. Colapsar oraciones o frases de 4+ palabras repetidas consecutivamente (bucle típico de Whisper)
+            let limpio = texto.replace(/(\b[\wáéíóúüñÁÉÍÓÚÜÑ¿¡,]{2,}(?:\s+[\wáéíóúüñÁÉÍÓÚÜÑ¿¡,]{1,}){3,18}[.?!]?)(?:\s+\1){1,}/gi, '$1');
+            // 2. Filtrar oraciones consecutivas idénticas o casi idénticas
+            const oraciones = limpio.split(/(?<=[.!?])\s+/);
+            const resultado = [];
+            let prevNorm = '';
+            for (const o of oraciones) {
+                const norm = o.toLowerCase().replace(/[^a-záéíóúüñ0-9]+/g, ' ').trim();
+                if (!norm) continue;
+                if (norm === prevNorm) continue;
+                resultado.push(o.trim());
+                prevNorm = norm;
+            }
+            return resultado.join(' ').replace(/\s+/g, ' ').trim();
+        }
+
+        function detenerStreamsReunion() {
+            clearInterval(rvTimerInterval);
+            clearInterval(rvScreenshotInterval);
+            clearInterval(rvAudioSegmentInterval);
+            rvMixedStream = null;
+            if (rvDisplayStream) {
+                rvDisplayStream.getTracks().forEach(t => t.stop());
+                rvDisplayStream = null;
+            }
+            if (rvMicStream) {
+                rvMicStream.getTracks().forEach(t => t.stop());
+                rvMicStream = null;
+            }
+            if (rvAudioCtx) {
+                rvAudioCtx.close().catch(() => {});
+                rvAudioCtx = null;
+            }
+            const videoEl = document.getElementById('rv-video-preview');
+            if (videoEl) videoEl.srcObject = null;
+        }
+
+        async function finalizarYTranscribirReunion() {
+            const btnFin = document.getElementById('btn-rv-finalizar');
+            const estadoEl = document.getElementById('rv-transcripcion-estado');
+            btnFin.disabled = true;
+            document.getElementById('btn-rv-pantallazo').disabled = true;
+            document.getElementById('rv-estado-badge').textContent = 'Procesando';
+
+            // Autocompletar hora fin
+            const horaFinEl = document.getElementById('hora_fin');
+            if (horaFinEl && !horaFinEl.value) {
+                const now = new Date();
+                horaFinEl.value = String(now.getHours()).padStart(2, '0') + ':' + String(now.getMinutes()).padStart(2, '0');
+            }
+
+            if (rvMediaRecorder && rvMediaRecorder.state !== 'inactive') {
+                const lastRecorder = rvMediaRecorder;
+                await new Promise(resolve => {
+                    const prevOnStop = lastRecorder.onstop;
+                    lastRecorder.onstop = () => {
+                        if (typeof prevOnStop === 'function') prevOnStop();
+                        resolve();
+                    };
+                    lastRecorder.stop();
+                });
+            }
+            detenerStreamsReunion();
+
+            if (rvAudioSegments.length === 0) {
+                estadoEl.textContent = 'No se capturó audio suficiente para transcribir. Verifique haber marcado "Compartir audio" o el micrófono.';
+                document.getElementById('rv-estado-badge').textContent = 'Finalizado';
+                document.getElementById('btn-rv-iniciar').disabled = false;
+                return;
+            }
+
+            estadoEl.textContent = 'Finalizando transcripción de los segmentos restantes...';
+            await rvTranscriptionQueue;
+
+            const textoBruto = rvTranscribedParts.join(' ').trim();
+            const textoLimpio = limpiarBuclesWhisper(textoBruto);
+
+            if (!textoLimpio) {
+                estadoEl.textContent = 'No se detectó voz suficiente en los segmentos grabados.';
+                document.getElementById('rv-estado-badge').textContent = 'Finalizado';
+                document.getElementById('btn-rv-iniciar').disabled = false;
+                return;
+            }
+
+            try {
+                estadoEl.textContent = 'Redactando acta ejecutiva...';
+                const devEl = document.getElementById('desarrollo_conclusiones');
+                const objEl = document.getElementById('objeto_reunion');
+                const iaData = await estructurarActaConIA(textoLimpio);
+
+                if (iaData) {
+                    if (iaData.objeto_reunion && !objEl.value.trim()) {
+                        objEl.value = iaData.objeto_reunion;
+                    }
+                    const devFinal = iaData.desarrollo_conclusiones || textoLimpio;
+                    const actual = (devEl.value || '').trim();
+                    devEl.value = actual ? `${actual}\n\n${devFinal}` : devFinal;
+
+                    if (Array.isArray(iaData.compromisos) && iaData.compromisos.length > 0) {
+                        aplicarCompromisosIA(iaData.compromisos);
+                    }
+                    estadoEl.textContent = `Borrador del acta listo (${rvAudioSegments.length} parte(s) procesadas). Revise antes de guardar.`;
+                    mostrarAviso('Borrador del acta generado a partir de todas las partes de la reunión.', 'success');
+                } else {
+                    const actual = (devEl.value || '').trim();
+                    devEl.value = actual ? `${actual}\n\n${textoLimpio}` : textoLimpio;
+                    estadoEl.textContent = 'Transcripción lista en el Paso 4. Complete el Objeto en el Paso 2.';
+                }
+                document.getElementById('rv-estado-badge').textContent = 'Completado';
+            } catch (err) {
+                console.error(err);
+                estadoEl.textContent = 'Ocurrió un inconveniente al redactar el acta.';
+                document.getElementById('rv-estado-badge').textContent = 'Error';
+            } finally {
+                document.getElementById('btn-rv-iniciar').disabled = false;
+            }
+        }
+
+        async function transcribirArchivoSubido(event) {
+            const files = Array.from(event.target?.files || []).sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }));
+            event.target.value = '';
+            if (files.length === 0) return;
+
+            document.getElementById('rv-panel-activo').style.display = 'block';
+            document.getElementById('rv-estado-badge').textContent = 'Procesando';
+            document.getElementById('rv-audio-info').textContent = files.length === 1
+                ? `Archivo cargado: ${files[0].name}`
+                : `${files.length} archivos cargados en orden (${files[0].name} ... ${files[files.length - 1].name})`;
+            document.getElementById('btn-rv-iniciar').disabled = true;
+            const btnSubir = document.getElementById('btn-rv-subir-audio');
+            if (btnSubir) btnSubir.disabled = true;
+
+            if (files.length === 1) {
+                await transcribirAudioBlob(files[0]);
+            } else {
+                await transcribirMultiplesBlobs(files);
+            }
+            if (btnSubir) btnSubir.disabled = false;
+        }
+
+        async function transcribirSoloBlobATexto(audioBlob) {
+            const float32Audio = await decodificarAudioA16kHz(audioBlob);
+            const modelId = RV_WHISPER_MODEL;
+
+            if (!rvWhisperWorker) {
+                rvWhisperWorker = new Worker('assets/whisper_worker.js', { type: 'module' });
+            }
+
+            return await new Promise((resolve, reject) => {
+                rvWhisperWorker.onmessage = (ev) => {
+                    const msg = ev.data || {};
+                    if (msg.type === 'done') {
+                        resolve(limpiarMarcasTiempo((msg.text || '').trim()));
+                    } else if (msg.type === 'error') {
+                        reject(new Error(msg.error || 'No se pudo procesar el audio.'));
+                    }
+                };
+                rvWhisperWorker.onerror = (err) => {
+                    reject(new Error(err.message || 'Error al procesar el audio.'));
+                };
+                rvWhisperWorker.postMessage({ type: 'transcribe', modelId, audio: float32Audio }, [float32Audio.buffer]);
+            });
+        }
+
+        async function transcribirMultiplesBlobs(files) {
+            const estadoEl = document.getElementById('rv-transcripcion-estado');
+            const textos = [];
+            try {
+                for (let i = 0; i < files.length; i++) {
+                    estadoEl.textContent = `Transcribiendo parte ${i + 1} de ${files.length} (${files[i].name})...`;
+                    const txt = await transcribirSoloBlobATexto(files[i]);
+                    if (txt) textos.push(txt);
+                }
+
+                const textoLimpio = limpiarBuclesWhisper(textos.join(' ').trim());
+                if (!textoLimpio) {
+                    estadoEl.textContent = 'No se detectó voz en los archivos seleccionados.';
+                    document.getElementById('rv-estado-badge').textContent = 'Finalizado';
+                    return;
+                }
+
+                estadoEl.textContent = 'Redactando borrador completo del acta...';
+                const devEl = document.getElementById('desarrollo_conclusiones');
+                const objEl = document.getElementById('objeto_reunion');
+                const iaData = await estructurarActaConIA(textoLimpio);
+
+                if (iaData) {
+                    if (iaData.objeto_reunion && !objEl.value.trim()) {
+                        objEl.value = iaData.objeto_reunion;
+                    }
+                    const devFinal = iaData.desarrollo_conclusiones || textoLimpio;
+                    const actual = (devEl.value || '').trim();
+                    devEl.value = actual ? `${actual}\n\n${devFinal}` : devFinal;
+
+                    if (Array.isArray(iaData.compromisos) && iaData.compromisos.length > 0) {
+                        aplicarCompromisosIA(iaData.compromisos);
+                    }
+                    estadoEl.textContent = 'Borrador del acta listo. Revise los campos antes de guardar.';
+                    mostrarAviso('Borrador del acta generado a partir de todas las partes de la reunión.', 'success');
+                } else {
+                    const actual = (devEl.value || '').trim();
+                    devEl.value = actual ? `${actual}\n\n${textoLimpio}` : textoLimpio;
+                    estadoEl.textContent = 'Transcripción lista en el Paso 4. Complete el Objeto en el Paso 2.';
+                }
+                document.getElementById('rv-estado-badge').textContent = 'Completado';
+            } catch (err) {
+                console.error(err);
+                estadoEl.textContent = `Ocurrió un inconveniente al procesar el audio (${err.message}).`;
+                document.getElementById('rv-estado-badge').textContent = 'Error';
+            } finally {
+                document.getElementById('btn-rv-iniciar').disabled = false;
+            }
+        }
+
+        async function transcribirAudioBlob(audioBlob) {
+            const estadoEl = document.getElementById('rv-transcripcion-estado');
+            estadoEl.textContent = 'Procesando audio de la reunión...';
+
+            try {
+                const float32Audio = await decodificarAudioA16kHz(audioBlob);
+                const modelId = RV_WHISPER_MODEL;
+
+                if (!rvWhisperWorker) {
+                    rvWhisperWorker = new Worker('assets/whisper_worker.js', { type: 'module' });
+                }
+
+                await new Promise((resolve, reject) => {
+                    rvWhisperWorker.onmessage = async (ev) => {
+                        const msg = ev.data || {};
+                        if (msg.type === 'status') {
+                            estadoEl.textContent = 'Transcribiendo conversación de la reunión...';
+                        } else if (msg.type === 'progress') {
+                            estadoEl.textContent = `Preparando asistente de transcripción (${msg.progress}%)...`;
+                        } else if (msg.type === 'done') {
+                            const devEl = document.getElementById('desarrollo_conclusiones');
+                            const objEl = document.getElementById('objeto_reunion');
+                            const rawText = (msg.text || '').trim();
+                            const textoLimpio = limpiarMarcasTiempo(rawText);
+
+                            estadoEl.textContent = 'Redactando borrador del acta...';
+
+                            const iaData = await estructurarActaConIA(textoLimpio);
+                            if (iaData) {
+                                if (iaData.objeto_reunion && !objEl.value.trim()) {
+                                    objEl.value = iaData.objeto_reunion;
+                                }
+                                const devFinal = iaData.desarrollo_conclusiones
+                                    ? iaData.desarrollo_conclusiones
+                                    : textoLimpio;
+                                const actual = (devEl.value || '').trim();
+                                devEl.value = actual ? `${actual}\n\n${devFinal}` : devFinal;
+
+                                if (Array.isArray(iaData.compromisos) && iaData.compromisos.length > 0) {
+                                    aplicarCompromisosIA(iaData.compromisos);
+                                }
+                                estadoEl.textContent = 'Borrador del acta listo. Revise los campos antes de guardar.';
+                                mostrarAviso('Borrador del acta generado a partir de la reunión.', 'success');
+                            } else {
+                                const actual = (devEl.value || '').trim();
+                                devEl.value = actual ? `${actual}\n\n${textoLimpio}` : textoLimpio;
+                                estadoEl.textContent = 'Transcripción lista en el Paso 4. Complete el Objeto en el Paso 2.';
+                                mostrarAviso('Contenido de la reunión agregado al Paso 4.', 'success');
+                            }
+
+                            document.getElementById('rv-estado-badge').textContent = 'Completado';
+                            resolve();
+                        } else if (msg.type === 'error') {
+                            reject(new Error(msg.error || 'No se pudo procesar el audio de la reunión.'));
+                        }
+                    };
+                    rvWhisperWorker.onerror = (err) => {
+                        reject(new Error(err.message || 'Error al procesar el audio.'));
+                    };
+                    rvWhisperWorker.postMessage({ type: 'transcribe', modelId, audio: float32Audio }, [float32Audio.buffer]);
+                });
+            } catch (err) {
+                console.error(err);
+                estadoEl.textContent = `Ocurrió un inconveniente al procesar el audio. Puede descargarlo como respaldo.`;
+                document.getElementById('rv-estado-badge').textContent = 'Error';
+            } finally {
+                document.getElementById('btn-rv-iniciar').disabled = false;
+            }
+        }
+
+        function limpiarMarcasTiempo(texto) {
+            if (!texto) return '';
+            return texto
+                .split('\n')
+                .map(line => line.replace(/^\[\d{2}:\d{2}\]\s*/, '').trim())
+                .filter(Boolean)
+                .join(' ');
+        }
+
+        function aplicarCompromisosIA(compromisos) {
+            const tbody = document.getElementById('tbody-compromisos');
+            if (!tbody || !Array.isArray(compromisos) || compromisos.length === 0) return;
+
+            const filasExistentes = Array.from(tbody.querySelectorAll('tr'));
+            const primeraVacia = filasExistentes.length === 1 && !(filasExistentes[0].querySelector('.comp-act')?.value || '').trim();
+            if (primeraVacia) {
+                tbody.innerHTML = '';
+            }
+
+            compromisos.forEach((c) => {
+                const act = (c.actividad || '').trim();
+                if (!act) return;
+                const idx = tbody.querySelectorAll('tr').length + 1;
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td style="text-align:center;">${idx}</td>
+                    <td><input type="text" class="form-control comp-act" value="${escapeHtml(act)}"></td>
+                    <td><input type="text" class="form-control comp-resp" value="${escapeHtml(c.responsable || 'Equipo Técnico')}" placeholder="Equipo Técnico"></td>
+                    <td><input type="date" class="form-control comp-fecha" value="${escapeHtml(c.fecha_entrega || '')}"></td>
+                    <td style="text-align:center;"><button type="button" class="btn-table-del" onclick="eliminarFilaCompromiso(this)">Quitar</button></td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        async function redactarDesdeTextoExistente() {
+            const devEl = document.getElementById('desarrollo_conclusiones');
+            const objEl = document.getElementById('objeto_reunion');
+            const btn = document.getElementById('btn-redactar-ollama');
+            const texto = (devEl.value || '').trim();
+            if (!texto || texto.length < 15) {
+                mostrarAviso('Escriba o transcriba primero el contenido de la reunión en el Paso 4 para poder redactarlo.', 'error');
+                return;
+            }
+            btn.disabled = true;
+            btn.textContent = 'Redactando acta...';
+            try {
+                const iaData = await estructurarActaConIA(texto);
+                if (iaData && iaData.usado_ollama) {
+                    if (iaData.objeto_reunion) {
+                        objEl.value = iaData.objeto_reunion;
+                    }
+                    if (iaData.desarrollo_conclusiones) {
+                        devEl.value = iaData.desarrollo_conclusiones;
+                    }
+                    if (Array.isArray(iaData.compromisos) && iaData.compromisos.length > 0) {
+                        aplicarCompromisosIA(iaData.compromisos);
+                    }
+                    mostrarAviso('Acta redactada en formato oficial.', 'success');
+                } else {
+                    mostrarAviso('El servicio de redacción automática no está disponible en este momento.', 'error');
+                }
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'Redactar en Formato de Acta';
+            }
+        }
+
+        async function llamarOllamaChat(model, prompt) {
+            const chatRes = await fetch('http://127.0.0.1:11434/api/chat', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    model,
+                    stream: false,
+                    options: { temperature: 0.3, num_ctx: 16384, num_predict: -1 },
+                    messages: [{ role: 'user', content: prompt }]
+                })
+            });
+            if (!chatRes.ok) return '';
+            const chatJson = await chatRes.json();
+            return (chatJson?.message?.content || '').trim();
+        }
+
+        function dividirTextoEnBloques(texto, maxPalabras = 6000) {
+            const palabras = texto.trim().split(/\s+/);
+            if (palabras.length <= maxPalabras) return [texto.trim()];
+            const bloques = [];
+            for (let i = 0; i < palabras.length; i += maxPalabras) {
+                bloques.push(palabras.slice(i, i + maxPalabras).join(' '));
+            }
+            return bloques;
+        }
+
+        async function estructurarActaConIA(transcript) {
+            if (!transcript || transcript.length < 10) return null;
+            const cleanTranscript = limpiarBuclesWhisper(transcript);
+
+            // 1. Intentar con Ollama local en el equipo (sin Gemini ni ChatGPT)
+            try {
+                const tagsRes = await fetch('http://127.0.0.1:11434/api/tags');
+                if (tagsRes.ok) {
+                    const tagsJson = await tagsRes.json();
+                    const models = tagsJson?.models || [];
+                    const preferred = models.find(m => /qwen2\.5/i.test(m.name)) || models[0];
+                    const firstModel = preferred?.name;
+                    if (firstModel) {
+                        const bloques = dividirTextoEnBloques(cleanTranscript, 3000);
+
+                        // Reunión corta/media: un solo llamado directo
+                        if (bloques.length === 1) {
+                            const prompt = `Eres una secretaria ejecutiva de la Alcaldía Local de Sumapaz y la Secretaría Distrital de Gobierno. A partir de la siguiente transcripción, redacta el contenido del acta oficial en español, en TERCERA PERSONA y tono institucional ejecutivo.
+
+REGLAS ESTRICTAS:
+1. PROHIBIDO iniciar con "Siendo las..." o mencionar fechas/horas de inicio y cierre.
+2. PROHIBIDO copiar diálogos literales, saludos ("hola", "buenas tardes"), muletillas o frases repetidas de la transcripción. Sintetiza con redacción ejecutiva clara y precisa.
+3. Organiza el desarrollo por temas o casos tratados (párrafos bien redactados y listas con viñetas "- " cuando se enumeren casos, insumos, montos, cantidades o decisiones). Conserva todos los nombres propios, veredas, códigos de proyecto, cifras, aprobaciones y descartes. No inventes datos.
+4. Al final del desarrollo, agrega obligatoriamente una sección titulada exactamente:
+Conclusiones de la reunión
+seguida de viñetas ("- ...") ejecutivas y concretas con los resultados y decisiones clave.
+
+Responde usando EXACTAMENTE este formato con las tres etiquetas (sin bloques markdown):
+
+===OBJETO===
+(Un TÍTULO breve, formal e institucional basado EXCLUSIVAMENTE en el tema real tratado, en una sola frase nominal sin empezar con "La reunión tuvo como objetivo...".)
+
+===DESARROLLO===
+(Redacción ejecutiva ordenada por temas/casos y al final la sección "Conclusiones de la reunión" con viñetas "- " concretas)
+
+===COMPROMISOS===
+(Lista ÚNICAMENTE los compromisos concretos acordados, uno por línea, usando EXACTAMENTE el formato:
+Descripción del compromiso | Responsable (si se mencionó, si no "Equipo de trabajo") | Plazo (si se mencionó, si no "Pendiente")
+Si no hubo compromisos concretos, escribe NINGUNO)
+
+TRANSCRIPCIÓN:
+${cleanTranscript}`;
+                            const content = await llamarOllamaChat(firstModel, prompt);
+                            const parsed = parsearRespuestaActaOllama(content);
+                            if (parsed && (parsed.objeto_reunion || parsed.desarrollo_conclusiones)) {
+                                parsed.usado_ollama = true;
+                                return parsed;
+                            }
+                        } else {
+                            // Reunión larga (3-4 horas): redactar cada bloque en estilo ejecutivo y luego consolidar
+                            const partesDesarrollo = [];
+                            const estadoEl = document.getElementById('rv-transcripcion-estado');
+                            for (let idx = 0; idx < bloques.length; idx++) {
+                                if (estadoEl) {
+                                    estadoEl.textContent = `Redactando bloque ${idx + 1} de ${bloques.length} de la reunión...`;
+                                }
+                                const promptBloque = `Eres una secretaria ejecutiva de la Alcaldía Local de Sumapaz. Redacta en español, en TERCERA PERSONA y tono institucional ejecutivo el desarrollo de este fragmento (parte ${idx + 1} de ${bloques.length}) de una reunión extensa.
+
+REGLAS ESTRICTAS:
+- PROHIBIDO copiar diálogos literales, saludos ("hola", "buenas tardes"), preguntas informales ("¿están viendo la pantalla?") o frases repetidas en bucle.
+- PROHIBIDO iniciar con "Siendo las..." o escribir conclusiones finales todavía.
+- Sintetiza con redacción ejecutiva ordenada por temas o casos revisados (usando párrafos claros y viñetas "- " cuando se enumeren beneficiarios, insumos, cantidades o decisiones), conservando nombres propios, veredas, cifras, aprobaciones y descartes reales.
+- Devuelve únicamente los párrafos redactados en texto limpio (sin encabezados como "Parte 1" ni bloques markdown).
+
+FRAGMENTO ${idx + 1}:
+${bloques[idx]}`;
+                                const parteTxt = await llamarOllamaChat(firstModel, promptBloque);
+                                if (parteTxt) partesDesarrollo.push(parteTxt);
+                            }
+
+                            const desarrolloUnido = partesDesarrollo.join('\n\n').trim();
+                            if (desarrolloUnido) {
+                                if (estadoEl) {
+                                    estadoEl.textContent = 'Consolidando título, conclusiones y compromisos de toda la reunión...';
+                                }
+                                const promptFinal = `A partir del siguiente desarrollo completo de una reunión extensa, genera ÚNICAMENTE el título (Objeto), las Conclusiones globales y los Compromisos concretos usando estas tres etiquetas exactas:
+
+===OBJETO===
+(Un TÍTULO breve, formal e institucional basado EXCLUSIVAMENTE en los temas reales de esta reunión, en una sola frase nominal sin empezar con "La reunión tuvo como objetivo...".)
+
+===CONCLUSIONES===
+Conclusiones de la reunión
+(Viñetas "- ..." ejecutivas, claras y concretas que recojan todos los resultados, decisiones y lineamientos clave de toda la jornada.)
+
+===COMPROMISOS===
+(Lista ÚNICAMENTE los compromisos o entregables concretos acordados, uno por línea, usando EXACTAMENTE el formato:
+Descripción del compromiso | Responsable (si se mencionó, si no "Equipo de trabajo") | Plazo (si se mencionó, si no "Pendiente")
+Si no hubo compromisos concretos, escribe NINGUNO)
+
+DESARROLLO DE LA REUNIÓN:
+${desarrolloUnido.slice(0, 32000)}`;
+                                const cierreRaw = await llamarOllamaChat(firstModel, promptFinal);
+                                const mObj = cierreRaw.match(/===OBJETO===\s*([\s\S]*?)(?====CONCLUSIONES===|$)/i);
+                                const mConc = cierreRaw.match(/===CONCLUSIONES===\s*([\s\S]*?)(?====COMPROMISOS===|$)/i);
+                                const mComp = cierreRaw.match(/===COMPROMISOS===\s*([\s\S]*)$/i);
+
+                                const objeto = mObj ? mObj[1].trim() : '';
+                                const conclusiones = mConc ? mConc[1].trim() : '';
+                                const parsedComp = parsearRespuestaActaOllama(mComp ? `===COMPROMISOS===\n${mComp[1]}` : '');
+
+                                return {
+                                    objeto_reunion: objeto,
+                                    desarrollo_conclusiones: conclusiones ? `${desarrolloUnido}\n\n${conclusiones}` : desarrolloUnido,
+                                    compromisos: parsedComp?.compromisos || [],
+                                    usado_ollama: true
+                                };
+                            }
+                        }
+                    }
+                }
+            } catch (e) {
+                // Ollama no está activo; usar formateador local en formato de acta
+            }
+
+            // 2. Si está en otro computador o en producción (Hostinger), usar el puente por Cloudflare Tunnel
+            try {
+                const res = await fetch('api/redactar_acta_ia.php', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ transcript: cleanTranscript })
+                });
+                if (res.ok) {
+                    const json = await res.json();
+                    if (json && json.success && json.data) {
+                        json.data.usado_ollama = true;
+                        return json.data;
+                    }
+                }
+            } catch (e) {
+                // Puente remoto no disponible; usar formateador local
+            }
+
+            // 3. Formateador local automático (100% en el navegador, sin APIs externas)
+            return estructurarActaLocalmente(cleanTranscript);
+        }
+
+        function parsearRespuestaActaOllama(raw) {
+            if (!raw) return null;
+            const mObj = raw.match(/===OBJETO===\s*([\s\S]*?)(?====DESARROLLO===|$)/i);
+            const mDev = raw.match(/===DESARROLLO===\s*([\s\S]*?)(?====COMPROMISOS===|$)/i);
+            const mComp = raw.match(/===COMPROMISOS===\s*([\s\S]*)$/i);
+
+            const objeto = mObj ? mObj[1].trim() : '';
+            const desarrollo = mDev ? mDev[1].trim() : raw.trim();
+            const compromisos = [];
+
+            if (mComp) {
+                const lines = mComp[1].split('\n').map(l => l.trim()).filter(Boolean);
+                for (const line of lines) {
+                    if (/^NINGUNO$/i.test(line)) continue;
+                    const cleanLine = line.replace(/^[-*•\d.)\s]+/, '').trim();
+                    if (!cleanLine || /^NINGUNO$/i.test(cleanLine)) continue;
+                    const parts = cleanLine.split('|').map(p => p.trim());
+                    const act = parts[0] || '';
+                    if (!act) continue;
+                    compromisos.push({
+                        actividad: act,
+                        responsable: parts[1] || '',
+                        fecha_entrega: parts[2] || ''
+                    });
+                }
+            }
+
+            return {
+                objeto_reunion: objeto,
+                desarrollo_conclusiones: desarrollo,
+                compromisos
+            };
+        }
+
+        function convertirATerceraPersona(oracion) {
+            let txt = (oracion || '').trim();
+            if (!txt) return '';
+
+            // Limpiar muletillas orales al inicio
+            txt = txt
+                .replace(/^(bueno|entonces|pues|o sea|digamos|listo|eh|mire|oiga|vale)[,\s]+/i, '')
+                .replace(/\b(pues|o sea|digamos)\b[,\s]*/gi, ' ')
+                .replace(/,?\s*cierto\??$/i, '')
+                .replace(/\s+/g, ' ')
+                .trim();
+
+            // Convertir expresiones comunes de primera persona a tercera persona secretarial
+            const reemplazos = [
+                [/\byo no s[eé] si\b/gi, 'se planteó la inquietud sobre si'],
+                [/\byo creo que\b/gi, 'se consideró que'],
+                [/\byo pienso que\b/gi, 'se estimó que'],
+                [/\btenemos que\b/gi, 'se señaló la necesidad de'],
+                [/\bhay que\b/gi, 'se indicó que es necesario'],
+                [/\bvamos a\b/gi, 'se acordó'],
+                [/\btenemos un\b/gi, 'se cuenta con un'],
+                [/\btenemos una\b/gi, 'se cuenta con una'],
+                [/\btenemos\b/gi, 'se dispone de'],
+                [/\besto es una prueba\b/gi, 'se realizó una prueba'],
+                [/\bahora se hace\b/gi, 'se procedió a realizar'],
+                [/\bno pido\b/gi, 'se evitó']
+            ];
+
+            for (const [regex, rep] of reemplazos) {
+                txt = txt.replace(regex, rep);
+            }
+
+            txt = txt.replace(/\s+/g, ' ').trim();
+            if (!txt) return '';
+            txt = txt.charAt(0).toLowerCase() + txt.slice(1);
+            txt = txt.replace(/[.!?]+$/, '');
+            return txt;
+        }
+
+        function estructurarActaLocalmente(textoLimpio) {
+            const normalizado = textoLimpio.replace(/\s+/g, ' ').trim();
+            const oraciones = normalizado
+                .split(/(?<=[.!?])\s+/)
+                .map(s => s.trim())
+                .filter(Boolean);
+
+            const oracionesTercera = oraciones
+                .map(convertirATerceraPersona)
+                .filter(Boolean);
+
+            const fechaVal = document.getElementById('fecha')?.value || new Date().toISOString().slice(0, 10);
+            const horaIni = document.getElementById('hora_inicio')?.value || 'la hora programada';
+            const horaFin = document.getElementById('hora_fin')?.value || 'el cierre de la jornada';
+            const modalidad = document.getElementById('modalidad_val')?.value || 'Virtual';
+            const participantesNombres = listaParticipantes
+                .map(p => (p.nombres_apellidos || '').trim())
+                .filter(Boolean);
+
+            const quienes = participantesNombres.length > 0
+                ? participantesNombres.join(', ')
+                : 'los asistentes convocados a la sesión';
+
+            // Objeto de la reunión: síntesis breve en tercera persona
+            let objeto = '';
+            if (oracionesTercera.length > 0) {
+                const temaBase = oracionesTercera.slice(0, 2).join(' y ');
+                const objTexto = `Seguimiento y revisión sobre ${temaBase}.`;
+                objeto = objTexto.length > 180 ? objTexto.slice(0, 177).trim() + '...' : objTexto;
+            }
+
+            const conectores = [
+                'Durante el inicio de la reunión, se expuso que',
+                'Posteriormente, se trató lo relacionado con que',
+                'Asimismo, se revisó que',
+                'Seguidamente, se comentó que',
+                'De igual manera, se verificó que',
+                'En otro punto de la jornada, se indicó que',
+                'Adicionalmente, se abordó que'
+            ];
+
+            const cuerpoParrafos = [];
+            for (let i = 0; i < oracionesTercera.length; i += 2) {
+                const grupo = oracionesTercera.slice(i, i + 2).join('; además, ');
+                const esUltimo = (i + 2) >= oracionesTercera.length;
+                let conector;
+                if (i === 0) {
+                    conector = conectores[0];
+                } else if (esUltimo) {
+                    conector = 'Finalmente, se señaló que';
+                } else {
+                    const idx = 1 + ((Math.floor(i / 2) - 1) % (conectores.length - 1));
+                    conector = conectores[idx];
+                }
+                cuerpoParrafos.push(`${conector} ${grupo}.`);
+            }
+
+            // Detección de compromisos mencionados
+            const regexCompromiso = /\b(compromete|compromiso|pendiente|verificar|revisar|enviar|entregar|coordinar|programar|realizar|actualizar|confirmar|guardar|necesario)\b/i;
+            const compromisos = [];
+            oracionesTercera.forEach(ora => {
+                if (regexCompromiso.test(ora) && compromisos.length < 5) {
+                    const act = ora.charAt(0).toUpperCase() + ora.slice(1);
+                    compromisos.push({
+                        actividad: act,
+                        responsable: '',
+                        fecha_entrega: ''
+                    });
+                }
+            });
+
+            const cierreCompromisos = compromisos.length > 0
+                ? 'Conclusiones de la reunión\n- Se definieron las acciones y compromisos registrados en el apartado correspondiente del acta.'
+                : 'Conclusiones de la reunión\n- Se dejó constancia de los puntos revisados para el seguimiento respectivo.';
+
+            const desarrollo = [...cuerpoParrafos, cierreCompromisos].join('\n\n');
+
+            return {
+                objeto_reunion: objeto,
+                desarrollo_conclusiones: desarrollo,
+                compromisos,
+                usado_ollama: false
+            };
+        }
+
+        function recortarSilencios16kHz(samples, sampleRate = 16000) {
+            const winSize = Math.floor(sampleRate * 0.1); // ventanas de 100 ms
+            const totalWins = Math.floor(samples.length / winSize);
+            if (totalWins < 20) return samples;
+
+            const active = new Uint8Array(totalWins);
+            const rmsThreshold = 0.008;
+
+            for (let w = 0; w < totalWins; w++) {
+                let sumSq = 0;
+                const start = w * winSize;
+                for (let i = 0; i < winSize; i++) {
+                    const v = samples[start + i];
+                    sumSq += v * v;
+                }
+                if (Math.sqrt(sumSq / winSize) >= rmsThreshold) {
+                    // Mantener 200 ms antes y 300 ms después de cada tramo activo
+                    for (let k = Math.max(0, w - 2); k <= Math.min(totalWins - 1, w + 3); k++) {
+                        active[k] = 1;
+                    }
+                }
+            }
+
+            let activeCount = 0;
+            for (let w = 0; w < totalWins; w++) {
+                if (active[w]) activeCount++;
+            }
+
+            // Si casi todo es silencio o casi todo es activo, no recortar de más
+            if (activeCount === 0 || activeCount > totalWins * 0.92) {
+                return samples;
+            }
+
+            const out = new Float32Array(activeCount * winSize);
+            let offset = 0;
+            for (let w = 0; w < totalWins; w++) {
+                if (active[w]) {
+                    const start = w * winSize;
+                    out.set(samples.subarray(start, start + winSize), offset);
+                    offset += winSize;
+                }
+            }
+            return out;
+        }
+
+        async function decodificarAudioA16kHz(blob) {
+            const arrayBuffer = await blob.arrayBuffer();
+            const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            const decoded = await audioCtx.decodeAudioData(arrayBuffer);
+            await audioCtx.close();
+
+            const targetRate = 16000;
+            const length = Math.ceil(decoded.duration * targetRate);
+            const offlineCtx = new OfflineAudioContext(1, length, targetRate);
+            const source = offlineCtx.createBufferSource();
+            source.buffer = decoded;
+            source.connect(offlineCtx.destination);
+            source.start(0);
+            const rendered = await offlineCtx.startRendering();
+            return recortarSilencios16kHz(rendered.getChannelData(0), targetRate);
         }
     </script>
 </body>

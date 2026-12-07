@@ -1,0 +1,1592 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "No se informa nombre comercial. Se identifica descriptivamente como cría y engorde familiar de pollos.",
+  "productora": "Alexander Runza Pinilla",
+  "vereda": "Vereda La Playa, cerca de La Unión, Sumapaz",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "No se informa nombre comercial. Se identifica descriptivamente como cría y engorde familiar de pollos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": "Avicultura de engorde: compra aves pequeñas, las cría y levanta para venta en pie o en canal y destina algunas al consumo. No se acredita reproducción propia."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Vereda La Playa, cerca de La Unión, Sumapaz, según relato. Predio, dirección, corregimiento formal, área, tenencia y coordenadas por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": "Pollo de engorde, descrito por el productor como de tipo campesino por manejo y alimentación variada. Raza, edad y peso final no informados; atributo de calidad sin certificación."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": "Va para dos años de experiencia. Maneja lotes habituales de 50 y deja un tiempo entre salidas e ingreso de nuevos animales; duración total del ciclo y descanso sin precisar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Criar y comercializar pollos para la comunidad y compradores cercanos, con trabajo familiar, atención al abrigo, alimentación y manejo de lotes, destinando también aves al consumo."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "Fortalecer comederos, bebederos, cerramiento y abrigo para sostener los lotes y evaluar un aumento solo con alimento, recursos y capacidad de manejo suficientes. No hay meta o fecha de expansión acordada."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Responsabilidad en el cuidado animal, colaboración familiar y trato confiable con compradores. Son formulaciones propuestas; no fueron enumerados como valores por el productor."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Oferta de pollo para vecinos, restaurantes de La Unión, visitantes y actividades comunitarias de padres de familia en escuelas."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Venta de pollo en pie o en canal según solicitud y disponibilidad. Parte del lote se destina al consumo; no se informa frecuencia o cantidad vendida por cliente."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "Busca un pollo tipo campesino con alimentación variada y salida a área cercada. Percibe mejor crecimiento al mantenerlos abrigados frente a tenerlos sueltos; sin mediciones comparativas o certificación."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "Retira cama por parvada y refiere uso de pollinaza para abonar pasto. Mantiene material para posible siembra de pasto de corte; tratamiento, almacenamiento y cantidades por verificar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": "Actividad con hermana y sobrina, venta a comunidad y oferta para actividades de padres de familia. No equivale a contrato con escuelas o entidades."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": "Entrevista y ventas relatadas. Se proponen registros de aves, alimentación, sanidad, mortalidad, venta, consumo familiar y pollinaza; no se aportan soportes."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• Experiencia cercana a dos años y tres participantes familiares referidos.\n• Lotes habituales de 50 y dos galponcitos artesanales con abrigo y salida cercada.\n• Compradores en la comunidad, restaurantes y visitantes.\n• Manejo relatado de cama por parvada y aprovechamiento de pollinaza para pasto."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Dotar cinco comederos y cinco bebederos acordados al cierre.\n• Definir malla para ampliar salida y evaluar una capa adicional de abrigo.\n• Organizar costos, pesos, duración, alimentación y ventas para decidir escala viable.\n• Validar cantidades de concentrado de inicio y levante si se incluyen en apoyo."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• Recursos para alimento limitan el lote a 50, pese a estimar espacio para 100.\n• Faltan área, equipos existentes, capacidades y dimensiones para especificar dotación.\n• Sin datos de costos, duración total del ciclo, mortalidad o peso final en la entrevista.\n• Manejo sanitario y alimentación variada sin productos, cantidades y registros completos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• Ingreso de infección o bacterias al galpón, preocupación del productor.\n• Frío o abrigo insuficiente como condición por evaluar; no relata daño climático medido.\n• Precio variable y diferencias de peso/base entre venta en pie y canal.\n• Aumentar aves sin validar alimentación, agua, manejo y capacidad real. No se atribuyen enfermedad actual, mortalidad, accidentes o pérdidas no relatadas. Las 100 aves son estimación del productor, no capacidad máxima técnicamente verificada."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "Pollo para consumo, restaurantes y actividades comunitarias. Pesos, número de aves, calidad exigida y periodicidad por confirmar."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": "Identifica compradores locales y visitantes que compran. No aporta encuesta, contratos, cartera de clientes o registro de reclamaciones."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": "Comunidad, restaurantes de La Unión, visitantes y organizadores de actividades de padres de familia. No se identifica demanda institucional formal."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": "En pie refiere $7.500/libra; en canal $8.000-$8.500 y menciona incremento de $500. Después cita variación de $7.000-$8.000 sin base clara; validar fecha y presentación."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": "Cercanía a compradores y manejo familiar. Alimentación variada y uso de pollinaza son prácticas relatadas, sin acreditación de beneficio ambiental o inocuidad."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": "Recursos de alimentación mantienen lotes de 50. Desea dotación y cerramiento; el espacio estimado para 100 no implica demanda o presupuesto para duplicar."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": "Lotes de 50 aves por tanda; limita ingresos de animales por recursos para concentrado y comida. Inventario en la fecha y cantidad vendida por lote por confirmar."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": "Estima espacio para unos 100 pollos. Es una apreciación del productor, pendiente de área, densidad, abrigo, agua, equipos, alimento y manejo."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": "Presupuesto para alimento y necesidad de comederos, bebederos, malla y posible refuerzo de abrigo."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": "Abrigo y manejo de ingreso al galpón son preocupaciones relatadas; caudal, suelo, consumo y condiciones sin evaluación."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": "Dos galponcitos artesanales y salida cercada, sin medidas. No se asignan 100 aves a cada galpón."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": "No se calcula porcentaje con capacidad estimada sin validar. Lote habitual no equivale a inventario actual verificado."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": "Percibe mejor crecimiento con alojamiento abrigado frente a aves sueltas. No aporta peso, mortalidad o consumo comparados."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": "Compradores locales y visitantes; sin demanda cuantificada para 50 o 100 aves."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": "Validar recursos y registros antes de duplicar lote; dotación de cinco y cinco no demuestra por sí sola suficiencia técnica."
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Nombre y entrevista 14 de Impulsos 2026 según la solicitud. Se usa esta transcripción y se distinguen hechos y propuestas. Autoriza grabación. Fecha de entrevista, nivel, monto y entrega efectiva por confirmar. Lote habitual de 50 no equivale a inventario actual; capacidad de 100 es estimada. Precios, cantidades y especificaciones dudosas quedan por validar.\n\nNecesidades declaradas: Al cierre acuerda cinco comederos y cinco bebederos, más un rollo de malla gallinera para ampliar el área de salida. Menciona otra capa de abrigo y concentrado de inicio y levante si alcanzan recursos. Longitud de malla, material de abrigo, capacidades y alimento sin cantidades técnicas definitivas. No se registra dotación ya aprobada o entregada.\n\nMisión, visión y valores se proponen para validación. La percepción de carne más sana o de calidad no se presenta como atributo nutricional o sanitario demostrado.\n\nLas ventas relatadas no determinan demanda para 100 aves, margen neto ni condiciones verificadas de procesamiento. No se atribuye preferencia medida por una dieta o marca específica.\n\nLas prácticas se registran como relatadas, no como indicaciones de dieta, sanidad, uso de cal o aprovechamiento de pollinaza. No se inventa reproducción propia o ciclo de sacrificio de 15 días.\n\nP/C = por confirmar. No identifica peligros personales específicos; se preocupa por ingresar infección o bacterias al galpón. Esa percepción no sustituye evaluación de SST. No se detallan EPP, accidentes o enfermedades de las personas.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se determina precio por ave sin peso final. El incremento mencionado no es margen neto: faltan alimento, compra, trabajo, sanidad, servicios, transporte y proceso. Parte del lote es autoconsumo.\n\nLote habitual de 50 no indica 50 aves vendidas: faltan consumo familiar, mortalidad, pesos y duración del ciclo. Los 15 días relatados son cuidado inicial, no ciclo de venta ni periodicidad mensual.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se atribuye vehículo propio, flete incluido, procesamiento certificado o sistema de frío existente. Compra de aves, venta en pie y venta en canal requieren condiciones diferenciadas.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se acredita QR, registros escritos, plataforma o canal digital de venta. Se propone verificar herramientas disponibles y organizar trazabilidad sencilla antes de digitalizar.\n\nAntes del acuerdo se mencionan diez comederos, cinco y tres equipos, y diez de cada tipo para posible lote de 100; el cierre queda en cinco comederos y cinco bebederos. No se altera ese acuerdo ni se fija longitud de malla por interpretación.\n\nAño y periodos por confirmar. No se mensualizan 50 aves por tanda sin duración, peso, aves vendidas y autoconsumo. Los precios por libra no permiten calcular ingreso sin base de pesaje y cantidades reales; no se inventa balance.\n\nNo se calcula huella con el número de aves sin consumos, duración, pesos y alcance. El uso relatado de pollinaza para pasto no acredita reducción de emisiones o impacto sin evaluar manejo y destino.\n\nNo se presenta pollinaza como compost certificado o producto vendido, ni residuos de cocina como ración validada. La referencia a pasto y pesebreras para caballos no añade una línea comercial equina al PMAPC.\n\nNo se asigna calificación integral por usar pollinaza o mantener aves abrigadas. Agua, energía, cama, alimentación y condiciones del predio requieren verificación.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nConclusión: adaptación no determinada. El abrigo y el alimento son necesidades de manejo relatadas; no se cuantifican reducción de mortalidad, energía o daño climático.\n\nAnálisis preliminar: niveles por validar con probabilidad, consecuencia y controles. Se distinguen datos de entrevista y consecuencias potenciales; no se atribuyen brotes, accidentes o pérdidas no comprobados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Documento, teléfono, correo y formalización de Alexander Runza Pinilla; nombre comercial no informado.\n• Fecha de entrevista, nivel, monto, alcance y entrega efectiva del impulso; autorización de grabación expresada.\n• Vereda La Playa, cerca de La Unión: predio, dirección, área, tenencia, coordenadas y condiciones ambientales.\n• Participación del productor, hermana y sobrina: roles, dedicación y condiciones; experiencia cercana a dos años.\n• Lotes habituales de 50, inventario actual, salidas, autoconsumo, mortalidad y descanso entre tandas.\n• Capacidad estimada de 100: área útil de los dos galponcitos, salida cercada, alimento, agua y recursos de manejo.\n• Ciclo completo, edad y peso de compra y peso final; unos 15 días corresponden a cuidado inicial, no a ciclo de venta.\n• Precios: $7.500/libra en pie, $8.000-$8.500 en canal e incremento de $500; variación posterior de $7.000-$8.000 con fecha y base por aclarar.\n• Cinco comederos y cinco bebederos como acuerdo final; tipo, material, capacidad, etapa y distribución por validar.\n• Un rollo de malla: altura referida de 1,80 m, longitud transcrita “30 y 6 m” poco clara, abertura, calibre y área de instalación.\n• Capa adicional de abrigo: material y cantidad sin definir; poliespuma o lona fueron opciones del entrevistador.\n• Concentrado de inicio y levante al cierre, condicionado a recursos; producto, presentación, bultos o kg por definir.\n• Dieta actual con concentrados, maíz, pasto y desperdicios: origen, cantidades y pertinencia técnica; sin certificación de calidad nutricional.\n• Acueducto, consumos, limpieza, bebederos y producto llamado “costridio”: nombre, ficha y soporte competente sin dosis inferida.\n• Cal, aserrín/cascarilla, cambio de cama, almacenamiento y uso de pollinaza para pasto; tratamiento y cantidades no acreditados.\n• Bombillo de calefacción inicial: potencia, horas, conexión y consumo; condición de abrigo y ventilación.\n• Compradores, pesos, costos, pagos, transporte y proceso en canal: sitio, responsables, conservación y residuos.\n• Registros, herramientas disponibles, respaldo y riesgos de las personas; no atribuir ausencia de peligros por percepción del productor."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "No se informa nombre comercial. Se identifica descriptivamente como cría y engorde familiar de pollos.",
+    "tipo_actividad": "Avicultura de engorde: compra aves pequeñas, las cría y levanta para venta en pie o en canal y destina algunas al consumo. No se acredita reproducción propia.",
+    "ubicacion": "Vereda La Playa, cerca de La Unión, Sumapaz, según relato. Predio, dirección, corregimiento formal, área, tenencia y coordenadas por confirmar.",
+    "coordenadas": "",
+    "producto_principal": "Pollo de engorde, descrito por el productor como de tipo campesino por manejo y alimentación variada. Raza, edad y peso final no informados; atributo de calidad sin certificación.",
+    "estado_actual": "Va para dos años de experiencia. Maneja lotes habituales de 50 y deja un tiempo entre salidas e ingreso de nuevos animales; duración total del ciclo y descanso sin precisar.",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Criar y comercializar pollos para la comunidad y compradores cercanos, con trabajo familiar, atención al abrigo, alimentación y manejo de lotes, destinando también aves al consumo.",
+    "vision": "Fortalecer comederos, bebederos, cerramiento y abrigo para sostener los lotes y evaluar un aumento solo con alimento, recursos y capacidad de manejo suficientes. No hay meta o fecha de expansión acordada.",
+    "valores": "Responsabilidad en el cuidado animal, colaboración familiar y trato confiable con compradores. Son formulaciones propuestas; no fueron enumerados como valores por el productor."
+  },
+  "f03": {
+    "problema": "Oferta de pollo para vecinos, restaurantes de La Unión, visitantes y actividades comunitarias de padres de familia en escuelas.",
+    "solucion": "Venta de pollo en pie o en canal según solicitud y disponibilidad. Parte del lote se destina al consumo; no se informa frecuencia o cantidad vendida por cliente.",
+    "diferencial": "Busca un pollo tipo campesino con alimentación variada y salida a área cercada. Percibe mejor crecimiento al mantenerlos abrigados frente a tenerlos sueltos; sin mediciones comparativas o certificación.",
+    "valor_ambiental": "Retira cama por parvada y refiere uso de pollinaza para abonar pasto. Mantiene material para posible siembra de pasto de corte; tratamiento, almacenamiento y cantidades por verificar.",
+    "valor_social": "Actividad con hermana y sobrina, venta a comunidad y oferta para actividades de padres de familia. No equivale a contrato con escuelas o entidades.",
+    "demostracion": "Entrevista y ventas relatadas. Se proponen registros de aves, alimentación, sanidad, mortalidad, venta, consumo familiar y pollinaza; no se aportan soportes."
+  },
+  "f04": {
+    "fortalezas": "• Experiencia cercana a dos años y tres participantes familiares referidos.\n• Lotes habituales de 50 y dos galponcitos artesanales con abrigo y salida cercada.\n• Compradores en la comunidad, restaurantes y visitantes.\n• Manejo relatado de cama por parvada y aprovechamiento de pollinaza para pasto.",
+    "oportunidades": "• Dotar cinco comederos y cinco bebederos acordados al cierre.\n• Definir malla para ampliar salida y evaluar una capa adicional de abrigo.\n• Organizar costos, pesos, duración, alimentación y ventas para decidir escala viable.\n• Validar cantidades de concentrado de inicio y levante si se incluyen en apoyo.",
+    "debilidades": "• Recursos para alimento limitan el lote a 50, pese a estimar espacio para 100.\n• Faltan área, equipos existentes, capacidades y dimensiones para especificar dotación.\n• Sin datos de costos, duración total del ciclo, mortalidad o peso final en la entrevista.\n• Manejo sanitario y alimentación variada sin productos, cantidades y registros completos.",
+    "amenazas": "• Ingreso de infección o bacterias al galpón, preocupación del productor.\n• Frío o abrigo insuficiente como condición por evaluar; no relata daño climático medido.\n• Precio variable y diferencias de peso/base entre venta en pie y canal.\n• Aumentar aves sin validar alimentación, agua, manejo y capacidad real. No se atribuyen enfermedad actual, mortalidad, accidentes o pérdidas no relatadas. Las 100 aves son estimación del productor, no capacidad máxima técnicamente verificada."
+  },
+  "f05": [
+    {
+      "actor": "Cliente directo",
+      "perfil": "Personas de la vereda; cantidad por compra no informada.",
+      "ubicacion": "Comunidad cercana a La Playa.",
+      "necesidad": "Pollo para consumo.",
+      "frecuencia": "Según disponibilidad; sin calendario.",
+      "criterio": "Tipo campesino y calidad percibida por productor; validar con cliente.",
+      "canal": "Contacto directo, medio por precisar."
+    },
+    {
+      "actor": "Consumidor final",
+      "perfil": "Vecinos y clientes de restaurantes; perfil no detallado.",
+      "ubicacion": "Zona local; destino posterior por confirmar.",
+      "necesidad": "Consumo de pollo.",
+      "frecuencia": "No medida por persona.",
+      "criterio": "No consultado directamente.",
+      "canal": "Compra directa o a través de restaurante."
+    },
+    {
+      "actor": "Restaurantes",
+      "perfil": "Compradores de La Unión, sin nombres o acuerdos.",
+      "ubicacion": "La Unión.",
+      "necesidad": "Pollo para preparación de alimentos.",
+      "frecuencia": "No cuantificada.",
+      "criterio": "Condiciones, peso y presentación por acordar.",
+      "canal": "Relación directa."
+    },
+    {
+      "actor": "Comprador institucional",
+      "perfil": "No se reportan contratos o compras de entidad.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Por identificar.",
+      "frecuencia": "Por confirmar.",
+      "criterio": "Requisitos por verificar si se gestiona.",
+      "canal": "No confundir actividad escolar con contrato."
+    },
+    {
+      "actor": "Padres de familia / actividades",
+      "perfil": "Ofrece pollo para actividades en escuelas; no indica pedido fijo.",
+      "ubicacion": "Escuelas de la zona; por identificar.",
+      "necesidad": "Producto para actividades comunitarias.",
+      "frecuencia": "Ocasional según actividad.",
+      "criterio": "Disponibilidad y condiciones por validar.",
+      "canal": "Oferta directa a organizadores."
+    },
+    {
+      "actor": "Visitantes / autoconsumo",
+      "perfil": "Visitantes pueden comprar; parte queda para consumo propio.",
+      "ubicacion": "Predio y hogar.",
+      "necesidad": "Compra ocasional y consumo familiar.",
+      "frecuencia": "Variable; sin cantidades.",
+      "criterio": "Disponibilidad / decisión familiar.",
+      "canal": "En predio; autoconsumo no es venta."
+    }
+  ],
+  "f06": {
+    "necesidad": "Pollo para consumo, restaurantes y actividades comunitarias. Pesos, número de aves, calidad exigida y periodicidad por confirmar.",
+    "como_sabe": "Identifica compradores locales y visitantes que compran. No aporta encuesta, contratos, cartera de clientes o registro de reclamaciones.",
+    "a_quien_afecta": "Comunidad, restaurantes de La Unión, visitantes y organizadores de actividades de padres de familia. No se identifica demanda institucional formal.",
+    "evidencia": "En pie refiere $7.500/libra; en canal $8.000-$8.500 y menciona incremento de $500. Después cita variación de $7.000-$8.000 sin base clara; validar fecha y presentación.",
+    "oportunidad_organicos": "Cercanía a compradores y manejo familiar. Alimentación variada y uso de pollinaza son prácticas relatadas, sin acreditación de beneficio ambiental o inocuidad.",
+    "cambio": "",
+    "dificultad": "Recursos de alimentación mantienen lotes de 50. Desea dotación y cerramiento; el espacio estimado para 100 no implica demanda o presupuesto para duplicar."
+  },
+  "f07": [
+    {
+      "actor": "Proveedores de aves",
+      "aporta": "Aves pequeñas empezando a plumar.",
+      "recibe": "Pago; condiciones sin informar.",
+      "trabajo": "Compra relatada sin nombres.",
+      "ambiental": "Origen y manejo por verificar.",
+      "accion": "Identificar proveedor, fecha, edad y lote."
+    },
+    {
+      "actor": "Asociación campesina",
+      "aporta": "Por confirmar.",
+      "recibe": "Por acordar.",
+      "trabajo": "No documentado.",
+      "ambiental": "Por definir.",
+      "accion": "Verificar interés y vínculo."
+    },
+    {
+      "actor": "Familia",
+      "aporta": "Trabajo en crianza y manejo.",
+      "recibe": "Beneficio familiar; reparto no detallado.",
+      "trabajo": "Roles por confirmar.",
+      "ambiental": "Cama, agua y residuos por organizar.",
+      "accion": "Acordar tareas y registros."
+    },
+    {
+      "actor": "Restaurantes / vecinos",
+      "aporta": "Compra de pollo.",
+      "recibe": "Producto según acuerdo.",
+      "trabajo": "Relación comercial relatada.",
+      "ambiental": "Presentación y manejo por revisar.",
+      "accion": "Consultar demanda y condiciones reales."
+    },
+    {
+      "actor": "Padres de familia",
+      "aporta": "Posible compra ocasional.",
+      "recibe": "Pollo para actividad.",
+      "trabajo": "Sin contrato o pedido fijo acreditado.",
+      "ambiental": "Manejo y destino por acordar.",
+      "accion": "Identificar organizador y requerimientos."
+    },
+    {
+      "actor": "Instituciones de apoyo",
+      "aporta": "Entrevista por Jairo Ruiz y evaluación de necesidades.",
+      "recibe": "Información de la unidad.",
+      "trabajo": "Sin dotación entregada acreditada.",
+      "ambiental": "Evaluar agua, cama y cerramiento.",
+      "accion": "Precisar cinco comederos, cinco bebederos y malla."
+    },
+    {
+      "actor": "Proveedor de alimento / equipos",
+      "aporta": "Concentrados, dotación y materiales por cotizar.",
+      "recibe": "Pago o condiciones por acordar.",
+      "trabajo": "No se informa oferta aprobada.",
+      "ambiental": "Empaques y mantenimiento por verificar.",
+      "accion": "Definir producto, capacidad y cantidades."
+    },
+    {
+      "actor": "Apoyo técnico / acueducto",
+      "aporta": "Orientación de manejo y suministro de agua.",
+      "recibe": "Condiciones por confirmar.",
+      "trabajo": "No se acredita convenio técnico.",
+      "ambiental": "Evaluar sanidad, fuente y pollinaza.",
+      "accion": "Verificar servicio y gestionar acompañamiento pertinente."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "Comunidad y restaurantes de La Unión.",
+    "resultado_ventas": "Identifica compradores habituales, sin frecuencia medida.",
+    "motivacion_ventas": "Producto disponible; atributos por consultar.",
+    "evidencia_ventas": "Entrevista; sin facturas anexas.",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Compra de visitantes\nOferta para actividades\nPercepción de calidad\nValidación propuesta",
+    "quien_otro": "Personas que llegan al predio.\nPadres de familia de escuelas.\nProductor y manejo propio.\nClientes actuales y eventuales.",
+    "resultado_otro": "A veces se antojan y compran.\nOfrece producto para sus actividades.\nBusca carne tipo campesino y percibe mejor crecimiento con abrigo.\nRegistrar aves, peso, presentación, precio, pago y opinión.",
+    "motivacion_otro": "Compra ocasional por interés.\nNecesidad según evento.\nNo sustituye evaluación del comprador.\nPor consultar.",
+    "evidencia_otro": "Sin conteo o registro.\nSin pedido fijo o contrato aportado.\nSin medición o certificación.\nFicha por generar."
+  },
+  "f09": [
+    {
+      "producto": "Pollo en pie",
+      "descripcion": "Aves de engorde adquiridas pequeñas y criadas por lote; raza, edad y peso final no informados.",
+      "unidad": "Ave y libra de peso vivo.",
+      "insumos": "Concentrados por etapa, maíz, alimentos relatados y agua.",
+      "almacenamiento": "Dos galponcitos, calefacción inicial y salida cercada.",
+      "presentacion": "Animal vivo; peso por venta por registrar.",
+      "diferencial": "Manejo familiar y tipo campesino según productor."
+    },
+    {
+      "producto": "Pollo en canal",
+      "descripcion": "Ofrece sacrificio y venta en canal si se requiere. Sitio, responsables y condiciones por verificar.",
+      "unidad": "Ave y libra de canal.",
+      "insumos": "Ave y proceso no detallado.",
+      "almacenamiento": "Conservación y entrega no descritas.",
+      "presentacion": "Canal; empaque y peso por confirmar.",
+      "diferencial": "Alternativa comercial relatada, sin certificación aportada."
+    },
+    {
+      "producto": "Consumo propio",
+      "descripcion": "Parte del lote queda para el hogar.",
+      "unidad": "Aves y peso por registrar.",
+      "insumos": "Mismo lote.",
+      "almacenamiento": "Destino y manejo por confirmar.",
+      "presentacion": "No es ingreso de venta.",
+      "diferencial": "Uso familiar relatado."
+    },
+    {
+      "producto": "Manejo de crianza",
+      "descripcion": "Lote habitual de 50; unos 15 días iniciales de cuidado hasta cerca de dos libras según relato.",
+      "unidad": "Lote / etapa, no ciclo total.",
+      "insumos": "Abrigo, bombillo, cama y alimentación.",
+      "almacenamiento": "Luego salen a área cercada y regresan al galpón de noche.",
+      "presentacion": "No es servicio independiente.",
+      "diferencial": "Crecimiento y calidad percibidos, sin datos comparativos."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Compra de aves",
+      "unidades": "Lote habitual de 50.",
+      "actividad": "1. Compra aves pequeñas empezando a plumar, en Bogotá o en plaza/galpones de Cabrera. Precio y edad por confirmar.",
+      "tiempo": "Frecuencia de ingreso no informada."
+    },
+    {
+      "bien": "Preparación de alojamiento",
+      "unidades": "Dos espacios artesanales.",
+      "actividad": "2. Prepara cama: cal abajo y capa de aserrín o cascarilla encima, según práctica relatada. Instala abrigo y bombillo inicial.",
+      "tiempo": "Antes de ingreso; sin tiempo medido."
+    },
+    {
+      "bien": "Cuidado inicial",
+      "unidades": "Según lote.",
+      "actividad": "3. Mantiene aves abrigadas y con alimento de inicio; refiere unos 15 días hasta cerca de dos libras. Es dato aproximado, no meta técnica validada.",
+      "tiempo": "Unos 15 días de etapa inicial referida."
+    },
+    {
+      "bien": "Levante / engorde",
+      "unidades": "Mismo lote; sin peso final.",
+      "actividad": "4. Usa concentrados de levante/engorde, maíz y otros alimentos. Describe cambios graduales; salen al área cercada y entran de noche.",
+      "tiempo": "Duración total sin informar."
+    },
+    {
+      "bien": "Agua / sanidad",
+      "unidades": "Volumen y productos por verificar.",
+      "actividad": "5. Usa agua de acueducto en bebederos y refiere un producto llamado “costridio” para coccidiosis. Nombre, uso y soporte técnico por confirmar.",
+      "tiempo": "Frecuencia y dosis no informadas."
+    },
+    {
+      "bien": "Venta / autoconsumo",
+      "unidades": "Aves vendidas y consumidas sin registro.",
+      "actividad": "6. Ofrece en pie o en canal; parte queda para consumo. Proceso, peso, entrega y pago por precisar.",
+      "tiempo": "Según madurez y pedido."
+    },
+    {
+      "bien": "Salida / cama / descanso",
+      "unidades": "Por parvada.",
+      "actividad": "7. Cambia cama al sacar lote y deja tiempo antes de reingresar aves. Refiere uso de pollinaza para abonar pasto y posible pasto de corte.",
+      "tiempo": "Descanso y tratamiento sin precisar."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Aves pequeñas",
+      "cantidad": "Lote habitual de 50; inventario actual por verificar.",
+      "frecuencia": "Por tanda, sin calendario.",
+      "proveedor": "Bogotá o plaza/galpones de Cabrera.",
+      "toxicidad": "No aplica como sustancia.",
+      "impacto": "Consumo de recursos y residuos del lote.",
+      "manejo": "Registrar origen, ingreso y salidas."
+    },
+    {
+      "insumo": "Concentrados",
+      "cantidad": "Inicio, levante y engorde; consumo sin cantidad.",
+      "frecuencia": "Según etapa relatada.",
+      "proveedor": "No identificado.",
+      "toxicidad": "Según ficha; por confirmar.",
+      "impacto": "Empaques y pérdidas de alimento.",
+      "manejo": "Identificar producto, uso y almacenamiento."
+    },
+    {
+      "insumo": "Maíz / otros alimentos",
+      "cantidad": "Maíz amarillo, partido o molido; pasto y desperdicios referidos.",
+      "frecuencia": "Variable, sin ración medida.",
+      "proveedor": "Fuente por confirmar.",
+      "toxicidad": "Según condición; sin evaluación.",
+      "impacto": "Residuos y manejo de alimento.",
+      "manejo": "Caracterizar origen y validar pertinencia técnica."
+    },
+    {
+      "insumo": "Agua / producto sanitario",
+      "cantidad": "Acueducto; volumen sin medir. Producto “costridio” por confirmar.",
+      "frecuencia": "Uso en bebederos; frecuencia sanitaria sin dato.",
+      "proveedor": "Acueducto y proveedor no identificados.",
+      "toxicidad": "Ficha y producto por verificar.",
+      "impacto": "Consumo, envases y aguas de manejo.",
+      "manejo": "Verificar nombre, uso y manejo con apoyo competente."
+    },
+    {
+      "insumo": "Cama / cal",
+      "cantidad": "Cal y aserrín o cascarilla; cantidades sin informar.",
+      "frecuencia": "Cambio por parvada.",
+      "proveedor": "No identificado.",
+      "toxicidad": "Según producto y exposición.",
+      "impacto": "Polvo, cama usada y almacenamiento.",
+      "manejo": "Caracterizar materiales y manejo real."
+    },
+    {
+      "insumo": "Abrigo / energía",
+      "cantidad": "Bombillo inicial y estructuras artesanales.",
+      "frecuencia": "Etapa inicial / uso según manejo.",
+      "proveedor": "Equipo existente, servicio por confirmar.",
+      "toxicidad": "Según material / equipo.",
+      "impacto": "Consumo y residuos de materiales.",
+      "manejo": "Revisar condición, uso e instalación."
+    },
+    {
+      "insumo": "Dotación / malla",
+      "cantidad": "Cinco comederos, cinco bebederos y un rollo de malla.",
+      "frecuencia": "Inversión por definir.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según material.",
+      "impacto": "Materiales, mantenimiento y fin de vida.",
+      "manejo": "Validar capacidad, dimensiones y sitio."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "Lotes de 50 aves por tanda; limita ingresos de animales por recursos para concentrado y comida. Inventario en la fecha y cantidad vendida por lote por confirmar.",
+    "produccion_maxima": "Estima espacio para unos 100 pollos. Es una apreciación del productor, pendiente de área, densidad, abrigo, agua, equipos, alimento y manejo.",
+    "area": "",
+    "limitantes_prod": "Presupuesto para alimento y necesidad de comederos, bebederos, malla y posible refuerzo de abrigo.",
+    "limitantes_amb": "Abrigo y manejo de ingreso al galpón son preocupaciones relatadas; caudal, suelo, consumo y condiciones sin evaluación.",
+    "capacidad_instalada": "Dos galponcitos artesanales y salida cercada, sin medidas. No se asignan 100 aves a cada galpón.",
+    "capacidad_utilizada": "No se calcula porcentaje con capacidad estimada sin validar. Lote habitual no equivale a inventario actual verificado.",
+    "misma_cantidad": "Percibe mejor crecimiento con alojamiento abrigado frente a aves sueltas. No aporta peso, mortalidad o consumo comparados.",
+    "alcanza_demanda": "Compradores locales y visitantes; sin demanda cuantificada para 50 o 100 aves.",
+    "necesidad_sostenible": "Validar recursos y registros antes de duplicar lote; dotación de cinco y cinco no demuestra por sí sola suficiencia técnica."
+  },
+  "f12a": {
+    "estado_agua": "Acueducto usado en bebederos.",
+    "limite_agua": "Volumen, calidad y continuidad por verificar.",
+    "efecto_agua": "No determinado.",
+    "accion_agua": "Identificar suministro y medir uso.",
+    "estado_fuentes": "No descritas en detalle.",
+    "limite_fuentes": "Ubicación y relación con galpones por verificar.",
+    "efecto_fuentes": "No determinado.",
+    "accion_fuentes": "Reconocer entorno y drenajes.",
+    "estado_suelo": "Cal debajo y aserrín o cascarilla encima, según relato.",
+    "limite_suelo": "Materiales y manejo sin evaluación.",
+    "efecto_suelo": "Efecto sin cuantificar.",
+    "accion_suelo": "Caracterizar cama y almacenamiento.",
+    "estado_pendiente": "",
+    "limite_pendiente": "",
+    "efecto_pendiente": "",
+    "accion_pendiente": "",
+    "estado_clima": "Dice que no hace tanto frío; mantiene abrigados.",
+    "limite_clima": "Otra capa por evaluar, sin diagnóstico.",
+    "efecto_clima": "No medido.",
+    "accion_clima": "Revisar condiciones y materiales.",
+    "estado_bio": "La Playa, cerca de La Unión.",
+    "limite_bio": "Ubicación ambiental sin verificar.",
+    "efecto_bio": "No determinado.",
+    "accion_bio": "Verificar ubicación y entorno.",
+    "estado_insumos": "",
+    "limite_insumos": "",
+    "efecto_insumos": "",
+    "accion_insumos": "",
+    "estado_residuos": "Uso para abonar pasto y posible pasto de corte.",
+    "limite_residuos": "Tratamiento, área y cantidades sin detalle.",
+    "efecto_residuos": "Sin resultado medido.",
+    "accion_residuos": "Validar manejo y destino."
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Preocupación por ingreso de infección a aves.",
+      "mejora": "Revisar exposición personal y prácticas reales."
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Ingreso al galpón con cuidado, sin protocolo detallado.",
+      "mejora": "Evaluar tareas, higiene y controles."
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No informado.",
+      "mejora": "Verificar entorno y aplicabilidad."
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Manejo de aves sin detalle de protección.",
+      "mejora": "Revisar método de manejo."
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Abrigo y bombillo; exposición personal no medida.",
+      "mejora": "Evaluar condiciones por tarea."
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Salida y recorridos sin caracterizar.",
+      "mejora": "Evaluar exposición real."
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No caracterizado.",
+      "mejora": "Verificar fuente y exposición."
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Cal, cama y alimento sin evaluación.",
+      "mejora": "Caracterizar material y manejo."
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Cama y ventilación sin medición.",
+      "mejora": "Revisar ambiente y operación."
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Alimentación, limpieza y manejo sin evaluación.",
+      "mejora": "Observar tareas y puesto."
+    },
+    "movimientos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Frecuencia de tareas no medida.",
+      "mejora": "Revisar organización del trabajo."
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Alimento, agua y cama sin pesos o método.",
+      "mejora": "Evaluar cargue y apoyos."
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Estructuras artesanales; estado por revisar.",
+      "mejora": "Revisar recorridos y superficies."
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Bombillo; conexiones sin detalle.",
+      "mejora": "Revisar instalación y uso."
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Compras y entregas sin logística descrita.",
+      "mejora": "Evaluar cargue y recorrido."
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Productor / familia / apoyo.",
+      "frec": "Inicial y por tarea.",
+      "evidencia": "Lista de tareas y controles."
+    },
+    "2": {
+      "resp": "Familia / apoyo competente.",
+      "frec": "Cada ingreso y labor.",
+      "evidencia": "Prácticas y registro."
+    },
+    "3": {
+      "resp": "Productor / apoyo competente.",
+      "frec": "Antes de uso o cambio.",
+      "evidencia": "Inventario y fichas."
+    },
+    "4": {
+      "resp": "Familia / apoyo.",
+      "frec": "Cada labor.",
+      "evidencia": "Revisión y acuerdos."
+    },
+    "5": {
+      "resp": "Productor / técnico.",
+      "frec": "Inicial y según revisión.",
+      "evidencia": "Ficha e informe."
+    },
+    "6": {
+      "resp": "Productor / apoyo competente.",
+      "frec": "Antes de operación.",
+      "evidencia": "Descripción y controles."
+    },
+    "7": {
+      "resp": "Productor y familia.",
+      "frec": "Inicial y por evento.",
+      "evidencia": "Ruta, lista y registros."
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "P/C",
+      "detalles": "No reporta participación específica.",
+      "frec": "No informada.",
+      "resp": "Por confirmar."
+    },
+    "1": {
+      "aplica": "Sí",
+      "detalles": "Comunidad y visitantes del predio.",
+      "frec": "Según disponibilidad.",
+      "resp": "Productor / familia."
+    },
+    "2": {
+      "aplica": "P/C",
+      "detalles": "No se informa uso comercial.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "3": {
+      "aplica": "P/C",
+      "detalles": "Entrevista telefónica; canal de pedidos sin dato.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "4": {
+      "aplica": "Sí",
+      "detalles": "Restaurantes de La Unión, sin nombres o contratos.",
+      "frec": "No cuantificada.",
+      "resp": "Productor / comprador."
+    },
+    "5": {
+      "aplica": "P/C",
+      "detalles": "No se reportan contratos de entidad.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "6": {
+      "aplica": "P/C",
+      "detalles": "No se informa afiliación o venta colectiva.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "7": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f14": [
+    {
+      "producto": "Pollo en pie",
+      "costo": "Por calcular con compra y manejo.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Sin cotización externa.",
+      "logistica": "Por confirmar.",
+      "precio": "$7.500/libra en pie, referencia.",
+      "justificacion": "Precio usual referido; fecha, peso y condiciones por validar."
+    },
+    {
+      "producto": "Pollo en canal",
+      "costo": "Faltan costos y rendimiento del proceso.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Sin cotización externa.",
+      "logistica": "Por confirmar.",
+      "precio": "$8.000-$8.500/libra de canal, referencia.",
+      "justificacion": "Menciona $500 más; peso vivo y canal no son la misma base para calcular utilidad."
+    },
+    {
+      "producto": "Variación mencionada",
+      "costo": "Por confirmar.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Refiere también $7.000-$8.000/libra.",
+      "logistica": "Por confirmar.",
+      "precio": "Presentación y fecha por aclarar.",
+      "justificacion": "Se conserva variación verbal sin sustituir el precio usual ni fijar tarifa única."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Pollo en pie",
+      "cantidad": "Sin número de aves, peso o frecuencia mensual.",
+      "precio": "$7.500/libra como referencia.",
+      "ingresos": "No determinados.",
+      "pago": "Por confirmar.",
+      "cliente": "Comunidad, restaurantes y visitantes."
+    },
+    {
+      "producto": "Pollo en canal",
+      "cantidad": "Cantidad y peso mensual no informados.",
+      "precio": "$8.000-$8.500/libra como referencia; variación por aclarar.",
+      "ingresos": "No determinados.",
+      "pago": "Por confirmar.",
+      "cliente": "Compradores según pedido."
+    },
+    {
+      "producto": "Autoconsumo",
+      "cantidad": "Parte del lote, sin cantidad o peso.",
+      "precio": "No es venta.",
+      "ingresos": "No atribuir ingreso comercial.",
+      "pago": "No aplica al consumo propio.",
+      "cliente": "Hogar."
+    },
+    {
+      "producto": "Posible aumento",
+      "cantidad": "100 aves son estimación de espacio, no producción mensual.",
+      "precio": "Por definir con operación real.",
+      "ingresos": "No se proyecta duplicación automática.",
+      "pago": "Por acordar.",
+      "cliente": "Demanda por validar."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Acordar peso, presentación, precio y disponibilidad real.",
+      "med": "Contacto directo y registro.",
+      "frec": "Cada solicitud.",
+      "resp": "Productor / familia."
+    },
+    "1": {
+      "est": "Consultar cantidades, recepción y condiciones antes de ofrecer lote.",
+      "med": "Acuerdo verificable.",
+      "frec": "Cada pedido / gestión.",
+      "resp": "Productor."
+    },
+    "2": {
+      "est": "Confirmar fecha, volumen y presentación para cada actividad.",
+      "med": "Contacto con organizador.",
+      "frec": "Según evento.",
+      "resp": "Productor / organizador."
+    },
+    "3": {
+      "est": "Registrar operación y atender observaciones sin atribuir quejas previas.",
+      "med": "Conversación y planilla.",
+      "frec": "Cuando se presente.",
+      "resp": "Productor / familia."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Aves pequeñas / alimento",
+      "canal": "Compra en Bogotá o Cabrera; proveedores de alimento por precisar.",
+      "tiempo": "No informado.",
+      "transporte": "Medio y prestador no descritos.",
+      "condicion": "Condiciones de recepción y traslado por verificar.",
+      "capacidad": "Lote de 50 como referencia; carga por viaje sin dato.",
+      "costo": "Por confirmar.",
+      "resp": "Productor / proveedor."
+    },
+    {
+      "prod": "Pollo en pie",
+      "canal": "Venta local y visitantes.",
+      "tiempo": "Por acordar.",
+      "transporte": "Retiro o entrega por precisar.",
+      "condicion": "Manejo, peso y recepción por documentar.",
+      "capacidad": "Por operación; sin cantidad fija.",
+      "costo": "Por confirmar.",
+      "resp": "Productor / comprador."
+    },
+    {
+      "prod": "Pollo en canal",
+      "canal": "Según pedido; sitio de proceso no informado.",
+      "tiempo": "No informado.",
+      "transporte": "Medio y conservación no descritos.",
+      "condicion": "Validar proceso, empaque, conservación y entrega con apoyo pertinente.",
+      "capacidad": "Peso y unidades por confirmar.",
+      "costo": "Por confirmar.",
+      "resp": "Responsables por definir."
+    },
+    {
+      "prod": "Dotación / malla",
+      "canal": "Entrega al predio por definir.",
+      "tiempo": "Por acordar.",
+      "transporte": "Proveedor / transportador por cotizar.",
+      "condicion": "Capacidades, dimensiones y conjunto por validar.",
+      "capacidad": "Cinco comederos, cinco bebederos y un rollo.",
+      "costo": "Por cotizar.",
+      "resp": "Productor / proveedor."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Productor.",
+      "med": "Ficha; QR opcional por validar.",
+      "frec": "Inicial y cambios.",
+      "evi": "Ficha validada."
+    },
+    "1": {
+      "resp": "Familia / apoyo.",
+      "med": "Planilla sencilla.",
+      "frec": "Cada movimiento.",
+      "evi": "Registro por lote."
+    },
+    "2": {
+      "resp": "Quien realiza tarea / apoyo competente.",
+      "med": "Planilla y fichas.",
+      "frec": "Cada operación.",
+      "evi": "Registro."
+    },
+    "3": {
+      "resp": "Productor / familia.",
+      "med": "Archivo por operación.",
+      "frec": "Cada venta.",
+      "evi": "Recibo / soporte."
+    },
+    "4": {
+      "resp": "Familia / apoyo.",
+      "med": "Ficha y mediciones.",
+      "frec": "Por periodo / parvada.",
+      "evi": "Registro."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Dotación para lotes de pollos; tipo y capacidad por definir.",
+      "valunit": "Por cotizar.",
+      "cant": "Cinco unidades acordadas al cierre.",
+      "total": "Por cotizar.",
+      "req": "Validar tamaño, material, distribución y suficiencia según lote y etapa.",
+      "fuente": "Impulso por evaluar; monto no informado."
+    },
+    {
+      "desc": "Dotación para suministro de agua; tipo y capacidad por definir.",
+      "valunit": "Por cotizar.",
+      "cant": "Cinco unidades acordadas al cierre.",
+      "total": "Por cotizar.",
+      "req": "Validar capacidad, operación, limpieza y fuente antes de comprar.",
+      "fuente": "Por confirmar."
+    },
+    {
+      "desc": "Un rollo para reforzar y ampliar el área de salida.",
+      "valunit": "Por cotizar.",
+      "cant": "Un rollo; medidas exactas pendientes.",
+      "total": "Por cotizar.",
+      "req": "Altura referida 1,80 m; longitud transcrita “30 y 6 m”, por confirmar, además de abertura y calibre.",
+      "fuente": "Por confirmar."
+    },
+    {
+      "desc": "Otra capa mencionada; poliespuma o lona son opciones del entrevistador.",
+      "valunit": "Por cotizar si se define.",
+      "cant": "Sin material, área o cantidad final.",
+      "total": "No determinado.",
+      "req": "Medir sitio y evaluar material, ventilación e instalación.",
+      "fuente": "Según alcance por evaluar."
+    },
+    {
+      "desc": "Inicio y levante mencionados al cierre si alcanzan recursos.",
+      "valunit": "Por cotizar.",
+      "cant": "Sin bultos o kg definidos.",
+      "total": "No determinado.",
+      "req": "Definir producto, presentación y cantidad con apoyo técnico; no inventar ración.",
+      "fuente": "Condicionado a recursos, sin aprobación."
+    },
+    {
+      "desc": "Cinco y cinco como acuerdo final; malla y complementos por especificar.",
+      "valunit": "No determinado.",
+      "cant": "No sumar opciones preliminares como nuevas solicitudes.",
+      "total": "Por cotizar.",
+      "req": "En conversación varían cantidades; no tomar relaciones de aves por equipo como norma validada.",
+      "fuente": "Sin entrega o presupuesto aprobado acreditados."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Aves pequeñas por lote habitual de 50.",
+      "val": "Por confirmar.",
+      "obs": "Sin precio, edad exacta, fecha o costo de entrega."
+    },
+    {
+      "desc": "Inicio, levante, engorde, maíz y otros alimentos relatados.",
+      "val": "Por confirmar.",
+      "obs": "No se asigna costo cero a alimentos del predio o desperdicios; faltan cantidades."
+    },
+    {
+      "desc": "Acueducto y producto referido como “costridio”.",
+      "val": "Por confirmar.",
+      "obs": "Identificar producto, soporte técnico, consumo y gasto; no duplicar costos."
+    },
+    {
+      "desc": "Cal, aserrín o cascarilla y cambio por parvada.",
+      "val": "Por confirmar.",
+      "obs": "Material, cantidad, precio y manejo por definir."
+    },
+    {
+      "desc": "Bombillo inicial y alojamiento.",
+      "val": "Por confirmar.",
+      "obs": "Potencia, horas y tarifa sin dato."
+    },
+    {
+      "desc": "Productor, hermana y sobrina referidos.",
+      "val": "Por confirmar.",
+      "obs": "Funciones, horas y remuneración no detalladas."
+    },
+    {
+      "desc": "Compras, entrega y venta en canal.",
+      "val": "Por confirmar.",
+      "obs": "Sitio, responsable, costos y rendimientos sin informar."
+    },
+    {
+      "desc": "Manejo de cama, envases, mortalidad o merma si se generan.",
+      "val": "Por confirmar.",
+      "obs": "No se cuantifican pérdidas; no registrar mortalidad cero por ausencia de dato."
+    },
+    {
+      "desc": "Comederos, bebederos, malla y complementos por definir.",
+      "val": "Total y utilidad no determinados.",
+      "obs": "Separar operación, dotación y autoconsumo; faltan costos, pesos y calendario."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "Por medir por parvada.",
+      "manejo": "Cambia cama al sacar lote; refiere uso para abonar pasto.",
+      "destino": "Pasto; posible pasto de corte referido.",
+      "resp": "Familia / apoyo técnico."
+    },
+    {
+      "cant": "Cantidad y tiempo no informados.",
+      "manejo": "Dice tener material para posible siembra de pasto de corte.",
+      "destino": "Área por definir.",
+      "resp": "Productor / apoyo."
+    },
+    {
+      "cant": "Cantidad y material por confirmar.",
+      "manejo": "No se describe destino.",
+      "destino": "Por verificar.",
+      "resp": "Familia / proveedor."
+    },
+    {
+      "cant": "Origen y cantidad no informados.",
+      "manejo": "Los incorpora a alimentación, según relato.",
+      "destino": "Aves según práctica relatada.",
+      "resp": "Familia / apoyo competente."
+    },
+    {
+      "cant": "Productos y cantidades por identificar.",
+      "manejo": "Manejo no descrito.",
+      "destino": "Por verificar.",
+      "resp": "Productor / proveedor / apoyo."
+    },
+    {
+      "cant": "Generación y cantidad sin dato.",
+      "manejo": "No descritos.",
+      "destino": "Por verificar si se generan.",
+      "resp": "Responsable por acordar."
+    },
+    {
+      "cant": "Sin instalación nueva acreditada.",
+      "manejo": "Residuos futuros por definir.",
+      "destino": "Por definir.",
+      "resp": "Productor / proveedor."
+    },
+    {
+      "cant": "No determinado.",
+      "manejo": "Aprovechamiento de pollinaza relatado; otras rutas sin información.",
+      "destino": "Rutas por verificar.",
+      "resp": "Validación conjunta."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "No determinado.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar eventos y efectos reales.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Separar observación de manejo y daño climático.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Revisar condiciones, ventilación e instalación.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Documentar manejo y evaluar pertinencia de ajustes.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Verificar continuidad antes de proponer reserva.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Medir necesidad real; no fijar poliespuma o lona por suposición.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Productivo",
+      "riesgo": "Ingresar más aves que recursos disponibles.",
+      "causa": "Lotes de 50 por alimento; estima espacio para 100.",
+      "consecuencia": "Déficit de manejo o alimento potencial.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Validar capacidad y presupuesto antes de ampliar.",
+      "resp": ""
+    },
+    {
+      "tipo": "Sanitario",
+      "riesgo": "Ingreso de infección o bacterias al galpón.",
+      "causa": "Preocupación del productor; protocolo sin detalle.",
+      "consecuencia": "Daño al lote potencial, no brote acreditado.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Caracterizar ingreso y manejo con apoyo competente.",
+      "resp": ""
+    },
+    {
+      "tipo": "Alimentario",
+      "riesgo": "Dieta o producto sanitario sin especificación.",
+      "causa": "Alimentos variados y producto de nombre dudoso.",
+      "consecuencia": "Resultado no previsto potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Identificar productos y validar manejo técnico.",
+      "resp": ""
+    },
+    {
+      "tipo": "Infraestructura",
+      "riesgo": "Dotación o cerramiento insuficientes.",
+      "causa": "Capacidades, área y malla sin medidas definitivas.",
+      "consecuencia": "Fallas de manejo potenciales.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Definir ficha y suficiencia antes de compra.",
+      "resp": ""
+    },
+    {
+      "tipo": "Climático / energía",
+      "riesgo": "Abrigo o instalación inadecuados.",
+      "causa": "Otra capa y bombillo sin evaluación.",
+      "consecuencia": "Daño potencial no cuantificado.",
+      "nivel": "Por confirmar.",
+      "prev": "Revisar sitio, ventilación y conexión.",
+      "resp": ""
+    },
+    {
+      "tipo": "Comercial",
+      "riesgo": "Precio o demanda tomados como fijos.",
+      "causa": "Valores por libra variables y compradores sin cantidades.",
+      "consecuencia": "Ingreso menor al supuesto.",
+      "nivel": "Por confirmar.",
+      "prev": "Registrar peso, canal, demanda y pago.",
+      "resp": ""
+    },
+    {
+      "tipo": "Financiero",
+      "riesgo": "Confundir precio por libra con utilidad.",
+      "causa": "Costos, peso final y ciclo sin datos.",
+      "consecuencia": "Presupuesto o margen erróneos.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Costear lote y separar autoconsumo.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ambiental",
+      "riesgo": "Cama o envases sin manejo verificado.",
+      "causa": "Uso de pollinaza y productos sin detalle.",
+      "consecuencia": "Afectación potencial de entorno.",
+      "nivel": "Por confirmar.",
+      "prev": "Caracterizar tratamiento y destino.",
+      "resp": ""
+    },
+    {
+      "tipo": "Logístico",
+      "riesgo": "Entrega o proceso en canal sin condiciones claras.",
+      "causa": "Transporte, sitio y conservación no descritos.",
+      "consecuencia": "Demora o deterioro potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Definir responsables y condiciones por operación.",
+      "resp": ""
+    },
+    {
+      "tipo": "SST",
+      "riesgo": "Exposición, cargas o instalación sin evaluación.",
+      "causa": "Percibe pocos riesgos; tareas sin caracterización.",
+      "consecuencia": "Lesión o daño potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Evaluar tareas y protección pertinente.",
+      "resp": ""
+    },
+    {
+      "tipo": "Digital / organizativo",
+      "riesgo": "Falta de soporte y coordinación.",
+      "causa": "Registros, respaldo y roles sin dato.",
+      "consecuencia": "Pérdida de información potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Acordar tareas, herramienta y copia.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Validar identidad, predio, roles y lotes actuales.",
+      "componente": "Estratégico / territorial.",
+      "responsable": "Productor / familia / apoyo.",
+      "tiempo": "Inicial.",
+      "resultado": "Ficha validada."
+    },
+    {
+      "actividad": "Precisar cinco comederos y cinco bebederos acordados.",
+      "componente": "Dotación / productivo.",
+      "responsable": "Productor / técnico / proveedor.",
+      "tiempo": "Antes de cotizar.",
+      "resultado": "Solicitud técnica pertinente."
+    },
+    {
+      "actividad": "Medir malla y sitio; definir capa de abrigo.",
+      "componente": "Infraestructura / ambiental.",
+      "responsable": "Productor / apoyo / proveedor.",
+      "tiempo": "Antes de compra.",
+      "resultado": "Alcance definido."
+    },
+    {
+      "actividad": "Definir concentrado de inicio y levante si se incluye.",
+      "componente": "Alimentación / financiero.",
+      "responsable": "Productor / apoyo técnico.",
+      "tiempo": "Antes de cotizar.",
+      "resultado": "Cantidad validada."
+    },
+    {
+      "actividad": "Cotizar y verificar alcance del impulso.",
+      "componente": "Financiero.",
+      "responsable": "Productor / equipo de apoyo.",
+      "tiempo": "Según proceso.",
+      "resultado": "Presupuesto verificable."
+    },
+    {
+      "actividad": "Registrar ciclo, pesos, alimento, costos, ventas y consumo.",
+      "componente": "Productivo / comercial.",
+      "responsable": "Productor / familia.",
+      "tiempo": "Próximo lote propuesto.",
+      "resultado": "Resultado por lote conocido."
+    },
+    {
+      "actividad": "Revisar sanidad, cama, agua, energía, proceso y seguridad.",
+      "componente": "Ambiental / SST.",
+      "responsable": "Familia / apoyo competente.",
+      "tiempo": "Inicial y seguimiento.",
+      "resultado": "Manejo acordado."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Ingresos y salidas de aves, peso y ciclo.",
+      "meta": "Registrar lote habitual de 50 y validar estimación de 100 antes de ampliar; separar etapa inicial y ciclo total.",
+      "frecuencia": "Cada lote / movimiento.",
+      "fuente": "",
+      "responsable": "Productor / familia."
+    },
+    {
+      "indicador": "Equipos y especificación definidos.",
+      "meta": "Validar cinco comederos, cinco bebederos y un rollo de malla; capacidades y longitud pendientes.",
+      "frecuencia": "Antes de compra.",
+      "fuente": "",
+      "responsable": "Productor / técnico / proveedor."
+    },
+    {
+      "indicador": "Consumos, producto y manejo por etapa.",
+      "meta": "Identificar cantidades y producto llamado “costridio” con apoyo competente; no formular dosis desde entrevista.",
+      "frecuencia": "Cada operación.",
+      "fuente": "",
+      "responsable": "Familia / apoyo competente."
+    },
+    {
+      "indicador": "Aves, libras, presentación, precio y pago.",
+      "meta": "Separar pie y canal y aclarar variación de precios; no fijar venta mensual sin datos.",
+      "frecuencia": "Cada venta.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Costo y resultado por lote.",
+      "meta": "Completar compra, alimento, trabajo, proceso y servicios; separar consumo familiar.",
+      "frecuencia": "Por lote y venta.",
+      "fuente": "",
+      "responsable": "Productor / apoyo."
+    },
+    {
+      "indicador": "Agua, energía, cama y destinos.",
+      "meta": "Crear línea base y verificar manejo de pollinaza antes de atribuir reducción o compostaje.",
+      "frecuencia": "Por periodo / parvada.",
+      "fuente": "",
+      "responsable": "Familia / apoyo."
+    },
+    {
+      "indicador": "Tareas, controles e incidentes.",
+      "meta": "Evaluar exposición, cargas, herramientas e instalación; percepción de ausencia de riesgo no es evaluación.",
+      "frecuencia": "Inicial y por evento.",
+      "fuente": "",
+      "responsable": "Familia / apoyo."
+    },
+    {
+      "indicador": "Origen, fechas, lotes y respaldo.",
+      "meta": "Organizar herramienta sencilla; QR si se acuerda y es viable.",
+      "frecuencia": "Cada operación.",
+      "fuente": "",
+      "responsable": "Responsable por acordar."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Nombre y entrevista 14 de Impulsos 2026 según la solicitud. Se usa esta transcripción y se distinguen hechos y propuestas. Autoriza grabación. Fecha de entrevista, nivel, monto y entrega efectiva por confirmar. Lote habitual de 50 no equivale a inventario actual; capacidad de 100 es estimada. Precios, cantidades y especificaciones dudosas quedan por validar.\n\nNecesidades declaradas: Al cierre acuerda cinco comederos y cinco bebederos, más un rollo de malla gallinera para ampliar el área de salida. Menciona otra capa de abrigo y concentrado de inicio y levante si alcanzan recursos. Longitud de malla, material de abrigo, capacidades y alimento sin cantidades técnicas definitivas. No se registra dotación ya aprobada o entregada.\n\nMisión, visión y valores se proponen para validación. La percepción de carne más sana o de calidad no se presenta como atributo nutricional o sanitario demostrado.\n\nLas ventas relatadas no determinan demanda para 100 aves, margen neto ni condiciones verificadas de procesamiento. No se atribuye preferencia medida por una dieta o marca específica.\n\nLas prácticas se registran como relatadas, no como indicaciones de dieta, sanidad, uso de cal o aprovechamiento de pollinaza. No se inventa reproducción propia o ciclo de sacrificio de 15 días.\n\nP/C = por confirmar. No identifica peligros personales específicos; se preocupa por ingresar infección o bacterias al galpón. Esa percepción no sustituye evaluación de SST. No se detallan EPP, accidentes o enfermedades de las personas.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se determina precio por ave sin peso final. El incremento mencionado no es margen neto: faltan alimento, compra, trabajo, sanidad, servicios, transporte y proceso. Parte del lote es autoconsumo.\n\nLote habitual de 50 no indica 50 aves vendidas: faltan consumo familiar, mortalidad, pesos y duración del ciclo. Los 15 días relatados son cuidado inicial, no ciclo de venta ni periodicidad mensual.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se atribuye vehículo propio, flete incluido, procesamiento certificado o sistema de frío existente. Compra de aves, venta en pie y venta en canal requieren condiciones diferenciadas.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nNo se acredita QR, registros escritos, plataforma o canal digital de venta. Se propone verificar herramientas disponibles y organizar trazabilidad sencilla antes de digitalizar.\n\nAntes del acuerdo se mencionan diez comederos, cinco y tres equipos, y diez de cada tipo para posible lote de 100; el cierre queda en cinco comederos y cinco bebederos. No se altera ese acuerdo ni se fija longitud de malla por interpretación.\n\nAño y periodos por confirmar. No se mensualizan 50 aves por tanda sin duración, peso, aves vendidas y autoconsumo. Los precios por libra no permiten calcular ingreso sin base de pesaje y cantidades reales; no se inventa balance.\n\nNo se calcula huella con el número de aves sin consumos, duración, pesos y alcance. El uso relatado de pollinaza para pasto no acredita reducción de emisiones o impacto sin evaluar manejo y destino.\n\nNo se presenta pollinaza como compost certificado o producto vendido, ni residuos de cocina como ración validada. La referencia a pasto y pesebreras para caballos no añade una línea comercial equina al PMAPC.\n\nNo se asigna calificación integral por usar pollinaza o mantener aves abrigadas. Agua, energía, cama, alimentación y condiciones del predio requieren verificación.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nConclusión: adaptación no determinada. El abrigo y el alimento son necesidades de manejo relatadas; no se cuantifican reducción de mortalidad, energía o daño climático.\n\nAnálisis preliminar: niveles por validar con probabilidad, consecuencia y controles. Se distinguen datos de entrevista y consecuencias potenciales; no se atribuyen brotes, accidentes o pérdidas no comprobados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Documento, teléfono, correo y formalización de Alexander Runza Pinilla; nombre comercial no informado.\n• Fecha de entrevista, nivel, monto, alcance y entrega efectiva del impulso; autorización de grabación expresada.\n• Vereda La Playa, cerca de La Unión: predio, dirección, área, tenencia, coordenadas y condiciones ambientales.\n• Participación del productor, hermana y sobrina: roles, dedicación y condiciones; experiencia cercana a dos años.\n• Lotes habituales de 50, inventario actual, salidas, autoconsumo, mortalidad y descanso entre tandas.\n• Capacidad estimada de 100: área útil de los dos galponcitos, salida cercada, alimento, agua y recursos de manejo.\n• Ciclo completo, edad y peso de compra y peso final; unos 15 días corresponden a cuidado inicial, no a ciclo de venta.\n• Precios: $7.500/libra en pie, $8.000-$8.500 en canal e incremento de $500; variación posterior de $7.000-$8.000 con fecha y base por aclarar.\n• Cinco comederos y cinco bebederos como acuerdo final; tipo, material, capacidad, etapa y distribución por validar.\n• Un rollo de malla: altura referida de 1,80 m, longitud transcrita “30 y 6 m” poco clara, abertura, calibre y área de instalación.\n• Capa adicional de abrigo: material y cantidad sin definir; poliespuma o lona fueron opciones del entrevistador.\n• Concentrado de inicio y levante al cierre, condicionado a recursos; producto, presentación, bultos o kg por definir.\n• Dieta actual con concentrados, maíz, pasto y desperdicios: origen, cantidades y pertinencia técnica; sin certificación de calidad nutricional.\n• Acueducto, consumos, limpieza, bebederos y producto llamado “costridio”: nombre, ficha y soporte competente sin dosis inferida.\n• Cal, aserrín/cascarilla, cambio de cama, almacenamiento y uso de pollinaza para pasto; tratamiento y cantidades no acreditados.\n• Bombillo de calefacción inicial: potencia, horas, conexión y consumo; condición de abrigo y ventilación.\n• Compradores, pesos, costos, pagos, transporte y proceso en canal: sitio, responsables, conservación y residuos.\n• Registros, herramientas disponibles, respaldo y riesgos de las personas; no atribuir ausencia de peligros por percepción del productor."
+}

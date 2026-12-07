@@ -1,0 +1,1558 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "Ganadería lechera sin nombre comercial/finca confirmado. No recuerda nombre; referencia inicial a predio de una hija es confusa y no define tenencia.",
+  "productora": "Claribel Torres Molina",
+  "vereda": "Vereda La Unión - Chumacera - Sumapaz",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "Ganadería lechera sin nombre comercial/finca confirmado. No recuerda nombre; referencia inicial a predio de una hija es confusa y no define tenencia."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Vereda La Unión; se menciona Chumacera, relación territorial por verificar. Predio, dirección, área y tenencia por confirmar. Afirma que las vacas son suyas."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Producir y comercializar leche con ganado propio y apoyo familiar, revisando alimentación, ordeño y calidad según condiciones del territorio. Síntesis por validar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "Mejorar producción con alimentación/pastos adecuados y valorar alternativas técnicas viables. No se define horizonte, meta de litros, inversión o mecanización aprobada."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Experiencia campesina, trabajo familiar, cuidado del ganado y continuidad de la venta local. Formulación por validar; no implica certificación sanitaria o ambiental."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Suministro de leche al comprador local de la vereda transcrita Patiló. Nombre legal, requisitos y demanda total no informados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Leche obtenida mediante ordeño manual, entregada en cantinas. Volumen actual referido de 15–20 L diarios, variable; ruta, tiempo y enfriamiento pendientes."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "Experiencia de vida con ganado y continuidad con comprador de unos dos años. No declara marca, certificación, prima por calidad o ventaja técnica demostrada."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "Relata afectación del invierno/verano sobre ordeño y pastos. Considera generar pocos residuos por vender directamente; no aporta rutas, consumos o resultados ambientales."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": "Vacas propias y apoyo de un hijo en ordeño. No se cuantifican empleos, salarios, ingreso familiar neto o participación de otros integrantes."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": "Registrar hato por estado, litros por día, entrega, precio, resultados de pruebas y pagos. Caracterizar agua, alimentación, limpieza, clima y residuos antes de afirmar mejoras."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• Experiencia de vida con ganado y unos diez años de venta de leche.\n• Afirma propiedad de las vacas; hijo apoya ordeño manual.\n• Comprador actual desde hace unos dos años y entrega en cantinas.\n• Conoce variación de producción y dificultades de alimentación/pastos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Precisar sal para vacas de leche y manejo de pastos con apoyo técnico.\n• Evaluar costo/beneficio de concentrado y melaza sin fijar dosis.\n• Registrar litros, calidad, precio, costos y pagos.\n• Valorar genética y posible mecanización solo tras caracterización."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• Producción baja/variable y concentrado limitado por capacidad económica.\n• Sin desglose de hato, vacas en ordeño, costos y calidad documentada.\n• No se describen agua, limpieza, enfriamiento, tiempos o residuos.\n• No hay fichas, cantidades o presupuesto de fortalecimiento."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• Precio de $1.600/L establecido por comprador y percibido como bajo.\n• Invierno genera barrales y dificulta acceso al ordeño.\n• Verano seca suelo y pastos, afectando disponibilidad de forraje.\n• Cambio previo de comprador por cierre/suspensión relatados, sin causa confirmada. No se atribuyen enfermedad, accidente, falla de pruebas o pérdida monetaria no relatados. Comparar con botellas vendidas en Bogotá no establece un precio equivalente sin volumen, proceso y canal comparables."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "Recibe leche y realiza pruebas según relato. Se menciona revisión de agua añadida y otro elemento transcrito de forma incompleta; protocolos y resultados por confirmar."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": "Vende al comprador actual desde hace unos dos años. No informa rechazo, bonificación, cumplimiento de parámetros o retroalimentación documentada."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": "Empresa de vereda transcrita Patiló. Comprador anterior suspendió/cerró; razón no confirmada. Otros canales solo podrán incluirse tras validar condiciones."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": "Precio $1.600 por litro fijado por comprador. Con 15–20 L, cálculo ilustrativo de venta bruta sería $24.000–$32.000 por día si entrega todo a ese precio; no utilidad ni cobro comprobado."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": "Percibe pago bajo; poco volumen no alcanza para sostener concentrado según su valoración. Sin costos, frecuencia de pago o volumen aceptado no se verifica margen."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": "Volumen variable 15–20 L diarios; cita 15, 17, 18 y 20. Antecedente de unos 30 L no define capacidad máxima futura."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Entrevista 42 de Impulsos 2026 del 03/12/2026. Nombre coincidente con mensaje/archivo. Entrevistador transcrito «fernet Martínez», por ratificar; solicitud de grabación sin respuesta explícita identificable. Se diferencian producción actual, antecedente y opciones de fortalecimiento.\n\nNecesidades declaradas: Sal apropiada para vacas de leche y pastos. Concentrado y melaza como opciones sujetas a costo/manejo; mejoramiento genético mencionado de forma tentativa. Máquina de ordeño sugerida al cierre, con reservas de la productora sobre adaptación. Sin cantidades, fichas, cotización o apoyo aprobado.\n\nNo se presume propiedad del predio ni seis vacas lactantes. La elaboración de queso es antecedente; no se incorpora como actividad comercial actual. Solicitud de grabación y respuesta deben verificarse en la fuente original.\n\nEl rango diario es una operación sobre datos declarados (15–20 L × $1.600/L), condicionada a venta total. No se multiplica por treinta días como ingreso mensual confirmado.\n\nPrueba referida no equivale a certificación sanitaria ni resultado satisfactorio. No se presume análisis específico de antibióticos, grasa, proteína o microorganismos a partir de un pasaje incompleto.\n\nEl orden organiza lo relatado y los faltantes; no acredita protocolo de buenas prácticas ya aplicado. No se inventan refrigeración, lavado, diagnóstico veterinario o tratamiento del ganado.\n\nNo se calcula productividad por vaca ni margen con datos incompletos. Los seis animales no equivalen a seis vacas en ordeño; las novillitas no se agregan automáticamente como animales adicionales.\n\nP/C = por confirmar. No refiere accidentes hasta el momento; respuesta sobre posible daño por ganado es poco clara. X marca exposición climática relatada, sin diagnóstico ni valoración técnica de severidad.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hijo; no corresponden a compromisos ya ejecutados.\n\nEl precio referido no demuestra margen positivo. Incorporar alimento, sal, pastos, trabajo, sanidad real, agua, limpieza, transporte y demás costos documentados antes de negociar o proyectar.\n\nNo se asumen treinta días de venta ni seis vacas lactantes. Alimentación, genética o máquina no garantizan rendimiento. Proyección requiere litros aceptados, días de entrega, costo y pago reales.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hijo; no corresponden a compromisos ya ejecutados.\n\nNo se presume carro recolector, transporte propio, equipo de frío o entrega inmediata. El precio por litro puede requerir aclarar flete y descuentos; no se inventa una cadena logística no descrita.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hijo; no corresponden a compromisos ya ejecutados.\n\nNo se informan cuaderno, Excel, identificación individual, QR o registros sanitarios. No se afirma ausencia absoluta de anotaciones; la trazabilidad propuesta debe acordarse con la productora.\n\nNo se convierte seis vacas en cantidad de equipos o paquetes. No se fijan dosis, composición mineral, genética, marca, potencia o rendimiento de máquina desde esta entrevista.\n\nEntrevista 03/12/2026; periodo de la matriz por validar. No repetir producción/precio como cobro mensual fijo. Registrar días de entrega, pagos, costo de alimento y demás movimientos por fecha.\n\nVender leche directamente no acredita ausencia de residuos o emisiones. No se deduce ahorro, captura de carbono, huella cero o autoevaluación ambiental numérica.\n\nNo se inventan compostera, biodigestor, reutilización de aguas, disposición en quebrada, residuos sanitarios o alimentación animal con sobrantes. Verificar corrientes efectivamente generadas.\n\nNo se atribuye cumplimiento sanitario, potabilidad, producción regenerativa demostrada o puntaje ambiental por experiencia con ganado o entrega de leche. Las calificaciones quedan por confirmar.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hijo; no corresponden a compromisos ya ejecutados.\n\nNo se asigna capacidad adaptativa alta/media/baja sin evaluación. La referencia inicial a otra vivienda o salida por invierno es confusa; no se reconstruye reasentamiento, deslizamiento o pérdida de predio.\n\nAnálisis preliminar: prioridades propuestas; probabilidad, severidad y controles pendientes de evaluación. Se distinguen dificultades relatadas de consecuencias potenciales, sin diagnósticos o accidentes inventados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hijo; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hijo; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Claribel Torres Molina, nombre coincidente con mensaje, archivo y diálogo. Entrevista n.º 42 del 03/12/2026. Cédula, edad, contacto y nombre del entrevistador transcrito «fernet Martínez» por ratificar. Solicita grabación, sin respuesta explícita identificable.\n• Vereda La Unión; mención de Chumacera por ubicar. No recuerda nombre de finca/unidad; referencia a predio de una hija es confusa. Dirección, área, coordenadas, tenencia y permisos por confirmar; vacas sí declaradas propias.\n• Experiencia de vida con ganado y unos diez años vendiendo leche. Hacía queso antes y dejó por poca producción; no se registran ventas actuales de queso. Pasaje sobre salida por riesgo de invierno no permite reconstruir vivienda o evento.\n• Seis vacas declaradas y mención de novillitas; falta inventario por categoría, edad, lactación y estado. No sumar novillitas sin verificar si están incluidas ni asumir seis vacas ordeñadas.\n• Producción actual variable: 15, 17, 18 y 20 litros diarios. Antecedente de hasta 30 litros en otro momento; fecha y condiciones pendientes. Mención de 6–8 litros por vaca sin identificación/periodo, no se multiplica por seis.\n• Un hijo realiza ordeño manual. Nombre, jornadas, número de ordeños, tareas, pagos, manejo del ganado y protección por confirmar. No refiere accidente hasta el momento; posible daño por ganado en pasaje poco claro.\n• Venta a empresa de la vereda transcrita Patiló desde hace unos dos años. Nombre legal, ubicación, contrato, punto de entrega y frecuencia de recogida/pago pendientes. Comprador anterior cerró/suspendió, motivo sin confirmar.\n• Precio $1.600 por litro lo fija comprador y ella lo percibe bajo. Comparación con botellas de Bogotá de $3.000–$5.000 no establece equivalencia por volumen, proceso o canal. No tarifa minorista propia confirmada.\n• Entrega en cantinas, sin número, capacidad, material, enfriamiento, filtrado, limpieza, tiempo, ruta, medio o responsable de traslado precisados. No se inventan equipo de frío, carro recolector o transporte propio.\n• Refiere prueba de calidad, incluida revisión de agua añadida y otro elemento transcrito incompleto. No protocolo, resultados, rechazo, bonificación o certificación informados; no asumir análisis específico o prueba satisfactoria.\n• Sal apropiada para vaca de leche y pastos son necesidades reiteradas. Tipo de sal, composición, especie/área de pasto, ración, proveedor y cantidad por definir con evaluación pecuaria.\n• Concentrado ocasional por costo; cita bulto «80 o 90», sin unidad monetaria/peso/frecuencia. No convertir automáticamente a $80.000–$90.000. Melaza se menciona como alternativa; uso, necesidad y cantidades por ratificar.\n• Mejoramiento genético planteado tentativamente por la productora, sin programa o técnica definidos. Máquina de ordeño sugerida al cierre por entrevistador; expresa dificultad de adaptar/enseñar a las vacas. No compra prioritaria firme.\n• Con 15–20 L y $1.600/L, cálculo ilustrativo de venta bruta diaria es $24.000–$32.000 si entrega y vende todo a ese precio. No es cobro confirmado, utilidad, venta mensual ni garantía de rendimiento.\n• Fuente/calidad de agua, consumo animal, limpieza, reserva, energía y demás recursos no informados. No se presume acueducto, tanque, mangueras o sistema instalado.\n• Invierno forma barrales para ir a ordeñar y expone a sol/agua; verano seca suelo y pastos. Sin fechas, duración, litros perdidos o daño económico medidos. No se agregan heladas, granizadas o deslizamientos.\n• Considera pocos residuos por ordeñar/vender directo. Estiércol, aguas de lavado, envases y destinos sin caracterizar; no se presume cero residuos, compostera, biodigestor o contaminación específica.\n• No hay calificación ambiental, huellas, costos completos, pagos, presupuesto o fichas cerradas. No se fijan tres compras, dosis, genética, potencia de máquina o entrega aprobadas; priorizar con productora e hijo."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "Ganadería lechera sin nombre comercial/finca confirmado. No recuerda nombre; referencia inicial a predio de una hija es confusa y no define tenencia.",
+    "tipo_actividad": "",
+    "ubicacion": "Vereda La Unión; se menciona Chumacera, relación territorial por verificar. Predio, dirección, área y tenencia por confirmar. Afirma que las vacas son suyas.",
+    "coordenadas": "",
+    "producto_principal": "",
+    "estado_actual": "",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Producir y comercializar leche con ganado propio y apoyo familiar, revisando alimentación, ordeño y calidad según condiciones del territorio. Síntesis por validar.",
+    "vision": "Mejorar producción con alimentación/pastos adecuados y valorar alternativas técnicas viables. No se define horizonte, meta de litros, inversión o mecanización aprobada.",
+    "valores": "Experiencia campesina, trabajo familiar, cuidado del ganado y continuidad de la venta local. Formulación por validar; no implica certificación sanitaria o ambiental."
+  },
+  "f03": {
+    "problema": "Suministro de leche al comprador local de la vereda transcrita Patiló. Nombre legal, requisitos y demanda total no informados.",
+    "solucion": "Leche obtenida mediante ordeño manual, entregada en cantinas. Volumen actual referido de 15–20 L diarios, variable; ruta, tiempo y enfriamiento pendientes.",
+    "diferencial": "Experiencia de vida con ganado y continuidad con comprador de unos dos años. No declara marca, certificación, prima por calidad o ventaja técnica demostrada.",
+    "valor_ambiental": "Relata afectación del invierno/verano sobre ordeño y pastos. Considera generar pocos residuos por vender directamente; no aporta rutas, consumos o resultados ambientales.",
+    "valor_social": "Vacas propias y apoyo de un hijo en ordeño. No se cuantifican empleos, salarios, ingreso familiar neto o participación de otros integrantes.",
+    "demostracion": "Registrar hato por estado, litros por día, entrega, precio, resultados de pruebas y pagos. Caracterizar agua, alimentación, limpieza, clima y residuos antes de afirmar mejoras."
+  },
+  "f04": {
+    "fortalezas": "• Experiencia de vida con ganado y unos diez años de venta de leche.\n• Afirma propiedad de las vacas; hijo apoya ordeño manual.\n• Comprador actual desde hace unos dos años y entrega en cantinas.\n• Conoce variación de producción y dificultades de alimentación/pastos.",
+    "oportunidades": "• Precisar sal para vacas de leche y manejo de pastos con apoyo técnico.\n• Evaluar costo/beneficio de concentrado y melaza sin fijar dosis.\n• Registrar litros, calidad, precio, costos y pagos.\n• Valorar genética y posible mecanización solo tras caracterización.",
+    "debilidades": "• Producción baja/variable y concentrado limitado por capacidad económica.\n• Sin desglose de hato, vacas en ordeño, costos y calidad documentada.\n• No se describen agua, limpieza, enfriamiento, tiempos o residuos.\n• No hay fichas, cantidades o presupuesto de fortalecimiento.",
+    "amenazas": "• Precio de $1.600/L establecido por comprador y percibido como bajo.\n• Invierno genera barrales y dificulta acceso al ordeño.\n• Verano seca suelo y pastos, afectando disponibilidad de forraje.\n• Cambio previo de comprador por cierre/suspensión relatados, sin causa confirmada. No se atribuyen enfermedad, accidente, falla de pruebas o pérdida monetaria no relatados. Comparar con botellas vendidas en Bogotá no establece un precio equivalente sin volumen, proceso y canal comparables."
+  },
+  "f05": [
+    {
+      "actor": "Comprador actual de leche",
+      "perfil": "Empresa de vereda transcrita Patiló; nombre legal sin dato.",
+      "ubicacion": "Patiló, grafía/localización por confirmar.",
+      "necesidad": "Leche entregada en cantinas.",
+      "frecuencia": "Producción diaria; frecuencia de recogida por precisar.",
+      "criterio": "$1.600/L y pruebas de calidad según relato.",
+      "canal": "Venta a comprador; logística por aclarar."
+    },
+    {
+      "actor": "Comprador anterior",
+      "perfil": "Empresa/local que dejó de operar o recibir leche.",
+      "ubicacion": "Ubicación y nombre sin dato.",
+      "necesidad": "Compra anterior, sin relación actual confirmada.",
+      "frecuencia": "No vigente según relato.",
+      "criterio": "Motivo de cierre no confirmado.",
+      "canal": "Antecedente comercial."
+    },
+    {
+      "actor": "Consumidor final",
+      "perfil": "No identificado; destino después de comprador sin detalle.",
+      "ubicacion": "Sin dato.",
+      "necesidad": "Producto final/uso por consultar.",
+      "frecuencia": "No determinada.",
+      "criterio": "Sin información directa.",
+      "canal": "Intermediado por comprador."
+    },
+    {
+      "actor": "Otros mercados potenciales",
+      "perfil": "Sin pedidos o acuerdos alternativos aportados.",
+      "ubicacion": "Por validar.",
+      "necesidad": "Demanda, calidad y volumen por consultar.",
+      "frecuencia": "No establecida.",
+      "criterio": "No comparar automáticamente con botella de Bogotá.",
+      "canal": "Por explorar si procede."
+    }
+  ],
+  "f06": {
+    "necesidad": "Recibe leche y realiza pruebas según relato. Se menciona revisión de agua añadida y otro elemento transcrito de forma incompleta; protocolos y resultados por confirmar.",
+    "como_sabe": "Vende al comprador actual desde hace unos dos años. No informa rechazo, bonificación, cumplimiento de parámetros o retroalimentación documentada.",
+    "a_quien_afecta": "Empresa de vereda transcrita Patiló. Comprador anterior suspendió/cerró; razón no confirmada. Otros canales solo podrán incluirse tras validar condiciones.",
+    "evidencia": "Precio $1.600 por litro fijado por comprador. Con 15–20 L, cálculo ilustrativo de venta bruta sería $24.000–$32.000 por día si entrega todo a ese precio; no utilidad ni cobro comprobado.",
+    "oportunidad_organicos": "",
+    "cambio": "",
+    "dificultad": "Percibe pago bajo; poco volumen no alcanza para sostener concentrado según su valoración. Sin costos, frecuencia de pago o volumen aceptado no se verifica margen."
+  },
+  "f07": [
+    {
+      "actor": "Productora",
+      "aporta": "Experiencia y decisión del negocio.",
+      "recibe": "Ingreso sin resultado neto.",
+      "trabajo": "Caracterizar hato y validar prioridades.",
+      "ambiental": "Conocimiento de efectos de clima.",
+      "accion": "Completar ficha y registros."
+    },
+    {
+      "actor": "Hijo",
+      "aporta": "Realiza ordeño a mano.",
+      "recibe": "Condiciones/pagos sin dato.",
+      "trabajo": "Precisar tareas, jornadas y cuidados.",
+      "ambiental": "Agua/limpieza por caracterizar.",
+      "accion": "Confirmar nombre, rol y condiciones."
+    },
+    {
+      "actor": "Comprador de Patiló",
+      "aporta": "Recibe leche y fija precio.",
+      "recibe": "Leche; condiciones sin detalle.",
+      "trabajo": "Precisar entrega, prueba y pago.",
+      "ambiental": "Cantinas y transporte por evaluar.",
+      "accion": "Solicitar soporte/requisitos reales."
+    },
+    {
+      "actor": "Proveedor de alimento",
+      "aporta": "Sal y concentrado; melaza por validar.",
+      "recibe": "Pago/precio por cotizar.",
+      "trabajo": "Definir producto, cantidad y costo.",
+      "ambiental": "Envases, almacenamiento y uso.",
+      "accion": "Cotizar tras evaluación de hato/dieta."
+    },
+    {
+      "actor": "Apoyo pecuario / pastos",
+      "aporta": "Orientación de alimentación y forraje.",
+      "recibe": "Condiciones por acordar.",
+      "trabajo": "Evaluar sal, pastura y alternativas.",
+      "ambiental": "Revisar suelo, agua y disponibilidad.",
+      "accion": "Programar caracterización si procede."
+    },
+    {
+      "actor": "Apoyo genético / equipo",
+      "aporta": "Análisis de genética y mecanización.",
+      "recibe": "Recursos/condiciones por definir.",
+      "trabajo": "Valorar pertinencia, adaptación y costos.",
+      "ambiental": "Agua, energía y manejo por revisar.",
+      "accion": "No programa o máquina aprobados."
+    },
+    {
+      "actor": "Equipo PMAPC",
+      "aporta": "Organización de información.",
+      "recibe": "Validación de la productora.",
+      "trabajo": "Cerrar fichas y alcance del impulso.",
+      "ambiental": "Plan de mejora propuesto.",
+      "accion": "Ratificar nombre del entrevistador."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "Comprador actual.",
+    "resultado_ventas": "Unos dos años de relación referidos.",
+    "motivacion_ventas": "Recepción de leche; criterios por precisar.",
+    "evidencia_ventas": "Testimonio, sin remisiones adjuntas.",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Pruebas de leche\nPrecio vigente\nValidación propuesta",
+    "quien_otro": "Comprador / cantinas entregadas.\nProductora y comprador.\nProductora, hijo y comprador.",
+    "resultado_otro": "Dice que realizan prueba de calidad.\n$1.600/L establecido por comprador.\nRegistrar litros, aceptación, pruebas y pagos.",
+    "motivacion_otro": "Se menciona agua añadida y elemento incompleto.\nAceptación por necesidad comercial, sin estudio.\nAjustar calidad y oferta a requisitos reales.",
+    "evidencia_otro": "Sin protocolo, parámetros o resultados.\nSin liquidación o contrato aportados.\nFicha y soportes por gestionar."
+  },
+  "f09": [
+    {
+      "producto": "Leche para venta",
+      "descripcion": "Obtenida de ganado propio mediante ordeño manual.",
+      "unidad": "Litro.",
+      "insumos": "Ganado, pastos, sal; demás insumos por caracterizar.",
+      "almacenamiento": "Cantinas; tiempo y temperatura sin dato.",
+      "presentacion": "Leche en cantinas, capacidad sin informar.",
+      "diferencial": "Continuidad local; calidad no certificada en entrevista."
+    },
+    {
+      "producto": "Volumen actual",
+      "descripcion": "Refiere valores de 15, 17, 18 y 20 L por día.",
+      "unidad": "L/día, variable.",
+      "insumos": "Hato de seis vacas declarado; lactantes sin desglose.",
+      "almacenamiento": "Entrega aceptada y destino de cada litro pendientes.",
+      "presentacion": "No empaque minorista confirmado.",
+      "diferencial": "No rendimiento máximo garantizado."
+    },
+    {
+      "producto": "Antecedente de volumen",
+      "descripcion": "A veces había subido a unos 30 L; ahora menor.",
+      "unidad": "L, contexto diario por ratificar.",
+      "insumos": "Condición histórica sin fecha detallada.",
+      "almacenamiento": "No meta actual demostrada.",
+      "presentacion": "Sin presentación distinta.",
+      "diferencial": "No se suma a producción actual."
+    },
+    {
+      "producto": "Queso, antecedente",
+      "descripcion": "Antes hacía queso; dejó por poca leche.",
+      "unidad": "Sin producción actual.",
+      "insumos": "Proceso anterior sin caracterizar.",
+      "almacenamiento": "No línea comercial vigente confirmada.",
+      "presentacion": "Sin oferta actual.",
+      "diferencial": "No se incorporan suero o ventas actuales de queso."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Cuidado / alimentación",
+      "unidades": "Seis vacas declaradas; estados por precisar.",
+      "actividad": "1. Mantiene ganado propio con pastos y sal; concentrado ocasional por costo. Melaza y genética se mencionan como opciones, sin manejo definido.",
+      "tiempo": "Rutina por caracterizar."
+    },
+    {
+      "bien": "Acceso / preparación",
+      "unidades": "Sin sitio/utensilios inventariados.",
+      "actividad": "2. Hijo acude al ordeño. En invierno hay barrales y exposición a sol/agua. Preparación del animal, manos, recipientes y agua no descrita.",
+      "tiempo": "Sin horario informado."
+    },
+    {
+      "bien": "Ordeño manual",
+      "unidades": "15–20 L diarios actuales, variable.",
+      "actividad": "3. Ordeña a mano; número de ordeños, vacas lactantes y litros por animal pendientes. No máquina actual confirmada.",
+      "tiempo": "Sin tiempo por ordeño."
+    },
+    {
+      "bien": "Recolección / entrega",
+      "unidades": "Cantinas sin capacidad o número.",
+      "actividad": "4. Entrega al comprador; enfriamiento, filtrado, limpieza, distancia y tiempo hasta entrega por verificar.",
+      "tiempo": "Frecuencia/hora por precisar."
+    },
+    {
+      "bien": "Prueba / precio",
+      "unidades": "Litros aceptados sin remisiones.",
+      "actividad": "5. Comprador realiza prueba y fija $1.600/L. Resultados, descuentos, rechazos, frecuencia de pago y soportes no informados.",
+      "tiempo": "Según entrega/acuerdo."
+    },
+    {
+      "bien": "Residuos / seguimiento",
+      "unidades": "Cantidad no medida.",
+      "actividad": "6. Considera pocos residuos por venta directa; estiércol, aguas de lavado y envases sin manejo descrito. Registrar como mejora propuesta.",
+      "tiempo": "Registro por implementar."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Pastos / forraje",
+      "cantidad": "Área, especie y cantidad por identificar.",
+      "frecuencia": "Consumo habitual sin ración.",
+      "proveedor": "Predio/origen por caracterizar.",
+      "toxicidad": "Según material/manejo.",
+      "impacto": "Suelo, agua y disponibilidad.",
+      "manejo": "Evaluar oferta y manejo con apoyo pecuario."
+    },
+    {
+      "insumo": "Sal para vaca de leche",
+      "cantidad": "Tipo, composición y cantidad pendientes.",
+      "frecuencia": "Uso referido sin dosis.",
+      "proveedor": "Proveedor por identificar.",
+      "toxicidad": "Según producto/uso.",
+      "impacto": "Envases y nutrición por evaluar.",
+      "manejo": "Definir producto según hato/dieta."
+    },
+    {
+      "insumo": "Concentrado",
+      "cantidad": "Ocasional; ración/bulto sin peso.",
+      "frecuencia": "No continuo por costo.",
+      "proveedor": "Puesto/proveedor sin nombre.",
+      "toxicidad": "Según producto.",
+      "impacto": "Costos, almacenamiento y envases.",
+      "manejo": "Evaluar pertinencia y costo real."
+    },
+    {
+      "insumo": "Melaza",
+      "cantidad": "Mencionada como alternativa; uso actual incierto.",
+      "frecuencia": "Por validar.",
+      "proveedor": "Por cotizar si procede.",
+      "toxicidad": "Según ficha/uso.",
+      "impacto": "Conservación y envases.",
+      "manejo": "Confirmar necesidad antes de definir dosis."
+    },
+    {
+      "insumo": "Agua / limpieza",
+      "cantidad": "Fuente, volumen y productos no informados.",
+      "frecuencia": "Por caracterizar.",
+      "proveedor": "Sin dato.",
+      "toxicidad": "Calidad por evaluar.",
+      "impacto": "Consumo y aguas de lavado.",
+      "manejo": "Identificar usos, calidad y manejo."
+    },
+    {
+      "insumo": "Cantinas / utensilios",
+      "cantidad": "Cantinas existentes, número/capacidad sin dato.",
+      "frecuencia": "Por ordeño/entrega.",
+      "proveedor": "Sin proveedor/material.",
+      "toxicidad": "Según material/co ndición.",
+      "impacto": "Limpieza, agua y reposición.",
+      "manejo": "Inventariar estado y manejo."
+    },
+    {
+      "insumo": "Trabajo / protección",
+      "cantidad": "Hijo ordeña; herramientas y EPP sin detalle.",
+      "frecuencia": "Ordeño diario; jornada sin dato.",
+      "proveedor": "Apoyo familiar.",
+      "toxicidad": "No aplica / por evaluar.",
+      "impacto": "Cargas, ganado, clima y contacto.",
+      "manejo": "Caracterizar tareas y controles."
+    },
+    {
+      "insumo": "Genética / máquina",
+      "cantidad": "Alternativas sin decisión firme.",
+      "frecuencia": "Inversión por evaluar.",
+      "proveedor": "Apoyo/proveedor por gestionar.",
+      "toxicidad": "Según intervenció n/equipo.",
+      "impacto": "Recursos, adaptación y mantenimiento.",
+      "manejo": "Evaluar viabilidad antes de cotizar."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "Volumen variable 15–20 L diarios; cita 15, 17, 18 y 20. Antecedente de unos 30 L no define capacidad máxima futura.",
+    "produccion_maxima": "",
+    "area": "",
+    "limitantes_prod": "",
+    "limitantes_amb": "",
+    "capacidad_instalada": "",
+    "capacidad_utilizada": "",
+    "misma_cantidad": "",
+    "alcanza_demanda": "",
+    "necesidad_sostenible": ""
+  },
+  "f12a": {
+    "estado_agua": "Fuente y disponibilidad no descritas.",
+    "limite_agua": "Sin caudal, calidad o consumo.",
+    "efecto_agua": "Sin dato.",
+    "accion_agua": "Identificar fuente, usos y manejo.",
+    "estado_fuentes": "",
+    "limite_fuentes": "",
+    "efecto_fuentes": "",
+    "accion_fuentes": "",
+    "estado_suelo": "",
+    "limite_suelo": "",
+    "efecto_suelo": "",
+    "accion_suelo": "",
+    "estado_pendiente": "",
+    "limite_pendiente": "",
+    "efecto_pendiente": "",
+    "accion_pendiente": "",
+    "estado_clima": "",
+    "limite_clima": "",
+    "efecto_clima": "",
+    "accion_clima": "",
+    "estado_bio": "",
+    "limite_bio": "",
+    "efecto_bio": "",
+    "accion_bio": "",
+    "estado_insumos": "",
+    "limite_insumos": "",
+    "efecto_insumos": "",
+    "accion_insumos": "",
+    "estado_residuos": "Percibe pocos residuos al vender directo.",
+    "limite_residuos": "Sin inventario de estiércol, lavado o envases.",
+    "efecto_residuos": "Sin balance.",
+    "accion_residuos": "Registrar corrientes reales y destinos."
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Sin descripción de protección personal.",
+      "mejora": "Caracterizar horario y condiciones."
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Labor a mano sin tiempo o postura descritos.",
+      "mejora": "Observar tarea y organización."
+    },
+    "movimientos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Número, peso y trayecto sin dato.",
+      "mejora": "Medir cargas y revisar manejo."
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Productora / hijo / apoyo pecuario.",
+      "frec": "Inicial y cambios.",
+      "evidencia": "Ficha / visita."
+    },
+    "2": {
+      "resp": "Productora / hijo / apoyo.",
+      "frec": "Antes de labor en condición expuesta.",
+      "evidencia": "Revisión / acuerdos."
+    },
+    "3": {
+      "resp": "Productora / hijo / apoyo.",
+      "frec": "Por tarea/cambio.",
+      "evidencia": "Ficha / observación."
+    },
+    "4": {
+      "resp": "Productora / hijo / apoyo.",
+      "frec": "Inicial y seguimiento.",
+      "evidencia": "Inventario / revisión."
+    },
+    "5": {
+      "resp": "Productora / apoyo pecuario.",
+      "frec": "Antes de definir suministro.",
+      "evidencia": "Ficha / orientación."
+    },
+    "6": {
+      "resp": "Productora / hijo / proveedor / apoyo.",
+      "frec": "Antes de compra.",
+      "evidencia": "Evaluación / ficha."
+    },
+    "7": {
+      "resp": "Productora / hijo.",
+      "frec": "Inicial y por evento.",
+      "evidencia": "Registro / contactos."
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "1": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "2": {
+      "aplica": "P/C",
+      "detalles": "No se informa uso comercial digital.",
+      "frec": "Sin dato.",
+      "resp": "Por confirmar."
+    },
+    "3": {
+      "aplica": "P/C",
+      "detalles": "No se informa uso comercial digital.",
+      "frec": "Sin dato.",
+      "resp": "Por confirmar."
+    },
+    "4": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "5": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "6": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "7": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f14": [
+    {
+      "producto": "Leche al comprador",
+      "costo": "Sin costo por litro.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Sin comparación equivalente.",
+      "logistica": "Sin flete desglosado.",
+      "precio": "$1.600/L.",
+      "justificacion": "Lo establece el comprador; productora lo considera bajo."
+    },
+    {
+      "producto": "Volumen actual",
+      "costo": "Sin costo de hato/dieta.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "No estudio.",
+      "logistica": "Ruta por precisar.",
+      "precio": "$24.000–$32.000/día condicional.",
+      "justificacion": "15–20 L × $1.600 si vende todo; venta bruta, no utilidad o pago verificado."
+    },
+    {
+      "producto": "Referencias Bogotá",
+      "costo": "No costo comparable.",
+      "margen": "No aplica.",
+      "pmin": "No aplica.",
+      "pmercado": "Botellas $3.000–$5.000 referidas.",
+      "logistica": "No comparable.",
+      "precio": "No precio propio.",
+      "justificacion": "Faltan volumen, proceso y canal; no trasladar esa tarifa a leche entregada."
+    },
+    {
+      "producto": "Alimentación",
+      "costo": "Bulto de concentrado «80 o 90».",
+      "margen": "No aplica.",
+      "pmin": "No aplica.",
+      "pmercado": "Sin cotización.",
+      "logistica": "Sin dato.",
+      "precio": "Unidad por aclarar.",
+      "justificacion": "No convertir en precio por kg o gasto mensual sin peso, moneda y frecuencia."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Leche actual",
+      "cantidad": "15–20 L diarios; litros mensuales por confirmar.",
+      "precio": "$1.600/L referido.",
+      "ingresos": "Sin total mensual documentado.",
+      "pago": "Frecuencia/medio sin dato.",
+      "cliente": "Comprador de Patiló."
+    },
+    {
+      "producto": "Escenario diario ilustrativo",
+      "cantidad": "Si vende todo el rango diario a precio referido.",
+      "precio": "$1.600/L.",
+      "ingresos": "$24.000–$32.000 brutos/día; no mensualizado.",
+      "pago": "Cobro no acreditado.",
+      "cliente": "Mismo comprador, sujeto a aceptación."
+    },
+    {
+      "producto": "Antecedente",
+      "cantidad": "Hasta unos 30 L en otro momento.",
+      "precio": "Precio histórico sin dato.",
+      "ingresos": "No se suma al volumen actual.",
+      "pago": "Sin dato.",
+      "cliente": "Canal histórico por confirmar."
+    },
+    {
+      "producto": "Aumento futuro",
+      "cantidad": "Máximo y mejora de litros no definidos.",
+      "precio": "Condiciones por validar.",
+      "ingresos": "Sin incremento garantizado.",
+      "pago": "Por acordar.",
+      "cliente": "Oferta futura por evaluar."
+    },
+    {
+      "producto": "Queso / venta minorista",
+      "cantidad": "Sin línea actual confirmada.",
+      "precio": "No precio propio.",
+      "ingresos": "No proyectados.",
+      "pago": "Por confirmar.",
+      "cliente": "Sin pedidos actuales."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Precisar nombre, requisitos, entrega, pruebas, precio, descuentos y pago.",
+      "med": "Conversación y soporte por acordar.",
+      "frec": "Inicial y por cambio/entrega.",
+      "resp": "Productora / comprador."
+    },
+    "1": {
+      "est": "Registrar litros reales y variación por hato/pastos/clima.",
+      "med": "Planilla sencilla.",
+      "frec": "Diaria y por entrega.",
+      "resp": "Productora / hijo."
+    },
+    "2": {
+      "est": "Solicitar resultados de pruebas y registrar observaciones sin presumir aprobación.",
+      "med": "Remisión/resultado si disponible.",
+      "frec": "Por entrega/prueba.",
+      "resp": "Productora / comprador."
+    },
+    "3": {
+      "est": "Consultar demanda y condiciones equivalentes antes de cambiar canal.",
+      "med": "Medio por validar.",
+      "frec": "Durante revisión comercial.",
+      "resp": "Productora / apoyo."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Leche ordeñada",
+      "canal": "Recolección en cantinas.",
+      "tiempo": "Sin tiempo informado.",
+      "transporte": "Manejo interno por caracterizar.",
+      "condicion": "Revisar recipiente, higiene y condiciones reales.",
+      "capacidad": "Número/litros de cantinas sin dato.",
+      "costo": "Por registrar.",
+      "resp": "Hijo / productora."
+    },
+    {
+      "prod": "Entrega al comprador",
+      "canal": "Empresa de Patiló; punto exacto pendiente.",
+      "tiempo": "Hora/frecuencia por confirmar.",
+      "transporte": "Recogida/ruta/responsable sin claridad.",
+      "condicion": "Acordar tiempo, condición de entrega y prueba.",
+      "capacidad": "15–20 L diarios producidos, no volumen aceptado confirmado.",
+      "costo": "Flete/cobro sin dato.",
+      "resp": "Productora / comprador."
+    },
+    {
+      "prod": "Alimento / sal",
+      "canal": "Suministro actual y futuro por precisar.",
+      "tiempo": "Según compra.",
+      "transporte": "Ruta/medio no descritos.",
+      "condicion": "Identificar producto, conservación y cantidad.",
+      "capacidad": "Bulto/peso y dosis pendientes.",
+      "costo": "Cotización por gestionar.",
+      "resp": "Productora / proveedor / apoyo."
+    },
+    {
+      "prod": "Equipo futuro",
+      "canal": "Máquina solo como opción sugerida.",
+      "tiempo": "Por evaluar.",
+      "transporte": "Entrega/montaje no definidos.",
+      "condicion": "Viabilidad, recursos y adaptación por revisar.",
+      "capacidad": "Modelo/capacidad sin ficha.",
+      "costo": "Sin valor.",
+      "resp": "Productora / hijo / apoyo."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Productora / hijo / apoyo.",
+      "med": "Ficha; QR opcional por validar.",
+      "frec": "Inicial y cambios.",
+      "evi": "Inventario validado."
+    },
+    "1": {
+      "resp": "Productora / apoyo pecuario.",
+      "med": "Registro sencillo por acordar.",
+      "frec": "Por compra/uso.",
+      "evi": "Ficha / soporte."
+    },
+    "2": {
+      "resp": "Productora / hijo.",
+      "med": "Planilla por implementar.",
+      "frec": "Por ordeño/entrega.",
+      "evi": "Registro / remisión."
+    },
+    "3": {
+      "resp": "Productora / comprador.",
+      "med": "Soportes disponibles por gestionar.",
+      "frec": "Por prueba/liquidación.",
+      "evi": "Resultado / recibo."
+    },
+    "4": {
+      "resp": "Productora / hijo / apoyo.",
+      "med": "Ficha de observación.",
+      "frec": "Por uso/evento/gestión.",
+      "evi": "Registro / foto."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Necesidad reiterada; producto adecuado por definir.",
+      "valunit": "Por cotizar.",
+      "cant": "Tipo/dosis/cantidad pendientes.",
+      "total": "No determinado.",
+      "req": "Evaluar hato, dieta, composición y uso con apoyo pecuario; sin fórmula prescrita.",
+      "fuente": "Monto/apoyo por confirmar."
+    },
+    {
+      "desc": "Mejorar disponibilidad en condiciones de verano/invierno.",
+      "valunit": "Sin cotización.",
+      "cant": "Área/especies/manejo por evaluar.",
+      "total": "No determinado.",
+      "req": "Caracterizar predio, oferta y condiciones; no semilla o intervención específica aprobadas.",
+      "fuente": "Por gestionar."
+    },
+    {
+      "desc": "Alternativas con restricción económica y uso por precisar.",
+      "valunit": "Bulto «80 o 90», unidad pendiente; melaza sin valor.",
+      "cant": "Peso, cantidad y ración por validar.",
+      "total": "No determinado.",
+      "req": "Evaluar costo y pertinencia; no suministro continuo o cantidad aprobados.",
+      "fuente": "Capacidad económica por revisar."
+    },
+    {
+      "desc": "Opción tentativa mencionada por productora.",
+      "valunit": "Sin valor.",
+      "cant": "Intervención/programa sin definir.",
+      "total": "No determinado.",
+      "req": "Caracterizar animales y viabilidad con apoyo competente; sin servicio aprobado.",
+      "fuente": "Por evaluar."
+    },
+    {
+      "desc": "Sugerencia del entrevistador; expresa dificultad de adaptación.",
+      "valunit": "Por evaluar/cotizar si se prioriza.",
+      "cant": "Sin modelo/capacidad o decisión firme.",
+      "total": "No determinado.",
+      "req": "Revisar hato, sitio, agua, energía, limpieza, manejo, formación y mantenimiento.",
+      "fuente": "No apoyo o compra aprobados."
+    },
+    {
+      "desc": "Cerrar prioridades con productora; no tres compras fijas.",
+      "valunit": "Sin presupuesto integral.",
+      "cant": "Por ratificar.",
+      "total": "No calculado.",
+      "req": "Sal/pastos con mayor énfasis; demás opciones requieren evaluación técnica y económica.",
+      "fuente": "Sin entrega o financiación confirmadas."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Reitera necesidad de sal apropiada para vacas de leche.",
+      "val": "Precio/consumo sin dato.",
+      "obs": "Precisar producto, cantidad y periodo."
+    },
+    {
+      "desc": "Lo usa a veces; considera que poco ingreso no alcanza.",
+      "val": "Bulto «80 o 90», unidad por aclarar.",
+      "obs": "No asumir $80.000–$90.000, peso de bulto o frecuencia sin confirmación."
+    },
+    {
+      "desc": "Disponibilidad afectada por verano; manejo sin desglose.",
+      "val": "Por registrar.",
+      "obs": "Distinguir gasto real de mejora futura."
+    },
+    {
+      "desc": "Opciones mencionadas, sin ejecución o costo claro.",
+      "val": "Por evaluar/cotizar.",
+      "obs": "No incorporarlas como gasto fijo ya ejecutado."
+    },
+    {
+      "desc": "Hijo ordeña; pagos/horas sin información.",
+      "val": "Por valorar.",
+      "obs": "No asumir gratuidad ni jornal inventado."
+    },
+    {
+      "desc": "No se detallan fuente, consumos, productos o servicios.",
+      "val": "Por caracterizar.",
+      "obs": "Registrar solo prácticas y compras reales."
+    },
+    {
+      "desc": "Cantinas y comprador, sin flete, capacidad o reposición.",
+      "val": "Por costear.",
+      "obs": "Verificar descuentos y costo de entrega si existen."
+    },
+    {
+      "desc": "Precio $1.600/L; faltan costos, litros aceptados y cobros.",
+      "val": "No determinados.",
+      "obs": "Rango bruto diario ilustrativo no es utilidad neta ni caja mensual."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "Sin cantidad.",
+      "manejo": "Manejo no informado.",
+      "destino": "Por confirmar.",
+      "resp": "Productora / hijo / apoyo."
+    },
+    {
+      "cant": "Sin volumen o composición.",
+      "manejo": "Limpieza/descargas no descritas.",
+      "destino": "Por confirmar.",
+      "resp": "Productora / hijo / apoyo."
+    },
+    {
+      "cant": "Sin número/material.",
+      "manejo": "No describe salida o reúso.",
+      "destino": "Por validar.",
+      "resp": "Productora / proveedor."
+    },
+    {
+      "cant": "Existentes sin inventario.",
+      "manejo": "Entrega leche; limpieza/reposición sin detalle.",
+      "destino": "Uso y ruta por precisar.",
+      "resp": "Productora / hijo."
+    },
+    {
+      "cant": "No informa rechazos o sobrantes.",
+      "manejo": "Sin manejo descrito.",
+      "destino": "No se presume generación.",
+      "resp": "Productora / comprador / apoyo."
+    },
+    {
+      "cant": "Sin producción actual acreditada.",
+      "manejo": "Queso como antecedente; vende leche por poco volumen.",
+      "destino": "No aplicabilidad actual por confirmar.",
+      "resp": "Productora."
+    },
+    {
+      "cant": "Sin balance de residuos.",
+      "manejo": "Considera pocos por vender directo.",
+      "destino": "Por caracterizar.",
+      "resp": "Productora / hijo."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar evento real y efectos sin agregar fenómenos no informados.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar tiempo, oferta de forraje y producción durante eventos.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Revisar sitio, acceso, protección y manejo según evaluación real.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Caracterizar pastos y opciones viables para periodo seco/húmedo.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Consultar recurso y necesidad real antes de seleccionar sistema.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Priorizar con productora e hijo tras evaluar hato, sitio, recursos y costo.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Productivo",
+      "riesgo": "Poca leche y alimentación limitada.",
+      "causa": "Pastos/sal y concentrado condicionado por costo.",
+      "consecuencia": "Volumen variable según relato.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Caracterizar hato, dieta y oferta de forraje.",
+      "resp": ""
+    },
+    {
+      "tipo": "Climático / pastos",
+      "riesgo": "Verano seca suelo/pasto.",
+      "causa": "Condición estacional referida.",
+      "consecuencia": "Menor forraje; pérdida de litros no medida.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Registrar evento y revisar manejo.",
+      "resp": ""
+    },
+    {
+      "tipo": "Locativo / clima",
+      "riesgo": "Barrales para ir a ordeñar.",
+      "causa": "Invierno y exposición a sol/agua.",
+      "consecuencia": "Dificultad de acceso y caída potencial.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Evaluar ruta, sitio y protección.",
+      "resp": ""
+    },
+    {
+      "tipo": "SST / ganado",
+      "riesgo": "Interacción y labor manual.",
+      "causa": "Hijo ordeña; manejo/postura sin detalle.",
+      "consecuencia": "Daño potencial, sin accidente relatado.",
+      "nivel": "Por evaluar.",
+      "prev": "Observar tareas, cargas y ganado.",
+      "resp": ""
+    },
+    {
+      "tipo": "Calidad / agua",
+      "riesgo": "Proceso y agua sin caracterizar.",
+      "causa": "Limpieza, frío y tiempos no descritos.",
+      "consecuencia": "Calidad por evaluar; sin rechazo relatado.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Revisar manejo y pruebas reales.",
+      "resp": ""
+    },
+    {
+      "tipo": "Comercial",
+      "riesgo": "Comprador fija precio.",
+      "causa": "$1.600/L percibido bajo; canal concentrado.",
+      "consecuencia": "Restricción de margen potencial.",
+      "nivel": "Por evaluar.",
+      "prev": "Registrar costos, entrega y pago.",
+      "resp": ""
+    },
+    {
+      "tipo": "Financiero",
+      "riesgo": "Alimento sin coste completo.",
+      "causa": "Bulto «80 o 90» sin unidad/peso.",
+      "consecuencia": "Inversión o margen mal calculados potenciales.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Aclarar cifras y periodo.",
+      "resp": ""
+    },
+    {
+      "tipo": "Dotación / genética",
+      "riesgo": "Alternativas no evaluadas.",
+      "causa": "Genética tentativa y máquina sugerida con reservas.",
+      "consecuencia": "Costo/adaptación inadecuados potenciales.",
+      "nivel": "Por evaluar.",
+      "prev": "Caracterizar animales, sitio y viabilidad.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ambiental / datos",
+      "riesgo": "Residuos y recursos sin línea base.",
+      "causa": "Pocos residuos percibidos, sin inventario.",
+      "consecuencia": "Manejo/decisión sin información suficiente.",
+      "nivel": "Por evaluar.",
+      "prev": "Registrar corrientes y destinos reales.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Completar predio, tenencia, hijo y hato por categoría/lactación.",
+      "componente": "Caracterización.",
+      "responsable": "Productora / hijo / PMAPC.",
+      "tiempo": "Inicial.",
+      "resultado": "Datos y animales verificados."
+    },
+    {
+      "actividad": "Evaluar sal, pastos, concentrado y melaza con costo y dieta reales.",
+      "componente": "Nutrición / forraje.",
+      "responsable": "Productora / apoyo pecuario / proveedor.",
+      "tiempo": "Antes de cotizar/usar.",
+      "resultado": "Necesidades precisadas."
+    },
+    {
+      "actividad": "Revisar barrales, sitio, agua, limpieza, cantinas y labor del hijo.",
+      "componente": "Ordeño / SST / ambiente.",
+      "responsable": "Productora / hijo / apoyo.",
+      "tiempo": "Inicial y según clima.",
+      "resultado": "Condiciones conocidas y acciones acordadas."
+    },
+    {
+      "actividad": "Confirmar comprador de Patiló, pruebas, entrega, precio y pago.",
+      "componente": "Comercial / calidad.",
+      "responsable": "Productora / comprador.",
+      "tiempo": "Inicial y por entrega.",
+      "resultado": "Condiciones verificadas."
+    },
+    {
+      "actividad": "Registrar litros diarios, aceptados, costos y cobros.",
+      "componente": "Finanzas / producción.",
+      "responsable": "Productora / hijo / apoyo.",
+      "tiempo": "Por ordeño/compra/pago.",
+      "resultado": "Cifras y resultado sustentados."
+    },
+    {
+      "actividad": "Evaluar genética y máquina si productora mantiene interés.",
+      "componente": "Fortalecimiento.",
+      "responsable": "Productora / hijo / apoyo competente.",
+      "tiempo": "Antes de inversión.",
+      "resultado": "Decisión viable, sin opción impuesta."
+    },
+    {
+      "actividad": "Validar prioridades, cantidades, presupuesto y alcance del impulso.",
+      "componente": "Seguimiento.",
+      "responsable": "Productora / equipo PMAPC.",
+      "tiempo": "Por acordar.",
+      "resultado": "Acuerdos concretos."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Hato por estado y litros por día.",
+      "meta": "Caracterizar seis vacas y registrar producción real; sin máximo supuesto.",
+      "frecuencia": "Inicial y diaria.",
+      "fuente": "",
+      "responsable": "Productora / hijo."
+    },
+    {
+      "indicador": "Pastos, sal, concentrado/melaza si se usan.",
+      "meta": "Precisar tipo, origen, cantidad, costo y viabilidad con apoyo.",
+      "frecuencia": "Por compra/uso y revisión.",
+      "fuente": "",
+      "responsable": "Productora / apoyo pecuario."
+    },
+    {
+      "indicador": "Litros aceptados y resultados de pruebas.",
+      "meta": "Confirmar comprador, condiciones, tiempos y soportes.",
+      "frecuencia": "Por entrega/prueba.",
+      "fuente": "",
+      "responsable": "Productora / hijo / comprador."
+    },
+    {
+      "indicador": "Precio, alimento, gastos y pago.",
+      "meta": "Aclarar bulto «80 o 90» y calcular con costos/cobros reales.",
+      "frecuencia": "Por compra/liquidación.",
+      "fuente": "",
+      "responsable": "Productora / apoyo."
+    },
+    {
+      "indicador": "Barrales, verano y disponibilidad.",
+      "meta": "Registrar eventos, afectación y manejo viable.",
+      "frecuencia": "Por evento/ciclo.",
+      "fuente": "",
+      "responsable": "Productora / hijo / apoyo."
+    },
+    {
+      "indicador": "Fuente, limpieza, estiércol, lavado y envases.",
+      "meta": "Construir línea base de uso y destinos, sin cero residuos supuesto.",
+      "frecuencia": "Por uso/labor/gestión.",
+      "fuente": "",
+      "responsable": "Productora / hijo / apoyo."
+    },
+    {
+      "indicador": "Viabilidad e interés confirmado.",
+      "meta": "Evaluar opciones tentativas y reservas antes de seleccionar compra.",
+      "frecuencia": "Antes de inversión.",
+      "fuente": "",
+      "responsable": "Productora / hijo / apoyo."
+    },
+    {
+      "indicador": "Datos, prioridades y alcance validados.",
+      "meta": "Cerrar cantidades, cotización y presupuesto con la productora.",
+      "frecuencia": "Por gestión.",
+      "fuente": "",
+      "responsable": "Productora / PMAPC."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Entrevista 42 de Impulsos 2026 del 03/12/2026. Nombre coincidente con mensaje/archivo. Entrevistador transcrito «fernet Martínez», por ratificar; solicitud de grabación sin respuesta explícita identificable. Se diferencian producción actual, antecedente y opciones de fortalecimiento.\n\nNecesidades declaradas: Sal apropiada para vacas de leche y pastos. Concentrado y melaza como opciones sujetas a costo/manejo; mejoramiento genético mencionado de forma tentativa. Máquina de ordeño sugerida al cierre, con reservas de la productora sobre adaptación. Sin cantidades, fichas, cotización o apoyo aprobado.\n\nNo se presume propiedad del predio ni seis vacas lactantes. La elaboración de queso es antecedente; no se incorpora como actividad comercial actual. Solicitud de grabación y respuesta deben verificarse en la fuente original.\n\nEl rango diario es una operación sobre datos declarados (15–20 L × $1.600/L), condicionada a venta total. No se multiplica por treinta días como ingreso mensual confirmado.\n\nPrueba referida no equivale a certificación sanitaria ni resultado satisfactorio. No se presume análisis específico de antibióticos, grasa, proteína o microorganismos a partir de un pasaje incompleto.\n\nEl orden organiza lo relatado y los faltantes; no acredita protocolo de buenas prácticas ya aplicado. No se inventan refrigeración, lavado, diagnóstico veterinario o tratamiento del ganado.\n\nNo se calcula productividad por vaca ni margen con datos incompletos. Los seis animales no equivalen a seis vacas en ordeño; las novillitas no se agregan automáticamente como animales adicionales.\n\nP/C = por confirmar. No refiere accidentes hasta el momento; respuesta sobre posible daño por ganado es poco clara. X marca exposición climática relatada, sin diagnóstico ni valoración técnica de severidad.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hijo; no corresponden a compromisos ya ejecutados.\n\nEl precio referido no demuestra margen positivo. Incorporar alimento, sal, pastos, trabajo, sanidad real, agua, limpieza, transporte y demás costos documentados antes de negociar o proyectar.\n\nNo se asumen treinta días de venta ni seis vacas lactantes. Alimentación, genética o máquina no garantizan rendimiento. Proyección requiere litros aceptados, días de entrega, costo y pago reales.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hijo; no corresponden a compromisos ya ejecutados.\n\nNo se presume carro recolector, transporte propio, equipo de frío o entrega inmediata. El precio por litro puede requerir aclarar flete y descuentos; no se inventa una cadena logística no descrita.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hijo; no corresponden a compromisos ya ejecutados.\n\nNo se informan cuaderno, Excel, identificación individual, QR o registros sanitarios. No se afirma ausencia absoluta de anotaciones; la trazabilidad propuesta debe acordarse con la productora.\n\nNo se convierte seis vacas en cantidad de equipos o paquetes. No se fijan dosis, composición mineral, genética, marca, potencia o rendimiento de máquina desde esta entrevista.\n\nEntrevista 03/12/2026; periodo de la matriz por validar. No repetir producción/precio como cobro mensual fijo. Registrar días de entrega, pagos, costo de alimento y demás movimientos por fecha.\n\nVender leche directamente no acredita ausencia de residuos o emisiones. No se deduce ahorro, captura de carbono, huella cero o autoevaluación ambiental numérica.\n\nNo se inventan compostera, biodigestor, reutilización de aguas, disposición en quebrada, residuos sanitarios o alimentación animal con sobrantes. Verificar corrientes efectivamente generadas.\n\nNo se atribuye cumplimiento sanitario, potabilidad, producción regenerativa demostrada o puntaje ambiental por experiencia con ganado o entrega de leche. Las calificaciones quedan por confirmar.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hijo; no corresponden a compromisos ya ejecutados.\n\nNo se asigna capacidad adaptativa alta/media/baja sin evaluación. La referencia inicial a otra vivienda o salida por invierno es confusa; no se reconstruye reasentamiento, deslizamiento o pérdida de predio.\n\nAnálisis preliminar: prioridades propuestas; probabilidad, severidad y controles pendientes de evaluación. Se distinguen dificultades relatadas de consecuencias potenciales, sin diagnósticos o accidentes inventados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hijo; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora y su hijo; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Claribel Torres Molina, nombre coincidente con mensaje, archivo y diálogo. Entrevista n.º 42 del 03/12/2026. Cédula, edad, contacto y nombre del entrevistador transcrito «fernet Martínez» por ratificar. Solicita grabación, sin respuesta explícita identificable.\n• Vereda La Unión; mención de Chumacera por ubicar. No recuerda nombre de finca/unidad; referencia a predio de una hija es confusa. Dirección, área, coordenadas, tenencia y permisos por confirmar; vacas sí declaradas propias.\n• Experiencia de vida con ganado y unos diez años vendiendo leche. Hacía queso antes y dejó por poca producción; no se registran ventas actuales de queso. Pasaje sobre salida por riesgo de invierno no permite reconstruir vivienda o evento.\n• Seis vacas declaradas y mención de novillitas; falta inventario por categoría, edad, lactación y estado. No sumar novillitas sin verificar si están incluidas ni asumir seis vacas ordeñadas.\n• Producción actual variable: 15, 17, 18 y 20 litros diarios. Antecedente de hasta 30 litros en otro momento; fecha y condiciones pendientes. Mención de 6–8 litros por vaca sin identificación/periodo, no se multiplica por seis.\n• Un hijo realiza ordeño manual. Nombre, jornadas, número de ordeños, tareas, pagos, manejo del ganado y protección por confirmar. No refiere accidente hasta el momento; posible daño por ganado en pasaje poco claro.\n• Venta a empresa de la vereda transcrita Patiló desde hace unos dos años. Nombre legal, ubicación, contrato, punto de entrega y frecuencia de recogida/pago pendientes. Comprador anterior cerró/suspendió, motivo sin confirmar.\n• Precio $1.600 por litro lo fija comprador y ella lo percibe bajo. Comparación con botellas de Bogotá de $3.000–$5.000 no establece equivalencia por volumen, proceso o canal. No tarifa minorista propia confirmada.\n• Entrega en cantinas, sin número, capacidad, material, enfriamiento, filtrado, limpieza, tiempo, ruta, medio o responsable de traslado precisados. No se inventan equipo de frío, carro recolector o transporte propio.\n• Refiere prueba de calidad, incluida revisión de agua añadida y otro elemento transcrito incompleto. No protocolo, resultados, rechazo, bonificación o certificación informados; no asumir análisis específico o prueba satisfactoria.\n• Sal apropiada para vaca de leche y pastos son necesidades reiteradas. Tipo de sal, composición, especie/área de pasto, ración, proveedor y cantidad por definir con evaluación pecuaria.\n• Concentrado ocasional por costo; cita bulto «80 o 90», sin unidad monetaria/peso/frecuencia. No convertir automáticamente a $80.000–$90.000. Melaza se menciona como alternativa; uso, necesidad y cantidades por ratificar.\n• Mejoramiento genético planteado tentativamente por la productora, sin programa o técnica definidos. Máquina de ordeño sugerida al cierre por entrevistador; expresa dificultad de adaptar/enseñar a las vacas. No compra prioritaria firme.\n• Con 15–20 L y $1.600/L, cálculo ilustrativo de venta bruta diaria es $24.000–$32.000 si entrega y vende todo a ese precio. No es cobro confirmado, utilidad, venta mensual ni garantía de rendimiento.\n• Fuente/calidad de agua, consumo animal, limpieza, reserva, energía y demás recursos no informados. No se presume acueducto, tanque, mangueras o sistema instalado.\n• Invierno forma barrales para ir a ordeñar y expone a sol/agua; verano seca suelo y pastos. Sin fechas, duración, litros perdidos o daño económico medidos. No se agregan heladas, granizadas o deslizamientos.\n• Considera pocos residuos por ordeñar/vender directo. Estiércol, aguas de lavado, envases y destinos sin caracterizar; no se presume cero residuos, compostera, biodigestor o contaminación específica.\n• No hay calificación ambiental, huellas, costos completos, pagos, presupuesto o fichas cerradas. No se fijan tres compras, dosis, genética, potencia de máquina o entrega aprobadas; priorizar con productora e hijo."
+}

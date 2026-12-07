@@ -1,0 +1,1747 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "Nombre comercial por confirmar. Se identifica provisionalmente por su titular: unidad productiva de Edwin Ferney Beltrán.",
+  "productora": "Edwin Ferney Beltrán",
+  "vereda": "Vereda La Unión, corregimiento de San Juan",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "Nombre comercial por confirmar. Se identifica provisionalmente por su titular: unidad productiva de Edwin Ferney Beltrán."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": "Pecuaria caprina, con venta de animales para consumo y proyección agroindustrial de leche y queso de cabra. Experiencia familiar adicional en ovinos, cerdos y codornices."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Vereda La Unión, corregimiento de San Juan, localidad de Sumapaz, Bogotá D.C. Nombre del predio, dirección, tenencia y coordenadas: por confirmar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": "Área reportada: aproximadamente 100 m², reiterada en entrevista. Confirmar si corresponde al lote total, corral o zona de adecuación; levantar perímetro, plano y coordenadas."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": "Actual: cabras y cabros para venta. Proyectados: leche y queso de cabra. La referencia de venta de camuro requiere aclarar especie y relación con esta unidad."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": "Aproximadamente ocho caprinos. No se están ordeñando. La línea láctea está en etapa de preparación; el primer requerimiento es el cerramiento."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": "Iniciativa familiar que busca diversificar su actividad pecuaria y avanzar hacia leche y queso de cabra. Las cabras permanecen en una finca lechera de La Unión. Solicita dos rollos de 500 m de alambre de púa calibre 14 y cerca de 50 postes de 2,20 m; requiere verificar cantidades y diseño. Proyecta manejo de pastos, refugios, bebederos y aprovechamiento de estiércol."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Fortalecer una unidad familiar de producción caprina en La Unión, ofreciendo animales y desarrollando progresivamente leche y queso de cabra, con bienestar animal, uso responsable de los recursos y participación de la comunidad."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "Consolidarse como una iniciativa caprina sostenible de Sumapaz, reconocida por productos estandarizados y participación en mercados locales y ferias de Bogotá, avanzando hacia la autosostenibilidad familiar. Horizonte temporal por acordar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Trabajo familiar, responsabilidad, bienestar animal, perseverancia, cooperación comunitaria, aprendizaje y cuidado del territorio."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "La familia comercializa animales con vecinos y contactos de otras veredas. Para leche y queso, espera desarrollar una oferta diferenciada; las razones efectivas de compra aún deben validarse."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Actual: acceso a animales mediante contacto directo con el productor. Proyectado: acceso a leche y queso de cabra de origen local con calidad verificada. No se atribuyen beneficios medicinales ni nutricionales específicos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "Origen campesino en Sumapaz, trabajo familiar, experiencia en varias especies y disposición para desarrollar una línea caprina estandarizada. Calidad, composición y rendimiento del lácteo: por validar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "Propone distribuir el manejo de animales, establecer pastos y aprovechar estiércol como abono para una huerta. Son acciones futuras; su efecto debe verificarse según suelo, área, agua y capacidad de manejo."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": "Busca autosostenibilidad familiar, oferta a la misma comunidad y progreso local. Cuenta con saberes familiares y apoyo veterinario referido. No se reporta generación de empleo contratado."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": "Organizar inventario, registros de ventas, fotografías, soportes veterinarios y testimonios. Para lácteos se requieren pruebas de aceptación, registros de producción y verificación de condiciones de calidad; no existen soportes aportados en esta entrevista."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• Trabajo conjunto del productor y su esposa, con apoyo de saberes familiares.\n• Aproximadamente ocho caprinos y experiencia en actividades pecuarias.\n• Habilidad comercial declarada y uso de WhatsApp para vender.\n• Punto de acueducto instalado el año anterior, sin fallas reportadas.\n• Acompañamiento veterinario referido con Estefany Romero.\n• Experiencia en feria con sándwiches de camuro y observación de producción caprina por la esposa durante una oportunidad en Panaca."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Validar leche y queso de cabra en la comunidad, Bogotá y Cabrera.\n• Gestionar aprendizaje con productores de queso mencionados por el entrevistador.\n• Participar en ferias y acompañamiento de la Alcaldía Local.\n• Diversificar ingresos y formular un producto estandarizado.\n• Aprovechar estiércol mediante un proceso técnico de compostaje."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• Cerramiento e infraestructura de alojamiento por adecuar.\n• Línea de leche y queso sin inicio de ordeño ni validación comercial.\n• Área, perímetro y cantidades de materiales pendientes de medición.\n• Sin registros aportados de producción, costos, sanidad o rentabilidad.\n• Necesidad de formación en transformación láctea y compostaje.\n• Capacidad productiva y reservas de agua no determinadas."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• Ataques de perros reportados en el entorno y riesgo de salida de animales.\n• Enfermedades y posibles golpes durante el manejo de cabros.\n• Consumo local poco habitual de leche y queso de cabra.\n• Costos de insumos y transporte y recursos limitados para adecuaciones.\n• Posibles restricciones de espacio, alimentación y manejo ambiental.\n• La baja de precio de cerdos referida por el productor muestra exposición a cambios de mercado."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "En animales se ha vendido por contacto vecinal y precio por peso referido. Para leche y queso se propone una oferta local diferenciada; preferencias, volumen y disposición de pago no han sido medidos."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": "El productor relata ventas de animales y buena recepción de sándwiches de camuro en una feria. Considera que el queso y la leche de cabra pueden venderse bien, pero no reporta ventas de estos lácteos."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": "Actualmente vecinos de distintas veredas. Potencialmente la comunidad, asistentes a ferias y compradores en Bogotá y Cabrera; estos últimos destinos se mencionan por experiencia de venta de otros productos."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": "Relato de ventas y uso de WhatsApp; soportes, cantidades y fechas por confirmar. No se aportaron encuestas, pedidos o cartas de intención de lácteos."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": "Identidad campesina y cercanía con la comunidad. Las prácticas sostenibles y la calidad deben documentarse antes de usarlas como atributos comerciales."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": "No se reportan cambios específicos en preferencias caprinas. La familia observa exceso de oferta y baja de precios de cerdos, lo que motiva su diversificación."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": "Consumo local poco frecuente de leche y queso de cabra; producto aún sin estandarizar, sin precio ni volumen definidos y necesidad de logística y conservación."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": "No se informa número de animales vendidos por mes. Aproximadamente ocho caprinos actuales. Producción de leche y queso no iniciada; sin volumen comercial reportado."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": "No determinada. Requiere inventario, área útil, aptitud lechera, oferta forrajera, agua, instalaciones, sanidad, tiempo de trabajo y demanda."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": "Aproximadamente 100 m² reportados y ocho cabras/caprinos. Confirmar si los animales ya ocupan ese lote y qué superficies adicionales existen."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": "Cerramiento, refugios, alimentación planificada, bebederos, registros, conocimiento del proceso lácteo y definición de mercado."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": "Capacidad del suelo, área de pastos, manejo de excretas, disponibilidad hídrica medida y compatibilidad del uso del predio; todo sujeto a visita."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": "Existe acceso al predio y punto de acueducto; instalaciones detalladas por inventariar. Porcentaje de uso no calculable."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": "Existe acceso al predio y punto de acueducto; instalaciones detalladas por inventariar. Porcentaje de uso no calculable."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": "No informado para caprinos. No existe producción láctea que permita analizar estacionalidad."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": "En animales no se informa demanda insatisfecha. En lácteos aún no hay pedidos ni capacidad validada."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": "Medir predio, validar carga animal y alimentación, adecuar cerramiento y refugios, registrar agua y sanidad e iniciar piloto solo con asistencia y compradores verificados."
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: La entrevista se organiza con lenguaje técnico sin cambiar el sentido de lo expresado. Los datos no informados o ambiguos se registran como “Por confirmar”, “Por cotizar” o “No determinado”. Las formulaciones estratégicas y los planes son propuestas para validación; los cálculos solo proceden cuando existan datos suficientes. La fecha de la entrevista y el nivel de clasificación del impulso están por confirmar.\n\nCondición prioritaria de funcionamiento: Antes de ampliar el inventario o iniciar ordeño y elaboración de queso, verificar el área y la capacidad real del predio, la alimentación, el agua, la sanidad, la infraestructura y las condiciones de transformación. El cerramiento requiere medición y diseño técnico previo; la posible electrificación mencionada por el productor no tiene diseño ni especificaciones de seguridad validadas.\n\nFormulación de misión, visión y valores propuesta a partir de las aspiraciones expresadas; pendiente de aprobación del productor.\n\nConclusión: existe experiencia comercial familiar; la aceptación de leche y queso de cabra aún debe validarse de manera específica.\n\nLos pasos de ordeño, transformación, estandarización y compostaje describen una ruta propuesta; no se presentan como procesos actualmente implementados.\n\nP/C = por confirmar. “X” identifica el peligro expresamente reconocido en la entrevista; no demuestra que haya ocurrido un accidente. Las demás exposiciones requieren visita. No hay mediciones de frecuencia alta, media o baja.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nLos valores citados son una referencia de la entrevista, sin soporte comercial adjunto; no permiten concluir rentabilidad ni fijar precios de leche o queso.\n\nProyección pendiente: no se calcula leche, queso ni ingreso a partir de ocho animales sin conocer cuántas son hembras aptas, su estado reproductivo, producción real, pérdidas, destino de la leche y demanda. Registrar cantidades y costos antes de fijar una proyección mensual.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nEl productor menciona traslados en vehículos de terceros y, en ocasiones, motocicleta por compradores. La entrevista no verifica su idoneidad; se requiere revisar el medio y las condiciones antes de acordar entregas. Los viajes de otras actividades no equivalen a una ruta láctea establecida.\n\nEstado actual: se utiliza WhatsApp para venta. No se reporta código QR, ficha digital, marca ni registros de trazabilidad implementados. La incorporación será gradual y su contenido se limitará a información verificada.\n\nTotal de inversión: no determinado. Los 1.000 m de alambre y 50 postes son la solicitud verbal, no una cantidad aprobada: deben contrastarse con el área reportada de 100 m², el perímetro y el número de hilos. Fletes, instalación y presupuesto disponible están por confirmar.\n\nEstado financiero: la entrevista no permite reconstruir un flujo histórico ni proyectar un año con cifras verificables. Los meses conservan la estructura del ejemplo; el año y periodo de seguimiento se acordarán con el productor. No se registran ceros para reemplazar datos ausentes. Balance = ingresos menos gastos registrados, cuando exista información suficiente.\n\nConclusión: la fuente principal está identificada por relato, pero no se dispone de datos para cuantificar huellas. No se atribuyen reducciones ni impactos numéricos sin medición.\n\nConclusión: no se asigna calificación ambiental a partir de información ausente. La prioridad es verificar área, suelo, agua y manejo de estiércol; las fortalezas y brechas definitivas deben sustentarse en visita y registros.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nPriorización técnica preliminar: se distingue el riesgo referido del potencial. Los niveles definitivos requieren validar probabilidad, consecuencia y controles; no se atribuyen incidentes no reportados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Nombre completo con soporte, número de identificación, teléfono, correo, formalización, nivel de clasificación y fecha de la entrevista.\n• Nombre comercial, nombre del predio, dirección, tenencia y coordenadas en La Unión.\n• Alcance de los 100 m²: lote total, zona de adecuación o corral; medir áreas adicionales, pendiente y perímetro.\n• Inventario de los ocho caprinos por especie, sexo, raza, edad, peso, sanidad y estado reproductivo; número de hembras aptas para ordeño.\n• Ubicación actual de los animales, instalaciones existentes y estado de refugios en preparación.\n• Cantidad y características definitivas del cerramiento: dos rollos de 500 m calibre 14 y aproximadamente 50 postes de 2,20 m son requerimientos verbales por dimensionar.\n• Material, sección y resistencia de postes; número de hilos, accesos, fletes, instalación y presupuesto disponible. Cualquier electrificación requiere diseño independiente validado.\n• Cantidad, capacidad y ubicación de bebederos; reserva de agua, usos autorizados del servicio y consumo por actividad.\n• Fuentes y oferta de forraje, área y rendimiento de pastos, ración, suplementos y capacidad de carga del predio.\n• Identificación del acueducto y soporte de servicio; condiciones del otro predio junto al río, sin asumir captación disponible.\n• Plan sanitario y reproductivo, controles, tratamientos, asistencia veterinaria y costos; confirmar nombre y contacto de Estefany Romero.\n• Especie a la que corresponde el “camuro” vendido a $110.000-$120.000 por arroba en pie y peso de 3-3,5 arrobas; cantidades, fechas y soportes de ventas.\n• Costos de alimento, agua, energía, trabajo, transporte, mantenimiento e insumos, separados de cerdos, ovinos, codornices y otras líneas.\n• Medios de transporte y condiciones de traslado; compradores actuales, volumen, frecuencia y formas de pago.\n• Tipo de leche y queso a ofrecer, proceso, rendimiento, presentación, calidad, conservación, vida útil y requisitos aplicables.\n• Demanda, disposición de pago y aceptación específicas de leche y queso; no se sustituyen por ventas previas de camuro.\n• Manejo actual y kg de estiércol; separación de residuos, rutas, operador y manejo de envases o residuos sanitarios.\n• Peligros, controles y frecuencia de exposición laboral; eventos climáticos y afectaciones no descritos en entrevista.\n• Identidad de los productores o asociaciones mencionados como “Prokamsu” y “Asumapas”; fecha, lugar y soportes de ferias y experiencia en Panaca."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "Nombre comercial por confirmar. Se identifica provisionalmente por su titular: unidad productiva de Edwin Ferney Beltrán.",
+    "tipo_actividad": "Pecuaria caprina, con venta de animales para consumo y proyección agroindustrial de leche y queso de cabra. Experiencia familiar adicional en ovinos, cerdos y codornices.",
+    "ubicacion": "Vereda La Unión, corregimiento de San Juan, localidad de Sumapaz, Bogotá D.C. Nombre del predio, dirección, tenencia y coordenadas: por confirmar.",
+    "coordenadas": "Área reportada: aproximadamente 100 m², reiterada en entrevista. Confirmar si corresponde al lote total, corral o zona de adecuación; levantar perímetro, plano y coordenadas.",
+    "producto_principal": "Actual: cabras y cabros para venta. Proyectados: leche y queso de cabra. La referencia de venta de camuro requiere aclarar especie y relación con esta unidad.",
+    "estado_actual": "Aproximadamente ocho caprinos. No se están ordeñando. La línea láctea está en etapa de preparación; el primer requerimiento es el cerramiento.",
+    "descripcion_general": "Iniciativa familiar que busca diversificar su actividad pecuaria y avanzar hacia leche y queso de cabra. Las cabras permanecen en una finca lechera de La Unión. Solicita dos rollos de 500 m de alambre de púa calibre 14 y cerca de 50 postes de 2,20 m; requiere verificar cantidades y diseño. Proyecta manejo de pastos, refugios, bebederos y aprovechamiento de estiércol."
+  },
+  "f02": {
+    "mision": "Fortalecer una unidad familiar de producción caprina en La Unión, ofreciendo animales y desarrollando progresivamente leche y queso de cabra, con bienestar animal, uso responsable de los recursos y participación de la comunidad.",
+    "vision": "Consolidarse como una iniciativa caprina sostenible de Sumapaz, reconocida por productos estandarizados y participación en mercados locales y ferias de Bogotá, avanzando hacia la autosostenibilidad familiar. Horizonte temporal por acordar.",
+    "valores": "Trabajo familiar, responsabilidad, bienestar animal, perseverancia, cooperación comunitaria, aprendizaje y cuidado del territorio."
+  },
+  "f03": {
+    "problema": "La familia comercializa animales con vecinos y contactos de otras veredas. Para leche y queso, espera desarrollar una oferta diferenciada; las razones efectivas de compra aún deben validarse.",
+    "solucion": "Actual: acceso a animales mediante contacto directo con el productor. Proyectado: acceso a leche y queso de cabra de origen local con calidad verificada. No se atribuyen beneficios medicinales ni nutricionales específicos.",
+    "diferencial": "Origen campesino en Sumapaz, trabajo familiar, experiencia en varias especies y disposición para desarrollar una línea caprina estandarizada. Calidad, composición y rendimiento del lácteo: por validar.",
+    "valor_ambiental": "Propone distribuir el manejo de animales, establecer pastos y aprovechar estiércol como abono para una huerta. Son acciones futuras; su efecto debe verificarse según suelo, área, agua y capacidad de manejo.",
+    "valor_social": "Busca autosostenibilidad familiar, oferta a la misma comunidad y progreso local. Cuenta con saberes familiares y apoyo veterinario referido. No se reporta generación de empleo contratado.",
+    "demostracion": "Organizar inventario, registros de ventas, fotografías, soportes veterinarios y testimonios. Para lácteos se requieren pruebas de aceptación, registros de producción y verificación de condiciones de calidad; no existen soportes aportados en esta entrevista."
+  },
+  "f04": {
+    "fortalezas": "• Trabajo conjunto del productor y su esposa, con apoyo de saberes familiares.\n• Aproximadamente ocho caprinos y experiencia en actividades pecuarias.\n• Habilidad comercial declarada y uso de WhatsApp para vender.\n• Punto de acueducto instalado el año anterior, sin fallas reportadas.\n• Acompañamiento veterinario referido con Estefany Romero.\n• Experiencia en feria con sándwiches de camuro y observación de producción caprina por la esposa durante una oportunidad en Panaca.",
+    "oportunidades": "• Validar leche y queso de cabra en la comunidad, Bogotá y Cabrera.\n• Gestionar aprendizaje con productores de queso mencionados por el entrevistador.\n• Participar en ferias y acompañamiento de la Alcaldía Local.\n• Diversificar ingresos y formular un producto estandarizado.\n• Aprovechar estiércol mediante un proceso técnico de compostaje.",
+    "debilidades": "• Cerramiento e infraestructura de alojamiento por adecuar.\n• Línea de leche y queso sin inicio de ordeño ni validación comercial.\n• Área, perímetro y cantidades de materiales pendientes de medición.\n• Sin registros aportados de producción, costos, sanidad o rentabilidad.\n• Necesidad de formación en transformación láctea y compostaje.\n• Capacidad productiva y reservas de agua no determinadas.",
+    "amenazas": "• Ataques de perros reportados en el entorno y riesgo de salida de animales.\n• Enfermedades y posibles golpes durante el manejo de cabros.\n• Consumo local poco habitual de leche y queso de cabra.\n• Costos de insumos y transporte y recursos limitados para adecuaciones.\n• Posibles restricciones de espacio, alimentación y manejo ambiental.\n• La baja de precio de cerdos referida por el productor muestra exposición a cambios de mercado."
+  },
+  "f05": [
+    {
+      "actor": "Cliente directo actual",
+      "perfil": "Vecinos que compran animales. Cantidad por pedido: por confirmar.",
+      "ubicacion": "La Unión y otras veredas.",
+      "necesidad": "Animal para consumo; condiciones concretas por confirmar.",
+      "frecuencia": "Ocasional; menciona temporada decembrina.",
+      "criterio": "Precio, peso y confianza; validar con compradores.",
+      "canal": "WhatsApp y contacto en finca."
+    },
+    {
+      "actor": "Consumidor final",
+      "perfil": "Personas que consumen el producto adquirido; perfil y cantidad por confirmar.",
+      "ubicacion": "Comunidad local; otros destinos por confirmar.",
+      "necesidad": "Acceso a alimento de origen pecuario.",
+      "frecuencia": "Por confirmar.",
+      "criterio": "Preferencias por confirmar.",
+      "canal": "Por medio del comprador o venta directa."
+    },
+    {
+      "actor": "Comprador local de lácteos",
+      "perfil": "Comunidad que podría adquirir leche y queso de cabra. Sin pedidos confirmados.",
+      "ubicacion": "Sumapaz.",
+      "necesidad": "Conocer y probar un producto de consumo poco habitual.",
+      "frecuencia": "Proyectada.",
+      "criterio": "Sabor, presentación, calidad y precio por validar.",
+      "canal": "Contacto directo y WhatsApp propuestos."
+    },
+    {
+      "actor": "Comprador institucional",
+      "perfil": "No identificado ni validado.",
+      "ubicacion": "Por confirmar.",
+      "necesidad": "Requisitos y volúmenes por consultar.",
+      "frecuencia": "Por confirmar.",
+      "criterio": "Condiciones de compra y calidad por verificar.",
+      "canal": "Gestión futura."
+    },
+    {
+      "actor": "Restaurantes / tiendas / plazas",
+      "perfil": "Potenciales aliados, aún sin identificar.",
+      "ubicacion": "Bogotá, Cabrera y localidad, por explorar.",
+      "necesidad": "Oferta estandarizada y suministro confiable.",
+      "frecuencia": "Por confirmar.",
+      "criterio": "Precio, conservación, presentación y regularidad.",
+      "canal": "Visita o contacto comercial propuesto."
+    },
+    {
+      "actor": "Comprador en feria",
+      "perfil": "Público con experiencia previa de compra de sándwiches de camuro; no valida aún lácteos.",
+      "ubicacion": "Feria y ciudad por confirmar.",
+      "necesidad": "Producto campesino para consumo.",
+      "frecuencia": "Según evento.",
+      "criterio": "Aceptación y precio del nuevo producto por probar.",
+      "canal": "Ferias y venta directa."
+    }
+  ],
+  "f06": {
+    "necesidad": "En animales se ha vendido por contacto vecinal y precio por peso referido. Para leche y queso se propone una oferta local diferenciada; preferencias, volumen y disposición de pago no han sido medidos.",
+    "como_sabe": "El productor relata ventas de animales y buena recepción de sándwiches de camuro en una feria. Considera que el queso y la leche de cabra pueden venderse bien, pero no reporta ventas de estos lácteos.",
+    "a_quien_afecta": "Actualmente vecinos de distintas veredas. Potencialmente la comunidad, asistentes a ferias y compradores en Bogotá y Cabrera; estos últimos destinos se mencionan por experiencia de venta de otros productos.",
+    "evidencia": "Relato de ventas y uso de WhatsApp; soportes, cantidades y fechas por confirmar. No se aportaron encuestas, pedidos o cartas de intención de lácteos.",
+    "oportunidad_organicos": "Identidad campesina y cercanía con la comunidad. Las prácticas sostenibles y la calidad deben documentarse antes de usarlas como atributos comerciales.",
+    "cambio": "No se reportan cambios específicos en preferencias caprinas. La familia observa exceso de oferta y baja de precios de cerdos, lo que motiva su diversificación.",
+    "dificultad": "Consumo local poco frecuente de leche y queso de cabra; producto aún sin estandarizar, sin precio ni volumen definidos y necesidad de logística y conservación."
+  },
+  "f07": [
+    {
+      "actor": "Esposa y familiares",
+      "aporta": "Trabajo, experiencia empírica y aprendizaje referido en Panaca.",
+      "recibe": "Sostenibilidad familiar.",
+      "trabajo": "Distribuir manejo, registros y aprendizaje.",
+      "ambiental": "Cuidado de animales y recursos.",
+      "accion": "Acordar roles y registrar tareas."
+    },
+    {
+      "actor": "Productores vecinos",
+      "aporta": "Experiencias, contactos y apoyo logístico.",
+      "recibe": "Intercambio y mercado.",
+      "trabajo": "Compras, aprendizaje y transporte compartido.",
+      "ambiental": "Mejor uso de viajes y recursos, si se concreta.",
+      "accion": "Identificar interesados."
+    },
+    {
+      "actor": "Asociación campesina / productor quesero",
+      "aporta": "Aprendizaje de queso de cabra y procesos.",
+      "recibe": "Intercambio de experiencia y posible articulación.",
+      "trabajo": "Visita de aprendizaje por gestionar.",
+      "ambiental": "Buenas prácticas productivas.",
+      "accion": "Verificar nombre y contacto; solicitar visita."
+    },
+    {
+      "actor": "Junta de Acción Comunal",
+      "aporta": "Posible articulación comunitaria.",
+      "recibe": "Participación y oferta local.",
+      "trabajo": "Apoyo a divulgación, por explorar.",
+      "ambiental": "Gestión comunitaria del territorio.",
+      "accion": "Confirmar organización e interés."
+    },
+    {
+      "actor": "Compradores locales",
+      "aporta": "Compra y retroalimentación.",
+      "recibe": "Producto y atención.",
+      "trabajo": "Preventa y prueba del nuevo producto.",
+      "ambiental": "Circuitos cortos, si son viables.",
+      "accion": "Registrar preferencias y pedidos."
+    },
+    {
+      "actor": "Ferias campesinas",
+      "aporta": "Espacio y contacto comercial.",
+      "recibe": "Oferta campesina.",
+      "trabajo": "Participación futura con lácteo validado.",
+      "ambiental": "Plan de residuos y transporte conjunto.",
+      "accion": "Consultar calendario y requisitos."
+    },
+    {
+      "actor": "Alcaldía Local de Sumapaz",
+      "aporta": "Impulso, orientación y posibles espacios de feria.",
+      "recibe": "Resultados de fortalecimiento territorial.",
+      "trabajo": "Revisión de requerimientos y formación.",
+      "ambiental": "Planificación del predio y manejo ambiental.",
+      "accion": "Presentar medición y solicitud ajustada."
+    },
+    {
+      "actor": "Estefany Romero",
+      "aporta": "Asistencia sanitaria y consultas.",
+      "recibe": "Relación profesional; condiciones por confirmar.",
+      "trabajo": "Revisión del hato y aptitud lechera.",
+      "ambiental": "Bienestar y manejo de residuos sanitarios.",
+      "accion": "Confirmar contacto y plan de trabajo."
+    },
+    {
+      "actor": "Acueducto y aliados de transporte",
+      "aporta": "Agua y movilización.",
+      "recibe": "Pago o acuerdo de servicio.",
+      "trabajo": "Verificar usos, capacidad y entregas.",
+      "ambiental": "Uso eficiente del agua y viajes.",
+      "accion": "Confirmar condiciones y costos."
+    }
+  ],
+  "f08": {
+    "quien_degus": "No reportada.",
+    "resultado_degus": "Línea aún no iniciada.",
+    "motivacion_degus": "Por validar.",
+    "evidencia_degus": "No aportado.",
+    "quien_ventas": "Vecinos y compradores de otras veredas.\nCompradores locales, Bogotá o Cabrera.",
+    "resultado_ventas": "Ventas de animales reportadas. Cantidades y especie por precisar.\nExperiencia con codornices y otras líneas; no prueba demanda láctea.",
+    "motivacion_ventas": "Consumo y precio; detalles por confirmar.\nPor confirmar.",
+    "evidencia_ventas": "Relato del productor; registros por organizar.\nRelato; productos y cantidades por precisar.",
+    "quien_cartas": "No reportado.",
+    "resultado_cartas": "Sin compradores comprometidos identificados.",
+    "motivacion_cartas": "Por validar.",
+    "evidencia_cartas": "No aportado.",
+    "quien_encuesta": "No reportada para leche o queso.",
+    "resultado_encuesta": "Por confirmar.",
+    "motivacion_encuesta": "Por confirmar.",
+    "evidencia_encuesta": "No aportado.",
+    "quien_entrevista": "No reportada para leche o queso.",
+    "resultado_entrevista": "Por confirmar.",
+    "motivacion_entrevista": "Por confirmar.",
+    "evidencia_entrevista": "No aportado.",
+    "quien_feria": "Público de evento no identificado.",
+    "resultado_feria": "Buena acogida de sándwiches de camuro, según relato.",
+    "motivacion_feria": "Aceptación gastronómica referida.",
+    "evidencia_feria": "Fecha, ventas y fotografías por confirmar.",
+    "metodo_otro": "",
+    "quien_otro": "",
+    "resultado_otro": "",
+    "motivacion_otro": "",
+    "evidencia_otro": ""
+  },
+  "f09": [
+    {
+      "producto": "Caprinos en pie",
+      "descripcion": "Cabras y cabros; inventario aproximado de ocho. Edad, raza, sexo y peso por confirmar.",
+      "unidad": "Animal / peso en pie, por confirmar.",
+      "insumos": "Forraje, agua, suplemento según evaluación, manejo e infraestructura.",
+      "almacenamiento": "Alojamiento, sanidad y transporte apropiados por verificar.",
+      "presentacion": "Animal vivo; condiciones de entrega por confirmar.",
+      "diferencial": "Origen familiar en La Unión."
+    },
+    {
+      "producto": "Leche de cabra proyectada",
+      "descripcion": "No hay ordeño actual. Volumen, composición y proceso de conservación por definir.",
+      "unidad": "Litro, propuesto.",
+      "insumos": "Hembras aptas, agua, alimentación, ordeño higiénico y recipientes.",
+      "almacenamiento": "Proceso, vida útil y condiciones de conservación por establecer técnicamente.",
+      "presentacion": "Envase y volumen por definir.",
+      "diferencial": "Origen territorial; atributos por validar."
+    },
+    {
+      "producto": "Queso de cabra proyectado",
+      "descripcion": "Producto sin elaboración reportada. Tipo de queso, receta y rendimiento por definir.",
+      "unidad": "Kg o presentación, por definir.",
+      "insumos": "Leche apta e insumos según formulación validada; equipos de proceso.",
+      "almacenamiento": "Definir proceso, control de calidad, empaque y conservación.",
+      "presentacion": "Peso, rotulado y empaque por definir.",
+      "diferencial": "Diversificación campesina y estandarización futura."
+    },
+    {
+      "producto": "Abono orgánico proyectado",
+      "descripcion": "Aprovechamiento futuro de estiércol; aún sin proceso técnico reportado.",
+      "unidad": "Kg de material o compost.",
+      "insumos": "Estiércol, material seco, área y herramientas.",
+      "almacenamiento": "Validar tratamiento, maduración y uso antes de aplicación.",
+      "presentacion": "Uso interno para pastos y huerta; venta no definida.",
+      "diferencial": "Aprovechamiento circular potencial."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Preparación caprina",
+      "unidades": "Ocho animales reportados; capacidad por validar.",
+      "actividad": "1. Medir lote y perímetro, identificar zonas y validar diseño del cerramiento.",
+      "tiempo": "Antes de comprar e instalar."
+    },
+    {
+      "bien": "Infraestructura",
+      "unidades": "Cantidad ajustada a diseño.",
+      "actividad": "2. Cotizar, instalar y revisar cerramiento, accesos, refugios y puntos de agua.",
+      "tiempo": "Por programar."
+    },
+    {
+      "bien": "Manejo de animales",
+      "unidades": "Según inventario individual.",
+      "actividad": "3. Revisar sanidad, sexo, edad, estado reproductivo y aptitud para producción láctea.",
+      "tiempo": "Antes de iniciar ordeño; seguimiento técnico."
+    },
+    {
+      "bien": "Alimentación",
+      "unidades": "Área de pastos y ración por determinar.",
+      "actividad": "4. Establecer manejo de forrajes y movimiento de animales según capacidad real; asegurar agua.",
+      "tiempo": "Diaria / según plan."
+    },
+    {
+      "bien": "Leche proyectada",
+      "unidades": "Litros/día por confirmar.",
+      "actividad": "5. Iniciar ordeño únicamente con animales aptos y protocolo higiénico definido.",
+      "tiempo": "Frecuencia y duración por definir."
+    },
+    {
+      "bien": "Leche proyectada",
+      "unidades": "Lotes por definir.",
+      "actividad": "6. Registrar volumen, fecha, animal o lote y condiciones de conservación.",
+      "tiempo": "Cada ordeño, si se inicia."
+    },
+    {
+      "bien": "Queso proyectado",
+      "unidades": "Rendimiento por validar.",
+      "actividad": "7. Formular y probar el proceso con asistencia técnica; definir calidad, empaque y vida útil.",
+      "tiempo": "Etapa piloto por programar."
+    },
+    {
+      "bien": "Comercialización",
+      "unidades": "Pedidos por confirmar.",
+      "actividad": "8. Validar compradores, precios, conservación y entrega; registrar ventas y devoluciones.",
+      "tiempo": "Según pedido."
+    },
+    {
+      "bien": "Animales en pie",
+      "unidades": "Ventas según disponibilidad.",
+      "actividad": "9. Acordar selección, peso, precio y retiro o transporte apropiado del animal.",
+      "tiempo": "Según venta."
+    },
+    {
+      "bien": "Residuos y abono",
+      "unidades": "Cantidad por medir.",
+      "actividad": "10. Separar residuos y formular manejo técnico de estiércol antes de aprovecharlo en huerta.",
+      "tiempo": "Diaria / por ciclo de tratamiento."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Alambre de púa calibre 14",
+      "cantidad": "Solicitud: 2 rollos de 500 m; total 1.000 m.",
+      "frecuencia": "Inversión inicial.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "N/A.",
+      "impacto": "Material y sobrantes; riesgo físico.",
+      "manejo": "Recoger recortes y validar diseño seguro."
+    },
+    {
+      "insumo": "Postes de material reciclado",
+      "cantidad": "Solicitud: aprox. 50 unidades, 2,20 m de alto; grosor aprox. 10 cm.",
+      "frecuencia": "Inversión inicial.",
+      "proveedor": "Por cotizar; composición por confirmar.",
+      "toxicidad": "Según material.",
+      "impacto": "Huella de fabricación y disposición.",
+      "manejo": "Verificar durabilidad, composición y destino final."
+    },
+    {
+      "insumo": "Bebederos",
+      "cantidad": "Cantidad y capacidad por confirmar.",
+      "frecuencia": "Inversión / uso diario.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "N/A.",
+      "impacto": "Consumo de agua y material.",
+      "manejo": "Evitar pérdidas y registrar limpieza."
+    },
+    {
+      "insumo": "Pasto / forraje",
+      "cantidad": "Área, especie, cantidad y rendimiento por confirmar.",
+      "frecuencia": "Diaria / establecimiento.",
+      "proveedor": "Predio u otra fuente por confirmar.",
+      "toxicidad": "Por confirmar.",
+      "impacto": "Presión sobre suelo y cobertura.",
+      "manejo": "Plan forrajero según área real."
+    },
+    {
+      "insumo": "Concentrado / suplemento",
+      "cantidad": "Tipo y cantidad por definir con apoyo técnico.",
+      "frecuencia": "Según plan alimentario.",
+      "proveedor": "Por confirmar.",
+      "toxicidad": "Según producto.",
+      "impacto": "Sacos, transporte y excretas.",
+      "manejo": "Dosificar y almacenar correctamente."
+    },
+    {
+      "insumo": "Agua",
+      "cantidad": "Consumo no medido.",
+      "frecuencia": "Permanente.",
+      "proveedor": "Acueducto de la cuenca del río Sumapaz, según relato.",
+      "toxicidad": "N/A.",
+      "impacto": "Demanda y aguas de lavado.",
+      "manejo": "Medir, evitar fugas y confirmar usos."
+    },
+    {
+      "insumo": "Madera / refugio",
+      "cantidad": "Material y cantidad por confirmar.",
+      "frecuencia": "Adecuación.",
+      "proveedor": "Trabajo en finca; origen por verificar.",
+      "toxicidad": "Según material.",
+      "impacto": "Uso de recursos y residuos.",
+      "manejo": "Verificar procedencia y aprovechar sobrantes."
+    },
+    {
+      "insumo": "Energía / cerca solar futura",
+      "cantidad": "Consumo y equipo no definidos.",
+      "frecuencia": "Servicio actual / inversión futura.",
+      "proveedor": "Red citada como Codensa; equipo por cotizar.",
+      "toxicidad": "N/A / según equipo.",
+      "impacto": "Consumo y residuos de equipos.",
+      "manejo": "Diseño e instalación por personal competente."
+    },
+    {
+      "insumo": "Insumos veterinarios y limpieza",
+      "cantidad": "Productos y cantidades por confirmar.",
+      "frecuencia": "Según plan sanitario.",
+      "proveedor": "Veterinaria / proveedor por confirmar.",
+      "toxicidad": "Según ficha; por confirmar.",
+      "impacto": "Envases, sobrantes y aguas de lavado.",
+      "manejo": "Separar y definir ruta de disposición."
+    },
+    {
+      "insumo": "Recipientes, equipos y empaque lácteo",
+      "cantidad": "Especificaciones por definir.",
+      "frecuencia": "Etapa futura.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según producto.",
+      "impacto": "Agua, energía y envases.",
+      "manejo": "Priorizar limpieza, conservación y manejo de residuos."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "No se informa número de animales vendidos por mes. Aproximadamente ocho caprinos actuales. Producción de leche y queso no iniciada; sin volumen comercial reportado.",
+    "produccion_maxima": "No determinada. Requiere inventario, área útil, aptitud lechera, oferta forrajera, agua, instalaciones, sanidad, tiempo de trabajo y demanda.",
+    "area": "Aproximadamente 100 m² reportados y ocho cabras/caprinos. Confirmar si los animales ya ocupan ese lote y qué superficies adicionales existen.",
+    "limitantes_prod": "Cerramiento, refugios, alimentación planificada, bebederos, registros, conocimiento del proceso lácteo y definición de mercado.",
+    "limitantes_amb": "Capacidad del suelo, área de pastos, manejo de excretas, disponibilidad hídrica medida y compatibilidad del uso del predio; todo sujeto a visita.",
+    "capacidad_instalada": "Existe acceso al predio y punto de acueducto; instalaciones detalladas por inventariar. Porcentaje de uso no calculable.",
+    "capacidad_utilizada": "Existe acceso al predio y punto de acueducto; instalaciones detalladas por inventariar. Porcentaje de uso no calculable.",
+    "misma_cantidad": "No informado para caprinos. No existe producción láctea que permita analizar estacionalidad.",
+    "alcanza_demanda": "En animales no se informa demanda insatisfecha. En lácteos aún no hay pedidos ni capacidad validada.",
+    "necesidad_sostenible": "Medir predio, validar carga animal y alimentación, adecuar cerramiento y refugios, registrar agua y sanidad e iniciar piloto solo con asistencia y compradores verificados."
+  },
+  "f12a": {
+    "estado_agua": "Punto de acueducto; sin escasez reportada.",
+    "limite_agua": "Caudal, consumo y usos por confirmar.",
+    "efecto_agua": "Capacidad láctea aún no calculable.",
+    "accion_agua": "Verificar servicio, medir consumo y evaluar reserva.",
+    "estado_fuentes": "No refiere quebrada o pozo en el lote. Otro predio familiar está junto al río.",
+    "limite_fuentes": "Uso alternativo del río no validado.",
+    "efecto_fuentes": "Contingencia por definir.",
+    "accion_fuentes": "Verificar condiciones técnicas y autorizaciones antes de considerar esa fuente.",
+    "estado_suelo": "Ha mantenido vacas y caballos, según relato.",
+    "limite_suelo": "Área, fertilidad y capacidad no evaluadas.",
+    "efecto_suelo": "No permite fijar máximo de animales.",
+    "accion_suelo": "Medir y evaluar suelo y oferta forrajera.",
+    "estado_pendiente": "No descrita.",
+    "limite_pendiente": "Por confirmar en visita.",
+    "efecto_pendiente": "No determinado.",
+    "accion_pendiente": "Levantar croquis y observar drenajes.",
+    "estado_clima": "No reporta eventos específicos.",
+    "limite_clima": "Exposición a intemperie; refugios en preparación.",
+    "efecto_clima": "No cuantificado.",
+    "accion_clima": "Evaluar exposición, refugio y contingencias.",
+    "estado_bio": "No caracterizada.",
+    "limite_bio": "Áreas sensibles y fauna por identificar.",
+    "efecto_bio": "No determinado.",
+    "accion_bio": "Revisar cobertura y evitar expansión sin diagnóstico.",
+    "estado_insumos": "Concentrados y cerca proyectados.",
+    "limite_insumos": "Tipo, cantidades y manejo por definir.",
+    "efecto_insumos": "Eficiencia no medida.",
+    "accion_insumos": "Plan de alimentación y selección técnica de materiales.",
+    "estado_residuos": "Recolección de basura y aprovechables reportada; estiércol sin tratamiento descrito.",
+    "limite_residuos": "Capacidad de almacenamiento y tratamiento por definir.",
+    "efecto_residuos": "Puede limitar carga animal.",
+    "accion_residuos": "Medir y formular tratamiento de estiércol."
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No informados.",
+      "mejora": "Revisar exposición y plan sanitario."
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Manejo actual por confirmar.",
+      "mejora": "Higiene, protección y manejo de excretas."
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No informados.",
+      "mejora": "Identificar insectos y protección pertinente."
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No informados para personas.",
+      "mejora": "Valorar contacto con animales y perros."
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Refugios en preparación para animales.",
+      "mejora": "Valorar abrigo, exposición y pausas."
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No informados.",
+      "mejora": "Valorar protección durante trabajo exterior."
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No informados.",
+      "mejora": "Identificar fuentes y duración."
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No informados.",
+      "mejora": "Revisar manejo de alimento y limpieza."
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No informados.",
+      "mejora": "Revisar ventilación y residuos."
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No informados.",
+      "mejora": "Identificar tareas generadoras."
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No informados.",
+      "mejora": "Revisar tareas y altura de trabajo."
+    },
+    "movimientos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Ordeño aún no iniciado.",
+      "mejora": "Evaluar antes del piloto lácteo."
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No informados.",
+      "mejora": "Revisar movilización de insumos y animales."
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No informados.",
+      "mejora": "Planificar instalación y manejo seguro."
+    },
+    "locativo": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No informados.",
+      "mejora": "Inspeccionar accesos, piso y drenajes."
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Red reportada; cerca sin diseño.",
+      "mejora": "Validación técnica previa a instalar."
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Transporte por terceros referido.",
+      "mejora": "Verificar vehículo y condiciones de traslado."
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Productor y esposa; validar.",
+      "frec": "Cada jornada.",
+      "evidencia": "Lista y fotografías."
+    },
+    "2": {
+      "resp": "Productor / apoyo competente.",
+      "frec": "Antes de trabajar y al instalar.",
+      "evidencia": "Inspección."
+    },
+    "3": {
+      "resp": "Familia / veterinaria, por acordar.",
+      "frec": "Al iniciar y cuando cambie la tarea.",
+      "evidencia": "Registro de orientación."
+    },
+    "4": {
+      "resp": "Productor.",
+      "frec": "Cada jornada.",
+      "evidencia": "Lista de verificación."
+    },
+    "5": {
+      "resp": "Familia.",
+      "frec": "Verificación mensual propuesta.",
+      "evidencia": "Inventario y directorio."
+    },
+    "6": {
+      "resp": "Productor.",
+      "frec": "Cuando ocurra.",
+      "evidencia": "Cuaderno o planilla."
+    },
+    "7": {
+      "resp": "Productor / transportador.",
+      "frec": "Cada traslado.",
+      "evidencia": "Registro de viaje."
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "Sí",
+      "detalles": "Experiencia familiar previa con sándwiches de camuro; lácteos proyectados.",
+      "frec": "Según convocatoria; fecha por confirmar.",
+      "resp": "Productor y esposa."
+    },
+    "1": {
+      "aplica": "Sí",
+      "detalles": "Animales a vecinos y retiro en finca.",
+      "frec": "Según venta; no cuantificada.",
+      "resp": "Productor."
+    },
+    "2": {
+      "aplica": "P/C",
+      "detalles": "Plataformas distintas de WhatsApp no informadas.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "3": {
+      "aplica": "Sí",
+      "detalles": "Publicaciones en WhatsApp para vecinos de diferentes veredas.",
+      "frec": "Según oferta; por precisar.",
+      "resp": "Productor."
+    },
+    "4": {
+      "aplica": "P/C",
+      "detalles": "No se identifican clientes actuales de estos canales.",
+      "frec": "Por confirmar.",
+      "resp": "Por definir."
+    },
+    "5": {
+      "aplica": "P/C",
+      "detalles": "No reportadas.",
+      "frec": "Por confirmar.",
+      "resp": "Por definir."
+    },
+    "6": {
+      "aplica": "P/C",
+      "detalles": "Posibles vínculos por explorar; sin acuerdos reportados.",
+      "frec": "Por confirmar.",
+      "resp": "Por definir."
+    },
+    "7": {
+      "aplica": "Sí",
+      "detalles": "Oferta de otras líneas en viajes a Bogotá y Cabrera; precisar productos.",
+      "frec": "Según desplazamientos.",
+      "resp": "Productor."
+    }
+  },
+  "f14": [
+    {
+      "producto": "Animal en pie referido como “camuro”",
+      "costo": "Por calcular.",
+      "margen": "Por definir.",
+      "pmin": "Por calcular.",
+      "pmercado": "Referencia verbal: $110.000-$120.000 por arroba.",
+      "logistica": "Por confirmar.",
+      "precio": "Según cliente; referencia por validar.",
+      "justificacion": "Menciona 3-3,5 arrobas por animal. Confirmar especie, unidad y vigencia."
+    },
+    {
+      "producto": "Caprino en pie",
+      "costo": "Por calcular.",
+      "margen": "Por definir.",
+      "pmin": "Por calcular.",
+      "pmercado": "Por confirmar.",
+      "logistica": "Por confirmar.",
+      "precio": "Por confirmar.",
+      "justificacion": "No trasladar automáticamente el precio de camuro a caprinos."
+    },
+    {
+      "producto": "Leche de cabra",
+      "costo": "Sin costeo; no iniciada.",
+      "margen": "Por definir.",
+      "pmin": "Por calcular.",
+      "pmercado": "Por consultar.",
+      "logistica": "Por calcular.",
+      "precio": "No definido.",
+      "justificacion": "Costear alimentación, ordeño, conservación, empaque y entrega."
+    },
+    {
+      "producto": "Queso de cabra",
+      "costo": "Sin proceso ni rendimiento definidos.",
+      "margen": "Por definir.",
+      "pmin": "Por calcular.",
+      "pmercado": "Por consultar.",
+      "logistica": "Por calcular.",
+      "precio": "No definido.",
+      "justificacion": "Validar litros por kg, proceso, insumos, trabajo, conservación y empaque."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Caprinos en pie",
+      "cantidad": "Por confirmar; inventario no equivale a ventas.",
+      "precio": "Por confirmar.",
+      "ingresos": "No determinado.",
+      "pago": "Por confirmar.",
+      "cliente": "Vecinos / WhatsApp / finca."
+    },
+    {
+      "producto": "Camuro referido en entrevista",
+      "cantidad": "Ventas y especie por confirmar.",
+      "precio": "$110.000-$120.000/arroba como referencia verbal.",
+      "ingresos": "No determinado.",
+      "pago": "Por confirmar.",
+      "cliente": "Vecinos; detalles por confirmar."
+    },
+    {
+      "producto": "Leche de cabra proyectada",
+      "cantidad": "No hay ordeño actual; meta por definir.",
+      "precio": "Por definir.",
+      "ingresos": "Sin ingreso lácteo reportado.",
+      "pago": "Por definir.",
+      "cliente": "Comunidad y otros destinos por validar."
+    },
+    {
+      "producto": "Queso de cabra proyectado",
+      "cantidad": "Sin elaboración actual; meta por definir.",
+      "precio": "Por definir.",
+      "ingresos": "Sin ingreso por queso reportado.",
+      "pago": "Por definir.",
+      "cliente": "Venta directa / ferias por validar."
+    },
+    {
+      "producto": "Otras líneas familiares",
+      "cantidad": "No se consolidan como ventas caprinas.",
+      "precio": "Por confirmar.",
+      "ingresos": "Separar por actividad.",
+      "pago": "Por confirmar.",
+      "cliente": "Codornices, cerdos u ovinos según corresponda."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Confirmar disponibilidad, peso, condición, precio y satisfacción.",
+      "med": "WhatsApp / llamada / finca.",
+      "frec": "Antes y después de cada venta.",
+      "resp": "Productor."
+    },
+    "1": {
+      "est": "Validar preferencias, informar presentación y registrar recompra tras el piloto.",
+      "med": "WhatsApp y conversación.",
+      "frec": "Por prueba y pedido.",
+      "resp": "Productor y esposa."
+    },
+    "2": {
+      "est": "Presentar oferta y capacidad solo después de validar producción y requisitos.",
+      "med": "Correo / reunión por definir.",
+      "frec": "Según oportunidad.",
+      "resp": "Productor con asesoría."
+    },
+    "3": {
+      "est": "Facilitar información de origen, conservación y contacto, una vez definida la oferta.",
+      "med": "Etiqueta / ficha / WhatsApp.",
+      "frec": "Cada venta.",
+      "resp": "Responsable de ventas por acordar."
+    },
+    "4": {
+      "est": "Acordar volumen, calidad, entrega, pago y gestión de novedades.",
+      "med": "Ficha / llamada / mensaje.",
+      "frec": "Cada negociación.",
+      "resp": "Productor y aliado."
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Animal en pie",
+      "canal": "Retiro en finca o apoyo de terceros, según relato.",
+      "tiempo": "Según acuerdo.",
+      "transporte": "Vehículo por verificar.",
+      "condicion": "Validar bienestar, contención y limpieza del traslado.",
+      "capacidad": "Por confirmar.",
+      "costo": "Por confirmar.",
+      "resp": "Productor, comprador o tercero, por acordar."
+    },
+    {
+      "prod": "Leche proyectada",
+      "canal": "Local o destinos externos por validar.",
+      "tiempo": "Por definir según proceso.",
+      "transporte": "No definido.",
+      "condicion": "Definir conservación, envase y control antes de vender.",
+      "capacidad": "Por determinar.",
+      "costo": "Por calcular.",
+      "resp": "Por acordar."
+    },
+    {
+      "prod": "Queso proyectado",
+      "canal": "Pedidos / feria por validar.",
+      "tiempo": "Por definir según producto.",
+      "transporte": "No definido.",
+      "condicion": "Empaque, conservación y vida útil por validar.",
+      "capacidad": "Por determinar.",
+      "costo": "Por calcular.",
+      "resp": "Por acordar."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Productor.",
+      "med": "Ficha física o WhatsApp al inicio; QR futuro.",
+      "frec": "Cuando cambie.",
+      "evi": "Ficha y contacto verificados."
+    },
+    "1": {
+      "resp": "Productor / apoyo técnico.",
+      "med": "Archivo sencillo; plataforma por definir.",
+      "frec": "Al definir o modificar producto.",
+      "evi": "Ficha validada."
+    },
+    "2": {
+      "resp": "Familia con apoyo.",
+      "med": "Registro y fotografías.",
+      "frec": "Mensual, propuesto.",
+      "evi": "Bitácora."
+    },
+    "3": {
+      "resp": "Responsable de manejo / proceso por acordar.",
+      "med": "Cuaderno o planilla.",
+      "frec": "Cada evento productivo.",
+      "evi": "Registro de lote."
+    },
+    "4": {
+      "resp": "Productor / veterinaria por acordar.",
+      "med": "Ficha individual o de lote.",
+      "frec": "Cada evento.",
+      "evi": "Registros y soportes."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Alambre de púa calibre 14, presentación de 500 m.",
+      "valunit": "Por cotizar.",
+      "cant": "2 rollos solicitados; por validar.",
+      "total": "Por cotizar.",
+      "req": "Medir perímetro y definir uso seguro, hilos, accesos y desperdicio.",
+      "fuente": "Impulso 2026 solicitado; asignación por confirmar."
+    },
+    {
+      "desc": "Postes de material reciclado, aprox. 2,20 m; diámetro o sección aprox. 10 cm.",
+      "valunit": "Por cotizar.",
+      "cant": "Aprox. 50 solicitados; por validar.",
+      "total": "Por cotizar.",
+      "req": "Confirmar composición, resistencia, dimensiones y distribución.",
+      "fuente": "Impulso solicitado; por confirmar."
+    },
+    {
+      "desc": "Bebederos.",
+      "valunit": "Por cotizar.",
+      "cant": "Por dimensionar.",
+      "total": "Por cotizar.",
+      "req": "Capacidad, suministro, limpieza y drenaje.",
+      "fuente": "Complementario si alcanza presupuesto."
+    },
+    {
+      "desc": "Refugio y área de manejo.",
+      "valunit": "Por cotizar / valorar.",
+      "cant": "Según diagnóstico.",
+      "total": "Por calcular.",
+      "req": "Área, ventilación, piso, bienestar y ubicación.",
+      "fuente": "Trabajo y materiales propios referidos; faltantes por definir."
+    },
+    {
+      "desc": "Equipos de ordeño o transformación según piloto.",
+      "valunit": "Por cotizar.",
+      "cant": "Por definir.",
+      "total": "Por calcular.",
+      "req": "Primero definir producto, escala, agua y proceso.",
+      "fuente": "Fuente por gestionar."
+    },
+    {
+      "desc": "Superficies y almacenamiento adecuados, si inicia transformación.",
+      "valunit": "Por cotizar.",
+      "cant": "Por definir.",
+      "total": "Por calcular.",
+      "req": "Diseño según proceso validado.",
+      "fuente": "Por definir."
+    },
+    {
+      "desc": "Instalación, mantenimiento, protección y manejo.",
+      "valunit": "Por cotizar.",
+      "cant": "Inventario por confirmar.",
+      "total": "Por calcular.",
+      "req": "Uso seguro y mantenimiento.",
+      "fuente": "Por definir."
+    },
+    {
+      "desc": "Registros y respaldo de información.",
+      "valunit": "Por valorar.",
+      "cant": "Dispositivo disponible por confirmar.",
+      "total": "Por calcular.",
+      "req": "Facilidad de uso y respaldo.",
+      "fuente": "Recursos disponibles / por definir."
+    },
+    {
+      "desc": "Recipientes, etiquetas y ficha de trazabilidad futura.",
+      "valunit": "Por cotizar.",
+      "cant": "Según oferta validada.",
+      "total": "Por calcular.",
+      "req": "Compatibilidad con producto y conservación.",
+      "fuente": "Por definir."
+    },
+    {
+      "desc": "Visita técnica, formación, cotizaciones y verificaciones del proceso.",
+      "valunit": "Por calcular.",
+      "cant": "Por definir.",
+      "total": "Por calcular.",
+      "req": "Soportes y requerimientos por establecer.",
+      "fuente": "Por gestionar."
+    },
+    {
+      "desc": "Área y herramientas para tratamiento de estiércol; medición de agua.",
+      "valunit": "Por cotizar.",
+      "cant": "Según diagnóstico.",
+      "total": "Por calcular.",
+      "req": "Evitar escorrentías y definir tratamiento técnico.",
+      "fuente": "Por gestionar."
+    },
+    {
+      "desc": "Equipo solar para cerca, solo como posibilidad posterior.",
+      "valunit": "Por cotizar.",
+      "cant": "Por definir.",
+      "total": "No presupuestado.",
+      "req": "Diseño independiente por personal competente.",
+      "fuente": "No priorizado en la solicitud actual."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Tiempo del productor, esposa y apoyos familiares.",
+      "val": "Por calcular.",
+      "obs": "No se reportan jornales ni contratación; valorar trabajo por tarea."
+    },
+    {
+      "desc": "Agua, energía y costos recurrentes del predio.",
+      "val": "Por confirmar.",
+      "obs": "Separar consumo productivo del doméstico y otras especies."
+    },
+    {
+      "desc": "Forraje, establecimiento de pastos y suplementos.",
+      "val": "Por confirmar.",
+      "obs": "Registrar cantidad, precio y consumo por especie."
+    },
+    {
+      "desc": "Asistencia, insumos, limpieza y manejo sanitario.",
+      "val": "Por confirmar.",
+      "obs": "Confirmar tarifas, productos y periodicidad."
+    },
+    {
+      "desc": "Reparaciones, refugio y mantenimiento de cerramiento.",
+      "val": "Por calcular.",
+      "obs": "Separar inversión inicial de costos de operación."
+    },
+    {
+      "desc": "Transporte de animales, insumos y futura distribución láctea.",
+      "val": "Por confirmar.",
+      "obs": "Separar viajes familiares y productivos."
+    },
+    {
+      "desc": "Recipientes y material de presentación futura.",
+      "val": "Por calcular.",
+      "obs": "No hay línea láctea activa reportada."
+    },
+    {
+      "desc": "Tratamiento de estiércol, agua y residuos.",
+      "val": "Por calcular.",
+      "obs": "Incluir trabajo e insumos requeridos."
+    },
+    {
+      "desc": "Telefonía, datos y registros.",
+      "val": "Por confirmar.",
+      "obs": "Asignar únicamente fracción atribuible a la unidad."
+    },
+    {
+      "desc": "Proceso lácteo, conservación y controles de calidad.",
+      "val": "Por calcular.",
+      "obs": "Definir receta, escala y rendimiento antes de costear."
+    },
+    {
+      "desc": "No calculables con la información aportada.",
+      "val": "No determinado.",
+      "obs": "Faltan cantidades vendidas, costos y periodos de referencia."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "Por medir.",
+      "manejo": "No descrito.",
+      "destino": "Tratamiento o ruta adecuada, por definir.",
+      "resp": "Familia."
+    },
+    {
+      "cant": "Por medir.",
+      "manejo": "No se explica recolección ni tratamiento; expresa interés en abono.",
+      "destino": "Compost maduro para uso interno, sujeto a validación.",
+      "resp": "Productor / apoyo técnico."
+    },
+    {
+      "cant": "Por medir.",
+      "manejo": "Refiere recolección de chatarra y materiales aprovechables un miércoles cada 15 días.",
+      "destino": "Ruta de aprovechamiento referida; confirmar operador.",
+      "resp": "Familia."
+    },
+    {
+      "cant": "Por medir.",
+      "manejo": "Camión de basura los miércoles, según relato.",
+      "destino": "Servicio de recolección, por verificar.",
+      "resp": "Familia."
+    },
+    {
+      "cant": "Por confirmar.",
+      "manejo": "No se reporta venta de estiércol ni otro subproducto de esta línea.",
+      "destino": "Por definir.",
+      "resp": "Productor."
+    },
+    {
+      "cant": "Productos y volumen por confirmar.",
+      "manejo": "Manejo no informado.",
+      "destino": "Gestor o punto aplicable por verificar.",
+      "resp": "Productor / apoyo veterinario."
+    },
+    {
+      "cant": "Según presentación y volumen.",
+      "manejo": "Línea no iniciada.",
+      "destino": "Consumidor y ruta definida.",
+      "resp": "Responsable de proceso por acordar."
+    },
+    {
+      "cant": "No determinado.",
+      "manejo": "Hay rutas referidas, sin registro de separación o kg.",
+      "destino": "No se acredita compostaje actual.",
+      "resp": "Validar responsabilidades."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Reconstruir calendario de eventos y pérdidas.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Identificar puntos vulnerables en visita.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Completar diagnóstico y adecuaciones según condiciones.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar estacionalidad y ajustar manejo con apoyo.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Confirmar reserva y evaluar almacenamiento según consumo.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Acordar contingencia de agua, alimento y traslado.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "No determinada.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Validar eventos, recursos y medidas antes de calificar.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Productivo",
+      "riesgo": "Ataque de perros / fuga.",
+      "causa": "Ataques en entorno reportados; cerramiento por mejorar.",
+      "consecuencia": "Lesión o pérdida de animales.",
+      "nivel": "Prioritario; nivel por validar.",
+      "prev": "Diseño de cerramiento, accesos y revisión.",
+      "resp": ""
+    },
+    {
+      "tipo": "Productivo",
+      "riesgo": "Baja o nula producción láctea.",
+      "causa": "Aptitud y estado reproductivo desconocidos.",
+      "consecuencia": "Incumplir expectativas e inversión improductiva.",
+      "nivel": "Por confirmar.",
+      "prev": "Evaluar hato y registrar piloto.",
+      "resp": ""
+    },
+    {
+      "tipo": "Comercial",
+      "riesgo": "Baja demanda láctea.",
+      "causa": "Consumo local poco habitual y oferta no validada.",
+      "consecuencia": "Ventas insuficientes.",
+      "nivel": "Prioritario; nivel por validar.",
+      "prev": "Pruebas y pedidos antes de escalar.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ambiental",
+      "riesgo": "Presión sobre suelo / forraje.",
+      "causa": "Área reportada de 100 m² y carga sin estudio.",
+      "consecuencia": "Deterioro y alimentación insuficiente.",
+      "nivel": "Prioritario; nivel por validar.",
+      "prev": "Validar área, suelo y plan forrajero.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ambiental",
+      "riesgo": "Afectación de agua por excretas.",
+      "causa": "Tratamiento y drenaje sin descripción.",
+      "consecuencia": "Contaminación potencial.",
+      "nivel": "Por confirmar.",
+      "prev": "Ubicar y diseñar manejo de estiércol.",
+      "resp": ""
+    },
+    {
+      "tipo": "Climático",
+      "riesgo": "Heladas, lluvias o sequía.",
+      "causa": "Eventos y exposición no caracterizados.",
+      "consecuencia": "Pérdida de forraje o afectación animal.",
+      "nivel": "Por confirmar.",
+      "prev": "Refugios y contingencias según visita.",
+      "resp": ""
+    },
+    {
+      "tipo": "Logístico",
+      "riesgo": "Traslado inadecuado / pérdida de calidad.",
+      "causa": "Medios por verificar; conservación láctea no definida.",
+      "consecuencia": "Lesión animal, rechazo o pérdida.",
+      "nivel": "Por confirmar.",
+      "prev": "Validar transporte y condiciones de entrega.",
+      "resp": ""
+    },
+    {
+      "tipo": "Digital",
+      "riesgo": "Pérdida de contactos / datos desactualizados.",
+      "causa": "Uso de WhatsApp sin respaldo informado.",
+      "consecuencia": "Dificultad de seguimiento y venta.",
+      "nivel": "Por confirmar.",
+      "prev": "Base de contactos y copia de registros.",
+      "resp": ""
+    },
+    {
+      "tipo": "Organizativo",
+      "riesgo": "Roles familiares o cooperación no definidos.",
+      "causa": "Trabajo familiar sin acuerdos documentados.",
+      "consecuencia": "Sobrecarga o discontinuidad.",
+      "nivel": "Por confirmar.",
+      "prev": "Distribuir roles y registrar acuerdos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Financiero",
+      "riesgo": "Aumento de costos / inversión mal dimensionada.",
+      "causa": "Sin costeo ni verificación de cantidades.",
+      "consecuencia": "Falta de recursos y baja rentabilidad.",
+      "nivel": "Prioritario; nivel por validar.",
+      "prev": "Medir, cotizar y costear por fase.",
+      "resp": ""
+    },
+    {
+      "tipo": "SST",
+      "riesgo": "Golpes, cortes o riesgo eléctrico.",
+      "causa": "Manejo de cabros y obras; electrificación sin diseño.",
+      "consecuencia": "Lesiones.",
+      "nivel": "Prioritario; nivel por validar.",
+      "prev": "Manejo seguro y validación técnica de instalaciones.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Validar identidad, predio, área, perímetro e inventario.",
+      "componente": "Estratégico / productivo.",
+      "responsable": "Productor / profesional.",
+      "tiempo": "Inicial; antes de compras.",
+      "resultado": "Línea base corregida."
+    },
+    {
+      "actividad": "Revisar diseño y cotizar alambre, postes, flete e instalación.",
+      "componente": "Productivo / financiero.",
+      "responsable": "Productor / apoyo técnico.",
+      "tiempo": "0-2 meses.",
+      "resultado": "Solicitud dimensionada."
+    },
+    {
+      "actividad": "Adecuar cerramiento, refugios y agua según diagnóstico.",
+      "componente": "Productivo / SST.",
+      "responsable": "Familia / apoyo competente.",
+      "tiempo": "Tras diseño y recursos.",
+      "resultado": "Manejo más seguro."
+    },
+    {
+      "actividad": "Evaluar hato, sanidad, alimentación y aptitud lechera.",
+      "componente": "Productivo.",
+      "responsable": "Productor / veterinaria por acordar.",
+      "tiempo": "Antes de ordeño.",
+      "resultado": "Plan técnico caprino."
+    },
+    {
+      "actividad": "Registrar costos, ventas, agua e insumos por actividad.",
+      "componente": "Financiero / ambiental.",
+      "responsable": "Familia.",
+      "tiempo": "Inicio y seguimiento mensual.",
+      "resultado": "Datos para costeo."
+    },
+    {
+      "actividad": "Gestionar aprendizaje y formular piloto de leche y queso.",
+      "componente": "Comercial / productivo.",
+      "responsable": "Familia / aliado por confirmar.",
+      "tiempo": "3-6 meses, según avances.",
+      "resultado": "Producto piloto validable."
+    },
+    {
+      "actividad": "Organizar contactos, trazabilidad y validación de compradores.",
+      "componente": "Digital / cooperación.",
+      "responsable": "Productor y esposa.",
+      "tiempo": "Antes de venta láctea.",
+      "resultado": "Oferta y demanda verificadas."
+    },
+    {
+      "actividad": "Formular manejo de estiércol y residuos.",
+      "componente": "Ambiental.",
+      "responsable": "Familia / técnico.",
+      "tiempo": "0-3 meses.",
+      "resultado": "Protocolo viable."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Animales vendidos e ingreso por especie.",
+      "meta": "Registrar cada venta; separar líneas familiares.",
+      "frecuencia": "Cada venta / mensual.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Inventario y producción real frente a capacidad validada.",
+      "meta": "Identificar ocho animales reportados y validar capacidad; no fijar aumento anticipado.",
+      "frecuencia": "Inicial / mensual.",
+      "fuente": "",
+      "responsable": "Productor / apoyo técnico."
+    },
+    {
+      "indicador": "Litros y kg obtenidos, si inicia piloto.",
+      "meta": "Establecer línea base antes de meta comercial.",
+      "frecuencia": "Cada ordeño / lote.",
+      "fuente": "",
+      "responsable": "Responsable de proceso por acordar."
+    },
+    {
+      "indicador": "Costo por animal, litro o kg y balance.",
+      "meta": "Costear cuando existan cantidades, periodos y gastos suficientes.",
+      "frecuencia": "Mensual / por ciclo.",
+      "fuente": "",
+      "responsable": "Familia con asesoría."
+    },
+    {
+      "indicador": "Recompra y satisfacción.",
+      "meta": "Crear base y medir aceptación de lácteos por separado.",
+      "frecuencia": "Cada venta / revisión mensual.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Registros actualizados y respaldados.",
+      "meta": "Mantener ficha y contactos; QR posterior a información verificada.",
+      "frecuencia": "Mensual.",
+      "fuente": "",
+      "responsable": "Familia."
+    },
+    {
+      "indicador": "Entregas conformes y novedades.",
+      "meta": "Registrar cada traslado y sus condiciones.",
+      "frecuencia": "Cada traslado.",
+      "fuente": "",
+      "responsable": "Productor / tercero."
+    },
+    {
+      "indicador": "Consumo de agua y residuos manejados.",
+      "meta": "Obtener línea base y definir mejoras medibles.",
+      "frecuencia": "Semanal / mensual.",
+      "fuente": "",
+      "responsable": "Familia."
+    },
+    {
+      "indicador": "Estiércol tratado y suelo bajo manejo validado.",
+      "meta": "Diseñar protocolo; no registrar compost sin tratamiento verificado.",
+      "frecuencia": "Por ciclo.",
+      "fuente": "",
+      "responsable": "Familia / técnico."
+    },
+    {
+      "indicador": "Aliados y acciones concretas.",
+      "meta": "Verificar nombres y gestionar aprendizaje. Número por acordar.",
+      "frecuencia": "Trimestral propuesto.",
+      "fuente": "",
+      "responsable": "Productor."
+    },
+    {
+      "indicador": "Incidentes, controles y eventos sanitarios.",
+      "meta": "Registrar eventos y ejecutar acciones acordadas.",
+      "frecuencia": "Cada evento / mensual.",
+      "fuente": "",
+      "responsable": "Familia / veterinaria."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: La entrevista se organiza con lenguaje técnico sin cambiar el sentido de lo expresado. Los datos no informados o ambiguos se registran como “Por confirmar”, “Por cotizar” o “No determinado”. Las formulaciones estratégicas y los planes son propuestas para validación; los cálculos solo proceden cuando existan datos suficientes. La fecha de la entrevista y el nivel de clasificación del impulso están por confirmar.\n\nCondición prioritaria de funcionamiento: Antes de ampliar el inventario o iniciar ordeño y elaboración de queso, verificar el área y la capacidad real del predio, la alimentación, el agua, la sanidad, la infraestructura y las condiciones de transformación. El cerramiento requiere medición y diseño técnico previo; la posible electrificación mencionada por el productor no tiene diseño ni especificaciones de seguridad validadas.\n\nFormulación de misión, visión y valores propuesta a partir de las aspiraciones expresadas; pendiente de aprobación del productor.\n\nConclusión: existe experiencia comercial familiar; la aceptación de leche y queso de cabra aún debe validarse de manera específica.\n\nLos pasos de ordeño, transformación, estandarización y compostaje describen una ruta propuesta; no se presentan como procesos actualmente implementados.\n\nP/C = por confirmar. “X” identifica el peligro expresamente reconocido en la entrevista; no demuestra que haya ocurrido un accidente. Las demás exposiciones requieren visita. No hay mediciones de frecuencia alta, media o baja.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nLos valores citados son una referencia de la entrevista, sin soporte comercial adjunto; no permiten concluir rentabilidad ni fijar precios de leche o queso.\n\nProyección pendiente: no se calcula leche, queso ni ingreso a partir de ocho animales sin conocer cuántas son hembras aptas, su estado reproductivo, producción real, pérdidas, destino de la leche y demanda. Registrar cantidades y costos antes de fijar una proyección mensual.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nEl productor menciona traslados en vehículos de terceros y, en ocasiones, motocicleta por compradores. La entrevista no verifica su idoneidad; se requiere revisar el medio y las condiciones antes de acordar entregas. Los viajes de otras actividades no equivalen a una ruta láctea establecida.\n\nEstado actual: se utiliza WhatsApp para venta. No se reporta código QR, ficha digital, marca ni registros de trazabilidad implementados. La incorporación será gradual y su contenido se limitará a información verificada.\n\nTotal de inversión: no determinado. Los 1.000 m de alambre y 50 postes son la solicitud verbal, no una cantidad aprobada: deben contrastarse con el área reportada de 100 m², el perímetro y el número de hilos. Fletes, instalación y presupuesto disponible están por confirmar.\n\nEstado financiero: la entrevista no permite reconstruir un flujo histórico ni proyectar un año con cifras verificables. Los meses conservan la estructura del ejemplo; el año y periodo de seguimiento se acordarán con el productor. No se registran ceros para reemplazar datos ausentes. Balance = ingresos menos gastos registrados, cuando exista información suficiente.\n\nConclusión: la fuente principal está identificada por relato, pero no se dispone de datos para cuantificar huellas. No se atribuyen reducciones ni impactos numéricos sin medición.\n\nConclusión: no se asigna calificación ambiental a partir de información ausente. La prioridad es verificar área, suelo, agua y manejo de estiércol; las fortalezas y brechas definitivas deben sustentarse en visita y registros.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nPriorización técnica preliminar: se distingue el riesgo referido del potencial. Los niveles definitivos requieren validar probabilidad, consecuencia y controles; no se atribuyen incidentes no reportados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias de seguimiento propuestos para validación con el productor; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Nombre completo con soporte, número de identificación, teléfono, correo, formalización, nivel de clasificación y fecha de la entrevista.\n• Nombre comercial, nombre del predio, dirección, tenencia y coordenadas en La Unión.\n• Alcance de los 100 m²: lote total, zona de adecuación o corral; medir áreas adicionales, pendiente y perímetro.\n• Inventario de los ocho caprinos por especie, sexo, raza, edad, peso, sanidad y estado reproductivo; número de hembras aptas para ordeño.\n• Ubicación actual de los animales, instalaciones existentes y estado de refugios en preparación.\n• Cantidad y características definitivas del cerramiento: dos rollos de 500 m calibre 14 y aproximadamente 50 postes de 2,20 m son requerimientos verbales por dimensionar.\n• Material, sección y resistencia de postes; número de hilos, accesos, fletes, instalación y presupuesto disponible. Cualquier electrificación requiere diseño independiente validado.\n• Cantidad, capacidad y ubicación de bebederos; reserva de agua, usos autorizados del servicio y consumo por actividad.\n• Fuentes y oferta de forraje, área y rendimiento de pastos, ración, suplementos y capacidad de carga del predio.\n• Identificación del acueducto y soporte de servicio; condiciones del otro predio junto al río, sin asumir captación disponible.\n• Plan sanitario y reproductivo, controles, tratamientos, asistencia veterinaria y costos; confirmar nombre y contacto de Estefany Romero.\n• Especie a la que corresponde el “camuro” vendido a $110.000-$120.000 por arroba en pie y peso de 3-3,5 arrobas; cantidades, fechas y soportes de ventas.\n• Costos de alimento, agua, energía, trabajo, transporte, mantenimiento e insumos, separados de cerdos, ovinos, codornices y otras líneas.\n• Medios de transporte y condiciones de traslado; compradores actuales, volumen, frecuencia y formas de pago.\n• Tipo de leche y queso a ofrecer, proceso, rendimiento, presentación, calidad, conservación, vida útil y requisitos aplicables.\n• Demanda, disposición de pago y aceptación específicas de leche y queso; no se sustituyen por ventas previas de camuro.\n• Manejo actual y kg de estiércol; separación de residuos, rutas, operador y manejo de envases o residuos sanitarios.\n• Peligros, controles y frecuencia de exposición laboral; eventos climáticos y afectaciones no descritos en entrevista.\n• Identidad de los productores o asociaciones mencionados como “Prokamsu” y “Asumapas”; fecha, lugar y soportes de ferias y experiencia en Panaca."
+}

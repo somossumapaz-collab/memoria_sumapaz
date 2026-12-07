@@ -1,0 +1,1585 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "Ovejas de la Montaña. Emprendimiento familiar de cría, levante y engorde de ovinos para venta en pie, incluidos reproductores y hembras según selección. No realiza sacrificio.",
+  "productora": "Alexandra Avila",
+  "vereda": "Vereda San Juan - Finca Piedra Blanca - Sumapaz",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "Ovejas de la Montaña. Emprendimiento familiar de cría, levante y engorde de ovinos para venta en pie, incluidos reproductores y hembras según selección. No realiza sacrificio."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Vereda San Juan, finca Piedra Blanca, Sumapaz. Dirección, área, coordenadas y soporte de tenencia por confirmar. Usa dos potreros: uno cercano a la casa y otro al frente."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Criar y comercializar ovinos en pie mediante trabajo familiar, selección del rebaño y manejo de pasturas y abonos orgánicos, procurando bienestar animal y cuidado del suelo. Síntesis por validar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "Mejorar la raza y el rebaño, consolidar cercamientos y aprisco, y desarrollar el mercado de la lana. Horizonte, tamaño objetivo e ingresos por acordar; no fija metas numéricas."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Trabajo familiar, cuidado animal, adaptación al territorio y aprovechamiento de residuos. Formulación para validar con la productora, sin atribuir una declaración formal de valores."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Oferta local de ovinos en pie para compradores que buscan animales de carne, reproductores o hembras. La productora percibe poca oferta ovina en la zona; no hay estudio cuantificado de demanda."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Cría, levanta y engorda animales; desde cuatro arrobas y 9–10 meses refiere salida para venta. Entrega en finca con recogida por comprador. No vende carne procesada ni realiza sacrificio."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "Raza criolla adaptada al clima de altura, rotación y abonos orgánicos propios. Busca selección genética y bienestar. Son prácticas relatadas; no certificación ni superioridad demostrada."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "Pasturas en rotación, preparación de abonos, compostaje de estiércol recogido y reciclaje de bolsas de sal según relato. Afirma cerrar ciclos y evitar cercanía a fuentes; sin balances o mediciones."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": "Iniciativa familiar cercana a siete años; esposo apoya registro Excel. Mano de obra es principal costo percibido. No se cuantifican empleo permanente, dedicaciones o utilidad del hogar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": "Ampliar Excel con inventario, parentesco, peso, sanidad, ventas y costos; registrar rotación, compostaje y entregas de residuos. Verificar características de malla, aprisco y potencial comercial de lana."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• Casi siete años de experiencia familiar y 18 ovinos referidos.\n• Venta directa en finca, encargos y referencia de precio por arroba.\n• Excel productivo del esposo y selección de hembras para mejorar rebaño.\n• Esquiladora propia, peto y guantes; rotación y abonos orgánicos declarados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Precisar malla y cubierta del aprisco para manejo y resguardo.\n• Proteger cerca viva de saúco, que las ovejas consumen antes de establecerse.\n• Explorar comprador y volumen real de lana, sin ingreso asegurado.\n• Completar costos, trazabilidad, pesos y seguimiento de pasturas."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• Cercamiento insuficiente dificulta separación de lotes y reproductores.\n• Aprisco en construcción y sin cantidad de tejas definida.\n• Ventas discontinuas; referencias de frecuencia y jornales requieren precisión.\n• Lana acumulada sin precio, peso o venta documentada; costos incompletos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• Lluvias fuertes, granizo, frío para crías y secado rápido tras días sin lluvia.\n• Pendiente, animales en movimiento y esfuerzo/posturas de esquila.\n• Montas no controladas y consanguinidad si no se separan lotes.\n• Mercado local de lana limitado; perros son antecedente de otro predio, no pérdida propia. No se convierten las referencias de ocho/diez animales en venta fija mensual. Las afirmaciones de cero desperdicio y no contaminación son autopercepción, sin verificación técnica o calificación numérica."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "Ovinos en pie disponibles en la zona; algunos buscan animales para carne, reproductores o hembras. Referencia de salida: cuatro arrobas en adelante. Requisitos particulares por cliente no detallados."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": "Vecinos ven las ovejas, preguntan, recomiendan y hacen encargos; relata venta de un macho el día anterior y solicitudes próximas. No hay encuesta, tasa de recompra o pedidos anexos."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": "Compradores locales de las veredas mencionadas. Lana tiene posible contacto, sin comprador validado ni cantidad inteligible. No hay asociación o alianza comercial acreditada."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": "$120.000 por arroba en pie. Macho reciente de casi seis arrobas, sin importe cobrado informado. Ventas intermitentes y falta de costos impiden calcular ingreso mensual o rentabilidad."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": "Raza criolla adaptada, venta en finca y manejo regenerativo declarado. No se acredita certificación, mayor precio por atributo ambiental o balance de huellas."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": "Cercamientos insuficientes y necesidad de resguardo. Lana sin mercado local consolidado ni masa crítica/transportes definidos. Retener hembras también limita la oferta inmediata de cría."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": "18 ovinos actuales referidos, no producción mensual. Menciona dos machos reproductores y uno vendido el día anterior; falta inventario actualizado por sexo, edad y parentesco."
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Entrevista 34 de Impulsos 2026. Nombre: Alexandra Avila, confirmado por la usuaria. Entrevista Roberto Barrera, emprendimiento, Alcaldía de Sumapaz. Autoriza grabación con respuesta «no hay problema». Se conserva la información recibida y se indica por confirmar cuando faltan datos o hay pasajes imprecisos.\n\nNecesidades declaradas: Primera prioridad: malla ovejera en rollos de 50 m, desde cinco rollos; menciona cinco a diez, sin medición final. Segunda: tejas para cubierta del aprisco en construcción, cantidad por enviar. No define una tercera compra. Cotización y especificaciones pendientes; no hay entrega individual aprobada.\n\nLa participación familiar mencionada no permite asignar labores de riesgo a las hijas menores. Registro, permiso o certificación no tienen respuesta concluyente ni soporte en la entrevista.\n\nLa venta en pie mantiene el sacrificio fuera de la actividad relatada. La referencia imprecisa «10 millones» al hablar de lana no se convierte en kilogramos, vellones ni dinero confirmado.\n\nLa aceptación relatada no fija ocho/diez animales vendidos cada mes ni garantiza ingresos por lana. Proponer registro de oferta, pedidos, ventas efectivas y motivos de compra.\n\nAprisco en construcción, malla y cubierta no se presentan como dotación terminada. Raza transcrita «criolla para Muna» y contacto/lote mínimo de lana quedan por confirmar.\n\nCinco rollos equivalen a 250 m y diez a 500 m nominales; no prueban que cubran el perímetro. Deben medirse cierres, accesos, separaciones, apoyos y desperdicios antes de fijar dotación.\n\nP/C = por confirmar. X identifica peligro o exigencia física expresamente relatados, sin acreditar accidente ni enfermedad. Se confirma peto y guantes; frecuencias y valoración técnica quedan pendientes.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nLa referencia de jornal $90.000–$100.000 no cubre todos los costos del ciclo. No se calcula utilidad sin alimentación, manejo, trabajo familiar, sanidad, infraestructura, ventas y periodos validados.\n\nNo se multiplica ocho/diez animales por doce meses ni se toma el inventario de 18 como venta mensual. Encargos de fin de año/enero son referencias relativas; no hay calendario o caja anual confirmados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nLa unidad no realiza transporte de sus ovinos según lo vendido hasta ahora; ello no demuestra costo logístico total igual a cero. El bienestar del manejo referido requiere revisión, sin presentarlo como protocolo validado.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nExcel productivo sí está referido; QR, plataforma pública y contabilidad completa no están acreditados. Deben acordarse responsables adultos, acceso y respaldo antes de implementarlos.\n\nCinco rollos = 250 m nominales; diez = 500 m. El alto costo motiva priorizar incluso todo el apoyo en malla. La segunda necesidad y los complementos no desplazan esa prioridad sin validar con la productora.\n\nAño y movimientos por confirmar. Hay meses sin ventas y la referencia de ocho/diez animales no tiene periodo firme. La intención de entregas del impulso entre diciembre/enero no constituye ingreso o gasto ejecutado de la unidad.\n\nLa expresión «cero desperdicio» es percepción de la productora; no equivale a cero emisiones, cero consumo o resultado de una medición. No respondió con número a la escala del uno al cinco.\n\nEl compostaje sí se relata para lo recogido en resguardo; no para todo el estiércol del predio. La mención de gallinas no permite añadir una línea avícola completa, inventario, ventas o insumos.\n\nGanadería regenerativa es el enfoque declarado, sin certificación acreditada. No se asigna 5/5 ni se certifica ausencia de contaminación a partir de las afirmaciones de la entrevista.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nLa altura del predio se menciona cualitativamente; no se inventa altitud, área o índice de vulnerabilidad. La cerca viva deseada no se presenta como ya establecida.\n\nAnálisis preliminar: prioridades de revisión propuestas; probabilidad, severidad y controles pendientes de evaluación. Se distinguen hechos relatados y consecuencias potenciales, sin inventar accidentes o pérdidas.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Alexandra Avila es el nombre confirmado por la usuaria. Entrevista n.º 34; fecha exacta, cédula, edad, contacto, nivel, monto y alcance del impulso por confirmar.\n• Ovejas de la Montaña, finca Piedra Blanca, vereda San Juan, Sumapaz. Área, coordenadas, dirección y tenencia pendientes. Dos potreros sin metrado.\n• Roberto Barrera, emprendimiento, Alcaldía de Sumapaz. Autoriza grabación con «no hay problema». Registro, permiso o certificación sin respuesta concluyente ni soporte.\n• Casi siete años de iniciativa familiar. Esposo y dos hijas de 17 y 11 años mencionados; tareas de las hijas no detalladas. Definir responsabilidades adultas y jornales reales.\n• 18 ovinos actuales referidos; conciliar dos machos reproductores mencionados y venta de uno el día anterior. Raza criolla adaptada a altura, denominación exacta por confirmar.\n• Venta en pie sin sacrificio propio. Ciclo referido 9–10 meses y salida desde cuatro arrobas; equivalencia usada de arroba a kg por ratificar.\n• Precio $120.000/arroba. Venta reciente de macho de casi seis arrobas: importe cobrado sin dato. Forma de pago, clientes y soportes por completar.\n• Ventas intermitentes y meses sin salida. La mención de ocho/diez animales a veces no fija frecuencia mensual. Encargos de fin de año/enero sin fecha o cantidad firme.\n• Compradores locales de La Granada, San Juan, Santo Domingo y Capitolio; voz a voz y encargos. Aparta dos días antes, entrega amarrado y comprador recoge en carro/camión; verificar manejo y cargue.\n• Pastura natural, rotación, abonos orgánicos propios y sal dos veces por semana; bulto dura unos dos meses, peso/precio/dosis pendientes. Desparasitación aproximadamente semestral; producto y ficha por revisar.\n• Esquila aproximadamente semestral según clima/estado; esquiladora existente, peto y guantes confirmados. Gafas, energía, mantenimiento y evaluación ergonómica sin detalle. No accidente propio relatado.\n• Lana lavada y guardada, sin cardado/hilado. Falta peso, presentación, secado, costo, precio y comprador. Lugar «nopsa» y pasaje «10 millones» deben aclararse, sin inventar unidad o lote.\n• Mano de obra como mayor costo percibido: dos/tres obreros y posible tres jornales, a $90.000–$100.000. Confirmar personas, días y periodo; $180.000–$300.000 solo si fueran dos/tres jornales totales.\n• Malla primera prioridad: rollos de 50 m, desde cinco y menciona hasta diez. Alturas 0,80 / 1 / 1,20 m y abertura 8×8 o 10×10 por definir; unidad de abertura, material, calibre y montaje pendientes.\n• Referencia $380.000–$400.000/rollo, sin cotización formal. Cinco: 250 m nominales y $1.900.000–$2.000.000; diez: 500 m y $3.800.000–$4.000.000. No incluye extras ni prueba cobertura del perímetro.\n• Tejas como segunda necesidad del aprisco en construcción; cantidad, material, diseño y costo por enviar. No define tercera compra; incluso prioriza que todo el apoyo sea malla.\n• Estiércol dispersado con rastrillo en potrero y compostaje de lo recogido durante resguardo. Bolsas de sal recicladas según relato, receptor sin verificar. Lavado de lana y envases sanitarios sin ruta descrita.\n• Afirma cero desperdicio/cierre de ciclos y ovejas alejadas de fuentes; no hay calificación numérica, balance, medición de huellas o certificación regenerativa. Gallinas solo mencionadas, sin caracterización.\n• Lluvia fuerte con granizo reciente, crías sensibles al frío y secado rápido tras ocho días sin lluvia. Fuente, caudal, reserva y pérdidas sin dato. Saúco deseado requiere aislamiento, pues ovejas consumen plantas.\n• No relata pérdidas propias por perros; es antecedente de otro predio. Envío de fichas por WhatsApp pendiente; intención de entregas diciembre/enero sin fecha ni dotación individual garantizadas."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "Ovejas de la Montaña. Emprendimiento familiar de cría, levante y engorde de ovinos para venta en pie, incluidos reproductores y hembras según selección. No realiza sacrificio.",
+    "tipo_actividad": "",
+    "ubicacion": "Vereda San Juan, finca Piedra Blanca, Sumapaz. Dirección, área, coordenadas y soporte de tenencia por confirmar. Usa dos potreros: uno cercano a la casa y otro al frente.",
+    "coordenadas": "",
+    "producto_principal": "",
+    "estado_actual": "",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Criar y comercializar ovinos en pie mediante trabajo familiar, selección del rebaño y manejo de pasturas y abonos orgánicos, procurando bienestar animal y cuidado del suelo. Síntesis por validar.",
+    "vision": "Mejorar la raza y el rebaño, consolidar cercamientos y aprisco, y desarrollar el mercado de la lana. Horizonte, tamaño objetivo e ingresos por acordar; no fija metas numéricas.",
+    "valores": "Trabajo familiar, cuidado animal, adaptación al territorio y aprovechamiento de residuos. Formulación para validar con la productora, sin atribuir una declaración formal de valores."
+  },
+  "f03": {
+    "problema": "Oferta local de ovinos en pie para compradores que buscan animales de carne, reproductores o hembras. La productora percibe poca oferta ovina en la zona; no hay estudio cuantificado de demanda.",
+    "solucion": "Cría, levanta y engorda animales; desde cuatro arrobas y 9–10 meses refiere salida para venta. Entrega en finca con recogida por comprador. No vende carne procesada ni realiza sacrificio.",
+    "diferencial": "Raza criolla adaptada al clima de altura, rotación y abonos orgánicos propios. Busca selección genética y bienestar. Son prácticas relatadas; no certificación ni superioridad demostrada.",
+    "valor_ambiental": "Pasturas en rotación, preparación de abonos, compostaje de estiércol recogido y reciclaje de bolsas de sal según relato. Afirma cerrar ciclos y evitar cercanía a fuentes; sin balances o mediciones.",
+    "valor_social": "Iniciativa familiar cercana a siete años; esposo apoya registro Excel. Mano de obra es principal costo percibido. No se cuantifican empleo permanente, dedicaciones o utilidad del hogar.",
+    "demostracion": "Ampliar Excel con inventario, parentesco, peso, sanidad, ventas y costos; registrar rotación, compostaje y entregas de residuos. Verificar características de malla, aprisco y potencial comercial de lana."
+  },
+  "f04": {
+    "fortalezas": "• Casi siete años de experiencia familiar y 18 ovinos referidos.\n• Venta directa en finca, encargos y referencia de precio por arroba.\n• Excel productivo del esposo y selección de hembras para mejorar rebaño.\n• Esquiladora propia, peto y guantes; rotación y abonos orgánicos declarados.",
+    "oportunidades": "• Precisar malla y cubierta del aprisco para manejo y resguardo.\n• Proteger cerca viva de saúco, que las ovejas consumen antes de establecerse.\n• Explorar comprador y volumen real de lana, sin ingreso asegurado.\n• Completar costos, trazabilidad, pesos y seguimiento de pasturas.",
+    "debilidades": "• Cercamiento insuficiente dificulta separación de lotes y reproductores.\n• Aprisco en construcción y sin cantidad de tejas definida.\n• Ventas discontinuas; referencias de frecuencia y jornales requieren precisión.\n• Lana acumulada sin precio, peso o venta documentada; costos incompletos.",
+    "amenazas": "• Lluvias fuertes, granizo, frío para crías y secado rápido tras días sin lluvia.\n• Pendiente, animales en movimiento y esfuerzo/posturas de esquila.\n• Montas no controladas y consanguinidad si no se separan lotes.\n• Mercado local de lana limitado; perros son antecedente de otro predio, no pérdida propia. No se convierten las referencias de ocho/diez animales en venta fija mensual. Las afirmaciones de cero desperdicio y no contaminación son autopercepción, sin verificación técnica o calificación numérica."
+  },
+  "f05": [
+    {
+      "actor": "Vecinos / compradores locales",
+      "perfil": "Buscan animales para carne, comprados en pie; cantidades variables.",
+      "ubicacion": "San Juan y cuenca; refiere La Granada, Santo Domingo y Capitolio.",
+      "necesidad": "Animal desde cuatro arrobas según oferta.",
+      "frecuencia": "Por encargo; meses sin venta.",
+      "criterio": "Peso y precio $120.000/arroba; otros criterios por consultar.",
+      "canal": "Voz a voz, visita a finca y recogida por comprador."
+    },
+    {
+      "actor": "Compradores de reproductores",
+      "perfil": "Refiere venta reciente de un macho de casi seis arrobas.",
+      "ubicacion": "Territorio; identidad sin dato.",
+      "necesidad": "Reemplazo de reproductor o continuidad de cría.",
+      "frecuencia": "Ocasional.",
+      "criterio": "Selección, peso y negociación por precisar.",
+      "canal": "Venta y retiro en finca."
+    },
+    {
+      "actor": "Interesados en hembras",
+      "perfil": "Solicitan hembras; retiene mejores ejemplares para selección propia.",
+      "ubicacion": "Sin datos individuales.",
+      "necesidad": "Animales de cría según disponibilidad.",
+      "frecuencia": "No cuantificada.",
+      "criterio": "Genética y condición a validar.",
+      "canal": "Consulta directa; no venta fija garantizada."
+    },
+    {
+      "actor": "Posible compradora de lana",
+      "perfil": "Señora en lugar transcrito «nopsa»; identidad, sitio y volumen por confirmar.",
+      "ubicacion": "Lugar y logística hacia Bogotá por ratificar.",
+      "necesidad": "Lote que justifique transporte.",
+      "frecuencia": "Sin compra acreditada.",
+      "criterio": "Peso, calidad, precio y lote mínimo pendientes.",
+      "canal": "Contacto referido, sin acuerdo firme."
+    },
+    {
+      "actor": "Consumidor final de carne",
+      "perfil": "No diferenciado del comprador que retira animal vivo.",
+      "ubicacion": "Destino posterior por precisar.",
+      "necesidad": "No se caracteriza en entrevista.",
+      "frecuencia": "Sin dato.",
+      "criterio": "Sin consulta directa.",
+      "canal": "Compra de ovino en pie; no venta de cortes por la unidad."
+    }
+  ],
+  "f06": {
+    "necesidad": "Ovinos en pie disponibles en la zona; algunos buscan animales para carne, reproductores o hembras. Referencia de salida: cuatro arrobas en adelante. Requisitos particulares por cliente no detallados.",
+    "como_sabe": "Vecinos ven las ovejas, preguntan, recomiendan y hacen encargos; relata venta de un macho el día anterior y solicitudes próximas. No hay encuesta, tasa de recompra o pedidos anexos.",
+    "a_quien_afecta": "Compradores locales de las veredas mencionadas. Lana tiene posible contacto, sin comprador validado ni cantidad inteligible. No hay asociación o alianza comercial acreditada.",
+    "evidencia": "$120.000 por arroba en pie. Macho reciente de casi seis arrobas, sin importe cobrado informado. Ventas intermitentes y falta de costos impiden calcular ingreso mensual o rentabilidad.",
+    "oportunidad_organicos": "Raza criolla adaptada, venta en finca y manejo regenerativo declarado. No se acredita certificación, mayor precio por atributo ambiental o balance de huellas.",
+    "cambio": "",
+    "dificultad": "Cercamientos insuficientes y necesidad de resguardo. Lana sin mercado local consolidado ni masa crítica/transportes definidos. Retener hembras también limita la oferta inmediata de cría."
+  },
+  "f07": [
+    {
+      "actor": "Productora y esposo",
+      "aporta": "Manejo y registro; esposo lleva Excel de crías por hembra.",
+      "recibe": "Resultado familiar no cuantificado.",
+      "trabajo": "Roles adultos y tiempos por precisar.",
+      "ambiental": "Rotación, abonos y compostaje declarados.",
+      "accion": "Validar responsabilidades y ampliar registros."
+    },
+    {
+      "actor": "Hijas de 17 y 11 años",
+      "aporta": "No se precisan tareas.",
+      "recibe": "Sin ingreso o funciones informados.",
+      "trabajo": "No asignar labores de riesgo por inferencia.",
+      "ambiental": "Participación no descrita.",
+      "accion": "Precisar participación y cuidados con adultos responsables."
+    },
+    {
+      "actor": "Mano de obra eventual",
+      "aporta": "Apoyo a esquila y labores según relato.",
+      "recibe": "Jornal $90.000–$100.000 aproximado.",
+      "trabajo": "Número de personas/días por ratificar.",
+      "ambiental": "Manejo de residuos y pasto por acordar.",
+      "accion": "Registrar contratación, tarea, pago y protección."
+    },
+    {
+      "actor": "Compradores locales",
+      "aporta": "Pedidos y retiro de ovinos en finca.",
+      "recibe": "Animal vivo según acuerdo.",
+      "trabajo": "Peso, fecha y pago por documentar.",
+      "ambiental": "Transporte y manejo por revisar.",
+      "accion": "Identificar comprador y registrar entrega."
+    },
+    {
+      "actor": "Contacto potencial de lana",
+      "aporta": "Posible comercialización, aún no acreditada.",
+      "recibe": "Lana con condiciones por definir.",
+      "trabajo": "Lote y traslado a Bogotá por ratificar.",
+      "ambiental": "Salida de subproducto si es viable.",
+      "accion": "Confirmar identidad, peso, calidad y precio."
+    },
+    {
+      "actor": "Roberto Barrera / PMAPC",
+      "aporta": "Entrevista y recepción de especificaciones por WhatsApp.",
+      "recibe": "Datos para evaluar impulso.",
+      "trabajo": "Malla primero; tejas por precisar.",
+      "ambiental": "Revisión de manejo del predio.",
+      "accion": "Validar ficha, presupuesto y alcance."
+    },
+    {
+      "actor": "Proveedores / apoyo técnico",
+      "aporta": "Malla, tejas y evaluación de instalación.",
+      "recibe": "Eventual pago y condiciones por acordar.",
+      "trabajo": "No hay cotización formal adjunta.",
+      "ambiental": "Cercado, resguardo, rotación y saúco.",
+      "accion": "Medir perímetro y cubierta antes de compra."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "Comprador no identificado.",
+    "resultado_ventas": "Un macho de casi seis arrobas el día anterior.",
+    "motivacion_ventas": "Uso y atributos por precisar.",
+    "evidencia_ventas": "Sin recibo o importe confirmado.",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Visibilidad / voz a voz\nEncargos\nReferencia de mercado\nMercado de lana",
+    "quien_otro": "Vecinos y compradores de la zona.\nPersonas que solicitan animales.\nConsulta de precios en Usme y zona.\nContacto potencial sin acuerdo.",
+    "resultado_otro": "Ven ovejas, preguntan y recomiendan.\nPedidos próximos y salida reciente de un macho.\nTarifa $120.000/arroba en pie.\nLana lavada y guardada; salida no demostrada.",
+    "motivacion_otro": "Oferta local conocida según relato.\nDisponibilidad y peso.\nPrecio comparado informalmente.\nVolumen y calidad por validar.",
+    "evidencia_otro": "Testimonio, sin base de clientes anexada.\nFechas/cantidades por verificar.\nSin estudio o cotizaciones adjuntas.\nNo se presenta como venta efectiva."
+  },
+  "f09": [
+    {
+      "producto": "Ovino en pie para carne",
+      "descripcion": "Cría, levante y engorde; salida referida 9–10 meses y desde cuatro arrobas.",
+      "unidad": "Animal y arroba en pie.",
+      "insumos": "Pastura natural, sal y manejo sanitario.",
+      "almacenamiento": "Animal vivo en finca; separa unos dos días antes de entrega.",
+      "presentacion": "En pie, amarrado; retiro por comprador.",
+      "diferencial": "Criollo adaptado a altura; atributo relatado."
+    },
+    {
+      "producto": "Reproductores / hembras",
+      "descripcion": "Selección de machos y mejores hembras; censo por categorías pendiente.",
+      "unidad": "Animal / peso.",
+      "insumos": "Rebaño, pasto y manejo.",
+      "almacenamiento": "Separación y parentesco por fortalecer.",
+      "presentacion": "Vivos, sin sacrificio por la unidad.",
+      "diferencial": "Selección del rebaño declarada, sin certificación genética."
+    },
+    {
+      "producto": "Lana / vellón",
+      "descripcion": "Esquila, lavado y almacenamiento; no carda ni hila. Cantidad y calidad sin inventario.",
+      "unidad": "Kg o vellones por medir.",
+      "insumos": "Animal, esquiladora, agua.",
+      "almacenamiento": "Lavada y guardada; secado, humedad y sitio por verificar.",
+      "presentacion": "Subproducto sin presentación comercial definida.",
+      "diferencial": "Mercado por desarrollar; no ingreso actual confirmado."
+    },
+    {
+      "producto": "Abono orgánico interno",
+      "descripcion": "Preparación propia y compostaje de estiércol recogido; proceso sin parámetros.",
+      "unidad": "Cantidad por medir.",
+      "insumos": "Estiércol y materiales no detallados.",
+      "almacenamiento": "Uso propio para suelo/pastura.",
+      "presentacion": "Sin venta de abono informada.",
+      "diferencial": "Aprovechamiento declarado, sin ensayo o certificación."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Cría y selección",
+      "unidades": "18 animales actuales referidos.",
+      "actividad": "1. Mantiene rebaño; selecciona mejores hembras y reproductores. Dos machos mencionados y venta reciente de uno requieren conciliar inventario y parentescos.",
+      "tiempo": "Casi siete años de trayectoria; ciclos por registrar."
+    },
+    {
+      "bien": "Pastoreo / alimentación",
+      "unidades": "Dos potreros; área sin dato.",
+      "actividad": "2. Usa pastura natural en rotación y abonos orgánicos propios. Suministra sal dos veces por semana; un bulto dura unos dos meses, peso pendiente.",
+      "tiempo": "Rotación y dosis sin calendario."
+    },
+    {
+      "bien": "Manejo sanitario",
+      "unidades": "Por animal según necesidad.",
+      "actividad": "3. Desparasita aproximadamente cada seis meses, revisa/arregla cascos y esquila según clima/estado. Productos, dosis y parámetros pendientes, sin prescribir desde el plan.",
+      "tiempo": "Referencia semestral; duración por tarea sin medir."
+    },
+    {
+      "bien": "Engorde y venta",
+      "unidades": "Desde cuatro arrobas.",
+      "actividad": "4. Refiere 9–10 meses desde nacimiento hasta salida. Vende según oferta y encargos; puede pasar varios meses sin ventas. No sacrifica.",
+      "tiempo": "9–10 meses referidos, no capacidad mensual."
+    },
+    {
+      "bien": "Alistamiento / entrega",
+      "unidades": "Cantidad por pedido.",
+      "actividad": "5. Aparta unos dos días antes; entrega animal amarrado. Comprador llega en carro/camión y retira; manejo y condiciones por revisar.",
+      "tiempo": "Unos dos días de separación; viaje sin dato."
+    },
+    {
+      "bien": "Lana",
+      "unidades": "Cantidad sin dato.",
+      "actividad": "6. Esquila con equipo propio, lava y guarda lana. No carda ni hila. Busca volumen/comprador viable; pasaje de cantidad no inteligible.",
+      "tiempo": "Aproximadamente cada seis meses, condicionado al clima."
+    },
+    {
+      "bien": "Residuos / control",
+      "unidades": "Volúmenes por medir.",
+      "actividad": "7. Dispersa estiércol en potreros; composta lo recogido durante resguardo. Bolsas de sal se reciclan según relato. Esposo lleva Excel productivo.",
+      "tiempo": "Según labores; seguimiento por completar."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Pastura / abono propio",
+      "cantidad": "Pastura natural; abono sin dosis o volumen.",
+      "frecuencia": "Rotación por precisar.",
+      "proveedor": "Predio / elaboración propia.",
+      "toxicidad": "Composición por verificar.",
+      "impacto": "Carga sobre suelo y escorrentía por evaluar.",
+      "manejo": "Registrar rotación, carga y preparación."
+    },
+    {
+      "insumo": "Sal",
+      "cantidad": "Dos veces por semana; un bulto dura unos dos meses.",
+      "frecuencia": "Frecuencia relatada.",
+      "proveedor": "Proveedor y peso de bulto sin dato.",
+      "toxicidad": "Según producto.",
+      "impacto": "Empaque y consumo por medir.",
+      "manejo": "Guardar y separar bolsas; verificar receptor."
+    },
+    {
+      "insumo": "Desparasitante / manejo",
+      "cantidad": "Productos, dosis y envases sin detalle.",
+      "frecuencia": "Cada seis meses referido.",
+      "proveedor": "Por identificar.",
+      "toxicidad": "Según etiqueta/ficha.",
+      "impacto": "Exposición y envases por evaluar.",
+      "manejo": "Inventariar y definir manejo pertinente."
+    },
+    {
+      "insumo": "Esquiladora / protección",
+      "cantidad": "Equipo existente; peto y guantes relatados.",
+      "frecuencia": "Esquila según clima.",
+      "proveedor": "Marca y energía por verificar.",
+      "toxicidad": "Según equipo.",
+      "impacto": "Consumo, cortes y mantenimiento.",
+      "manejo": "Revisar operación, limpieza y protección."
+    },
+    {
+      "insumo": "Agua / limpieza",
+      "cantidad": "Para animales, lavado de lana y demás usos por medir.",
+      "frecuencia": "Sin consumo registrado.",
+      "proveedor": "Fuente no identificada.",
+      "toxicidad": "Calidad por verificar.",
+      "impacto": "Consumo y descarga.",
+      "manejo": "Caracterizar fuente, usos y efluentes."
+    },
+    {
+      "insumo": "Malla ovejera",
+      "cantidad": "Rollos de 50 m; cinco a diez mencionados.",
+      "frecuencia": "Inversión prioritaria.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según ficha/material.",
+      "impacto": "Cercado, residuos e instalación.",
+      "manejo": "Medir perímetro y compatibilidad con rotación."
+    },
+    {
+      "insumo": "Tejas / cubierta",
+      "cantidad": "Cantidad, material y dimensiones pendientes.",
+      "frecuencia": "Aprisco en construcción.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según ficha.",
+      "impacto": "Resguardo, drenaje y recortes.",
+      "manejo": "Diseñar cubierta y manejo de sobrantes."
+    },
+    {
+      "insumo": "Saúco para cerca viva",
+      "cantidad": "Cantidad de plantas no informada.",
+      "frecuencia": "Propuesta de adaptación.",
+      "proveedor": "Por definir.",
+      "toxicidad": "Según especie/material.",
+      "impacto": "Cobertura y recurso forrajero.",
+      "manejo": "Proteger establecimiento frente a consumo ovino."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "",
+    "produccion_maxima": "",
+    "area": "",
+    "limitantes_prod": "",
+    "limitantes_amb": "",
+    "capacidad_instalada": "18 ovinos actuales referidos, no producción mensual. Menciona dos machos reproductores y uno vendido el día anterior; falta inventario actualizado por sexo, edad y parentesco.",
+    "capacidad_utilizada": "",
+    "misma_cantidad": "",
+    "alcanza_demanda": "",
+    "necesidad_sostenible": ""
+  },
+  "f12a": {
+    "estado_agua": "",
+    "limite_agua": "",
+    "efecto_agua": "",
+    "accion_agua": "",
+    "estado_fuentes": "Afirma que ovejas no están cerca.",
+    "limite_fuentes": "Ubicación y distancias sin dato.",
+    "efecto_fuentes": "Sin balance hídrico.",
+    "accion_fuentes": "Ubicar fuentes, usos y rutas de escorrentía.",
+    "estado_suelo": "Rotación y abonos orgánicos propios.",
+    "limite_suelo": "Área, carga, dosis y suelo sin análisis.",
+    "efecto_suelo": "No rendimiento medido.",
+    "accion_suelo": "Registrar carga, descanso y manejo de abono.",
+    "estado_pendiente": "Mencionada al hablar de riesgos.",
+    "limite_pendiente": "Grado y accesos sin dato.",
+    "efecto_pendiente": "Tarea y tránsito por revisar.",
+    "accion_pendiente": "Observar recorridos y manejo adulto seguro.",
+    "estado_clima": "",
+    "limite_clima": "",
+    "efecto_clima": "",
+    "accion_clima": "",
+    "estado_bio": "",
+    "limite_bio": "",
+    "efecto_bio": "",
+    "accion_bio": "",
+    "estado_insumos": "",
+    "limite_insumos": "",
+    "efecto_insumos": "",
+    "accion_insumos": "",
+    "estado_residuos": "",
+    "limite_residuos": "",
+    "efecto_residuos": "",
+    "accion_residuos": ""
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No refiere enfermedades recientes; sin evaluación de exposición.",
+      "mejora": "Revisar higiene, contacto animal y registros."
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Manejo, esquila y entrega de ovinos.",
+      "mejora": "Evaluar exposición real por tarea."
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "No se precisa exposición o protección.",
+      "mejora": "Observar tiempos y entorno."
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Tiene esquiladora; sin medición de ruido.",
+      "mejora": "Revisar equipo y operación."
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": true,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Refiere esfuerzo con tijeras; esquiladora mejora tarea.",
+      "mejora": "Evaluar ergonomía, pausas y apoyos."
+    },
+    "movimientos": {
+      "si": true,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Esquila toma varios días según relato.",
+      "mejora": "Organizar tarea y revisar técnica."
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Animales, lana y materiales sin pesos de manipulación.",
+      "mejora": "Medir cargas y acordar ayudas."
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": true,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Reconoce pendiente y ovejas que corren.",
+      "mejora": "Revisar rutas, superficies y separación."
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Productora / esposo / apoyo competente.",
+      "frec": "Inicial y por tarea.",
+      "evidencia": "Ficha de revisión."
+    },
+    "2": {
+      "resp": "Adultos responsables / apoyo.",
+      "frec": "Cada jornada de esquila.",
+      "evidencia": "Observación / acuerdos."
+    },
+    "3": {
+      "resp": "Operador adulto / apoyo competente.",
+      "frec": "Antes de uso y mantenimiento.",
+      "evidencia": "Lista / registro."
+    },
+    "4": {
+      "resp": "Productora / apoyo técnico.",
+      "frec": "Por producto y aplicación.",
+      "evidencia": "Inventario / ficha."
+    },
+    "5": {
+      "resp": "Productora / instalador competente.",
+      "frec": "Antes de instalar.",
+      "evidencia": "Diseño / evaluación."
+    },
+    "6": {
+      "resp": "Productora / esposo.",
+      "frec": "Inicial y cambios.",
+      "evidencia": "Acuerdo de funciones."
+    },
+    "7": {
+      "resp": "Adultos responsables / apoyo.",
+      "frec": "Inicial y por evento.",
+      "evidencia": "Registro / contactos."
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "1": {
+      "aplica": "Sí",
+      "detalles": "Ovinos vivos; compradores recogen. No sacrificio propio.",
+      "frec": "Según oferta y demanda.",
+      "resp": "Productora / esposo."
+    },
+    "2": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "3": {
+      "aplica": "P/C",
+      "detalles": "Se usa para enviar ficha a Roberto; ventas digitales no descritas.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "4": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "5": {
+      "aplica": "P/C",
+      "detalles": "No hay venta colectiva, contrato o asociación acreditados.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "6": {
+      "aplica": "P/C",
+      "detalles": "No hay venta colectiva, contrato o asociación acreditados.",
+      "frec": "Por confirmar.",
+      "resp": "Por confirmar."
+    },
+    "7": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f14": [
+    {
+      "producto": "Ovino en pie",
+      "costo": "Sin cálculo por animal.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Consulta informal en Usme y zona.",
+      "logistica": "Comprador retira; otros costos por medir.",
+      "precio": "$120.000/arroba en pie.",
+      "justificacion": "Precio relatado negociable; peso y cobro efectivo por documentar."
+    },
+    {
+      "producto": "Animal de cuatro arrobas",
+      "costo": "Por determinar.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Misma referencia, si aplica.",
+      "logistica": "Por verificar.",
+      "precio": "$480.000 ilustrativos.",
+      "justificacion": "4 × $120.000; no es venta de cada animal ni ingreso mensual confirmado."
+    },
+    {
+      "producto": "Macho de casi seis arrobas",
+      "costo": "Sin costo identificado.",
+      "margen": "No calculado.",
+      "pmin": "Por calcular.",
+      "pmercado": "Referencia $120.000/arroba.",
+      "logistica": "Retiro en finca.",
+      "precio": "Importe real sin dato.",
+      "justificacion": "Seis arrobas exactas serían $720.000; al decir casi seis no se fija ese importe como cobrado."
+    },
+    {
+      "producto": "Lana / vellón",
+      "costo": "Lavado, guarda y transporte por costear.",
+      "margen": "No calculado.",
+      "pmin": "Por acordar.",
+      "pmercado": "Sin precio informado.",
+      "logistica": "Bogotá mencionada; ruta por confirmar.",
+      "precio": "Por confirmar.",
+      "justificacion": "No hay venta documentada ni lote mínimo inteligible."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Ovinos en pie",
+      "cantidad": "No hay cantidad mensual estable; refiere ocho/diez a veces, periodo por confirmar.",
+      "precio": "$120.000/arroba.",
+      "ingresos": "No determinado; puede haber meses sin venta.",
+      "pago": "No informada.",
+      "cliente": "Venta en finca a compradores locales."
+    },
+    {
+      "producto": "Ejemplo por animal",
+      "cantidad": "Cuatro arrobas como referencia mínima de salida, no cuota de venta.",
+      "precio": "$120.000/arroba si se confirma.",
+      "ingresos": "$480.000 por animal de cuatro arrobas; escenario, no ingreso mensual.",
+      "pago": "Por confirmar.",
+      "cliente": "Comprador y peso efectivo por registrar."
+    },
+    {
+      "producto": "Venta reciente de macho",
+      "cantidad": "Uno vendido el día anterior; casi seis arrobas.",
+      "precio": "Tarifa general relatada.",
+      "ingresos": "Importe cobrado y fecha exacta pendientes.",
+      "pago": "Por confirmar.",
+      "cliente": "Retiro en finca, comprador no identificado."
+    },
+    {
+      "producto": "Reproductores / hembras",
+      "cantidad": "Depende de selección; mejores hembras se retienen.",
+      "precio": "Por peso y acuerdo.",
+      "ingresos": "Sin proyección sustentada.",
+      "pago": "Por acordar.",
+      "cliente": "Compradores por caracterizar."
+    },
+    {
+      "producto": "Lana",
+      "cantidad": "Sin kg, lote mínimo o ventas confirmados.",
+      "precio": "Por negociar.",
+      "ingresos": "No se incorpora ingreso actual.",
+      "pago": "Por acordar.",
+      "cliente": "Contacto potencial por validar."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Registrar contacto, uso, peso, precio, retiro y pago.",
+      "med": "Contacto directo y Excel.",
+      "frec": "Cada consulta y venta.",
+      "resp": "Productora / esposo."
+    },
+    "1": {
+      "est": "Acordar disponibilidad sin comprometer selección de hembras; verificar parentescos.",
+      "med": "Registro del rebaño y pedido.",
+      "frec": "Antes de ofrecer y entregar.",
+      "resp": "Productora / esposo / apoyo."
+    },
+    "2": {
+      "est": "Dar información de disponibilidad y recoger observaciones sin prometer stock fijo.",
+      "med": "Medio que acuerden.",
+      "frec": "Por pedido.",
+      "resp": "Adultos responsables."
+    },
+    "3": {
+      "est": "Validar identidad, ubicación, calidad, volumen mínimo, precio y transporte.",
+      "med": "Contacto por ratificar y ficha.",
+      "frec": "Antes de proyectar venta.",
+      "resp": "Productora / posible comprador."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Ovino en pie",
+      "canal": "Retiro por comprador en finca.",
+      "tiempo": "Sin duración máxima fijada.",
+      "transporte": "Carro o camión del comprador.",
+      "condicion": "Separa unos dos días antes y entrega amarrado; verificar bienestar y cargue.",
+      "capacidad": "Animales/peso por viaje sin dato.",
+      "costo": "Flete no cuantificado.",
+      "resp": "Productora / comprador."
+    },
+    {
+      "prod": "Reproductores / hembras",
+      "canal": "Venta según selección.",
+      "tiempo": "Por acordar.",
+      "transporte": "Retiro en finca referido.",
+      "condicion": "Identidad, parentesco, estado y manejo por registrar.",
+      "capacidad": "Por pedido.",
+      "costo": "Por confirmar.",
+      "resp": "Productora / esposo / comprador."
+    },
+    {
+      "prod": "Lana potencial",
+      "canal": "Salida aún no consolidada.",
+      "tiempo": "Por definir.",
+      "transporte": "Menciona Bogotá; ruta desde/hacia «nopsa» imprecisa.",
+      "condicion": "Lava y guarda; verificar secado, humedad, limpieza y presentación.",
+      "capacidad": "Lote mínimo y kg por confirmar.",
+      "costo": "Por cotizar.",
+      "resp": "Productora / contacto potencial."
+    },
+    {
+      "prod": "Malla y tejas",
+      "canal": "Abastecimiento futuro.",
+      "tiempo": "Sin fecha aprobada.",
+      "transporte": "Proveedor/flete por definir.",
+      "condicion": "Ficha, entrega y montaje compatibles con predio.",
+      "capacidad": "Rollos y piezas definitivos pendientes.",
+      "costo": "No incluido en referencia de rollo.",
+      "resp": "Productora / proveedor / PMAPC."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Productora.",
+      "med": "Ficha y Excel; QR opcional por validar.",
+      "frec": "Inicial y cambios.",
+      "evi": "Ficha validada."
+    },
+    "1": {
+      "resp": "Esposo / productora.",
+      "med": "Excel existente ampliado.",
+      "frec": "Por nacimiento y movimiento.",
+      "evi": "Inventario / respaldo."
+    },
+    "2": {
+      "resp": "Adultos responsables / apoyo.",
+      "med": "Excel / ficha.",
+      "frec": "Por labor o ciclo.",
+      "evi": "Registro de manejo."
+    },
+    "3": {
+      "resp": "Productora / esposo.",
+      "med": "Excel / recibo.",
+      "frec": "Cada operación.",
+      "evi": "Pedido / soporte."
+    },
+    "4": {
+      "resp": "Productora / apoyo.",
+      "med": "Ficha / evidencias.",
+      "frec": "Por lote o gestión.",
+      "evi": "Inventario / registro."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Rollos de 50 m; altura 0,80 / 1 / 1,20 m; abertura 8×8 o 10×10 por precisar.",
+      "valunit": "$380.000–$400. 000/rollo, estimado.",
+      "cant": "Desde cinco; menciona cinco a diez sin metrado final.",
+      "total": "Cinco: $1.900.000 –$2.000.000; diez: $3.800.000–$4.00 0.000.",
+      "req": "Medir perímetro, altura/abertura, material, calibre, soportes, fijación, accesos y rotación. No cotización formal.",
+      "fuente": "Solicitud de impulso; monto y cantidad por definir."
+    },
+    {
+      "desc": "Cubierta del aprisco que están empezando a construir.",
+      "valunit": "Por cotizar.",
+      "cant": "Cantidad por enviar.",
+      "total": "No determinado.",
+      "req": "Diseño, área, pendiente, material, dimensiones, estructura y drenaje por verificar.",
+      "fuente": "Sin aprobación o valor asignado."
+    },
+    {
+      "desc": "Postes, fijaciones, puertas, mano de obra, flete y cubierta según diseño.",
+      "valunit": "Por cotizar.",
+      "cant": "No informada.",
+      "total": "No determinado.",
+      "req": "Revisar necesidad y compatibilidad; no agregar como dotación ya solicitada o aprobada.",
+      "fuente": "Por evaluar."
+    },
+    {
+      "desc": "Cerca viva deseada, protegida del consumo de ovejas.",
+      "valunit": "Por definir.",
+      "cant": "Sin número de plantas.",
+      "total": "No determinado.",
+      "req": "Definir ubicación, aislamiento, especie y manejo con apoyo pertinente.",
+      "fuente": "Sin compra concreta aprobada."
+    },
+    {
+      "desc": "No hay presupuesto integral ni tercera compra definida.",
+      "valunit": "Referencias de entrevista.",
+      "cant": "Por ratificar.",
+      "total": "No calculado.",
+      "req": "Los rangos de malla no incluyen flete, instalación ni tejas; cinco a diez rollos no fijan cantidad final.",
+      "fuente": "Calendario diciembre/enero mencionado como intención, sin entrega garantizada."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Principal gasto percibido; esquila y cascos toman varios días. Menciona dos/tres obreros y podría ser tres jornales.",
+      "val": "$90.000–$100.000 por jornal; alcance mensual por ratificar.",
+      "obs": "Si fueran 2–3 jornales totales: $180.000–$300.000; cálculo condicional, no costo mensual confirmado."
+    },
+    {
+      "desc": "Productora y esposo; dedicación sin horas ni remuneración.",
+      "val": "Por valorar.",
+      "obs": "No asumir trabajo de costo cero ni asignar labores a hijas por inferencia."
+    },
+    {
+      "desc": "Pastura natural; sal dos veces/semana, bulto dura unos dos meses.",
+      "val": "Precio, peso y consumo por confirmar.",
+      "obs": "No hay costo por animal/ciclo ni área de pastoreo."
+    },
+    {
+      "desc": "Desparasitación semestral referida; productos sin precio o dosis.",
+      "val": "Por confirmar.",
+      "obs": "Falta registro de compras y otros materiales reales."
+    },
+    {
+      "desc": "Equipo existente, energía, lavado, guarda y eventual transporte.",
+      "val": "Por calcular.",
+      "obs": "No hay costo por vellón ni salida comercial confirmada."
+    },
+    {
+      "desc": "Fuente, calidad, consumo y servicios sin valores.",
+      "val": "Por confirmar.",
+      "obs": "No asignar costo cero por origen no informado."
+    },
+    {
+      "desc": "Malla y aprisco/cubierta; compra, montaje, flete y mantenimiento.",
+      "val": "Por cotizar.",
+      "obs": "Separar inversión de gasto recurrente; no duplicar la compra mensual."
+    },
+    {
+      "desc": "Venta en finca; retiro por comprador. Compostaje y reciclaje relatados.",
+      "val": "Por medir.",
+      "obs": "Fletes propios, manejo, tiempo y receptor sin costo confirmado."
+    },
+    {
+      "desc": "Información insuficiente de ventas por periodo y costos completos.",
+      "val": "No determinados.",
+      "obs": "El rango condicional de jornales no permite calcular margen ni utilidad mensual."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "Sin kg informados.",
+      "manejo": "Lo dispersa a veces con rastrillo.",
+      "destino": "Pasturas según relato.",
+      "resp": "Productora / apoyo técnico."
+    },
+    {
+      "cant": "Sin peso o volumen.",
+      "manejo": "Composta lo reunido al resguardar madres/crías cerca a casa.",
+      "destino": "Abono propio referido.",
+      "resp": "Productora / esposo / apoyo."
+    },
+    {
+      "cant": "Un bulto de sal dura unos dos meses; envase sin peso.",
+      "manejo": "Dice reciclar las bolsas.",
+      "destino": "Reciclaje relatado; destino final por verificar.",
+      "resp": "Productora / receptor por confirmar."
+    },
+    {
+      "cant": "Sin inventario en kg.",
+      "manejo": "Esquila, lava y guarda; no carda ni hila.",
+      "destino": "Almacenamiento actual; salida potencial sin venta.",
+      "resp": "Productora / posible comprador."
+    },
+    {
+      "cant": "Sin volumen o productos.",
+      "manejo": "Lava lana; destino del agua no descrito.",
+      "destino": "Por verificar.",
+      "resp": "Productora / apoyo."
+    },
+    {
+      "cant": "No caracterizados.",
+      "manejo": "Desparasita; ruta de envases no informada.",
+      "destino": "Por confirmar.",
+      "resp": "Productora / proveedor / apoyo."
+    },
+    {
+      "cant": "Sin recortes o residuos cuantificados.",
+      "manejo": "Malla/tejas futuras; esquiladora existente.",
+      "destino": "Por definir.",
+      "resp": "Productora / instalador / proveedor."
+    },
+    {
+      "cant": "Sin balance integral.",
+      "manejo": "Afirma cerrar ciclos; menciona también gallinas sin caracterizarlas.",
+      "destino": "Rutas y resultados por validar.",
+      "resp": "Productora / equipo de apoyo."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar fecha, intensidad, área y efecto, sin inventar pérdida o pronóstico.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar estado de crías, pasturas y disponibilidad de agua.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Validar sitio, cubierta, drenaje y manejo apropiado.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Definir aislamiento y manejo del saúco con apoyo técnico.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Inventariar fuente e infraestructura; no asignar capacidad supuesta.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Medir y precisar diseños antes de fijar cantidad o beneficio esperado.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Productivo / cercas",
+      "riesgo": "Separación insuficiente.",
+      "causa": "Dos potreros sin cierre adecuado; perros afectaron a vecino, no al predio.",
+      "consecuencia": "Dificultad de control; amenaza externa potencial.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Medir cierres y considerar vigilancia pertinente.",
+      "resp": ""
+    },
+    {
+      "tipo": "Genético",
+      "riesgo": "Montas no controladas / consanguinidad.",
+      "causa": "Necesidad de apartar machos y seleccionar hembras.",
+      "consecuencia": "Deterioro del plan de selección potencial.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Conciliar inventario, parentescos y lotes.",
+      "resp": ""
+    },
+    {
+      "tipo": "Climático / crías",
+      "riesgo": "Frío y humedad en lluvia fuerte.",
+      "causa": "Resguardo y cubierta pendientes.",
+      "consecuencia": "Afectación potencial al bienestar.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Definir aprisco, drenaje y observación.",
+      "resp": ""
+    },
+    {
+      "tipo": "Agua / pasturas",
+      "riesgo": "Secado rápido del entorno.",
+      "causa": "Días sin lluvia; sin balance hídrico.",
+      "consecuencia": "Limitación potencial de oferta de pasto/agua.",
+      "nivel": "Por evaluar.",
+      "prev": "Medir disponibilidad y rotación.",
+      "resp": ""
+    },
+    {
+      "tipo": "SST",
+      "riesgo": "Pendiente y esfuerzo de esquila.",
+      "causa": "Ovejas corren; trabajo de varios días.",
+      "consecuencia": "Caída o lesión potencial, no accidente confirmado.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Evaluar ergonomía, equipo y manejo.",
+      "resp": ""
+    },
+    {
+      "tipo": "Comercial / financiero",
+      "riesgo": "Ventas discontinuas y costos incompletos.",
+      "causa": "Meses sin venta; hembras retenidas y jornales ambiguos.",
+      "consecuencia": "Caja variable o utilidad mal calculada.",
+      "nivel": "Por evaluar.",
+      "prev": "Registrar pedidos, costos y ventas reales.",
+      "resp": ""
+    },
+    {
+      "tipo": "Lana",
+      "riesgo": "Acumulación sin salida firme.",
+      "causa": "Mercado local escaso y lote mínimo impreciso.",
+      "consecuencia": "Costo de guarda o traslado sin venta potencial.",
+      "nivel": "Por evaluar.",
+      "prev": "Pesar y validar comprador/precio/calidad.",
+      "resp": ""
+    },
+    {
+      "tipo": "Dotación",
+      "riesgo": "Cantidad o presupuesto mal definidos.",
+      "causa": "Malla sin metrado y tejas sin cantidad.",
+      "consecuencia": "Compra insuficiente o sobrecosto potencial.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Medir, cotizar y separar inversión/costos.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ambiental",
+      "riesgo": "Rutas sin balance verificado.",
+      "causa": "Compost, bolsas y lavado sin mediciones.",
+      "consecuencia": "Impacto no identificado potencial.",
+      "nivel": "Por evaluar.",
+      "prev": "Registrar procesos, descarga y receptor.",
+      "resp": ""
+    },
+    {
+      "tipo": "Digital / datos",
+      "riesgo": "Registros parciales o sin respaldo.",
+      "causa": "Excel productivo existente, contabilidad incompleta.",
+      "consecuencia": "Errores o pérdida de información potenciales.",
+      "nivel": "Por evaluar.",
+      "prev": "Ampliar y respaldar datos con adultos responsables.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Conciliar 18 ovinos, reproductores, venta reciente y parentescos.",
+      "componente": "Productivo / genético.",
+      "responsable": "Productora / esposo / apoyo.",
+      "tiempo": "Inicial y movimientos.",
+      "resultado": "Inventario por categorías."
+    },
+    {
+      "actividad": "Medir perímetro y definir malla de 50 m, altura, abertura y montaje.",
+      "componente": "Dotación prioritaria.",
+      "responsable": "Productora / proveedor / apoyo.",
+      "tiempo": "Antes de cotizar.",
+      "resultado": "Cantidad y costo sustentados."
+    },
+    {
+      "actividad": "Precisar diseño y cantidad de tejas del aprisco.",
+      "componente": "Infraestructura.",
+      "responsable": "Productora / apoyo competente.",
+      "tiempo": "Antes de compra.",
+      "resultado": "Cubierta y resguardo definidos."
+    },
+    {
+      "actividad": "Revisar pendiente, esquila, protección, participación familiar y cargue.",
+      "componente": "SST / bienestar.",
+      "responsable": "Adultos responsables / apoyo.",
+      "tiempo": "Inicial y por tarea.",
+      "resultado": "Controles pertinentes."
+    },
+    {
+      "actividad": "Registrar rotación, compost, lavado, agua, bolsas y saúco.",
+      "componente": "Ambiental / adaptación.",
+      "responsable": "Productora / esposo / apoyo.",
+      "tiempo": "Por labor y ciclo.",
+      "resultado": "Línea base y manejo documentados."
+    },
+    {
+      "actividad": "Registrar pesos, ventas, cobros, jornales y validar contacto de lana.",
+      "componente": "Comercial / financiero.",
+      "responsable": "Productora / esposo.",
+      "tiempo": "Por operación.",
+      "resultado": "Caja y costos por periodo."
+    },
+    {
+      "actividad": "Completar datos de identidad/predio y enviar fichas por WhatsApp; validar alcance.",
+      "componente": "Seguimiento PMAPC.",
+      "responsable": "Productora / Roberto Barrera / equipo.",
+      "tiempo": "Inicial y por acordar.",
+      "resultado": "Datos y solicitud validados."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Inventario, parentesco, peso y edad de salida.",
+      "meta": "Conciliar 18 animales y machos; registrar ciclo de 9–10 meses y peso real, sin inventar meta mensual.",
+      "frecuencia": "Por nacimiento, manejo y salida.",
+      "fuente": "",
+      "responsable": "Productora / esposo / apoyo."
+    },
+    {
+      "indicador": "Metros de malla, rollos y tejas definidos.",
+      "meta": "Medir perímetro; ratificar cinco/diez rollos y cubierta; cerrar ficha y cotización antes de compra.",
+      "frecuencia": "Antes de compra y montaje.",
+      "fuente": "",
+      "responsable": "Productora / proveedor / equipo."
+    },
+    {
+      "indicador": "Animales, arrobas, tarifa y pago.",
+      "meta": "Registrar ventas reales a referencia $120.000/arroba; diferenciar meses sin venta y encargos.",
+      "frecuencia": "Por operación.",
+      "fuente": "",
+      "responsable": "Productora / esposo."
+    },
+    {
+      "indicador": "Jornales, costos por ciclo y flujo de caja.",
+      "meta": "Precisar personas/días a $90.000–$100.000 y completar costos; no calcular utilidad con jornales solos.",
+      "frecuencia": "Por labor y periodo.",
+      "fuente": "",
+      "responsable": "Productora / esposo."
+    },
+    {
+      "indicador": "Kg, calidad, guarda y acuerdo comercial.",
+      "meta": "Pesar lote y validar comprador, mínimo y precio antes de proyectar ingreso o transporte.",
+      "frecuencia": "Por esquila y negociación.",
+      "fuente": "",
+      "responsable": "Productora / posible comprador."
+    },
+    {
+      "indicador": "Rotación, compost, agua y receptor de bolsas.",
+      "meta": "Construir línea base; verificar procesos y destinos sin convertir cero desperdicio en resultado técnico.",
+      "frecuencia": "Por ciclo / gestión.",
+      "fuente": "",
+      "responsable": "Productora / apoyo."
+    },
+    {
+      "indicador": "Tareas, protección, resguardo y manejo.",
+      "meta": "Evaluar pendiente, ergonomía, esquiladora, aprisco y cargue; acordar funciones adultas.",
+      "frecuencia": "Inicial y cambios.",
+      "fuente": "",
+      "responsable": "Adultos responsables / apoyo."
+    },
+    {
+      "indicador": "Fichas enviadas y plan validado.",
+      "meta": "Mantener malla como primera prioridad; validar tejas, presupuesto y alcance sin fecha de entrega supuesta.",
+      "frecuencia": "Por gestión.",
+      "fuente": "",
+      "responsable": "Productora / PMAPC."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Entrevista 34 de Impulsos 2026. Nombre: Alexandra Avila, confirmado por la usuaria. Entrevista Roberto Barrera, emprendimiento, Alcaldía de Sumapaz. Autoriza grabación con respuesta «no hay problema». Se conserva la información recibida y se indica por confirmar cuando faltan datos o hay pasajes imprecisos.\n\nNecesidades declaradas: Primera prioridad: malla ovejera en rollos de 50 m, desde cinco rollos; menciona cinco a diez, sin medición final. Segunda: tejas para cubierta del aprisco en construcción, cantidad por enviar. No define una tercera compra. Cotización y especificaciones pendientes; no hay entrega individual aprobada.\n\nLa participación familiar mencionada no permite asignar labores de riesgo a las hijas menores. Registro, permiso o certificación no tienen respuesta concluyente ni soporte en la entrevista.\n\nLa venta en pie mantiene el sacrificio fuera de la actividad relatada. La referencia imprecisa «10 millones» al hablar de lana no se convierte en kilogramos, vellones ni dinero confirmado.\n\nLa aceptación relatada no fija ocho/diez animales vendidos cada mes ni garantiza ingresos por lana. Proponer registro de oferta, pedidos, ventas efectivas y motivos de compra.\n\nAprisco en construcción, malla y cubierta no se presentan como dotación terminada. Raza transcrita «criolla para Muna» y contacto/lote mínimo de lana quedan por confirmar.\n\nCinco rollos equivalen a 250 m y diez a 500 m nominales; no prueban que cubran el perímetro. Deben medirse cierres, accesos, separaciones, apoyos y desperdicios antes de fijar dotación.\n\nP/C = por confirmar. X identifica peligro o exigencia física expresamente relatados, sin acreditar accidente ni enfermedad. Se confirma peto y guantes; frecuencias y valoración técnica quedan pendientes.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nLa referencia de jornal $90.000–$100.000 no cubre todos los costos del ciclo. No se calcula utilidad sin alimentación, manejo, trabajo familiar, sanidad, infraestructura, ventas y periodos validados.\n\nNo se multiplica ocho/diez animales por doce meses ni se toma el inventario de 18 como venta mensual. Encargos de fin de año/enero son referencias relativas; no hay calendario o caja anual confirmados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nLa unidad no realiza transporte de sus ovinos según lo vendido hasta ahora; ello no demuestra costo logístico total igual a cero. El bienestar del manejo referido requiere revisión, sin presentarlo como protocolo validado.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nExcel productivo sí está referido; QR, plataforma pública y contabilidad completa no están acreditados. Deben acordarse responsables adultos, acceso y respaldo antes de implementarlos.\n\nCinco rollos = 250 m nominales; diez = 500 m. El alto costo motiva priorizar incluso todo el apoyo en malla. La segunda necesidad y los complementos no desplazan esa prioridad sin validar con la productora.\n\nAño y movimientos por confirmar. Hay meses sin ventas y la referencia de ocho/diez animales no tiene periodo firme. La intención de entregas del impulso entre diciembre/enero no constituye ingreso o gasto ejecutado de la unidad.\n\nLa expresión «cero desperdicio» es percepción de la productora; no equivale a cero emisiones, cero consumo o resultado de una medición. No respondió con número a la escala del uno al cinco.\n\nEl compostaje sí se relata para lo recogido en resguardo; no para todo el estiércol del predio. La mención de gallinas no permite añadir una línea avícola completa, inventario, ventas o insumos.\n\nGanadería regenerativa es el enfoque declarado, sin certificación acreditada. No se asigna 5/5 ni se certifica ausencia de contaminación a partir de las afirmaciones de la entrevista.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nLa altura del predio se menciona cualitativamente; no se inventa altitud, área o índice de vulnerabilidad. La cerca viva deseada no se presenta como ya establecida.\n\nAnálisis preliminar: prioridades de revisión propuestas; probabilidad, severidad y controles pendientes de evaluación. Se distinguen hechos relatados y consecuencias potenciales, sin inventar accidentes o pérdidas.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con la productora; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Alexandra Avila es el nombre confirmado por la usuaria. Entrevista n.º 34; fecha exacta, cédula, edad, contacto, nivel, monto y alcance del impulso por confirmar.\n• Ovejas de la Montaña, finca Piedra Blanca, vereda San Juan, Sumapaz. Área, coordenadas, dirección y tenencia pendientes. Dos potreros sin metrado.\n• Roberto Barrera, emprendimiento, Alcaldía de Sumapaz. Autoriza grabación con «no hay problema». Registro, permiso o certificación sin respuesta concluyente ni soporte.\n• Casi siete años de iniciativa familiar. Esposo y dos hijas de 17 y 11 años mencionados; tareas de las hijas no detalladas. Definir responsabilidades adultas y jornales reales.\n• 18 ovinos actuales referidos; conciliar dos machos reproductores mencionados y venta de uno el día anterior. Raza criolla adaptada a altura, denominación exacta por confirmar.\n• Venta en pie sin sacrificio propio. Ciclo referido 9–10 meses y salida desde cuatro arrobas; equivalencia usada de arroba a kg por ratificar.\n• Precio $120.000/arroba. Venta reciente de macho de casi seis arrobas: importe cobrado sin dato. Forma de pago, clientes y soportes por completar.\n• Ventas intermitentes y meses sin salida. La mención de ocho/diez animales a veces no fija frecuencia mensual. Encargos de fin de año/enero sin fecha o cantidad firme.\n• Compradores locales de La Granada, San Juan, Santo Domingo y Capitolio; voz a voz y encargos. Aparta dos días antes, entrega amarrado y comprador recoge en carro/camión; verificar manejo y cargue.\n• Pastura natural, rotación, abonos orgánicos propios y sal dos veces por semana; bulto dura unos dos meses, peso/precio/dosis pendientes. Desparasitación aproximadamente semestral; producto y ficha por revisar.\n• Esquila aproximadamente semestral según clima/estado; esquiladora existente, peto y guantes confirmados. Gafas, energía, mantenimiento y evaluación ergonómica sin detalle. No accidente propio relatado.\n• Lana lavada y guardada, sin cardado/hilado. Falta peso, presentación, secado, costo, precio y comprador. Lugar «nopsa» y pasaje «10 millones» deben aclararse, sin inventar unidad o lote.\n• Mano de obra como mayor costo percibido: dos/tres obreros y posible tres jornales, a $90.000–$100.000. Confirmar personas, días y periodo; $180.000–$300.000 solo si fueran dos/tres jornales totales.\n• Malla primera prioridad: rollos de 50 m, desde cinco y menciona hasta diez. Alturas 0,80 / 1 / 1,20 m y abertura 8×8 o 10×10 por definir; unidad de abertura, material, calibre y montaje pendientes.\n• Referencia $380.000–$400.000/rollo, sin cotización formal. Cinco: 250 m nominales y $1.900.000–$2.000.000; diez: 500 m y $3.800.000–$4.000.000. No incluye extras ni prueba cobertura del perímetro.\n• Tejas como segunda necesidad del aprisco en construcción; cantidad, material, diseño y costo por enviar. No define tercera compra; incluso prioriza que todo el apoyo sea malla.\n• Estiércol dispersado con rastrillo en potrero y compostaje de lo recogido durante resguardo. Bolsas de sal recicladas según relato, receptor sin verificar. Lavado de lana y envases sanitarios sin ruta descrita.\n• Afirma cero desperdicio/cierre de ciclos y ovejas alejadas de fuentes; no hay calificación numérica, balance, medición de huellas o certificación regenerativa. Gallinas solo mencionadas, sin caracterización.\n• Lluvia fuerte con granizo reciente, crías sensibles al frío y secado rápido tras ocho días sin lluvia. Fuente, caudal, reserva y pérdidas sin dato. Saúco deseado requiere aislamiento, pues ovejas consumen plantas.\n• No relata pérdidas propias por perros; es antecedente de otro predio. Envío de fichas por WhatsApp pendiente; intención de entregas diciembre/enero sin fecha ni dotación individual garantizadas."
+}
