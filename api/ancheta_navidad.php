@@ -66,7 +66,7 @@ if ($method === 'POST') {
     $q->execute([$producto, $productor, $ipHash]);
     if ((int)$q->fetchColumn() >= 3) {
         http_response_code(429);
-        echo json_encode(['success' => false, 'message' => 'Ya recibimos tu calificación. ¡Gracias!']);
+        echo json_encode(['success' => false, 'message' => 'Has enviado varias calificaciones seguidas desde esta red. Intenta de nuevo en unos minutos.']);
         exit;
     }
 
