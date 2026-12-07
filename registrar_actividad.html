@@ -1695,7 +1695,9 @@
         let rvMixedStream = null;
         let rvChosenMime = '';
         let rvMediaRecorder = null;
+        let rvFullRecorder = null;
         let rvAudioChunks = [];
+        let rvFullAudioChunks = [];
         let rvAudioSegments = [];
         let rvTranscribedParts = [];
         let rvSegmentIndex = 0;
@@ -1808,6 +1810,7 @@
             }
 
             rvAudioChunks = [];
+            rvFullAudioChunks = [];
             rvAudioSegments = [];
             rvTranscribedParts = [];
             rvSegmentIndex = 0;
@@ -1817,6 +1820,17 @@
             if (rvMixedStream) {
                 const mimeCandidates = ['audio/webm;codecs=opus', 'audio/webm', 'audio/ogg;codecs=opus'];
                 rvChosenMime = mimeCandidates.find(m => MediaRecorder.isTypeSupported(m)) || '';
+                const fullOpts = { audioBitsPerSecond: 32000 };
+                if (rvChosenMime) fullOpts.mimeType = rvChosenMime;
+                rvFullRecorder = new MediaRecorder(rvMixedStream, fullOpts);
+                rvFullRecorder.ondataavailable = (ev) => {
+                    if (ev.data && ev.data.size > 0) rvFullAudioChunks.push(ev.data);
+                };
+                rvFullRecorder.onstop = () => {
+                    actualizarBotonDescargaCompleta();
+                };
+                rvFullRecorder.start(5000);
+
                 iniciarNuevoSegmentoGrabacion();
 
                 clearInterval(rvAudioSegmentInterval);
@@ -1910,6 +1924,22 @@
             grid.appendChild(card);
         }
 
+        function actualizarBotonDescargaCompleta() {
+            if (rvFullAudioChunks.length === 0) return;
+            const fullBlob = new Blob(rvFullAudioChunks, { type: rvChosenMime || 'audio/webm' });
+            if (fullBlob.size < 1000) return;
+            if (rvLastAudioBlobUrl) URL.revokeObjectURL(rvLastAudioBlobUrl);
+            rvLastAudioBlobUrl = URL.createObjectURL(fullBlob);
+            const dlBtn = document.getElementById('btn-rv-descargar-audio');
+            if (dlBtn) {
+                const fecha = new Date().toISOString().slice(0, 10);
+                dlBtn.href = rvLastAudioBlobUrl;
+                dlBtn.download = `reunion_completa_${fecha}.webm`;
+                dlBtn.textContent = 'Descargar Audio Completo';
+                dlBtn.style.display = 'inline-flex';
+            }
+        }
+
         function iniciarNuevoSegmentoGrabacion() {
             if (!rvMixedStream) return;
             const recOpts = { audioBitsPerSecond: 32000 };
@@ -1927,14 +1957,7 @@
                 const segBlob = new Blob(segChunks, { type: rvChosenMime || 'audio/webm' });
                 if (segBlob.size >= 1000) {
                     rvAudioSegments.push({ num: segNum, blob: segBlob });
-                    if (rvLastAudioBlobUrl) URL.revokeObjectURL(rvLastAudioBlobUrl);
-                    rvLastAudioBlobUrl = URL.createObjectURL(segBlob);
-                    const dlBtn = document.getElementById('btn-rv-descargar-audio');
-                    if (dlBtn) {
-                        dlBtn.href = rvLastAudioBlobUrl;
-                        dlBtn.download = `reunion_parte_${segNum}.webm`;
-                        dlBtn.style.display = 'inline-flex';
-                    }
+                    actualizarBotonDescargaCompleta();
                     encolarSegmentoParaTranscripcion(segBlob, segNum);
                 }
             };
@@ -2040,6 +2063,17 @@
                         resolve();
                     };
                     lastRecorder.stop();
+                });
+            }
+            if (rvFullRecorder && rvFullRecorder.state !== 'inactive') {
+                const fullRec = rvFullRecorder;
+                await new Promise(resolve => {
+                    const prevOnStop = fullRec.onstop;
+                    fullRec.onstop = () => {
+                        if (typeof prevOnStop === 'function') prevOnStop();
+                        resolve();
+                    };
+                    fullRec.stop();
                 });
             }
             detenerStreamsReunion();

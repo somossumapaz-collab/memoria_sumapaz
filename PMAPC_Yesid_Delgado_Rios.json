@@ -1,0 +1,1490 @@
+{
+  "titulo": "Plan de Manejo Ambiental, Productivo y Comercial (PMAPC) - ESTRUCTURA 100% COMPLETA Y EXHAUSTIVA",
+  "productor_id": "",
+  "nombre_organizacion": "Sin nombre comercial informado. Transformación familiar de leche en queso campesino y venta en la finca. Tiene vacas y cerdos según relato, sin inventarios claros.",
+  "productora": "Yesid Delgado Rios",
+  "vereda": "Sumapaz - Vereda y predio por confirmar",
+  "fecha_cargue": "",
+  "preguntas_respuestas": [
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Nombre de la organización o unidad productiva",
+      "campo": "f01_nombre_organizacion",
+      "respuesta": "Sin nombre comercial informado. Transformación familiar de leche en queso campesino y venta en la finca. Tiene vacas y cerdos según relato, sin inventarios claros."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Tipo de Actividad (agricola / pecuaria / artesanal / agroindustrial / servicios / otra)",
+      "campo": "f01_tipo_actividad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Ubicación específica (Vereda, sector, predio)",
+      "campo": "f01_ubicacion",
+      "respuesta": "Sumapaz por contexto del programa. Vereda, nombre de predio, dirección, tenencia, área y coordenadas por confirmar. Pregunta de predio queda sin respuesta inteligible; no se adopta «La Pista» como nombre."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Coordenadas geográficas",
+      "campo": "f01_coordenadas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Producto o servicio principal",
+      "campo": "f01_producto_principal",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Estado Actual de la Unidad Productiva",
+      "campo": "f01_estado_actual",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F01",
+      "pregunta": "Descripción general de la unidad productiva",
+      "campo": "f01_descripcion_general",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Misión (¿Para qué existe el negocio hoy?)",
+      "campo": "f02_mision",
+      "respuesta": "Transformar la leche disponible en queso campesino mediante trabajo familiar y venderlo en la finca, revisando equipos, agua, manejo, conservación y costos para sostener la actividad. Síntesis por validar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Visión (¿Cómo se ve el negocio en 3 a 5 años?)",
+      "campo": "f02_vision",
+      "respuesta": "Continuar el oficio aprendido del padre y mejorar elementos de elaboración y alimento de vacas ante el verano. No declara meta de producción, ventas, número de vacas o expansión."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F02",
+      "pregunta": "Valores Institucionales",
+      "campo": "f02_valores",
+      "respuesta": "Continuidad del saber familiar, colaboración, constancia y cuidado del producto a partir del relato. Formulación por validar; no certificaciones, protocolos o compromisos ya adoptados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Por qué las personas compran su producto? (Problema o necesidad)",
+      "campo": "f03_problema",
+      "respuesta": "Compra de queso campesino por compradores que acuden a finca. Perfil, destino posterior, requisitos de peso, presentación, calidad y frecuencia por caracterizar."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué beneficio recibe quien compra su producto? (Solución)",
+      "campo": "f03_solucion",
+      "respuesta": "Transforma la leche en queso, unas 4 lb/día referidas, y lo vende en la finca. No describe receta, pasteurización, prensado, salado, empaque o cadena de frío."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué lo hace diferente frente a otros productos? (Diferencial)",
+      "campo": "f03_diferencial",
+      "respuesta": "Oficio aprendido de su padre desde los 18 años y continuidad familiar del emprendimiento. No atributo sensorial, sanitario, nutricional o certificación comparativa aportados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor ambiental aporta?",
+      "campo": "f03_valor_ambiental",
+      "respuesta": "Suero destinado a cerdos según relato y agua por zanjas compartidas. No tratamiento, inocuidad, ahorro, reducción de descarga o gestión integral de residuos comprobados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Qué valor social o comunitario aporta?",
+      "campo": "f03_valor_social",
+      "respuesta": "Trabajo con esposa y apoyo ocasional de hijos/hijas según fragmento; roles y contribución económica por verificar. No empleos formales o ingresos familiares cuantificados."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F03",
+      "pregunta": "¿Cómo se puede demostrar ese diferencial?",
+      "campo": "f03_demostracion",
+      "respuesta": "Documentar leche por lote, queso obtenido, compradores, peso, precio y conservación. Caracterizar agua, suero, ganado y equipos antes de afirmar beneficios o ampliar oferta."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Fortalezas (Factores internos positivos)",
+      "campo": "f04_fortalezas",
+      "respuesta": "• Aprendizaje con el padre desde los 18 años y continuidad del oficio.\n• Producción referida de unas 4 lb/día y compradores que acuden a finca.\n• Trabajo familiar y servicio de energía confirmado.\n• Uso de suero en cerdos según relato, pendiente de caracterización."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Oportunidades (Factores externos positivos)",
+      "campo": "f04_oportunidades",
+      "respuesta": "• Definir gaveras de 5–6 lb y mesa con ficha compatible con el proceso.\n• Revisar agua, conservación y significado de recogida a los 8 días.\n• Evaluar concentrado para vacas según inventario y condiciones de verano.\n• Registrar leche, queso, costos, precio y cobros para planificar con datos reales."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Debilidades (Factores internos a mejorar)",
+      "campo": "f04_debilidades",
+      "respuesta": "• Número de vacas, litros, rendimiento, precio y volumen por recogida sin dato claro.\n• Equipos solicitados sin cantidad de gaveras, medidas o fichas completas.\n• Agua por zanjas y condiciones de proceso/guarda sin evaluación aportada.\n• Funciones familiares y registros no descritos."
+    },
+    {
+      "modulo": "Módulo 1",
+      "formato": "F04",
+      "pregunta": "Amenazas (Factores externos de riesgo)",
+      "campo": "f04_amenazas",
+      "respuesta": "• Verano fuerte referido y necesidad actual de suplementación de vacas.\n• Continuidad y calidad de agua compartida por caracterizar.\n• Demanda, precios y condiciones del comprador no documentados.\n• Compatibilidad técnica y alcance de apoyo aún sin definir. No se afirman enfermedad, contaminación o incumplimiento. Se registran datos faltantes y condiciones por verificar, sin convertirlas en diagnósticos."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué buscan los compradores cuando adquieren su producto?",
+      "campo": "f06_necesidad",
+      "respuesta": "Queso campesino disponible en finca. No se aportan requisitos directos de presentación, peso por pieza, empaque, condición sanitaria, temperatura o precio."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Cómo sabe que los compradores buscan eso?",
+      "campo": "f06_como_sabe",
+      "respuesta": "Dice que compradores adquieren queso en la finca. No encuesta, registro de venta, recompra, cantidades o satisfacción documentados."
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Quiénes compran o podrían comprar este producto?",
+      "campo": "f06_a_quien_afecta",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué evidencia tiene?",
+      "campo": "f06_evidencia",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué ventajas tiene su producto por ser producido en Sumapaz?",
+      "campo": "f06_oportunidad_organicos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Ha cambiado lo que buscan sus compradores en los últimos años?",
+      "campo": "f06_cambio",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 2",
+      "formato": "F06",
+      "pregunta": "¿Qué dificultades encuentra para vender su producto?",
+      "campo": "f06_dificultad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Producción estimada mensual",
+      "campo": "f12_produccion_estimada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad máxima de producción",
+      "campo": "f12_produccion_maxima",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Área destinada a la producción",
+      "campo": "f12_area",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes técnico-productivos",
+      "campo": "f12_limitantes_prod",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Limitantes ambientales",
+      "campo": "f12_limitantes_amb",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad instalada",
+      "campo": "f12_capacidad_instalada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "Capacidad utilizada",
+      "campo": "f12_capacidad_utilizada",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Produce siempre la misma cantidad todo el año?",
+      "campo": "f12_misma_cantidad",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Su producción alcanza para cubrir la demanda?",
+      "campo": "f12_alcanza_demanda",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 3",
+      "formato": "F12",
+      "pregunta": "¿Qué necesita para aumentar la producción de manera sostenible?",
+      "campo": "f12_necesidad_sostenible",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Ingresos por ventas mensuales",
+      "campo": "f18_ingresos_ventas",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Otros ingresos",
+      "campo": "f18_otros_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Ingresos",
+      "campo": "f18_total_ingresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Variables mensuales",
+      "campo": "f18_costos_variables",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Costos Fijos mensuales",
+      "campo": "f18_costos_fijos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Total Egresos",
+      "campo": "f18_total_egresos",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Neto mensual",
+      "campo": "f18_flujo_neto",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Módulo 6",
+      "formato": "F18",
+      "pregunta": "Flujo Acumulado",
+      "campo": "f18_flujo_acumulado",
+      "respuesta": ""
+    },
+    {
+      "modulo": "Comentarios",
+      "formato": "Observaciones",
+      "pregunta": "Comentarios, Observaciones e Información Pendiente de Verificar",
+      "campo": "pdf_comentarios",
+      "respuesta": "Criterio de diligenciamiento: Entrevista 55 de Impulsos 2026. Se conserva Yesid Delgado Rios como indica la usuaria. Produce unas 4 lb de queso al día; leche transformada y número de vacas sin respuesta clara. No se asigna nombre de predio a una frase de conexión poco inteligible ni se inventan precios, rendimientos o procesos.\n\nPrioridades declaradas: Gaveras para queso de 5 y 6 lb, sin número de unidades; una mesa descrita por el productor en aluminio, ficha por validar; concentrado para vacas lecheras por verano, sin cantidad. Recogida referida a los 8 días requiere aclaración; no maduración, conservación o entrega de apoyo garantizadas.\n\nEdad de 50 años e inicio a los 18 son datos relatados; no se inventa fecha exacta de inicio. Transformar toda la leche no equivale a un rendimiento lácteo calculado o producción constante de todos los meses.\n\nGaveras de 5 y 6 lb son capacidad solicitada de molde, no peso confirmado de cada queso vendido ni volumen producido diariamente en cada gavera.\n\nNo se atribuyen feria, contrato, encuesta, intermediario, fidelización o ventas nuevas garantizadas por recibir gaveras, mesa o alimento.\n\nSecuencia organizada desde el relato; no se completa con un protocolo de elaboración supuesto, ni se prescribe tratamiento, dieta, temperatura o plazo de conservación.\n\nLas cifras de 4 lb/día, capacidades de gaveras de 5–6 lb y recogida a los 8 días se mantienen separadas hasta caracterizar lotes, uso y venta real.\n\nPeligros potenciales por verificar en sitio; no evaluación que permita marcar presencia o nivel como comprobados. P/C significa por confirmar.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su familia; no corresponden a compromisos ya ejecutados.\n\nNo se calcula precio por libra, utilidad, ingreso diario o mensual sin tarifa, venta real y costo completo. Capacidad de gavera no es cantidad de queso efectivamente vendida.\n\nNo se multiplican 4 lb por 30 días para registrar ventas mensuales realizadas ni por 8 días para asignar lote. Confirmar calendario, destinos, pérdidas y precio antes de proyectar.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su familia; no corresponden a compromisos ya ejecutados.\n\nNo se presume vehículo, refrigeración, empaque, entrega a domicilio o contratación de transporte. La entrevista no fija mes o fecha para entregar el apoyo; se ofrece próxima llamada informativa.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su familia; no corresponden a compromisos ya ejecutados.\n\nNo se afirma que tenga QR, plataforma o registros digitales, ni ausencia total de registros sin consultar. Usar un medio de trazabilidad viable para la familia.\n\nLa entrevistadora ofrece ejemplos de prensa, mesa de acero y moldes; Yesid concreta gaveras y mesa en aluminio y añade alimento para vacas. No se convierten ejemplos en solicitudes adicionales.\n\nPeriodo por confirmar. No convertir producción referida en venta cobrada ni registrar apoyo, precio o fecha no informados. No extrapolar 4 lb/día como ingreso de todos los meses.\n\nUsar suero para cerdos no prueba reducción de descarga o inocuidad. Agua compartida y corriente eléctrica no permiten calcular huellas sin mediciones y alcance definidos.\n\nSe registra el destino del suero; no se prescribe dieta de cerdos, dosis, conservación o aprovechamiento inocuo. No se atribuyen compostera, biodigestor o descarga a zanja no mencionados.\n\nNo se presume agua potable, acueducto, área protegida o cumplimiento ambiental/sanitario. Falta de datos en el fragmento no equivale a ausencia de controles en la unidad.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su familia; no corresponden a compromisos ya ejecutados.\n\nNo se infiere reducción numérica de leche, pérdida de animales, sequía de fuente o escasez de pasto desde una frase poco clara; se conserva el verano fuerte y la suplementación relatados.\n\nAnálisis preliminar para validar con el productor y su familia: condiciones relatadas y riesgos potenciales, sin valoración cuantitativa.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su familia; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su familia; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Yesid Delgado Rios, entrevista n.º 55 de Impulsos 2026. Variantes Jessie/Jessy/Yesid en transcripción; nombre principal según usuaria. Declara 50 años; cédula, teléfono y fecha pendientes. Jina Cruz entrevista; autorización de grabación no consta en fragmento.\n• Sumapaz por contexto del programa. Vereda, nombre de predio, tenencia, dirección, área y coordenadas no informados con claridad. La pregunta del predio se interrumpe con una frase de conexión: no se adopta «La Pista» u otro nombre por inferencia.\n• Dice que su padre le enseñó desde los 18 años y continuó emprendimiento. Trabaja con esposa y apoyo ocasional de hijas/hijos cuando están; nombres, composición, funciones, jornadas y pagos por verificar. No empleos formales o fecha exacta de inicio supuestos.\n• Queso campesino, unas 4 lb por día. Transforma toda la leche porque allí no la compran según relato. No litros, vacas en producción, total de animales, origen detallado o rendimiento por litro claros; no completar una respuesta ininteligible con número supuesto.\n• Compradores acuden a finca; denominación transcrita no permite afirmar tipo de intermediario. Precio, peso por pieza/entrega, destino, forma de pago y ventas por periodo pendientes. No se atribuye mercado de Bogotá, feria, tienda o contrato.\n• Menciona producto en mesa y recogida a los 8 días. Aclarar si es frecuencia, permanencia, lote o secuencia; guarda/temperatura/proceso sin ficha. No maduración, vida útil o práctica segura acreditadas. No lote de 32 lb o ventas mensuales de 120 lb supuestos.\n• Gaveras: concreta 5 y 6 lb; número de unidades, material, diseño, dimensiones y función pendientes. La entrevistadora menciona 6/10, pero el productor corrige a 5/6; no solicitud final de 10 lb ni peso de cada queso actual confirmado.\n• Mesa: productor la describe en aluminio; medidas, diseño, cantidad/ficha y función por validar (una mesa como lectura del diálogo). Acero y prensa son ejemplos de entrevistadora, no solicitudes adicionales aceptadas. Evaluar compatibilidad sin cambiar material unilateralmente.\n• Agua por zanjas desde vecino a su predio y después a otro vecino; menciona uso para ganado. Fuente inicial, acuerdos, caudal, calidad, uso específico en queso y tratamiento sin dato. Tanques/acueducto no quedan confirmados; no potabilidad o autorización acreditadas.\n• Confirma luz/corriente eléctrica. Prestador, instalación, equipos, usos y consumos por verificar; no refrigeración, pasteurización, proceso térmico, combustible o servicios adicionales inventados.\n• Suero destinado a cerdos que tiene, sin número de cerdos, volumen, frecuencia o condiciones de guarda. No prescribir dieta o validar inocuidad, circularidad total, ahorro o eliminación de vertimiento. Otras aguas/residuos y excretas no descritos.\n• Verano fuerte y necesidad de alimento para vacas. Dice que ahora suministra concentrado; frase «la leche» no identifica marca/producto de forma fiable. Número de vacas, ración, peso de bulto, cantidad de apoyo, consumo y precio pendientes.\n• No pérdidas de animales, litros, producción de queso o agua por verano cuantificados. No convertir una frase poco clara sobre el verano en diagnóstico de sequía de fuente o escasez específica de pasto.\n• Tres necesidades finales: gaveras, mesa y alimento para vacas. Sin prensa, nevera, congelador, tanques o alimento para cerdos solicitados como dotación. No asignación, cantidad aprobada, mes de entrega o presupuesto informados; Jina ofrece próxima llamada para explicar posible ayuda.\n• Mención final a una llamada/apoyo previo con palabra ininteligible; no permite afirmar qué recibió, de quién, cuándo o si reemplaza este impulso. Verificar solo si resulta necesario para seguimiento.\n• Proceso completo, tratamiento de leche, ingredientes, empaque, limpieza, conservación, controles sanitarios, costos y registros no aportados. Dejar por confirmar sin afirmar ausencia total de controles, cumplimiento/incumplimiento o puntajes y huellas calculados."
+    }
+  ],
+  "f01": {
+    "nombre_organizacion": "Sin nombre comercial informado. Transformación familiar de leche en queso campesino y venta en la finca. Tiene vacas y cerdos según relato, sin inventarios claros.",
+    "tipo_actividad": "",
+    "ubicacion": "Sumapaz por contexto del programa. Vereda, nombre de predio, dirección, tenencia, área y coordenadas por confirmar. Pregunta de predio queda sin respuesta inteligible; no se adopta «La Pista» como nombre.",
+    "coordenadas": "",
+    "producto_principal": "",
+    "estado_actual": "",
+    "descripcion_general": ""
+  },
+  "f02": {
+    "mision": "Transformar la leche disponible en queso campesino mediante trabajo familiar y venderlo en la finca, revisando equipos, agua, manejo, conservación y costos para sostener la actividad. Síntesis por validar.",
+    "vision": "Continuar el oficio aprendido del padre y mejorar elementos de elaboración y alimento de vacas ante el verano. No declara meta de producción, ventas, número de vacas o expansión.",
+    "valores": "Continuidad del saber familiar, colaboración, constancia y cuidado del producto a partir del relato. Formulación por validar; no certificaciones, protocolos o compromisos ya adoptados."
+  },
+  "f03": {
+    "problema": "Compra de queso campesino por compradores que acuden a finca. Perfil, destino posterior, requisitos de peso, presentación, calidad y frecuencia por caracterizar.",
+    "solucion": "Transforma la leche en queso, unas 4 lb/día referidas, y lo vende en la finca. No describe receta, pasteurización, prensado, salado, empaque o cadena de frío.",
+    "diferencial": "Oficio aprendido de su padre desde los 18 años y continuidad familiar del emprendimiento. No atributo sensorial, sanitario, nutricional o certificación comparativa aportados.",
+    "valor_ambiental": "Suero destinado a cerdos según relato y agua por zanjas compartidas. No tratamiento, inocuidad, ahorro, reducción de descarga o gestión integral de residuos comprobados.",
+    "valor_social": "Trabajo con esposa y apoyo ocasional de hijos/hijas según fragmento; roles y contribución económica por verificar. No empleos formales o ingresos familiares cuantificados.",
+    "demostracion": "Documentar leche por lote, queso obtenido, compradores, peso, precio y conservación. Caracterizar agua, suero, ganado y equipos antes de afirmar beneficios o ampliar oferta."
+  },
+  "f04": {
+    "fortalezas": "• Aprendizaje con el padre desde los 18 años y continuidad del oficio.\n• Producción referida de unas 4 lb/día y compradores que acuden a finca.\n• Trabajo familiar y servicio de energía confirmado.\n• Uso de suero en cerdos según relato, pendiente de caracterización.",
+    "oportunidades": "• Definir gaveras de 5–6 lb y mesa con ficha compatible con el proceso.\n• Revisar agua, conservación y significado de recogida a los 8 días.\n• Evaluar concentrado para vacas según inventario y condiciones de verano.\n• Registrar leche, queso, costos, precio y cobros para planificar con datos reales.",
+    "debilidades": "• Número de vacas, litros, rendimiento, precio y volumen por recogida sin dato claro.\n• Equipos solicitados sin cantidad de gaveras, medidas o fichas completas.\n• Agua por zanjas y condiciones de proceso/guarda sin evaluación aportada.\n• Funciones familiares y registros no descritos.",
+    "amenazas": "• Verano fuerte referido y necesidad actual de suplementación de vacas.\n• Continuidad y calidad de agua compartida por caracterizar.\n• Demanda, precios y condiciones del comprador no documentados.\n• Compatibilidad técnica y alcance de apoyo aún sin definir. No se afirman enfermedad, contaminación o incumplimiento. Se registran datos faltantes y condiciones por verificar, sin convertirlas en diagnósticos."
+  },
+  "f05": [
+    {
+      "actor": "Compradores de queso en finca",
+      "perfil": "Adquieren queso campesino; identidad y cantidad sin dato.",
+      "ubicacion": "Finca; vereda y destino posterior pendientes.",
+      "necesidad": "Peso, presentación, disponibilidad y recepción por consultar.",
+      "frecuencia": "Recogida a los 8 días por aclarar.",
+      "criterio": "No criterios directos aportados.",
+      "canal": "Compra directa en finca."
+    },
+    {
+      "actor": "Posible intermediario",
+      "perfil": "Transcripción de denominación de compradores poco clara.",
+      "ubicacion": "Destino no informado.",
+      "necesidad": "Rol comercial y demanda por verificar.",
+      "frecuencia": "Sin contrato o frecuencia acreditados.",
+      "criterio": "Precio/requisitos pendientes.",
+      "canal": "No intermediación confirmada."
+    },
+    {
+      "actor": "Comprador potencial",
+      "perfil": "Otros perfiles por consultar.",
+      "ubicacion": "Mercados por validar.",
+      "necesidad": "Producto, entrega y precio según capacidad real.",
+      "frecuencia": "Sin nuevas ventas garantizadas.",
+      "criterio": "Preferencias por consultar.",
+      "canal": "Canal futuro por definir."
+    }
+  ],
+  "f06": {
+    "necesidad": "Queso campesino disponible en finca. No se aportan requisitos directos de presentación, peso por pieza, empaque, condición sanitaria, temperatura o precio.",
+    "como_sabe": "Dice que compradores adquieren queso en la finca. No encuesta, registro de venta, recompra, cantidades o satisfacción documentados.",
+    "a_quien_afecta": "",
+    "evidencia": "",
+    "oportunidad_organicos": "",
+    "cambio": "",
+    "dificultad": ""
+  },
+  "f07": [
+    {
+      "actor": "Yesid y familia",
+      "aporta": "Saber y trabajo en transformación.",
+      "recibe": "Sustento/ingreso sin cuantificar.",
+      "trabajo": "Validar composición y funciones.",
+      "ambiental": "Revisar proceso, agua y corrientes.",
+      "accion": "Acordar roles y registros."
+    },
+    {
+      "actor": "Compradores en finca",
+      "aporta": "Compra de queso; rol sin ficha.",
+      "recibe": "Queso campesino.",
+      "trabajo": "Acordar peso, precio, recogida y recepción.",
+      "ambiental": "Conservación/traslado por revisar.",
+      "accion": "Consultar condiciones reales."
+    },
+    {
+      "actor": "Vecinos del recorrido de agua",
+      "aporta": "Agua fluye de vecino a predio y hacia otro.",
+      "recibe": "Continuidad del uso compartido por verificar.",
+      "trabajo": "Caracterizar fuente, recorridos y acuerdos existentes.",
+      "ambiental": "Calidad y usos por evaluar.",
+      "accion": "No acueducto/asociación formal atribuidos."
+    },
+    {
+      "actor": "Proveedor de equipos",
+      "aporta": "Gaveras y mesa propuestas.",
+      "recibe": "Compra si se aprueba.",
+      "trabajo": "Precisar capacidad, material, medidas y unidades.",
+      "ambiental": "Limpieza, durabilidad y mantenimiento.",
+      "accion": "Cotizar ficha validada."
+    },
+    {
+      "actor": "Proveedor de concentrado",
+      "aporta": "Alimento actual y solicitado para vacas.",
+      "recibe": "Pago por suministro.",
+      "trabajo": "Identificar producto, presentación y consumo.",
+      "ambiental": "Guarda y envases por caracterizar.",
+      "accion": "No marca inferida de frase poco clara."
+    },
+    {
+      "actor": "Jina Cruz / equipo empresarial",
+      "aporta": "Documenta tres necesidades y ofrece llamada.",
+      "recibe": "Datos para definir posible insumo.",
+      "trabajo": "Confirmar alcance de ayuda en seguimiento.",
+      "ambiental": "Verificar condiciones de propuesta.",
+      "accion": "Sin asignación o entrega confirmadas."
+    },
+    {
+      "actor": "Apoyo técnico lácteo/pecuario",
+      "aporta": "Revisión de proceso, agua, conservación y ganado.",
+      "recibe": "Condiciones por acordar.",
+      "trabajo": "Validar compatibilidad de equipos/alimento.",
+      "ambiental": "Caracterizar suero y corrientes.",
+      "accion": "No visita o convenio ya acordados."
+    }
+  ],
+  "f08": {
+    "quien_degus": "",
+    "resultado_degus": "",
+    "motivacion_degus": "",
+    "evidencia_degus": "",
+    "quien_ventas": "Compradores de queso sin identificar.",
+    "resultado_ventas": "Relata compra directa del producto.",
+    "motivacion_ventas": "Motivaciones/requisitos no consultados directamente.",
+    "evidencia_ventas": "Sin soporte, precio o volumen de venta.",
+    "quien_cartas": "",
+    "resultado_cartas": "",
+    "motivacion_cartas": "",
+    "evidencia_cartas": "",
+    "quien_encuesta": "",
+    "resultado_encuesta": "",
+    "motivacion_encuesta": "",
+    "evidencia_encuesta": "",
+    "quien_entrevista": "",
+    "resultado_entrevista": "",
+    "motivacion_entrevista": "",
+    "evidencia_entrevista": "",
+    "quien_feria": "",
+    "resultado_feria": "",
+    "motivacion_feria": "",
+    "evidencia_feria": "",
+    "metodo_otro": "Producción diaria referida\nTransformación de leche\nRecogida a los 8 días",
+    "quien_otro": "Respuesta del productor.\nYesid en entrevista.\nFrase del diálogo.",
+    "resultado_otro": "Unas 4 lb de queso/día.\nDice transformar toda porque allí no compran leche.\nPeriodo por aclarar con comprador y productor.",
+    "motivacion_otro": "Producción, no encuesta de demanda.\nCondición comercial del entorno según relato.\nNo preferencia por queso madurado demostrada.",
+    "evidencia_otro": "Registro y variación por confirmar.\nLitros y mercado externo sin caracterizar.\nSin lote, temperatura o calendario adjuntos."
+  },
+  "f09": [
+    {
+      "producto": "Queso campesino",
+      "descripcion": "Transformación de leche, unas 4 lb al día según productor. Receta/composición y medidas por verificar.",
+      "unidad": "Libra para producción referida; venta por unidad/peso pendiente.",
+      "insumos": "Leche de vacas; otros insumos no descritos.",
+      "almacenamiento": "Guarda, temperatura y tiempos sin ficha.",
+      "presentacion": "Empaque, pieza, rotulado y peso por venta sin dato.",
+      "diferencial": "Tradición familiar; sin certificación."
+    },
+    {
+      "producto": "Leche / insumo",
+      "descripcion": "Dice transformar toda la leche en queso. Número de vacas, litros y origen detallado sin respuesta clara.",
+      "unidad": "Litros/día no informados.",
+      "insumos": "Ganado y alimentación por caracterizar.",
+      "almacenamiento": "Ordeño, recepción y conservación sin descripción.",
+      "presentacion": "No venta de leche actual referida.",
+      "diferencial": "No rendimiento por litro calculable."
+    },
+    {
+      "producto": "Suero / subproducto",
+      "descripcion": "Lo suministra a cerdos que tiene, según respuesta.",
+      "unidad": "Sin volumen o frecuencia.",
+      "insumos": "Derivado de transformación láctea.",
+      "almacenamiento": "Condiciones y tiempo de guarda sin dato.",
+      "presentacion": "No producto vendido confirmado.",
+      "diferencial": "Uso referido; aptitud y efecto ambiental por evaluar."
+    }
+  ],
+  "f10": [
+    {
+      "bien": "Ganado / leche",
+      "unidades": "Vacas y litros sin cantidad clara.",
+      "actividad": "1. Dispone de vacas; refiere verano fuerte y uso actual de concentrado. Ordeño, número en producción, volumen y prácticas no descritos.",
+      "tiempo": "Sin calendario o frecuencia de ordeño."
+    },
+    {
+      "bien": "Transformación",
+      "unidades": "Unas 4 lb de queso/día.",
+      "actividad": "2. Transforma toda la leche en queso campesino. No se describen recepción, tratamiento térmico, cuajo, sal, desuerado, prensado o limpieza.",
+      "tiempo": "Producción diaria referida; tiempo de proceso pendiente."
+    },
+    {
+      "bien": "Moldeo / mesa",
+      "unidades": "Solicita gaveras de 5–6 lb y una mesa en aluminio.",
+      "actividad": "3. Equipos deseados para apoyar proceso; inventario actual, uso exacto y dimensiones por verificar. Prensa/mesa de acero son ejemplos de entrevistadora, no solicitudes aceptadas como tales.",
+      "tiempo": "Sin tiempos o capacidad por equipo."
+    },
+    {
+      "bien": "Guarda / recogida",
+      "unidades": "Cantidad por lote sin dato.",
+      "actividad": "4. Menciona producto en mesa y recogida a los 8 días; aclarar secuencia y condiciones reales. No tomar como maduración o vida útil segura.",
+      "tiempo": "Referencia de 8 días por precisar."
+    },
+    {
+      "bien": "Venta",
+      "unidades": "Compradores recogen en finca.",
+      "actividad": "5. Vende queso en el predio; precio, peso por venta, frecuencia, medio de pago y destino posterior no informados.",
+      "tiempo": "Sin plazo comercial acreditado."
+    },
+    {
+      "bien": "Suero / residuos",
+      "unidades": "Suero para cerdos.",
+      "actividad": "6. Reutiliza suero en alimentación de cerdos según relato; cantidad, guarda y manejo de otras corrientes por caracterizar.",
+      "tiempo": "Sin frecuencia o duración informadas."
+    }
+  ],
+  "f11": [
+    {
+      "insumo": "Leche",
+      "cantidad": "Toda la disponible según relato; sin litros.",
+      "frecuencia": "Según producción; sin registro.",
+      "proveedor": "Vacas del entorno del productor; origen exacto pendiente.",
+      "toxicidad": "Calidad por evaluar.",
+      "impacto": "Uso de agua, energía y subproductos.",
+      "manejo": "Caracterizar recepción, proceso y registros."
+    },
+    {
+      "insumo": "Gaveras",
+      "cantidad": "Capacidad 5 y 6 lb; número de unidades pendiente.",
+      "frecuencia": "Dotación propuesta.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Según material.",
+      "impacto": "Limpieza, durabilidad y recambio.",
+      "manejo": "Validar diseño, contacto, medidas y compatibilidad."
+    },
+    {
+      "insumo": "Mesa",
+      "cantidad": "Una mesa descrita en aluminio; medidas sin dato.",
+      "frecuencia": "Dotación propuesta.",
+      "proveedor": "Por cotizar.",
+      "toxicidad": "Por ficha.",
+      "impacto": "Limpieza, uso y mantenimiento.",
+      "manejo": "Revisar ficha y función antes de confirmar material."
+    },
+    {
+      "insumo": "Concentrado para vacas",
+      "cantidad": "Cantidad/peso de bultos y producto pendientes.",
+      "frecuencia": "Actualmente suministra; apoyo sin frecuencia definida.",
+      "proveedor": "Sin proveedor/marca claros.",
+      "toxicidad": "Según ficha.",
+      "impacto": "Envases, guarda y remanentes.",
+      "manejo": "Verificar tipo de ganado, ración y almacenamiento con apoyo."
+    },
+    {
+      "insumo": "Agua",
+      "cantidad": "Por zanjas entre vecinos; sin volumen.",
+      "frecuencia": "Flujo referido, continuidad por verificar.",
+      "proveedor": "Fuente inicial no identificada.",
+      "toxicidad": "Calidad no evaluada.",
+      "impacto": "Usos y retorno por caracterizar.",
+      "manejo": "Revisar fuente, recorrido, uso productivo y tratamiento real."
+    },
+    {
+      "insumo": "Energía / otros insumos",
+      "cantidad": "Servicio eléctrico confirmado; otros materiales sin descripción.",
+      "frecuencia": "Usos por verificar.",
+      "proveedor": "Prestador sin dato.",
+      "toxicidad": "Por caracterizar.",
+      "impacto": "Consumos y residuos por identificar.",
+      "manejo": "Inventariar equipos, limpieza e insumos reales."
+    }
+  ],
+  "f12": {
+    "produccion_estimada": "",
+    "produccion_maxima": "",
+    "area": "",
+    "limitantes_prod": "",
+    "limitantes_amb": "",
+    "capacidad_instalada": "",
+    "capacidad_utilizada": "",
+    "misma_cantidad": "",
+    "alcanza_demanda": "",
+    "necesidad_sostenible": ""
+  },
+  "f12a": {
+    "estado_agua": "Corre por zanjas desde vecino y sigue a otro.",
+    "limite_agua": "Fuente, calidad, acuerdos y caudal sin dato.",
+    "efecto_agua": "No medido.",
+    "accion_agua": "Levantar recorrido y usos efectivos.",
+    "estado_fuentes": "",
+    "limite_fuentes": "",
+    "efecto_fuentes": "",
+    "accion_fuentes": "",
+    "estado_suelo": "",
+    "limite_suelo": "",
+    "efecto_suelo": "",
+    "accion_suelo": "",
+    "estado_pendiente": "",
+    "limite_pendiente": "",
+    "efecto_pendiente": "",
+    "accion_pendiente": "",
+    "estado_clima": "",
+    "limite_clima": "",
+    "efecto_clima": "",
+    "accion_clima": "",
+    "estado_bio": "",
+    "limite_bio": "",
+    "efecto_bio": "",
+    "accion_bio": "",
+    "estado_insumos": "",
+    "limite_insumos": "",
+    "efecto_insumos": "",
+    "accion_insumos": "",
+    "estado_residuos": "",
+    "limite_residuos": "",
+    "efecto_residuos": "",
+    "accion_residuos": ""
+  },
+  "f12b": {
+    "virus": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "bacterias": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "picaduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "mordeduras": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "temperatura": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "radiacion": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "ruido": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "polvos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "gases": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "particulado": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "posturas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "movimientos": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "cargas": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "Tareas y pesos sin descripción completa.",
+      "mejora": "Revisar puesto, cargas y organización."
+    },
+    "mecanico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "locativo": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "electrico": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    },
+    "transito": {
+      "si": false,
+      "no": false,
+      "f_alta": false,
+      "f_media": false,
+      "f_baja": false,
+      "controles": "",
+      "mejora": ""
+    }
+  },
+  "f12c": {
+    "1": {
+      "resp": "Familia / apoyo competente.",
+      "frec": "Inicial y por cambio.",
+      "evidencia": "Visita / ficha."
+    },
+    "2": {
+      "resp": "Familia / apoyo técnico lácteo.",
+      "frec": "Antes de definir mejora.",
+      "evidencia": "Ficha / revisión."
+    },
+    "3": {
+      "resp": "Familia / proveedor / apoyo.",
+      "frec": "Antes de cotizar/comprar.",
+      "evidencia": "Fichas / evaluación."
+    },
+    "4": {
+      "resp": "Familia / apoyo competente.",
+      "frec": "Inicial y por revisión.",
+      "evidencia": "Inventario / ficha."
+    },
+    "5": {
+      "resp": "Familia / apoyo por gestionar.",
+      "frec": "Por tarea/cambio.",
+      "evidencia": "Acuerdos / contactos."
+    },
+    "6": {
+      "resp": "",
+      "frec": "",
+      "evidencia": ""
+    },
+    "7": {
+      "resp": "",
+      "frec": "",
+      "evidencia": ""
+    }
+  },
+  "f13": {
+    "0": {
+      "aplica": "P/C",
+      "detalles": "No estos canales descritos.",
+      "frec": "Sin dato.",
+      "resp": "Por validar."
+    },
+    "1": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "2": {
+      "aplica": "P/C",
+      "detalles": "No estos canales descritos.",
+      "frec": "Sin dato.",
+      "resp": "Por validar."
+    },
+    "3": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "4": {
+      "aplica": "P/C",
+      "detalles": "Denominación transcrita de compradores no permite identificar rol o negocio.",
+      "frec": "Sin dato.",
+      "resp": "Por validar."
+    },
+    "5": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "6": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    },
+    "7": {
+      "aplica": "No",
+      "detalles": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f14": [
+    {
+      "producto": "Queso campesino",
+      "costo": "Sin costeo por libra/lote.",
+      "margen": "No calculado.",
+      "pmin": "Por determinar.",
+      "pmercado": "Sin referencia de precio.",
+      "logistica": "Recogen en finca; otros costos sin dato.",
+      "precio": "No informado.",
+      "justificacion": "No se fija tarifa o margen desde 4 lb/día o tradición familiar."
+    },
+    {
+      "producto": "Leche / recurso",
+      "costo": "Sin costo o valor de oportunidad.",
+      "margen": "No aplica.",
+      "pmin": "No aplica.",
+      "pmercado": "Dice no compra local, no precio general verificado.",
+      "logistica": "Sin dato.",
+      "precio": "No venta de leche referida.",
+      "justificacion": "Litros, origen detallado y costo productivo pendientes."
+    },
+    {
+      "producto": "Gaveras / mesa",
+      "costo": "Sin precios de equipo.",
+      "margen": "No aplica.",
+      "pmin": "No aplica.",
+      "pmercado": "Por cotizar.",
+      "logistica": "Entrega/montaje por evaluar.",
+      "precio": "No tarifa de venta.",
+      "justificacion": "Capacidad, unidades, material y medida primero."
+    },
+    {
+      "producto": "Concentrado de vacas",
+      "costo": "Sin costo, peso o ración.",
+      "margen": "No aplica.",
+      "pmin": "No aplica.",
+      "pmercado": "Producto por identificar/cotizar.",
+      "logistica": "Sin desglose.",
+      "precio": "No precio de queso.",
+      "justificacion": "No ahorro o aumento de precio garantizados por alimento o equipo."
+    }
+  ],
+  "f15": [
+    {
+      "producto": "Queso / producción referida",
+      "cantidad": "4 lb/día, sin consolidado mensual.",
+      "precio": "No informado.",
+      "ingresos": "No determinados.",
+      "pago": "Sin dato.",
+      "cliente": "Compradores en finca."
+    },
+    {
+      "producto": "Queso / venta real",
+      "cantidad": "Peso por recogida y frecuencia por precisar.",
+      "precio": "Por confirmar por unidad/peso.",
+      "ingresos": "No proyectados.",
+      "pago": "Por confirmar.",
+      "cliente": "Compra directa; rol del comprador pendiente."
+    },
+    {
+      "producto": "Referencia de 8 días",
+      "cantidad": "No lote de 32 lb confirmado.",
+      "precio": "Sin tarifa.",
+      "ingresos": "No calculados.",
+      "pago": "Sin dato.",
+      "cliente": "Periodo/guarda por aclarar."
+    },
+    {
+      "producto": "Mejora propuesta",
+      "cantidad": "Sin meta de crecimiento o leche adicional.",
+      "precio": "Según oferta y mercado real.",
+      "ingresos": "Sin ventas futuras garantizadas.",
+      "pago": "Por acordar si procede.",
+      "cliente": "Demanda por validar."
+    }
+  ],
+  "f15a": {
+    "0": {
+      "est": "Acordar peso, presentación, precio, disponibilidad, recogida y recepción; registrar comentarios.",
+      "med": "Contacto habitual por precisar.",
+      "frec": "Por consulta/venta.",
+      "resp": "Familia / comprador."
+    },
+    "1": {
+      "est": "Aclarar frecuencia y condiciones antes de comprometer volúmenes o guarda.",
+      "med": "Medio por confirmar.",
+      "frec": "Por acuerdo/revisión.",
+      "resp": "Yesid / comprador."
+    },
+    "2": {
+      "est": "Consultar demanda y requisitos según proceso y conservación verificados.",
+      "med": "Medios por acordar.",
+      "frec": "Durante validación.",
+      "resp": "Familia / apoyo."
+    },
+    "3": {
+      "est": "Conservar prioridades, fichas y comunicación sobre posible insumo.",
+      "med": "Llamada/mensaje ofrecidos por Jina.",
+      "frec": "Según gestión/necesidad.",
+      "resp": "Yesid / Jina Cruz."
+    },
+    "4": {
+      "est": "",
+      "med": "",
+      "frec": "",
+      "resp": ""
+    }
+  },
+  "f15b": [
+    {
+      "prod": "Queso campesino",
+      "canal": "Compradores lo adquieren en finca.",
+      "tiempo": "Referencia de 8 días, significado pendiente.",
+      "transporte": "Medio y destino posterior sin dato.",
+      "condicion": "Verificar peso, empaque, guarda, tiempos y recepción.",
+      "capacidad": "4 lb/día producidas; peso por entrega sin dato.",
+      "costo": "Sin tarifa o flete.",
+      "resp": "Familia / comprador."
+    },
+    {
+      "prod": "Leche / insumos",
+      "canal": "Leche transformada y otros insumos sin ruta.",
+      "tiempo": "Sin plazos.",
+      "transporte": "Origen/vehículo por caracterizar.",
+      "condicion": "Revisar recepción, proceso y conservación reales.",
+      "capacidad": "Litros y cargas pendientes.",
+      "costo": "Sin desglose.",
+      "resp": "Familia / proveedor si aplica."
+    },
+    {
+      "prod": "Concentrado para vacas",
+      "canal": "Suministro actual y apoyo solicitado.",
+      "tiempo": "Sin fecha/cantidad aprobadas.",
+      "transporte": "Por gestionar/verificar.",
+      "condicion": "Identificar producto, peso, estado, guarda y recepción.",
+      "capacidad": "Bultos sin número definido.",
+      "costo": "Por cotizar.",
+      "resp": "Familia / proveedor / equipo."
+    },
+    {
+      "prod": "Gaveras / mesa",
+      "canal": "Compra propuesta por evaluar.",
+      "tiempo": "Sin entrega individual garantizada.",
+      "transporte": "Acceso al predio pendiente.",
+      "condicion": "Ficha compatible, recepción, ubicación y limpieza.",
+      "capacidad": "Moldes 5–6 lb sin unidades; 1 mesa a validar.",
+      "costo": "Por cotizar.",
+      "resp": "Familia / proveedor / PMAPC."
+    }
+  ],
+  "f15c": {
+    "0": {
+      "resp": "Familia / apoyo.",
+      "med": "Ficha; QR opcional por validar.",
+      "frec": "Inicial y cambios.",
+      "evi": "Ficha / soporte."
+    },
+    "1": {
+      "resp": "Familia.",
+      "med": "Formato sencillo por acordar.",
+      "frec": "Por lote/producción.",
+      "evi": "Registro / ficha."
+    },
+    "2": {
+      "resp": "Familia / apoyo competente.",
+      "med": "Croquis y ficha.",
+      "frec": "Inicial y revisión.",
+      "evi": "Evaluación / registro."
+    },
+    "3": {
+      "resp": "Familia / comprador.",
+      "med": "Registro y soportes por acordar.",
+      "frec": "Por lote/venta.",
+      "evi": "Pedido / soporte."
+    },
+    "4": {
+      "resp": "Familia / apoyo competente.",
+      "med": "Ficha / registro.",
+      "frec": "Por movimiento/manejo.",
+      "evi": "Soporte / revisión."
+    }
+  },
+  "f16": [
+    {
+      "desc": "Moldes solicitados de 5 y 6 lb.",
+      "valunit": "Por cotizar.",
+      "cant": "Número de unidades por definir.",
+      "total": "No determinado.",
+      "req": "Material, dimensiones, forma, drenaje, contacto y limpieza por validar.",
+      "fuente": "Apoyo por evaluar."
+    },
+    {
+      "desc": "Una mesa descrita por Yesid en aluminio.",
+      "valunit": "Por cotizar.",
+      "cant": "1 mesa; ficha por validar.",
+      "total": "No determinado.",
+      "req": "Función, material, medidas, diseño y limpieza pendientes. No sustituir por acero sin evaluación/acuerdo.",
+      "fuente": "Sin asignación confirmada."
+    },
+    {
+      "desc": "Añadido por verano fuerte; producto para vacas lecheras por verificar.",
+      "valunit": "Por cotizar.",
+      "cant": "Bultos y peso sin definir.",
+      "total": "No determinado.",
+      "req": "Inventario, etapa, consumo, guarda y ficha antes de cantidad. No marca inferida.",
+      "fuente": "Alcance por confirmar en llamada."
+    },
+    {
+      "desc": "Recepción y puesta en uso según equipo/alimento final.",
+      "valunit": "Sin presupuesto.",
+      "cant": "Recursos por caracterizar.",
+      "total": "No determinado.",
+      "req": "Acceso, ubicación, compatibilidad y mantenimiento por revisar.",
+      "fuente": "No financiación inferida."
+    },
+    {
+      "desc": "Tres prioridades: gaveras, mesa y alimento para vacas.",
+      "valunit": "Sin presupuesto integral.",
+      "cant": "Paquete no aprobado.",
+      "total": "No calculado.",
+      "req": "No prensa, nevera, congelador, tanques o alimento para cerdos solicitados como dotación.",
+      "fuente": "Próxima llamada para informar posible ayuda; sin fecha de entrega."
+    }
+  ],
+  "f17": [
+    {
+      "desc": "Número de vacas, litros y costo de producir leche.",
+      "val": "Sin valores.",
+      "obs": "No asumir materia prima gratuita o comprar leche no referido."
+    },
+    {
+      "desc": "Concentrado actual por verano y apoyo solicitado.",
+      "val": "Sin marca, ración, peso o precio.",
+      "obs": "Verificar producto real y separar compra actual de dotación futura."
+    },
+    {
+      "desc": "Materiales, tiempos, energía, agua y limpieza.",
+      "val": "Sin desglose.",
+      "obs": "No ingredientes o técnica supuestos para completar costeo."
+    },
+    {
+      "desc": "Yesid, esposa y apoyo ocasional de hijos/hijas.",
+      "val": "Sin jornadas o remuneración.",
+      "obs": "No empleos formales o gratuidad asumidos."
+    },
+    {
+      "desc": "Guarda, empaque, recogida y cobro.",
+      "val": "Sin costos o tarifa de venta.",
+      "obs": "Aclarar 8 días; no cadena de frío instalada presumida."
+    },
+    {
+      "desc": "Suero a cerdos; otras corrientes/equipos por caracterizar.",
+      "val": "Sin valores.",
+      "obs": "No ahorro o costo evitado verificados."
+    },
+    {
+      "desc": "Gaveras, mesa y concentrado solicitado.",
+      "val": "Por cotizar/evaluar.",
+      "obs": "No presupuesto aprobado o valor total."
+    },
+    {
+      "desc": "Sin precio, venta por periodo o costo completo.",
+      "val": "No determinados.",
+      "obs": "No margen, ingreso mensual o rentabilidad calculados."
+    }
+  ],
+  "f18": {
+    "ingresos_ventas": "",
+    "otros_ingresos": "",
+    "total_ingresos": "",
+    "costos_variables": "",
+    "costos_fijos": "",
+    "total_egresos": "",
+    "flujo_neto": "",
+    "flujo_acumulado": ""
+  },
+  "f19": [
+    {
+      "actividad": "",
+      "aspecto": "",
+      "impacto": "",
+      "nivel": "",
+      "medida": ""
+    }
+  ],
+  "f19a": [
+    {
+      "norma": "",
+      "requisito": "",
+      "cumple": "",
+      "evidencia": "",
+      "accion": ""
+    }
+  ],
+  "f20": [
+    {
+      "cant": "Sin volumen o frecuencia.",
+      "manejo": "Lo suministra a cerdos según relato.",
+      "destino": "Cerdos del productor, número sin dato.",
+      "resp": "Familia / apoyo competente."
+    },
+    {
+      "cant": "No cantidades o composición descritas.",
+      "manejo": "Sin manejo aportado.",
+      "destino": "Por confirmar.",
+      "resp": "Familia / apoyo."
+    },
+    {
+      "cant": "Pérdidas o remanentes no informados.",
+      "manejo": "No destino descrito.",
+      "destino": "Por confirmar.",
+      "resp": "Familia / apoyo competente."
+    },
+    {
+      "cant": "Vacas/cerdos mencionados, sin carga.",
+      "manejo": "No manejo de excretas descrito.",
+      "destino": "Por caracterizar.",
+      "resp": "Familia / apoyo pecuario."
+    },
+    {
+      "cant": "Concentrado y entrega de queso sin presentación definida.",
+      "manejo": "Destinos sin dato.",
+      "destino": "Por confirmar.",
+      "resp": "Familia / proveedor / comprador."
+    },
+    {
+      "cant": "Gaveras/mesa propuestas; inventario actual pendiente.",
+      "manejo": "No recambio o residuos confirmados.",
+      "destino": "Por definir si procede.",
+      "resp": "Familia / proveedor."
+    },
+    {
+      "cant": "Sin balance de residuos.",
+      "manejo": "Uso parcial de suero referido.",
+      "destino": "Por verificar.",
+      "resp": "Familia / apoyo."
+    }
+  ],
+  "f21": [
+    {
+      "equipo": "",
+      "fuente": "",
+      "consumo": "",
+      "medida": "",
+      "ahorro": ""
+    }
+  ],
+  "f22": [
+    {
+      "uso": "",
+      "fuente": "",
+      "volumen": "",
+      "eficiencia": "",
+      "reuso": ""
+    }
+  ],
+  "f22a": [
+    {
+      "riesgo": "Declarado, magnitud pendiente.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Caracterizar periodo, ganado y cambios observados.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Revisar inventario, disponibilidad y producción real.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Verificar manejo con apoyo competente, sin fórmula supuesta.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "No valorado.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Registrar cambios de alimentación y efectos observados.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por confirmar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Consultar fuente, almacenamiento, continuidad y usos.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    },
+    {
+      "riesgo": "Por evaluar.",
+      "vulnerabilidad": "",
+      "medida_adaptacion": "Evaluar cantidad y efecto con datos; no garantía de resiliencia.",
+      "recursos": "",
+      "plazo": "",
+      "responsable": ""
+    }
+  ],
+  "f23": [
+    {
+      "tipo": "Agua / proceso",
+      "riesgo": "Fuente y calidad sin caracterizar.",
+      "causa": "Zanjas compartidas y uso productivo sin ficha.",
+      "consecuencia": "Condiciones por evaluar, no contaminación probada.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Caracterizar agua y proceso.",
+      "resp": ""
+    },
+    {
+      "tipo": "Guarda / comercial",
+      "riesgo": "Interpretar 8 días sin contexto.",
+      "causa": "Secuencia, temperatura y lote no aportados.",
+      "consecuencia": "Proyección o manejo basado en supuesto.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Aclarar con productor/comprador.",
+      "resp": ""
+    },
+    {
+      "tipo": "Clima / alimento",
+      "riesgo": "Necesidad de concentrado por verano.",
+      "causa": "Ganado/consumo sin cantidad.",
+      "consecuencia": "Costo y rendimiento por caracterizar.",
+      "nivel": "Por evaluar.",
+      "prev": "Verificar inventario, producto y uso.",
+      "resp": ""
+    },
+    {
+      "tipo": "Equipos",
+      "riesgo": "Dotación con ficha incompleta.",
+      "causa": "Gaveras 5–6 lb sin unidades; mesa aluminio sin medidas.",
+      "consecuencia": "Compra incompatible o insuficiente.",
+      "nivel": "Prioridad de revisión.",
+      "prev": "Validar material, función y capacidad.",
+      "resp": ""
+    },
+    {
+      "tipo": "Ambiental / suero",
+      "riesgo": "Uso en cerdos sin volumen o guarda.",
+      "causa": "Manejo y demás corrientes no descritos.",
+      "consecuencia": "Impacto/aptitud no determinados.",
+      "nivel": "Por evaluar.",
+      "prev": "Caracterizar corriente y destino.",
+      "resp": ""
+    },
+    {
+      "tipo": "SST / labores",
+      "riesgo": "Cargas, animales, energía y proceso.",
+      "causa": "Sin tareas, controles o inventario completos.",
+      "consecuencia": "Peligros potenciales, sin accidente declarado.",
+      "nivel": "Por valorar.",
+      "prev": "Revisar puesto y operación.",
+      "resp": ""
+    },
+    {
+      "tipo": "Información / costo",
+      "riesgo": "Confundir producción, moldes y venta.",
+      "causa": "4 lb/día; 5–6 lb gaveras; sin precio/litros.",
+      "consecuencia": "Ingreso/rendimiento sin sustento.",
+      "nivel": "Por revisar.",
+      "prev": "Registrar lotes, destinos y cobros.",
+      "resp": ""
+    },
+    {
+      "tipo": "Asignación",
+      "riesgo": "Tomar próxima llamada como entrega aprobada.",
+      "causa": "Sin insumo final, cantidad o fecha.",
+      "consecuencia": "Plan sobre recursos no confirmados.",
+      "nivel": "Por revisar.",
+      "prev": "Confirmar fichas y alcance.",
+      "resp": ""
+    }
+  ],
+  "f24": [
+    {
+      "actividad": "Completar identidad, contacto, fecha, vereda, predio y datos familiares.",
+      "componente": "Caracterización.",
+      "responsable": "Familia / equipo.",
+      "tiempo": "Por acordar.",
+      "resultado": "Ubicación y roles verificables."
+    },
+    {
+      "actividad": "Caracterizar vacas, litros, proceso, queso, agua y condiciones de guarda/recogida.",
+      "componente": "Técnico / productivo.",
+      "responsable": "Familia / apoyo competente.",
+      "tiempo": "Inicial y antes de mejora.",
+      "resultado": "Secuencia y capacidad reales."
+    },
+    {
+      "actividad": "Precisar gaveras 5–6 lb, unidades y ficha de mesa descrita en aluminio.",
+      "componente": "Fortalecimiento.",
+      "responsable": "Familia / proveedor / apoyo.",
+      "tiempo": "Antes de cotizar.",
+      "resultado": "Solicitud compatible para revisar."
+    },
+    {
+      "actividad": "Identificar concentrado para vacas, consumo, cantidad solicitada y guarda.",
+      "componente": "Pecuario / clima.",
+      "responsable": "Familia / proveedor / apoyo.",
+      "tiempo": "Antes de asignación.",
+      "resultado": "Producto y cantidad por validar."
+    },
+    {
+      "actividad": "Caracterizar suero, otras corrientes, tareas y controles del proceso.",
+      "componente": "Ambiental / SST.",
+      "responsable": "Familia / apoyo competente.",
+      "tiempo": "Inicial y por revisión.",
+      "resultado": "Medidas y roles por acordar."
+    },
+    {
+      "actividad": "Registrar lotes, precios, costos, venta y cobro; confirmar alcance en próxima llamada.",
+      "componente": "Comercial / seguimiento.",
+      "responsable": "Familia / Jina Cruz / equipo.",
+      "tiempo": "Por lote/gestión.",
+      "resultado": "Datos y decisión verificables."
+    }
+  ],
+  "f25": [
+    {
+      "indicador": "Litros, queso y destinos por lote.",
+      "meta": "Verificar 4 lb/día y leche transformada sin rendimiento supuesto.",
+      "frecuencia": "Por producción/salida.",
+      "fuente": "",
+      "responsable": "Familia."
+    },
+    {
+      "indicador": "Gaveras, mesa y compatibilidad.",
+      "meta": "Definir unidades de 5–6 lb y ficha de mesa descrita en aluminio.",
+      "frecuencia": "Antes de compra/cambios.",
+      "fuente": "",
+      "responsable": "Familia / proveedor / apoyo."
+    },
+    {
+      "indicador": "Fuente, zanjas, calidad y usos.",
+      "meta": "Caracterizar sistema y acuerdos sin acueducto o potabilidad supuestos.",
+      "frecuencia": "Inicial y revisión.",
+      "fuente": "",
+      "responsable": "Familia / apoyo competente."
+    },
+    {
+      "indicador": "Significado de 8 días, peso, precio y recepción.",
+      "meta": "Precisar práctica antes de comprometer frecuencia o calcular ingreso.",
+      "frecuencia": "Por lote/venta.",
+      "fuente": "",
+      "responsable": "Familia / comprador."
+    },
+    {
+      "indicador": "Inventario, alimento y efecto de verano.",
+      "meta": "Validar concentrado para vacas, cantidad y consumo reales.",
+      "frecuencia": "Por compra/revisión.",
+      "fuente": "",
+      "responsable": "Familia / apoyo pecuario."
+    },
+    {
+      "indicador": "Volumen, guarda, uso en cerdos y demás corrientes.",
+      "meta": "Caracterizar sin ahorro, inocuidad o huella supuestos.",
+      "frecuencia": "Por producción/gestión.",
+      "fuente": "",
+      "responsable": "Familia / apoyo competente."
+    },
+    {
+      "indicador": "Costos, cobros, tareas y controles.",
+      "meta": "Registrar datos y acordar labores viables con la familia.",
+      "frecuencia": "Por movimiento/cambio.",
+      "fuente": "",
+      "responsable": "Familia / apoyo."
+    },
+    {
+      "indicador": "Prioridades e insumo posible.",
+      "meta": "Confirmar fichas, cantidades y decisión en próxima llamada; sin fecha de entrega.",
+      "frecuencia": "Por gestión.",
+      "fuente": "",
+      "responsable": "Familia / Jina / PMAPC."
+    }
+  ],
+  "f26": [
+    {
+      "hito": "",
+      "fecha": "",
+      "resultado_esperado": "",
+      "criterio_ajuste": "",
+      "responsable": ""
+    }
+  ],
+  "pdf_comentarios": "Criterio de diligenciamiento: Entrevista 55 de Impulsos 2026. Se conserva Yesid Delgado Rios como indica la usuaria. Produce unas 4 lb de queso al día; leche transformada y número de vacas sin respuesta clara. No se asigna nombre de predio a una frase de conexión poco inteligible ni se inventan precios, rendimientos o procesos.\n\nPrioridades declaradas: Gaveras para queso de 5 y 6 lb, sin número de unidades; una mesa descrita por el productor en aluminio, ficha por validar; concentrado para vacas lecheras por verano, sin cantidad. Recogida referida a los 8 días requiere aclaración; no maduración, conservación o entrega de apoyo garantizadas.\n\nEdad de 50 años e inicio a los 18 son datos relatados; no se inventa fecha exacta de inicio. Transformar toda la leche no equivale a un rendimiento lácteo calculado o producción constante de todos los meses.\n\nGaveras de 5 y 6 lb son capacidad solicitada de molde, no peso confirmado de cada queso vendido ni volumen producido diariamente en cada gavera.\n\nNo se atribuyen feria, contrato, encuesta, intermediario, fidelización o ventas nuevas garantizadas por recibir gaveras, mesa o alimento.\n\nSecuencia organizada desde el relato; no se completa con un protocolo de elaboración supuesto, ni se prescribe tratamiento, dieta, temperatura o plazo de conservación.\n\nLas cifras de 4 lb/día, capacidades de gaveras de 5–6 lb y recogida a los 8 días se mantienen separadas hasta caracterizar lotes, uso y venta real.\n\nPeligros potenciales por verificar en sitio; no evaluación que permita marcar presencia o nivel como comprobados. P/C significa por confirmar.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su familia; no corresponden a compromisos ya ejecutados.\n\nNo se calcula precio por libra, utilidad, ingreso diario o mensual sin tarifa, venta real y costo completo. Capacidad de gavera no es cantidad de queso efectivamente vendida.\n\nNo se multiplican 4 lb por 30 días para registrar ventas mensuales realizadas ni por 8 días para asignar lote. Confirmar calendario, destinos, pérdidas y precio antes de proyectar.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su familia; no corresponden a compromisos ya ejecutados.\n\nNo se presume vehículo, refrigeración, empaque, entrega a domicilio o contratación de transporte. La entrevista no fija mes o fecha para entregar el apoyo; se ofrece próxima llamada informativa.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su familia; no corresponden a compromisos ya ejecutados.\n\nNo se afirma que tenga QR, plataforma o registros digitales, ni ausencia total de registros sin consultar. Usar un medio de trazabilidad viable para la familia.\n\nLa entrevistadora ofrece ejemplos de prensa, mesa de acero y moldes; Yesid concreta gaveras y mesa en aluminio y añade alimento para vacas. No se convierten ejemplos en solicitudes adicionales.\n\nPeriodo por confirmar. No convertir producción referida en venta cobrada ni registrar apoyo, precio o fecha no informados. No extrapolar 4 lb/día como ingreso de todos los meses.\n\nUsar suero para cerdos no prueba reducción de descarga o inocuidad. Agua compartida y corriente eléctrica no permiten calcular huellas sin mediciones y alcance definidos.\n\nSe registra el destino del suero; no se prescribe dieta de cerdos, dosis, conservación o aprovechamiento inocuo. No se atribuyen compostera, biodigestor o descarga a zanja no mencionados.\n\nNo se presume agua potable, acueducto, área protegida o cumplimiento ambiental/sanitario. Falta de datos en el fragmento no equivale a ausencia de controles en la unidad.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su familia; no corresponden a compromisos ya ejecutados.\n\nNo se infiere reducción numérica de leche, pérdida de animales, sequía de fuente o escasez de pasto desde una frase poco clara; se conserva el verano fuerte y la suplementación relatados.\n\nAnálisis preliminar para validar con el productor y su familia: condiciones relatadas y riesgos potenciales, sin valoración cuantitativa.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su familia; no corresponden a compromisos ya ejecutados.\n\nAcciones, responsables, plazos, metas y evidencias propuestos para validación con el productor y su familia; no corresponden a compromisos ya ejecutados.\n\nINFORMACIÓN PENDIENTE DE VERIFICAR\n• Yesid Delgado Rios, entrevista n.º 55 de Impulsos 2026. Variantes Jessie/Jessy/Yesid en transcripción; nombre principal según usuaria. Declara 50 años; cédula, teléfono y fecha pendientes. Jina Cruz entrevista; autorización de grabación no consta en fragmento.\n• Sumapaz por contexto del programa. Vereda, nombre de predio, tenencia, dirección, área y coordenadas no informados con claridad. La pregunta del predio se interrumpe con una frase de conexión: no se adopta «La Pista» u otro nombre por inferencia.\n• Dice que su padre le enseñó desde los 18 años y continuó emprendimiento. Trabaja con esposa y apoyo ocasional de hijas/hijos cuando están; nombres, composición, funciones, jornadas y pagos por verificar. No empleos formales o fecha exacta de inicio supuestos.\n• Queso campesino, unas 4 lb por día. Transforma toda la leche porque allí no la compran según relato. No litros, vacas en producción, total de animales, origen detallado o rendimiento por litro claros; no completar una respuesta ininteligible con número supuesto.\n• Compradores acuden a finca; denominación transcrita no permite afirmar tipo de intermediario. Precio, peso por pieza/entrega, destino, forma de pago y ventas por periodo pendientes. No se atribuye mercado de Bogotá, feria, tienda o contrato.\n• Menciona producto en mesa y recogida a los 8 días. Aclarar si es frecuencia, permanencia, lote o secuencia; guarda/temperatura/proceso sin ficha. No maduración, vida útil o práctica segura acreditadas. No lote de 32 lb o ventas mensuales de 120 lb supuestos.\n• Gaveras: concreta 5 y 6 lb; número de unidades, material, diseño, dimensiones y función pendientes. La entrevistadora menciona 6/10, pero el productor corrige a 5/6; no solicitud final de 10 lb ni peso de cada queso actual confirmado.\n• Mesa: productor la describe en aluminio; medidas, diseño, cantidad/ficha y función por validar (una mesa como lectura del diálogo). Acero y prensa son ejemplos de entrevistadora, no solicitudes adicionales aceptadas. Evaluar compatibilidad sin cambiar material unilateralmente.\n• Agua por zanjas desde vecino a su predio y después a otro vecino; menciona uso para ganado. Fuente inicial, acuerdos, caudal, calidad, uso específico en queso y tratamiento sin dato. Tanques/acueducto no quedan confirmados; no potabilidad o autorización acreditadas.\n• Confirma luz/corriente eléctrica. Prestador, instalación, equipos, usos y consumos por verificar; no refrigeración, pasteurización, proceso térmico, combustible o servicios adicionales inventados.\n• Suero destinado a cerdos que tiene, sin número de cerdos, volumen, frecuencia o condiciones de guarda. No prescribir dieta o validar inocuidad, circularidad total, ahorro o eliminación de vertimiento. Otras aguas/residuos y excretas no descritos.\n• Verano fuerte y necesidad de alimento para vacas. Dice que ahora suministra concentrado; frase «la leche» no identifica marca/producto de forma fiable. Número de vacas, ración, peso de bulto, cantidad de apoyo, consumo y precio pendientes.\n• No pérdidas de animales, litros, producción de queso o agua por verano cuantificados. No convertir una frase poco clara sobre el verano en diagnóstico de sequía de fuente o escasez específica de pasto.\n• Tres necesidades finales: gaveras, mesa y alimento para vacas. Sin prensa, nevera, congelador, tanques o alimento para cerdos solicitados como dotación. No asignación, cantidad aprobada, mes de entrega o presupuesto informados; Jina ofrece próxima llamada para explicar posible ayuda.\n• Mención final a una llamada/apoyo previo con palabra ininteligible; no permite afirmar qué recibió, de quién, cuándo o si reemplaza este impulso. Verificar solo si resulta necesario para seguimiento.\n• Proceso completo, tratamiento de leche, ingredientes, empaque, limpieza, conservación, controles sanitarios, costos y registros no aportados. Dejar por confirmar sin afirmar ausencia total de controles, cumplimiento/incumplimiento o puntajes y huellas calculados."
+}
