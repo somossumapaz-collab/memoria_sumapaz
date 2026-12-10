@@ -93,73 +93,73 @@ const PRODUCTOS = [
 
 const PRODUCTORES = [
   {
-    nombre:"Clara Bersalid González", lab:"L", emp:"Pasumalac", vereda:"BETANIA", prods:["queso","mantequilla","yogur"],
+    nombre:"Clara Bersalid González", lab:"L", emp:"Pasumalac", vereda:"BETANIA", tel:"3217565938", prods:["queso","mantequilla","yogur"],
     estado:"confirmado", historia_pendiente:false,
     historia:"En el centro poblado de Betania vive la señora Clara Bersalid González. Con su familia creó Pasumalac: su esposo recoge la leche de productores de varias veredas y ella la transforma en queso campesino, cuajada y mantequilla artesanal de suero y nata. Su emprendimiento también le da trabajo a las familias que le venden la leche.",
     cita:"Su esposo recoge la leche de productores de varias veredas y ella la transforma en queso campesino, cuajada y mantequilla artesanal de suero y nata."
   },
   {
-    nombre:"Janeth Motavita", lab:"R", emp:"Lácteos Los Pinos", vereda:"TUNAL ALTO", prods:["mantequilla","sabajon"],
+    nombre:"Janeth Motavita", lab:"R", emp:"Lácteos Los Pinos", vereda:"TUNAL ALTO", tel:"3118333584", prods:["mantequilla","sabajon"],
     estado:"confirmado", historia_pendiente:false,
     historia:"En la vereda Tunal Alto, la señora Janeth Motavita lleva cerca de catorce años con Lácteos Los Pinos. Su familia ordeña y ella transforma la leche en quesos, yogures, mantequilla y sabajón, con recetas tradicionales y mucha creatividad.",
     cita:"Su familia ordeña y ella transforma la leche en quesos, yogures, mantequilla y sabajón, con recetas tradicionales y mucha creatividad."
   },
   {
-    nombre:"Cristian Morales", lab:"RD", emp:"Almacén Camp", vereda:"NAZARETH", prods:["yogur"],
+    nombre:"Cristian Morales", lab:"RD", emp:"Almacén Camp", vereda:"NAZARETH", tel:"3118243974", prods:["yogur"],
     estado:"confirmado", historia_pendiente:false,
     historia:"En Nazareth, Cristian Morales sacó adelante Almacén Camp. Comenzó comprando queso campesino a los vecinos para venderlo en Bogotá; en 2021 retomó el negocio con muy poco capital y hoy atiende a las familias de Nazareth y Betania, con su propia línea de quesos y yogur, apoyado por sus hermanas.",
     cita:"En 2021 retomó el negocio con muy poco capital y hoy atiende a las familias de Nazareth y Betania, con su propia línea de quesos y yogur."
   },
   {
-    nombre:"Auder Molina", lab:"L", emp:"Procamsu", vereda:"LAS ANIMAS", prods:["queso","arequipe"],
+    nombre:"Auder Molina", lab:"L", emp:"Procamsu", vereda:"LAS ANIMAS", tel:"3114868733", prods:["queso","arequipe"],
     estado:"confirmado", historia_pendiente:false,
     historia:"Procamsu nació hacia 2002 con familias de la vereda Las Ánimas, que empezaron haciendo mermeladas con frutas silvestres. Con los años sumaron yogur, quesos y arequipe. Hoy reúne a cerca de 20 familias campesinas que siguen apostándole al trabajo en asociación.",
     cita:"Hoy reúne a cerca de 20 familias campesinas que siguen apostándole al trabajo en asociación."
   },
   {
-    nombre:"Rodrigo Díaz", lab:null, emp:"Corposumavida", vereda:null, prods:["queso","mantequilla"],
+    nombre:"Rodrigo Díaz", lab:null, emp:"Corposumavida", vereda:null, tel:"3208415020", prods:["queso","mantequilla"],
     estado:"pendiente", historia_pendiente:true,
     historia:"Rodrigo Díaz elabora queso y mantequilla campesina en Corposumavida.",
     cita:null
   },
   {
-    nombre:"Diyer Prieto", lab:"LU", emp:"Apisuma · Santuario Apícola Villa María", vereda:"CAPITOLIO", prods:["miel","polen","chirunza"],
+    nombre:"Diyer Prieto", lab:"LU", emp:"Apisuma · Santuario Apícola Villa María", vereda:"CAPITOLIO", tel:"3125183705", prods:["miel","polen","chirunza"],
     estado:"confirmado", historia_pendiente:false,
     historia:"En la finca Villa María, vereda Capitolio, Diyer Prieto y su familia cuidan 48 colmenas repartidas en cuatro santuarios. Hace unos tres años empezaron con una o dos colmenas; hoy rescatan enjambres que la comunidad iba a quemar o fumigar y enseñan a niños y adultos por qué las abejas son vitales para el páramo.",
     cita:"Hoy rescatan enjambres que la comunidad iba a quemar o fumigar y enseñan a niños y adultos por qué las abejas son vitales para el páramo."
   },
   {
-    nombre:"Nohely Santana", lab:"R", emp:"Apisuma · Manantial de Amor", vereda:"LA UNION", prods:["miel","polen","chirunza"],
+    nombre:"Nohely Santana", lab:"R", emp:"Apisuma · Manantial de Amor", vereda:"LA UNION", tel:"3223475074", prods:["miel","polen","chirunza"],
     estado:"confirmado", historia_pendiente:false,
     historia:"Desde 2009, cuando recibió sus primeras colmenas, Nohely Santana cuida abejas en la vereda La Unión. Con más de quince años de experiencia y junto a su familia, produce miel de páramo extraída a mano y polen fresco, y rescata enjambres para que nadie los elimine.",
     cita:"Con más de quince años de experiencia y junto a su familia, produce miel de páramo extraída a mano y polen fresco."
   },
   {
-    nombre:"Viviana Runza", lab:null, emp:"Apisuma", vereda:null, prods:["miel","polen","chirunza"],
+    nombre:"Viviana Runza", lab:null, emp:"Apisuma", vereda:null, tel:"3217632269", prods:["miel","polen","chirunza"],
     estado:"pendiente", historia_pendiente:true,
     historia:"Viviana Runza hace parte de Apisuma y aporta miel, polen y chirunza a esta ancheta.",
     cita:null
   },
   {
-    nombre:"Isaac David Micán", lab:"RU", emp:"Papa nativa de Peñaliza", vereda:"PEÑALIZA", prods:["papa"],
+    nombre:"Isaac David Micán", lab:"RU", emp:"Papa nativa de Peñaliza", vereda:"PEÑALIZA", tel:"3053968278", prods:["papa"],
     estado:"confirmado", historia_pendiente:false,
     historia:"En la vereda Peñaliza, don Isaac David Micán siembra papa nativa. Empezó con apenas una libra de semilla y hoy siembra cada quince días; los compradores de la ciudad le piden más de la que alcanza a cosechar. Abona con compost que él mismo prepara y devuelve al suelo las hojas y los tallos del cultivo.",
     cita:"Empezó con apenas una libra de semilla y hoy siembra cada quince días; abona con compost que él mismo prepara."
   },
   {
-    nombre:"William Palacios", lab:null, emp:"Emprendimiento familiar", vereda:null, prods:["arveja"],
+    nombre:"William Palacios", lab:null, emp:"Emprendimiento familiar", vereda:null, tel:"3118772136", prods:["arveja"],
     estado:"pendiente", historia_pendiente:true,
     historia:"William Palacios cultiva la arveja de tu ancheta.",
     cita:null
   },
   {
-    nombre:"Germán Rodríguez", lab:"RD", emp:"Gallinas de la Montaña", vereda:"SAN JUAN", prods:["huevos"],
+    nombre:"Germán Rodríguez", lab:"RD", emp:"Gallinas de la Montaña", vereda:"SAN JUAN", tel:"3001509483", prods:["huevos"],
     estado:"confirmado", historia_pendiente:false,
     historia:"En la vereda San Juan, don Germán Rodríguez y su esposa crían gallinas criollas campesinas a pastoreo. Hace unos cinco años crearon Gallinas de la Montaña, con una idea clara: huevos de páramo, con cuidado y alimentación natural.",
     cita:"Hace unos cinco años crearon Gallinas de la Montaña, con una idea clara: huevos de páramo, con cuidado y alimentación natural."
   },
   {
-    nombre:"Rubén Darío Vásquez", lab:"LU", emp:"Manantial del Aseo", vereda:"EL ITSMO", prods:["jabon"],
+    nombre:"Rubén Darío Vásquez", lab:"LU", emp:"Manantial del Aseo", vereda:"EL ITSMO", tel:"3112791377", prods:["jabon"],
     estado:"confirmado", historia_pendiente:false,
     historia:"En la vereda El Istmo, don Rubén Darío Vásquez elabora a mano los productos de Manantial del Aseo. Empezó hace cerca de 20 años, después de una capacitación, y desde entonces prepara en su bodega rural jabones, desengrasantes y otros productos de aseo para las familias de la localidad. Su jabón antibacterial llega hoy a tu mesa.",
     cita:"Empezó hace cerca de 20 años, después de una capacitación, y desde entonces prepara en su bodega rural jabones para las familias de la localidad."

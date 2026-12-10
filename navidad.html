@@ -812,18 +812,18 @@
     <h2 class="ed-h2">Familias productoras de Sumapaz</h2>
     <p>Activa JavaScript para ver el mapa y calificar tus productos.</p>
     <ul>
-      <li>Clara Bersalid González — Pasumalac (Betania): queso, mantequilla, yogur</li>
-      <li>Janeth Motavita — Lácteos Los Pinos (Tunal Alto): mantequilla, sabajón</li>
-      <li>Cristian Morales — Almacén Camp (Nazareth): yogur</li>
-      <li>Auder Molina — Procamsu (Las Ánimas): queso, arequipe</li>
-      <li>Rodrigo Díaz — Corposumavida: queso, mantequilla</li>
-      <li>Diyer Prieto — Apisuma, Santuario Villa María (Capitolio): miel, polen, chirunza</li>
-      <li>Nohely Santana — Apisuma, Manantial de Amor (La Unión): miel, polen, chirunza</li>
-      <li>Viviana Runza — Apisuma: miel, polen, chirunza</li>
-      <li>Isaac David Micán — Papa nativa de Peñaliza (Peñaliza): papa nativa</li>
-      <li>William Palacios — Emprendimiento familiar: arveja</li>
-      <li>Germán Rodríguez — Gallinas de la Montaña (San Juan): huevos campesinos</li>
-      <li>Rubén Darío Vásquez — Manantial del Aseo (El Istmo): jabón antibacterial</li>
+      <li>Clara Bersalid González — Pasumalac (Betania): queso, mantequilla, yogur · Tel. 321 756 5938</li>
+      <li>Janeth Motavita — Lácteos Los Pinos (Tunal Alto): mantequilla, sabajón · Tel. 311 833 3584</li>
+      <li>Cristian Morales — Almacén Camp (Nazareth): yogur · Tel. 311 824 3974</li>
+      <li>Auder Molina — Procamsu (Las Ánimas): queso, arequipe · Tel. 311 486 8733</li>
+      <li>Rodrigo Díaz — Corposumavida: queso, mantequilla · Tel. 320 841 5020</li>
+      <li>Diyer Prieto — Apisuma, Santuario Villa María (Capitolio): miel, polen, chirunza · Tel. 312 518 3705</li>
+      <li>Nohely Santana — Apisuma, Manantial de Amor (La Unión): miel, polen, chirunza · Tel. 322 347 5074</li>
+      <li>Viviana Runza — Apisuma: miel, polen, chirunza · Tel. 321 763 2269</li>
+      <li>Isaac David Micán — Papa nativa de Peñaliza (Peñaliza): papa nativa · Tel. 305 396 8278</li>
+      <li>William Palacios — Emprendimiento familiar: arveja · Tel. 311 877 2136</li>
+      <li>Germán Rodríguez — Gallinas de la Montaña (San Juan): huevos campesinos · Tel. 300 150 9483</li>
+      <li>Rubén Darío Vásquez — Manantial del Aseo (El Istmo): jabón antibacterial · Tel. 311 279 1377</li>
     </ul>
   </div>
 </noscript>
@@ -933,6 +933,13 @@
         const metaParts = [];
         if (p.vereda) metaParts.push('Vereda ' + titleVereda(p.vereda));
         metaParts.push(p.emp);
+        if (p.tel) {
+          const cleanTel = p.tel.replace(/\D/g, '');
+          const formattedTel = cleanTel.length === 10
+            ? `${cleanTel.slice(0, 3)} ${cleanTel.slice(3, 6)} ${cleanTel.slice(6)}`
+            : p.tel;
+          metaParts.push(`<a href="tel:+57${cleanTel}">Tel. ${formattedTel}</a>`);
+        }
         if (p.historia_pendiente) {
           const prodsText = p.prods.map(id => PRODUCTOS.find(x => x.id === id)?.nombre).filter(Boolean).join(', ');
           metaParts.push(prodsText);
