@@ -2051,6 +2051,14 @@
             }
         }
 
+        function descargarAudioAutomatico() {
+            actualizarBotonDescargaCompleta();
+            const dlBtn = document.getElementById('btn-rv-descargar-audio');
+            if (dlBtn && rvLastAudioBlobUrl) {
+                dlBtn.click();
+            }
+        }
+
         function actualizarBotonDescargaTranscripcion(texto) {
             const limpio = (texto || '').trim();
             if (limpio) {
@@ -2220,6 +2228,7 @@
                 });
             }
             detenerStreamsReunion();
+            descargarAudioAutomatico();
 
             if (rvAudioSegments.length === 0) {
                 estadoEl.textContent = 'No se capturó audio suficiente para transcribir. Verifique haber marcado "Compartir audio" o el micrófono.';
