@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panel de Auditor de Reuniones - Sumapaz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F4F6F8;
+    --surface: #FFFFFF;
+    --surface-alt: #F8FAFC;
+    --border: #E2E8F0;
+    --text: #0F172A;
+    --muted: #64748B;
+    --brand: #1B4332;
+    --brand-soft: #ECFDF5;
+    --brand-text: #065F46;
+    --warn-bg: #FEF3C7;
+    --warn-text: #92400E;
+    --danger-bg: #FEE2E2;
+    --danger-text: #991B1B;
+    --info-bg: #E0F2FE;
+    --info-text: #075985;
+    --radius: 8px;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .topbar {
+    background: var(--brand);
+    color: #FFFFFF;
+    padding: 14px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .topbar h1 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+  .topbar p {
+    margin: 2px 0 0;
+    font-size: 12px;
+    color: rgba(255,255,255,0.82);
+  }
+  .topbar-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 500;
+    padding: 7px 14px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .btn:hover { background: var(--surface-alt); }
+  .btn-primary {
+    background: var(--brand);
+    border-color: var(--brand);
+    color: #FFFFFF;
+  }
+  .btn-primary:hover { background: #143326; }
+  .btn-light {
+    background: rgba(255,255,255,0.12);
+    border-color: rgba(255,255,255,0.28);
+    color: #FFFFFF;
+  }
+  .btn-light:hover { background: rgba(255,255,255,0.2); }
+
+  .container {
+    max-width: 1320px;
+    margin: 20px auto;
+    padding: 0 20px 40px;
+  }
+
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+  }
+  .kpi-label {
+    font-size: 11.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+  }
+  .kpi-val {
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 4px;
+    color: var(--text);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .layout {
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    gap: 18px;
+    align-items: start;
+  }
+  .panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+  }
+  .panel-head {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .panel-head h2 {
+    margin: 0;
+    font-size: 14.5px;
+    font-weight: 600;
+  }
+
+  .filter-bar {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    background: var(--surface-alt);
+  }
+  .filter-pill {
+    font-size: 11.5px;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .filter-pill.active {
+    background: var(--brand);
+    border-color: var(--brand);
+    color: #FFFFFF;
+  }
+
+  .meeting-list {
+    max-height: 72vh;
+    overflow-y: auto;
+  }
+  .meeting-item {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+    transition: background 0.15s ease;
+  }
+  .meeting-item:last-child { border-bottom: 0; }
+  .meeting-item:hover { background: var(--surface-alt); }
+  .meeting-item.active { background: #F0FDF4; }
+
+  .item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .st-en_curso { background: var(--brand-soft); color: var(--brand-text); }
+  .st-programada { background: var(--info-bg); color: var(--info-text); }
+  .st-completada { background: #F1F5F9; color: #334155; }
+  .st-procesando { background: var(--warn-bg); color: var(--warn-text); }
+  .st-no_admitido, .st-error { background: var(--danger-bg); color: var(--danger-text); }
+  .st-cancelada { background: #F1F5F9; color: var(--muted); }
+
+  .item-title {
+    font-weight: 600;
+    font-size: 13.5px;
+    color: var(--text);
+    margin-bottom: 3px;
+  }
+  .item-meta {
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .alerta-chip {
+    display: inline-block;
+    margin-top: 5px;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 4px;
+    background: var(--warn-bg);
+    color: var(--warn-text);
+  }
+
+  .detail-body { padding: 18px 20px; }
+  .empty-state {
+    padding: 48px 24px;
+    text-align: center;
+    color: var(--muted);
+  }
+
+  .summary-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .info-box {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 12px 14px;
+  }
+  .info-box h3 {
+    margin: 0 0 6px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+  }
+  .info-box p { margin: 0; font-size: 13.5px; }
+
+  .listen-bar {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  .listen-bar audio {
+    height: 36px;
+    max-width: 100%;
+    flex: 1;
+    min-width: 240px;
+  }
+
+  .timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .tramo-card {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 14px 16px;
+    background: var(--surface);
+  }
+  .tramo-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .tramo-time {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--brand);
+    background: var(--brand-soft);
+    padding: 2px 8px;
+    border-radius: 4px;
+  }
+  .tramo-grid {
+    display: grid;
+    grid-template-columns: 1fr 180px;
+    gap: 14px;
+    align-items: start;
+  }
+  .tramo-shot {
+    width: 100%;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    cursor: pointer;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    background: #0F172A;
+  }
+  .tramo-audio {
+    width: 100%;
+    height: 34px;
+    margin-top: 8px;
+  }
+  details.transcript-box {
+    margin-top: 8px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  details.transcript-box summary {
+    cursor: pointer;
+    font-weight: 500;
+    color: var(--text);
+  }
+  .transcript-pre {
+    margin-top: 6px;
+    padding: 10px;
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    white-space: pre-wrap;
+    font-size: 12.5px;
+    color: var(--text);
+    max-height: 220px;
+    overflow-y: auto;
+  }
+
+  .acta-box {
+    margin-top: 20px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 16px;
+    background: var(--surface-alt);
+  }
+  .acta-box h3 { margin: 0 0 10px; font-size: 14px; }
+
+  @media (max-width: 960px) {
+    .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    .layout { grid-template-columns: 1fr; }
+    .summary-grid, .tramo-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div>
+    <h1>Panel de Auditor de Reuniones · Sumapaz</h1>
+    <p>Monitoreo cada 5 minutos, alertas en vivo y escucha directa sin ingresar a la llamada</p>
+  </div>
+  <div class="topbar-actions">
+    <span id="sync-status" style="font-size:12px; color:rgba(255,255,255,0.8);">Actualizando...</span>
+    <button type="button" class="btn btn-light" onclick="cargarReuniones()">Actualizar</button>
+    <a href="registrar_actividad.html" class="btn btn-light">Ir a Registrar Actividad</a>
+  </div>
+</header>
+
+<div class="container">
+  <div class="kpi-grid">
+    <div class="kpi-card">
+      <div class="kpi-label">En curso ahora</div>
+      <div class="kpi-val" id="kpi-en-curso">0</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Programadas</div>
+      <div class="kpi-val" id="kpi-programadas">0</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Completadas</div>
+      <div class="kpi-val" id="kpi-completadas">0</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Con alertas</div>
+      <div class="kpi-val" id="kpi-alertas">0</div>
+    </div>
+  </div>
+
+  <div class="layout">
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Reuniones</h2>
+        <span id="total-count" style="font-size:12px; color:var(--muted);">0</span>
+      </div>
+      <div class="filter-bar" id="filter-bar">
+        <button type="button" class="filter-pill active" data-filter="todas">Todas</button>
+        <button type="button" class="filter-pill" data-filter="en_curso">En curso</button>
+        <button type="button" class="filter-pill" data-filter="programada">Programadas</button>
+        <button type="button" class="filter-pill" data-filter="completada">Completadas</button>
+        <button type="button" class="filter-pill" data-filter="alertas">Con alertas</button>
+      </div>
+      <div class="meeting-list" id="meeting-list">
+        <div class="empty-state">Cargando reuniones...</div>
+      </div>
+    </section>
+
+    <section class="panel" id="detail-panel">
+      <div class="empty-state">
+        Seleccione una reunión de la lista para ver el avance por tramos de 5 minutos, alertas y escuchar el audio.
+      </div>
+    </section>
+  </div>
+</div>
+
+<script>
+(function(){
+  const API = 'api/reuniones_programadas_api.php';
+  let reuniones = [];
+  let activeId = null;
+  let activeFilter = 'todas';
+  let seqPlaylist = [];
+  let seqIndex = 0;
+
+  const estadoLabel = {
+    programada: 'Programada',
+    en_curso: 'En curso',
+    finalizando: 'Generando acta',
+    procesando: 'Procesando',
+    completada: 'Completada',
+    no_admitido: 'No admitido',
+    error: 'Error',
+    cancelada: 'Cancelada'
+  };
+
+  function esc(s) {
+    return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+
+  document.getElementById('filter-bar').addEventListener('click', ev => {
+    const btn = ev.target.closest('.filter-pill');
+    if (!btn) return;
+    activeFilter = btn.dataset.filter;
+    document.querySelectorAll('.filter-pill').forEach(b => b.classList.toggle('active', b === btn));
+    renderList();
+  });
+
+  window.cargarReuniones = async function() {
+    try {
+      const res = await fetch(`${API}?action=listar`);
+      const json = await res.json();
+      if (!json.success) return;
+      reuniones = json.data || [];
+      updateKPIs();
+      renderList();
+      if (activeId) {
+        await cargarDetalle(activeId, true);
+      }
+      const now = new Date();
+      document.getElementById('sync-status').textContent = 'Actualizado ' + now.toLocaleTimeString('es-CO', {hour:'2-digit', minute:'2-digit', second:'2-digit'});
+    } catch (e) {
+      document.getElementById('sync-status').textContent = 'Error de conexión';
+    }
+  };
+
+  function updateKPIs() {
+    document.getElementById('kpi-en-curso').textContent = reuniones.filter(r => r.estado === 'en_curso').length;
+    document.getElementById('kpi-programadas').textContent = reuniones.filter(r => r.estado === 'programada').length;
+    document.getElementById('kpi-completadas').textContent = reuniones.filter(r => r.estado === 'completada').length;
+    document.getElementById('kpi-alertas').textContent = reuniones.filter(r => Number(r.total_alertas) > 0 || (r.ultima_alerta && r.ultima_alerta !== '[]')).length;
+  }
+
+  function renderList() {
+    const host = document.getElementById('meeting-list');
+    const filtered = reuniones.filter(r => {
+      if (activeFilter === 'todas') return true;
+      if (activeFilter === 'alertas') return Number(r.total_alertas) > 0 || (r.ultima_alerta && r.ultima_alerta !== '[]');
+      return r.estado === activeFilter;
+    });
+    document.getElementById('total-count').textContent = `${filtered.length} reuniones`;
+
+    if (!filtered.length) {
+      host.innerHTML = '<div class="empty-state">No hay reuniones en esta vista.</div>';
+      return;
+    }
+
+    host.innerHTML = filtered.map(r => {
+      const activeCls = Number(r.id) === Number(activeId) ? 'active' : '';
+      const badgeCls = 'st-' + (r.estado || 'programada');
+      const tieneAlerta = Number(r.total_alertas) > 0 || (r.ultima_alerta && r.ultima_alerta !== '[]');
+      return `<div class="meeting-item ${activeCls}" onclick="seleccionarReunion(${r.id})">
+        <div class="item-top">
+          <span class="badge ${badgeCls}">${esc(estadoLabel[r.estado] || r.estado)}</span>
+          <span style="font-size:11.5px; color:var(--muted); text-transform:uppercase;">${esc(r.plataforma)}</span>
+        </div>
+        <div class="item-title">${esc(r.objeto_reunion)}</div>
+        <div class="item-meta">
+          <span>${esc(r.fecha_hora_inicio)}</span>
+          <span>${r.total_tramos || 0} tramos</span>
+        </div>
+        ${tieneAlerta ? `<span class="alerta-chip">Alerta: ${esc(String(r.ultima_alerta || 'Revisar tramos').slice(0, 60))}</span>` : ''}
+      </div>`;
+    }).join('');
+  }
+
+  window.seleccionarReunion = async function(id) {
+    activeId = id;
+    renderList();
+    await cargarDetalle(id, false);
+  };
+
+  async function cargarDetalle(id, silent) {
+    const panel = document.getElementById('detail-panel');
+    if (!silent) {
+      panel.innerHTML = '<div class="empty-state">Cargando detalle de auditoría...</div>';
+    }
+    try {
+      const res = await fetch(`${API}?action=detalle_auditor&id=${id}`);
+      const json = await res.json();
+      if (!json.success) return;
+      renderDetalle(json.reunion, json.tramos || []);
+    } catch (e) {}
+  }
+
+  function renderDetalle(r, tramos) {
+    const panel = document.getElementById('detail-panel');
+    const ultimoTramo = tramos.length ? tramos[tramos.length - 1] : null;
+    const queHacen = ultimoTramo
+      ? (ultimoTramo.tema_actual || ultimoTramo.resumen_parcial || 'Sin resumen en el último tramo')
+      : (r.estado === 'programada' ? 'Pendiente por iniciar a la hora programada.' : 'Esperando el primer tramo de 5 minutos.');
+
+    const alertasAll = tramos
+      .filter(t => t.alertas && t.alertas !== '[]' && t.alertas.trim() !== '')
+      .map(t => `Min ${String(t.minuto_inicio).padStart(2,'0')}-${String(t.minuto_fin).padStart(2,'0')}: ${t.alertas}`);
+
+    if (r.log_error) alertasAll.unshift('Sistema: ' + r.log_error);
+
+    seqPlaylist = tramos.filter(t => t.audio_ruta).map(t => ({
+      tramo_num: t.tramo_num,
+      label: `Tramo ${t.tramo_num} (Min ${t.minuto_inicio}-${t.minuto_fin})`,
+      url: `${API}?action=ver_audio&tramo_id=${t.id}`
+    }));
+
+    let listenHtml = '';
+    if (seqPlaylist.length) {
+      listenHtml = `<div class="listen-bar">
+        <div>
+          <div style="font-size:12px; font-weight:600; text-transform:uppercase; color:var(--muted);">Modo solo escuchar</div>
+          <div id="seq-label" style="font-size:13px; font-weight:600;">${esc(seqPlaylist[0].label)}</div>
+        </div>
+        <audio id="seq-player" controls src="${esc(seqPlaylist[0].url)}"></audio>
+        <button type="button" class="btn btn-primary" onclick="iniciarSecuenciaAudio()">Reproducir todo en orden</button>
+      </div>`;
+    } else {
+      listenHtml = `<div class="listen-bar">
+        <span style="color:var(--muted); font-size:13px;">Aún no hay tramos de audio disponibles para reproducir.</span>
+      </div>`;
+    }
+
+    let tramosHtml = '';
+    if (!tramos.length) {
+      tramosHtml = '<div class="empty-state" style="padding:28px;">Sin tramos registrados todavía. Cada 5 minutos aparecerá el audio, pantallazo, resumen y alertas.</div>';
+    } else {
+      tramosHtml = '<div class="timeline">' + tramos.slice().reverse().map(t => {
+        const audioHtml = t.audio_ruta
+          ? `<audio class="tramo-audio" controls preload="none" src="${API}?action=ver_audio&tramo_id=${t.id}"></audio>`
+          : `<div style="font-size:12px; color:var(--muted); margin-top:6px;">Sin audio adjunto</div>`;
+        const shotHtml = t.screenshot_ruta
+          ? `<a href="${API}?action=ver_pantallazo&tramo_id=${t.id}" target="_blank" rel="noopener"><img class="tramo-shot" src="${API}?action=ver_pantallazo&tramo_id=${t.id}" alt="Pantallazo tramo ${t.tramo_num}"></a>`
+          : `<div style="font-size:12px; color:var(--muted); border:1px dashed var(--border); padding:18px; text-align:center; border-radius:6px;">Sin captura</div>`;
+        const alertaHtml = (t.alertas && t.alertas !== '[]' && t.alertas.trim() !== '')
+          ? `<span class="alerta-chip" style="margin:0;">Alerta: ${esc(t.alertas)}</span>`
+          : '';
+        return `<article class="tramo-card">
+          <div class="tramo-head">
+            <span class="tramo-time">Tramo ${t.tramo_num} · Min ${String(t.minuto_inicio).padStart(2,'0')}:00 - ${String(t.minuto_fin).padStart(2,'0')}:00</span>
+            ${alertaHtml}
+          </div>
+          <div class="tramo-grid">
+            <div>
+              <div style="font-weight:600; font-size:14px; margin-bottom:4px;">${esc(t.tema_actual || 'En desarrollo')}</div>
+              <p style="margin:0; font-size:13.5px; color:var(--text);">${esc(t.resumen_parcial || '')}</p>
+              ${audioHtml}
+              ${t.transcripcion_tramo ? `<details class="transcript-box"><summary>Ver transcripción del tramo</summary><div class="transcript-pre">${esc(t.transcripcion_tramo)}</div></details>` : ''}
+            </div>
+            <div>${shotHtml}</div>
+          </div>
+        </article>`;
+      }).join('') + '</div>';
+    }
+
+    let actaHtml = '';
+    if (r.acta_borrador_json) {
+      try {
+        const acta = JSON.parse(r.acta_borrador_json);
+        const comps = Array.isArray(acta.compromisos) ? acta.compromisos : [];
+        actaHtml = `<div class="acta-box">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:10px;">
+            <h3 style="margin:0;">Borrador del Acta GDI-GPD-F029</h3>
+            <a class="btn btn-primary" href="registrar_actividad.html?reunion_bot_id=${r.id}">Cargar en Registrar Actividad</a>
+          </div>
+          <p style="margin:0 0 8px;"><strong>Objeto:</strong> ${esc(acta.objeto_reunion || '')}</p>
+          <p style="margin:0 0 8px;"><strong>Desarrollo y conclusiones:</strong><br>${esc(acta.desarrollo_conclusiones || '')}</p>
+          ${comps.length ? `<div><strong>Compromisos (${comps.length}):</strong><ul style="margin:6px 0 0; padding-left:18px;">${comps.map(c => `<li>${esc(c.actividad)} — <em>${esc(c.responsable || 'Por definir')}</em> (${esc(c.fecha_entrega || 'Sin fecha')})</li>`).join('')}</ul></div>` : ''}
+        </div>`;
+      } catch (e) {}
+    }
+
+    panel.innerHTML = `
+      <div class="panel-head">
+        <div>
+          <h2>${esc(r.objeto_reunion)}</h2>
+          <div style="font-size:12px; color:var(--muted); margin-top:2px;">
+            ${esc(r.plataforma.toUpperCase())} · Inicio: ${esc(r.fecha_hora_inicio)} · Participantes detectados: ${r.participantes_count || 0}
+          </div>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+          <span class="badge st-${esc(r.estado)}">${esc(estadoLabel[r.estado] || r.estado)}</span>
+          ${r.estado === 'en_curso' ? `<button type="button" class="btn btn-primary" onclick="finalizarReunionAuditor(${r.id})">Finalizar y sacar acta</button>` : ''}
+          ${!['completada', 'cancelada', 'finalizando'].includes(r.estado) ? `<button type="button" class="btn" style="color:var(--danger-text); border-color:#FCA5A5;" onclick="cancelarReunionAuditor(${r.id})">Cancelar</button>` : ''}
+        </div>
+      </div>
+      <div class="detail-body">
+        <div class="summary-grid">
+          <div class="info-box">
+            <h3>Qué están haciendo ahora</h3>
+            <p>${esc(queHacen)}</p>
+          </div>
+          <div class="info-box">
+            <h3>Alertas detectadas (${alertasAll.length})</h3>
+            <p>${alertasAll.length ? esc(alertasAll.join(' | ')) : 'Sin alertas registradas.'}</p>
+          </div>
+        </div>
+        ${listenHtml}
+        <h3 style="margin:0 0 10px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; color:var(--muted);">Línea de tiempo (tramos de 5 minutos)</h3>
+        ${tramosHtml}
+        ${actaHtml}
+      </div>
+    `;
+  }
+
+  window.iniciarSecuenciaAudio = function() {
+    if (!seqPlaylist.length) return;
+    seqIndex = 0;
+    const player = document.getElementById('seq-player');
+    const label = document.getElementById('seq-label');
+    if (!player) return;
+    const playCurrent = () => {
+      if (seqIndex >= seqPlaylist.length) return;
+      player.src = seqPlaylist[seqIndex].url;
+      if (label) label.textContent = seqPlaylist[seqIndex].label;
+      player.play().catch(() => {});
+    };
+    player.onended = () => {
+      seqIndex++;
+      if (seqIndex < seqPlaylist.length) playCurrent();
+    };
+    playCurrent();
+  };
+
+  window.finalizarReunionAuditor = async function(id) {
+    if (!confirm('¿Detener la grabación ahora y generar el acta con lo grabado hasta este momento?')) return;
+    try {
+      await fetch(`${API}?action=finalizar_manual`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ id })
+      });
+      await cargarReuniones();
+    } catch (e) {}
+  };
+
+  window.cancelarReunionAuditor = async function(id) {
+    if (!confirm('¿Cancelar y detener esta reunión ahora?')) return;
+    try {
+      await fetch(`${API}?action=cancelar`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ id })
+      });
+      await cargarReuniones();
+    } catch (e) {}
+  };
+
+  cargarReuniones();
+  setInterval(cargarReuniones, 15000);
+})();
+</script>
+</body>
+</html>

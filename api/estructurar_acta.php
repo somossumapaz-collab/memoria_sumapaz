@@ -1,10 +1,25 @@
 <?php
 /**
  * API Endpoint: Estructurar transcripcion de reunion en campos del Acta GDI-GPD-F029
- * Soporta GEMINI_API_KEY, GROQ_API_KEY u OPENAI_API_KEY configuradas en .env
+ * Motor principal: OpenAI Multiagente con Structured Outputs (api/openai_acta_engine.php)
+ * Soporta modos: exhaustivo (predeterminado), profesional y rapido.
+ * Soporta acciones: generar (default), regenerar_seccion, evaluar, contexto_default.
+ * Mantiene compatibilidad total con llamadas simples { "transcript": "..." }.
  */
 header('Content-Type: application/json; charset=utf-8');
 @ini_set('display_errors', '0');
+@set_time_limit(240);
+
+require_once __DIR__ . '/env_loader.php';
+require_once __DIR__ . '/openai_acta_engine.php';
+
+if ($_SERVER['REQUEST_METHOD'] === 'GET' && ($_GET['action'] ?? '') === 'contexto_default') {
+    echo json_encode([
+        'success' => true,
+        'contexto' => getDefaultActaInstitutionalContext(),
+    ], JSON_UNESCAPED_UNICODE);
+    exit;
+}
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     http_response_code(405);
@@ -12,24 +27,93 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     exit;
 }
 
-require_once __DIR__ . '/env_loader.php';
-
-$input = json_decode(file_get_contents('php://input'), true);
-$transcript = trim($input['transcript'] ?? '');
-
-if ($transcript === '') {
-    echo json_encode(['success' => false, 'error' => 'La transcripcion esta vacia.']);
+// Control basico de tamano de solicitud (max ~1.2 MB)
+$rawBody = file_get_contents('php://input');
+if ($rawBody === false || strlen($rawBody) > 12582912) {
+    http_response_code(413);
+    echo json_encode(['success' => false, 'error' => 'El tamano de la solicitud excede el limite permitido.'], JSON_UNESCAPED_UNICODE);
     exit;
 }
 
-$systemPrompt = "Eres un asistente administrativo experto de la Alcaldia Local de Sumapaz y la Secretaria Distrital de Gobierno. "
-    . "Recibiras la transcripcion cruda de una reunion virtual (puede tener errores menores de reconocimiento de voz). "
-    . "Debes interpretar su contenido y devolver EXCLUSIVAMENTE un objeto JSON valido (sin bloques markdown) con exactamente estas 3 claves:\n"
-    . "1. \"objeto_reunion\": string conciso (1 a 2 oraciones) que resuma el proposito u objetivo principal de la reunion.\n"
-    . "2. \"desarrollo_conclusiones\": string redactado en tono tecnico, claro e institucional (en tercera persona, sin marcas de tiempo) resumiendo los temas tratados, puntos clave y conclusiones.\n"
-    . "3. \"compromisos\": arreglo de objetos con {\"actividad\": string, \"responsable\": string, \"fecha_entrega\": \"YYYY-MM-DD\" o null}. Si no se mencionan compromisos claros, devuelve [].";
+$input = json_decode($rawBody, true);
+if (!is_array($input)) {
+    http_response_code(400);
+    echo json_encode(['success' => false, 'error' => 'Cuerpo JSON no valido.'], JSON_UNESCAPED_UNICODE);
+    exit;
+}
 
-function parseJsonResponseText(string $rawText): ?array {
+$action = strtolower(trim((string)($input['action'] ?? ($_GET['action'] ?? 'generar'))));
+$transcript = trim((string)($input['transcript'] ?? ''));
+
+if (safeStrlen($transcript) > 600000) {
+    http_response_code(413);
+    echo json_encode(['success' => false, 'error' => 'La transcripcion excede el maximo permitido (600,000 caracteres).'], JSON_UNESCAPED_UNICODE);
+    exit;
+}
+
+if ($transcript === '') {
+    echo json_encode(['success' => false, 'error' => 'La transcripcion esta vacia.'], JSON_UNESCAPED_UNICODE);
+    exit;
+}
+
+$options = [
+    'modo' => $input['modo'] ?? 'exhaustivo',
+    'contexto_institucional' => $input['contexto_institucional'] ?? null,
+];
+
+$openaiKey = trim((string)getenv('OPENAI_API_KEY'));
+
+try {
+    if ($openaiKey !== '') {
+        if ($action === 'regenerar_seccion') {
+            $seccion = strtolower(trim((string)($input['seccion'] ?? '')));
+            $actaActual = is_array($input['acta_actual'] ?? null) ? $input['acta_actual'] : [];
+            $res = regenerateActaSection($seccion, $transcript, $actaActual, $options);
+            echo json_encode([
+                'success' => true,
+                'provider' => 'openai',
+                'action' => 'regenerar_seccion',
+                'data' => $res,
+            ], JSON_UNESCAPED_UNICODE);
+            exit;
+        }
+
+        if ($action === 'evaluar') {
+            $actaActual = is_array($input['acta_actual'] ?? null) ? $input['acta_actual'] : [];
+            $validated = validateAndSanitizeActa($actaActual);
+            $usage = ['prompt_tokens' => 0, 'completion_tokens' => 0, 'total_tokens' => 0];
+            $calidad = evaluateActaQuality($transcript, $validated, getActaEngineConfig(), $usage);
+            echo json_encode([
+                'success' => true,
+                'provider' => 'openai',
+                'action' => 'evaluar',
+                'data' => [
+                    'calidad' => $calidad,
+                    'uso_tokens' => $usage,
+                ],
+            ], JSON_UNESCAPED_UNICODE);
+            exit;
+        }
+
+        $result = generateInstitutionalActa($transcript, $options);
+        echo json_encode([
+            'success' => true,
+            'provider' => 'openai',
+            'data' => $result,
+        ], JSON_UNESCAPED_UNICODE);
+        exit;
+    }
+} catch (Throwable $e) {
+    http_response_code(500);
+    echo json_encode([
+        'success' => false,
+        'error' => 'Error al procesar el acta institucional: ' . $e->getMessage(),
+    ], JSON_UNESCAPED_UNICODE);
+    exit;
+}
+
+// Respaldo legacy si no hay OPENAI_API_KEY (Gemini / Groq)
+function parseLegacyJsonResponseText(string $rawText): ?array {
     $clean = trim($rawText);
     $clean = preg_replace('/^```json\s*/i', '', $clean);
     $clean = preg_replace('/^```\s*/i', '', $clean);
@@ -41,85 +125,61 @@ function parseJsonResponseText(string $rawText): ?array {
     return null;
 }
 
-function callOpenAICompatible(string $url, string $apiKey, string $model, string $systemPrompt, string $transcript): ?array {
-    $ch = curl_init($url);
-    curl_setopt_array($ch, [
-        CURLOPT_RETURNTRANSFER => true,
-        CURLOPT_POST => true,
-        CURLOPT_HTTPHEADER => [
-            'Content-Type: application/json',
-            'Authorization: Bearer ' . $apiKey,
-        ],
-        CURLOPT_POSTFIELDS => json_encode([
-            'model' => $model,
-            'temperature' => 0.2,
-            'messages' => [
-                ['role' => 'system', 'content' => $systemPrompt],
-                ['role' => 'user', 'content' => "TRANSCRIPCION:\n" . $transcript],
-            ],
-        ]),
-        CURLOPT_TIMEOUT => 45,
-    ]);
-    $resp = curl_exec($ch);
-    $code = curl_getinfo($ch, CURLINFO_HTTP_CODE);
-    curl_close($ch);
-    if ($code >= 200 && $code < 300 && $resp) {
-        $json = json_decode($resp, true);
-        $text = $json['choices'][0]['message']['content'] ?? '';
-        return parseJsonResponseText($text);
-    }
-    return null;
-}
+$fallbackPrompt = loadActaPrompt('prompt_maestro_v2') . "\n\n"
+    . "Devuelve un JSON con objeto_reunion (string), desarrollo_conclusiones (string) y compromisos (arreglo de {actividad, responsable, fecha_entrega}).";
 
-function callGemini(string $apiKey, string $systemPrompt, string $transcript): ?array {
-    $url = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=' . urlencode($apiKey);
+$geminiKey = trim((string)getenv('GEMINI_API_KEY'));
+$groqKey   = trim((string)getenv('GROQ_API_KEY'));
+$structured = null;
+$providerUsed = null;
+
+if ($geminiKey !== '') {
+    $url = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=' . urlencode($geminiKey);
     $ch = curl_init($url);
     curl_setopt_array($ch, [
         CURLOPT_RETURNTRANSFER => true,
         CURLOPT_POST => true,
         CURLOPT_HTTPHEADER => ['Content-Type: application/json'],
         CURLOPT_POSTFIELDS => json_encode([
-            'contents' => [[
-                'parts' => [[
-                    'text' => $systemPrompt . "\n\nTRANSCRIPCION:\n" . $transcript
-                ]]
-            ]],
-            'generationConfig' => [
-                'temperature' => 0.2,
-                'responseMimeType' => 'application/json',
-            ],
+            'contents' => [['parts' => [['text' => $fallbackPrompt . "\n\n" . wrapUntrustedTranscript($transcript)]]]],
+            'generationConfig' => ['temperature' => 0.2, 'responseMimeType' => 'application/json'],
         ]),
-        CURLOPT_TIMEOUT => 45,
+        CURLOPT_TIMEOUT => 60,
     ]);
     $resp = curl_exec($ch);
     $code = curl_getinfo($ch, CURLINFO_HTTP_CODE);
     curl_close($ch);
     if ($code >= 200 && $code < 300 && $resp) {
         $json = json_decode($resp, true);
-        $text = $json['candidates'][0]['content']['parts'][0]['text'] ?? '';
-        return parseJsonResponseText($text);
+        $structured = parseLegacyJsonResponseText($json['candidates'][0]['content']['parts'][0]['text'] ?? '');
+        if ($structured) $providerUsed = 'gemini';
     }
-    return null;
 }
 
-$geminiKey = trim((string)getenv('GEMINI_API_KEY'));
-$groqKey   = trim((string)getenv('GROQ_API_KEY'));
-$openaiKey = trim((string)getenv('OPENAI_API_KEY'));
-
-$structured = null;
-$providerUsed = null;
-
-if ($geminiKey !== '') {
-    $structured = callGemini($geminiKey, $systemPrompt, $transcript);
-    if ($structured) $providerUsed = 'gemini';
-}
 if (!$structured && $groqKey !== '') {
-    $structured = callOpenAICompatible('https://api.groq.com/openai/v1/chat/completions', $groqKey, 'llama-3.3-70b-versatile', $systemPrompt, $transcript);
-    if ($structured) $providerUsed = 'groq';
-}
-if (!$structured && $openaiKey !== '') {
-    $structured = callOpenAICompatible('https://api.openai.com/v1/chat/completions', $openaiKey, 'gpt-4o-mini', $systemPrompt, $transcript);
-    if ($structured) $providerUsed = 'openai';
+    $ch = curl_init('https://api.groq.com/openai/v1/chat/completions');
+    curl_setopt_array($ch, [
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_POST => true,
+        CURLOPT_HTTPHEADER => ['Content-Type: application/json', 'Authorization: Bearer ' . $groqKey],
+        CURLOPT_POSTFIELDS => json_encode([
+            'model' => 'llama-3.3-70b-versatile',
+            'temperature' => 0.2,
+            'messages' => [
+                ['role' => 'system', 'content' => $fallbackPrompt],
+                ['role' => 'user', 'content' => wrapUntrustedTranscript($transcript)],
+            ],
+        ]),
+        CURLOPT_TIMEOUT => 60,
+    ]);
+    $resp = curl_exec($ch);
+    $code = curl_getinfo($ch, CURLINFO_HTTP_CODE);
+    curl_close($ch);
+    if ($code >= 200 && $code < 300 && $resp) {
+        $json = json_decode($resp, true);
+        $structured = parseLegacyJsonResponseText($json['choices'][0]['message']['content'] ?? '');
+        if ($structured) $providerUsed = 'groq';
+    }
 }
 
 if ($structured) {
@@ -135,6 +195,6 @@ if ($structured) {
 } else {
     echo json_encode([
         'success' => false,
-        'error' => 'No hay proveedor de IA de redaccion activo (GEMINI_API_KEY, GROQ_API_KEY u OPENAI_API_KEY).',
+        'error' => 'No hay proveedor de IA de redaccion activo (OPENAI_API_KEY, GEMINI_API_KEY o GROQ_API_KEY).',
     ], JSON_UNESCAPED_UNICODE);
 }

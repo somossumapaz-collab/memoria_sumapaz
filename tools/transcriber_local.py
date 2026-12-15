@@ -37,7 +37,7 @@ async def add_private_network_header(request, call_next):
     return resp
 
 
-DEFAULT_MODEL = os.environ.get("WHISPER_MODEL", "medium")
+DEFAULT_MODEL = os.environ.get("WHISPER_MODEL", "large-v3-turbo")
 _model_cache = {}
 _device_info = {"device": "unknown", "compute_type": "unknown"}
 

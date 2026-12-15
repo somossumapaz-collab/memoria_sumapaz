@@ -540,8 +540,80 @@
                     Incluir mi micrófono
                 </label>
                 <button type="button" id="btn-rv-subir-audio" class="btn btn-outline btn-sm" onclick="document.getElementById('rv-input-audio-archivo').click()" style="margin-left:auto;">Subir audio</button>
+                <a href="panel_auditor.html" class="btn btn-outline btn-sm" style="text-decoration:none;">Panel de Auditor</a>
+                <button type="button" id="btn-rv-toggle-prog" class="btn btn-outline btn-sm" onclick="toggleProgramarBot()">Programar Bot</button>
                 <input type="file" id="rv-input-audio-archivo" accept="audio/*,video/webm,video/mp4,.mp3,.wav,.m4a,.ogg,.webm" multiple style="display:none;" onchange="transcribirArchivoSubido(event)">
                 <a id="btn-rv-descargar-audio" class="btn btn-outline btn-sm" style="display:none; text-decoration:none;" download="reunion_grabada.webm">Descargar Audio</a>
+                <button type="button" id="btn-rv-descargar-transcripcion" class="btn btn-outline btn-sm" style="display:none;" onclick="descargarTranscripcion()">Descargar Transcripción</button>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center; margin-top:0.75rem; padding-top:0.75rem; border-top:1px solid var(--border);">
+                <div style="display:flex; align-items:center; gap:0.45rem; font-size:0.82rem;">
+                    <label for="rv-modo-generacion" style="margin:0; font-weight:600; color:var(--text-main);">Modo de redacción:</label>
+                    <select id="rv-modo-generacion" class="form-control" style="width:auto; min-width:230px; padding:0.32rem 0.55rem; font-size:0.82rem;">
+                        <option value="exhaustivo" selected>Exhaustivo (3 etapas - Predeterminado)</option>
+                        <option value="profesional">Profesional (2 etapas)</option>
+                        <option value="rapido">Rápido (1 etapa)</option>
+                    </select>
+                </div>
+                <button type="button" id="btn-rv-contexto" class="btn btn-outline btn-sm" onclick="toggleContextoInstitucional()">Contexto Institucional</button>
+                <span id="rv-etapa-estado" class="muted" style="font-size:0.8rem; margin-left:auto;"></span>
+            </div>
+
+            <div id="rv-panel-contexto" style="display:none; margin-top:0.75rem; padding:0.85rem; background:#F8FAFC; border:1px solid var(--border); border-radius:var(--radius-sm);">
+                <div style="font-size:0.84rem; font-weight:600; margin-bottom:0.5rem;">Contexto institucional configurable (apoyo interpretativo)</div>
+                <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:0.6rem;">
+                    <div>
+                        <label for="ctx-entidad" style="font-size:0.78rem;">Entidad</label>
+                        <input type="text" id="ctx-entidad" class="form-control" value="Alcaldía Local de Sumapaz">
+                    </div>
+                    <div>
+                        <label for="ctx-proyecto" style="font-size:0.78rem;">Proyecto</label>
+                        <input type="text" id="ctx-proyecto" class="form-control" value="2315 – Somos Sumapaz">
+                    </div>
+                    <div>
+                        <label for="ctx-ambito" style="font-size:0.78rem;">Ámbito territorial</label>
+                        <input type="text" id="ctx-ambito" class="form-control" value="Localidad rural de Sumapaz, Bogotá D. C.">
+                    </div>
+                </div>
+                <div style="margin-top:0.55rem;">
+                    <label for="ctx-terminologia" style="font-size:0.78rem;">Terminología frecuente (separada por coma)</label>
+                    <textarea id="ctx-terminologia" class="form-control" rows="2">Productores campesinos, Beneficiarios, Veredas, Centros de acopio de Betania y San Juan, Padrinos, Estudios de mercado, Seguimiento contractual, Insumos agropecuarios, Matrices de seguimiento, Entregas de elementos, Formalización de entregas, Fortalecimiento productivo, Comercialización, Vigencia contractual, Contratistas, Profesionales de apoyo, Gestión documental, ORFEO</textarea>
+                </div>
+            </div>
+
+            <div id="rv-panel-programar" style="display:none; margin-top:0.85rem; padding-top:0.85rem; border-top:1px solid var(--border);">
+                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.6rem;">
+                    <div>
+                        <strong style="font-size:0.88rem;">Programar Asistente Automático (sin entrar a la llamada)</strong>
+                        <p class="muted" style="font-size:0.78rem; margin:0.15rem 0 0 0;">
+                            El bot entrará a la hora indicada en segundo plano (sin abrir ventanas ni reproducir audio en su equipo), reportará cada 5 minutos al Panel de Auditor y redactará el borrador del acta.
+                        </p>
+                    </div>
+                </div>
+                <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:0.6rem;">
+                    <div>
+                        <label for="bot-link" style="font-size:0.78rem;">Enlace Meet / Teams / Zoom</label>
+                        <input type="url" id="bot-link" class="form-control" placeholder="https://meet.google.com/...">
+                    </div>
+                    <div>
+                        <label for="bot-fecha-hora" style="font-size:0.78rem;">Fecha y hora de inicio</label>
+                        <input type="datetime-local" id="bot-fecha-hora" class="form-control">
+                    </div>
+                    <div>
+                        <label for="bot-duracion" style="font-size:0.78rem;">Duración máxima (min)</label>
+                        <input type="number" id="bot-duracion" class="form-control" value="120" min="15" max="480">
+                    </div>
+                    <div>
+                        <label for="bot-objeto" style="font-size:0.78rem;">Objeto o tema de la reunión</label>
+                        <input type="text" id="bot-objeto" class="form-control" placeholder="Ej: Seguimiento productores Sumapaz">
+                    </div>
+                </div>
+                <div style="display:flex; align-items:center; gap:0.6rem; margin-top:0.65rem; flex-wrap:wrap;">
+                    <button type="button" class="btn btn-primary btn-sm" onclick="programarBotReunion()">Programar Bot</button>
+                    <span id="bot-prog-msg" class="muted" style="font-size:0.8rem;"></span>
+                </div>
+                <div id="bot-lista-programadas" style="margin-top:0.75rem; font-size:0.8rem;"></div>
             </div>
 
             <div id="rv-panel-activo" style="display:none; margin-top:0.85rem; padding-top:0.85rem; border-top:1px solid var(--border);">
@@ -743,10 +815,45 @@
             <section class="card">
                 <h3>
                     <span>4. Desarrollo y Conclusiones de la Reunión</span>
-                    <span class="tag">Conclusiones</span>
+                    <div style="display:flex; gap:0.45rem; flex-wrap:wrap; align-items:center;">
+                        <button type="button" id="btn-redactar-ollama" class="btn btn-outline btn-sm" onclick="redactarDesdeTextoExistente()">Redactar en Formato de Acta</button>
+                        <span class="tag">Conclusiones</span>
+                    </div>
                 </h3>
                 <div class="form-group">
-                    <textarea id="desarrollo_conclusiones" class="form-control" rows="5" placeholder="Escriba en detalle los temas tratados, el orden del día, las discusiones y las conclusiones alcanzadas durante el desarrollo de la reunión..." required></textarea>
+                    <textarea id="desarrollo_conclusiones" class="form-control" rows="8" placeholder="Escriba en detalle los temas tratados, el orden del día, las discusiones y las conclusiones alcanzadas durante el desarrollo de la reunión..." required></textarea>
+                </div>
+
+                <div style="display:flex; flex-wrap:wrap; gap:0.45rem; align-items:center; margin-top:0.65rem; padding-top:0.65rem; border-top:1px solid var(--border);">
+                    <span class="muted" style="font-size:0.78rem; font-weight:600;">Regenerar apartado:</span>
+                    <button type="button" class="btn btn-outline btn-sm" onclick="regenerarSeccionActa('objeto')">Objeto</button>
+                    <button type="button" class="btn btn-outline btn-sm" onclick="regenerarSeccionActa('resumen')">Resumen</button>
+                    <button type="button" class="btn btn-outline btn-sm" onclick="regenerarSeccionActa('desarrollo')">Desarrollo</button>
+                    <button type="button" class="btn btn-outline btn-sm" onclick="regenerarSeccionActa('conclusiones')">Conclusiones</button>
+                    <button type="button" class="btn btn-outline btn-sm" onclick="regenerarSeccionActa('compromisos')">Compromisos</button>
+                    <button type="button" class="btn btn-outline btn-sm" onclick="redactarDesdeTextoExistente()" style="margin-left:auto;">Regenerar Acta Completa</button>
+                </div>
+
+                <div id="ia-panel-calidad" style="display:none; margin-top:0.85rem; padding:0.85rem; background:#F8FAFC; border:1px solid var(--border); border-radius:var(--radius-sm); font-size:0.82rem;">
+                    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.5rem;">
+                        <strong>Indicador de Calidad Documental (orientativo)</strong>
+                        <span id="ia-calidad-score" class="tag">0 / 100</span>
+                    </div>
+                    <div id="ia-calidad-desglose" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:0.4rem; margin-bottom:0.5rem;"></div>
+                    <div id="ia-calidad-criticos" style="display:none; padding:0.5rem 0.65rem; background:#FEF2F2; border:1px solid #FECACA; color:#991B1B; border-radius:var(--radius-sm); margin-bottom:0.5rem;"></div>
+                    <div id="ia-observaciones-validacion" style="display:none; padding-top:0.5rem; border-top:1px solid var(--border);"></div>
+                </div>
+
+                <div id="ia-panel-versiones" style="display:none; margin-top:0.75rem; padding:0.85rem; background:#FFFFFF; border:1px solid var(--border); border-radius:var(--radius-sm); font-size:0.82rem;">
+                    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.5rem;">
+                        <strong>Historial de versiones del acta en sesión</strong>
+                        <div style="display:flex; gap:0.4rem; align-items:center;">
+                            <select id="ia-version-select" class="form-control" style="width:auto; padding:0.25rem 0.5rem; font-size:0.8rem;"></select>
+                            <button type="button" class="btn btn-outline btn-sm" onclick="compararVersionSeleccionada()">Comparar</button>
+                            <button type="button" class="btn btn-outline btn-sm" onclick="restaurarVersionSeleccionada()">Restaurar</button>
+                        </div>
+                    </div>
+                    <div id="ia-version-comparacion" style="display:none; margin-top:0.6rem; padding-top:0.6rem; border-top:1px solid var(--border);"></div>
                 </div>
             </section>
 
@@ -1700,6 +1807,7 @@
         let rvFullAudioChunks = [];
         let rvAudioSegments = [];
         let rvTranscribedParts = [];
+        let rvUltimaTranscripcion = '';
         let rvSegmentIndex = 0;
         let rvTranscriptionQueue = Promise.resolve();
         let rvAudioSegmentInterval = null;
@@ -1813,6 +1921,7 @@
             rvFullAudioChunks = [];
             rvAudioSegments = [];
             rvTranscribedParts = [];
+            rvUltimaTranscripcion = '';
             rvSegmentIndex = 0;
             rvTranscriptionQueue = Promise.resolve();
             rvMixedStream = mixedStream;
@@ -1878,6 +1987,8 @@
             document.getElementById('btn-rv-pantallazo').disabled = false;
             document.getElementById('btn-rv-finalizar').disabled = false;
             document.getElementById('btn-rv-descargar-audio').style.display = 'none';
+            const btnDescTxt = document.getElementById('btn-rv-descargar-transcripcion');
+            if (btnDescTxt) btnDescTxt.style.display = 'none';
         }
 
         function tomarPantallazoReunion(esAutomatico = false) {
@@ -1940,6 +2051,35 @@
             }
         }
 
+        function actualizarBotonDescargaTranscripcion(texto) {
+            const limpio = (texto || '').trim();
+            if (limpio) {
+                rvUltimaTranscripcion = limpio;
+            }
+            const btn = document.getElementById('btn-rv-descargar-transcripcion');
+            if (btn) {
+                btn.style.display = rvUltimaTranscripcion ? 'inline-flex' : 'none';
+            }
+        }
+
+        function descargarTranscripcion() {
+            const texto = (rvUltimaTranscripcion || rvTranscribedParts.join('\n\n')).trim();
+            if (!texto) {
+                mostrarAviso('No hay transcripción disponible para descargar.', 'error');
+                return;
+            }
+            const blob = new Blob([texto], { type: 'text/plain;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            const fecha = new Date().toISOString().slice(0, 10);
+            a.href = url;
+            a.download = `transcripcion_reunion_${fecha}.txt`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
+        }
+
         function iniciarNuevoSegmentoGrabacion() {
             if (!rvMixedStream) return;
             const recOpts = { audioBitsPerSecond: 32000 };
@@ -1989,7 +2129,10 @@
                 }
                 try {
                     const txt = await transcribirSoloBlobATexto(segBlob);
-                    if (txt) rvTranscribedParts.push(txt);
+                    if (txt) {
+                        rvTranscribedParts.push(txt);
+                        actualizarBotonDescargaTranscripcion(rvTranscribedParts.join('\n\n'));
+                    }
                     if (estadoEl) {
                         estadoEl.textContent = estaGrabando
                             ? `Grabando reunión... (Partes transcritas en vivo: ${rvTranscribedParts.length})`
@@ -2090,6 +2233,7 @@
 
             const textoBruto = rvTranscribedParts.join(' ').trim();
             const textoLimpio = limpiarBuclesWhisper(textoBruto);
+            actualizarBotonDescargaTranscripcion(textoLimpio);
 
             if (!textoLimpio) {
                 estadoEl.textContent = 'No se detectó voz suficiente en los segmentos grabados.';
@@ -2194,6 +2338,7 @@
                     document.getElementById('rv-estado-badge').textContent = 'Finalizado';
                     return;
                 }
+                actualizarBotonDescargaTranscripcion(textoLimpio);
 
                 estadoEl.textContent = 'Redactando borrador completo del acta...';
                 const devEl = document.getElementById('desarrollo_conclusiones');
@@ -2252,6 +2397,7 @@
                             const objEl = document.getElementById('objeto_reunion');
                             const rawText = (msg.text || '').trim();
                             const textoLimpio = limpiarMarcasTiempo(rawText);
+                            actualizarBotonDescargaTranscripcion(textoLimpio);
 
                             estadoEl.textContent = 'Redactando borrador del acta...';
 
@@ -2333,15 +2479,289 @@
             });
         }
 
+        let rvGeneracionEnCurso = false;
+        let rvUltimoStructuredActa = null;
+        let rvVersionesActa = [];
+
+        function toggleContextoInstitucional() {
+            const p = document.getElementById('rv-panel-contexto');
+            if (!p) return;
+            p.style.display = p.style.display === 'none' ? 'block' : 'none';
+        }
+
+        function obtenerContextoInstitucional() {
+            return {
+                entidad: (document.getElementById('ctx-entidad')?.value || 'Alcaldía Local de Sumapaz').trim(),
+                proyecto: (document.getElementById('ctx-proyecto')?.value || '2315 – Somos Sumapaz').trim(),
+                ambito_territorial: (document.getElementById('ctx-ambito')?.value || 'Localidad rural de Sumapaz, Bogotá D. C.').trim(),
+                terminologia: (document.getElementById('ctx-terminologia')?.value || '').split(',').map(s => s.trim()).filter(Boolean)
+            };
+        }
+
+        function actualizarEtapaEstado(texto) {
+            const el = document.getElementById('rv-etapa-estado');
+            const estEl = document.getElementById('rv-transcripcion-estado');
+            if (el) el.textContent = texto || '';
+            if (estEl && texto) estEl.textContent = texto;
+        }
+
+        function renderizarPanelCalidadYValidacion(data) {
+            const panel = document.getElementById('ia-panel-calidad');
+            const scoreEl = document.getElementById('ia-calidad-score');
+            const desgloseEl = document.getElementById('ia-calidad-desglose');
+            const criticosEl = document.getElementById('ia-calidad-criticos');
+            const obsEl = document.getElementById('ia-observaciones-validacion');
+            if (!panel) return;
+
+            const cal = data?.calidad || null;
+            const obs = Array.isArray(data?.observaciones_validacion) ? data.observaciones_validacion : [];
+            if (!cal && obs.length === 0) {
+                panel.style.display = 'none';
+                return;
+            }
+            panel.style.display = 'block';
+
+            if (cal) {
+                const pts = Number(cal.puntuacion_total || 0).toFixed(1);
+                scoreEl.textContent = `Calidad: ${pts} / 100 (${data.modo || 'exhaustivo'})`;
+                const d = cal.desglose || {};
+                const items = [
+                    ['Fidelidad (30%)', d.fidelidad_transcripcion],
+                    ['Cobertura (25%)', d.cobertura_temas],
+                    ['Profundidad (15%)', d.profundidad_desarrollo],
+                    ['Redacción (10%)', d.calidad_redaccion],
+                    ['Conclusiones (10%)', d.pertinencia_conclusiones],
+                    ['Compromisos (10%)', d.precision_compromisos]
+                ];
+                desgloseEl.innerHTML = items.map(([lbl, val]) =>
+                    `<div style="padding:0.35rem 0.5rem; background:#fff; border:1px solid var(--border); border-radius:4px;">
+                        <span class="muted">${escapeHtml(lbl)}:</span> <strong>${escapeHtml(String(val ?? '-'))}</strong>
+                    </div>`
+                ).join('');
+
+                if (Array.isArray(cal.errores_criticos) && cal.errores_criticos.length > 0) {
+                    criticosEl.style.display = 'block';
+                    criticosEl.innerHTML = `<strong>Alertas críticas de auditoría:</strong><ul style="margin:0.25rem 0 0 1.1rem; padding:0;">${cal.errores_criticos.map(e => `<li>${escapeHtml(e)}</li>`).join('')}</ul>`;
+                } else {
+                    criticosEl.style.display = 'none';
+                }
+            } else {
+                scoreEl.textContent = `Modo: ${data?.modo || 'rapido'}`;
+                desgloseEl.innerHTML = '';
+                criticosEl.style.display = 'none';
+            }
+
+            if (obs.length > 0) {
+                obsEl.style.display = 'block';
+                obsEl.innerHTML = `<strong>Observaciones para validación humana:</strong><ul style="margin:0.25rem 0 0 1.1rem; padding:0;">${obs.map(o => `<li>${escapeHtml(o)}</li>`).join('')}</ul>`;
+            } else {
+                obsEl.style.display = 'none';
+            }
+        }
+
+        function registrarVersionActa(etiqueta, payload) {
+            const dev = (payload?.desarrollo_conclusiones || '').trim();
+            const obj = (payload?.objeto_reunion || '').trim();
+            if (!dev && !obj) return;
+            rvVersionesActa.push({
+                id: rvVersionesActa.length + 1,
+                etiqueta: `${rvVersionesActa.length + 1}. ${etiqueta} (${new Date().toLocaleTimeString()})`,
+                objeto_reunion: obj,
+                desarrollo_conclusiones: dev,
+                compromisos: Array.isArray(payload?.compromisos) ? JSON.parse(JSON.stringify(payload.compromisos)) : [],
+                structured: payload?.structured ? JSON.parse(JSON.stringify(payload.structured)) : null
+            });
+            const panel = document.getElementById('ia-panel-versiones');
+            const sel = document.getElementById('ia-version-select');
+            if (panel && sel) {
+                panel.style.display = 'block';
+                sel.innerHTML = rvVersionesActa.map((v, idx) => `<option value="${idx}">${escapeHtml(v.etiqueta)}</option>`).join('');
+                sel.value = String(rvVersionesActa.length - 1);
+            }
+        }
+
+        function compararVersionSeleccionada() {
+            const sel = document.getElementById('ia-version-select');
+            const box = document.getElementById('ia-version-comparacion');
+            if (!sel || !box) return;
+            const ver = rvVersionesActa[parseInt(sel.value, 10)];
+            if (!ver) return;
+            const actualObj = (document.getElementById('objeto_reunion')?.value || '').trim();
+            const actualDev = (document.getElementById('desarrollo_conclusiones')?.value || '').trim();
+            box.style.display = 'block';
+            box.innerHTML = `
+                <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:0.75rem;">
+                    <div style="padding:0.5rem; background:#F8FAFC; border:1px solid var(--border); border-radius:4px;">
+                        <strong>${escapeHtml(ver.etiqueta)}</strong>
+                        <p style="margin:0.35rem 0 0 0; white-space:pre-wrap; max-height:220px; overflow:auto;"><strong>Objeto:</strong> ${escapeHtml(ver.objeto_reunion)}\n\n${escapeHtml(ver.desarrollo_conclusiones)}</p>
+                    </div>
+                    <div style="padding:0.5rem; background:#F8FAFC; border:1px solid var(--border); border-radius:4px;">
+                        <strong>Versión actual en el formulario</strong>
+                        <p style="margin:0.35rem 0 0 0; white-space:pre-wrap; max-height:220px; overflow:auto;"><strong>Objeto:</strong> ${escapeHtml(actualObj)}\n\n${escapeHtml(actualDev)}</p>
+                    </div>
+                </div>
+            `;
+        }
+
+        function restaurarVersionSeleccionada() {
+            const sel = document.getElementById('ia-version-select');
+            if (!sel) return;
+            const ver = rvVersionesActa[parseInt(sel.value, 10)];
+            if (!ver) return;
+            const objEl = document.getElementById('objeto_reunion');
+            const devEl = document.getElementById('desarrollo_conclusiones');
+            if (objEl) objEl.value = ver.objeto_reunion || '';
+            if (devEl) devEl.value = ver.desarrollo_conclusiones || '';
+            if (Array.isArray(ver.compromisos) && ver.compromisos.length > 0) {
+                const tbody = document.getElementById('tbody-compromisos');
+                if (tbody) tbody.innerHTML = '';
+                aplicarCompromisosIA(ver.compromisos);
+            }
+            if (ver.structured) rvUltimoStructuredActa = JSON.parse(JSON.stringify(ver.structured));
+            mostrarAviso(`Se restauró la versión: ${ver.etiqueta}`, 'success');
+        }
+
+        function leerCompromisosActualesFormulario() {
+            const filas = Array.from(document.querySelectorAll('#tbody-compromisos tr'));
+            return filas.map(tr => ({
+                actividad: (tr.querySelector('.comp-act')?.value || '').trim(),
+                responsable: (tr.querySelector('.comp-resp')?.value || '').trim(),
+                fecha_cumplimiento: (tr.querySelector('.comp-fecha')?.value || '').trim() || 'Por definir'
+            })).filter(c => c.actividad !== '');
+        }
+
+        function construirActaActualDesdeFormulario() {
+            const base = rvUltimoStructuredActa ? JSON.parse(JSON.stringify(rvUltimoStructuredActa)) : {
+                titulo_reunion: '',
+                objeto: '',
+                resumen: '',
+                desarrollo: [],
+                conclusiones: [],
+                compromisos: [],
+                observaciones_validacion: []
+            };
+            base.objeto = (document.getElementById('objeto_reunion')?.value || '').trim();
+            base.compromisos = leerCompromisosActualesFormulario();
+            return base;
+        }
+
+        function formatearBloquesActaDesdeStructured(st) {
+            const partes = [];
+            if (st.resumen) {
+                partes.push(`RESUMEN DE LA REUNIÓN\n\n${st.resumen}`);
+            }
+            if (Array.isArray(st.desarrollo) && st.desarrollo.length > 0) {
+                const dev = ['DESARROLLO DE LA REUNIÓN'];
+                st.desarrollo.forEach((s, idx) => {
+                    const tit = /^\d+[\.\)]/.test(s.titulo || '') ? s.titulo : `${idx + 1}. ${s.titulo || 'Desarrollo'}`;
+                    dev.push(`${tit}\n${s.contenido || ''}`);
+                });
+                partes.push(dev.join('\n\n'));
+            }
+            if (Array.isArray(st.conclusiones) && st.conclusiones.length > 0) {
+                const conc = ['CONCLUSIONES DE LA REUNIÓN'];
+                st.conclusiones.forEach((c, idx) => {
+                    const clean = String(c).replace(/^\d+[\.\)]\s*/, '');
+                    conc.push(`${idx + 1}. ${clean}`);
+                });
+                partes.push(conc.join('\n'));
+            }
+            return partes.join('\n\n');
+        }
+
+        async function regenerarSeccionActa(seccion) {
+            if (rvGeneracionEnCurso) {
+                mostrarAviso('Ya hay una generación en curso. Espere a que finalice.', 'error');
+                return;
+            }
+            const devEl = document.getElementById('desarrollo_conclusiones');
+            const objEl = document.getElementById('objeto_reunion');
+            const transcriptFuente = (rvUltimaTranscripcion || devEl?.value || '').trim();
+            if (!transcriptFuente || transcriptFuente.length < 15) {
+                mostrarAviso('No hay transcripción o texto base suficiente para regenerar este apartado.', 'error');
+                return;
+            }
+
+            rvGeneracionEnCurso = true;
+            actualizarEtapaEstado(`Regenerando apartado (${seccion})...`);
+            try {
+                const actaActual = construirActaActualDesdeFormulario();
+                const res = await fetch('api/estructurar_acta.php', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        action: 'regenerar_seccion',
+                        seccion,
+                        transcript: transcriptFuente,
+                        acta_actual: actaActual,
+                        contexto_institucional: obtenerContextoInstitucional()
+                    })
+                });
+                const json = await res.json();
+                if (!res.ok || !json.success || !json.data?.resultado) {
+                    throw new Error(json.error || 'No se pudo regenerar la sección.');
+                }
+                const r = json.data.resultado;
+                if (!rvUltimoStructuredActa) rvUltimoStructuredActa = actaActual;
+
+                if (seccion === 'objeto' && r.objeto) {
+                    objEl.value = r.objeto;
+                    rvUltimoStructuredActa.objeto = r.objeto;
+                } else if (seccion === 'resumen' && r.resumen !== undefined) {
+                    rvUltimoStructuredActa.resumen = r.resumen;
+                    devEl.value = formatearBloquesActaDesdeStructured(rvUltimoStructuredActa);
+                } else if (seccion === 'desarrollo' && Array.isArray(r.desarrollo)) {
+                    rvUltimoStructuredActa.desarrollo = r.desarrollo;
+                    devEl.value = formatearBloquesActaDesdeStructured(rvUltimoStructuredActa);
+                } else if (seccion === 'conclusiones' && Array.isArray(r.conclusiones)) {
+                    rvUltimoStructuredActa.conclusiones = r.conclusiones;
+                    devEl.value = formatearBloquesActaDesdeStructured(rvUltimoStructuredActa);
+                } else if (seccion === 'compromisos' && Array.isArray(r.compromisos)) {
+                    rvUltimoStructuredActa.compromisos = r.compromisos;
+                    const tbody = document.getElementById('tbody-compromisos');
+                    if (tbody) tbody.innerHTML = '';
+                    aplicarCompromisosIA(r.compromisos.map(c => ({
+                        actividad: c.actividad,
+                        responsable: c.responsable,
+                        fecha_entrega: /^\d{4}-\d{2}-\d{2}$/.test(c.fecha_cumplimiento || '') ? c.fecha_cumplimiento : ''
+                    })));
+                }
+
+                registrarVersionActa(`Regeneración de ${seccion}`, {
+                    objeto_reunion: objEl.value,
+                    desarrollo_conclusiones: devEl.value,
+                    compromisos: leerCompromisosActualesFormulario(),
+                    structured: rvUltimoStructuredActa
+                });
+                actualizarEtapaEstado(`Apartado "${seccion}" regenerado.`);
+                mostrarAviso(`Apartado "${seccion}" actualizado manteniendo la coherencia del acta.`, 'success');
+            } catch (err) {
+                actualizarEtapaEstado('');
+                mostrarAviso(err.message || 'Error al regenerar el apartado.', 'error');
+            } finally {
+                rvGeneracionEnCurso = false;
+            }
+        }
+
         async function redactarDesdeTextoExistente() {
             const devEl = document.getElementById('desarrollo_conclusiones');
             const objEl = document.getElementById('objeto_reunion');
             const btn = document.getElementById('btn-redactar-ollama');
-            const texto = (devEl.value || '').trim();
+            const texto = (rvUltimaTranscripcion || devEl.value || '').trim();
             if (!texto || texto.length < 15) {
                 mostrarAviso('Escriba o transcriba primero el contenido de la reunión en el Paso 4 para poder redactarlo.', 'error');
                 return;
             }
+            if (!rvUltimaTranscripcion) {
+                actualizarBotonDescargaTranscripcion(texto);
+            }
+            registrarVersionActa('Versión previa en formulario', {
+                objeto_reunion: objEl.value,
+                desarrollo_conclusiones: devEl.value,
+                compromisos: leerCompromisosActualesFormulario(),
+                structured: rvUltimoStructuredActa
+            });
+
             btn.disabled = true;
             btn.textContent = 'Redactando acta...';
             try {
@@ -2354,6 +2774,8 @@
                         devEl.value = iaData.desarrollo_conclusiones;
                     }
                     if (Array.isArray(iaData.compromisos) && iaData.compromisos.length > 0) {
+                        const tbody = document.getElementById('tbody-compromisos');
+                        if (tbody) tbody.innerHTML = '';
                         aplicarCompromisosIA(iaData.compromisos);
                     }
                     mostrarAviso('Acta redactada en formato oficial.', 'success');
@@ -2394,138 +2816,110 @@
 
         async function estructurarActaConIA(transcript) {
             if (!transcript || transcript.length < 10) return null;
+            if (rvGeneracionEnCurso) {
+                mostrarAviso('Ya hay una generación de acta en curso.', 'error');
+                return null;
+            }
+            rvGeneracionEnCurso = true;
             const cleanTranscript = limpiarBuclesWhisper(transcript);
+            const modo = document.getElementById('rv-modo-generacion')?.value || 'exhaustivo';
+            const contexto = obtenerContextoInstitucional();
 
-            // 1. Intentar con Ollama local en el equipo (sin Gemini ni ChatGPT)
+            const etapasMensajes = modo === 'rapido'
+                ? ['Analizando la transcripción...', 'Elaborando el acta institucional...', 'Finalizando el documento...']
+                : (modo === 'profesional'
+                    ? ['Analizando la transcripción...', 'Identificando los temas principales...', 'Elaborando el acta institucional...', 'Finalizando el documento...']
+                    : ['Analizando la transcripción...', 'Identificando los temas principales...', 'Elaborando el acta institucional...', 'Revisando la calidad documental...', 'Finalizando el documento...']);
+
+            let etapaIdx = 0;
+            actualizarEtapaEstado(etapasMensajes[0]);
+            const etapaTimer = setInterval(() => {
+                if (etapaIdx < etapasMensajes.length - 1) {
+                    etapaIdx++;
+                    actualizarEtapaEstado(etapasMensajes[etapaIdx]);
+                }
+            }, modo === 'rapido' ? 3500 : 6000);
+
             try {
-                const tagsRes = await fetch('http://127.0.0.1:11434/api/tags');
-                if (tagsRes.ok) {
-                    const tagsJson = await tagsRes.json();
-                    const models = tagsJson?.models || [];
-                    const preferred = models.find(m => /qwen2\.5/i.test(m.name)) || models[0];
-                    const firstModel = preferred?.name;
-                    if (firstModel) {
-                        const bloques = dividirTextoEnBloques(cleanTranscript, 3000);
+                // 1. Motor principal: OpenAI Multiagente + Structured Outputs (api/estructurar_acta.php)
+                try {
+                    const res = await fetch('api/estructurar_acta.php', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            action: 'generar',
+                            transcript: cleanTranscript,
+                            modo,
+                            contexto_institucional: contexto
+                        })
+                    });
+                    const json = await res.json();
+                    if (res.ok && json && json.success && json.data) {
+                        const d = json.data;
+                        d.usado_ollama = true; // Compatibilidad con llamadores existentes
+                        if (d.structured) {
+                            rvUltimoStructuredActa = d.structured;
+                        }
+                        renderizarPanelCalidadYValidacion(d);
+                        registrarVersionActa(`Redacción ${d.modo || modo}`, d);
+                        actualizarEtapaEstado('Finalizando el documento...');
+                        return d;
+                    }
+                } catch (e) {
+                    console.warn('No se pudo conectar con api/estructurar_acta.php:', e);
+                }
 
-                        // Reunión corta/media: un solo llamado directo
-                        if (bloques.length === 1) {
-                            const prompt = `Eres una secretaria ejecutiva de la Alcaldía Local de Sumapaz y la Secretaría Distrital de Gobierno. A partir de la siguiente transcripción, redacta el contenido del acta oficial en español, en TERCERA PERSONA y tono institucional ejecutivo.
+                // 2. Respaldo: puente local por Cloudflare Tunnel
+                try {
+                    const res = await fetch('api/redactar_acta_ia.php', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ transcript: cleanTranscript })
+                    });
+                    if (res.ok) {
+                        const json = await res.json();
+                        if (json && json.success && json.data) {
+                            json.data.usado_ollama = true;
+                            registrarVersionActa('Redacción puente local', json.data);
+                            return json.data;
+                        }
+                    }
+                } catch (e) {
+                    // Puente remoto no disponible
+                }
 
-REGLAS ESTRICTAS:
-1. PROHIBIDO iniciar con "Siendo las..." o mencionar fechas/horas de inicio y cierre.
-2. PROHIBIDO copiar diálogos literales, saludos ("hola", "buenas tardes"), muletillas o frases repetidas de la transcripción. Sintetiza con redacción ejecutiva clara y precisa.
-3. Organiza el desarrollo por temas o casos tratados (párrafos bien redactados y listas con viñetas "- " cuando se enumeren casos, insumos, montos, cantidades o decisiones). Conserva todos los nombres propios, veredas, códigos de proyecto, cifras, aprobaciones y descartes. No inventes datos.
-4. Al final del desarrollo, agrega obligatoriamente una sección titulada exactamente:
-Conclusiones de la reunión
-seguida de viñetas ("- ...") ejecutivas y concretas con los resultados y decisiones clave.
-
-Responde usando EXACTAMENTE este formato con las tres etiquetas (sin bloques markdown):
-
-===OBJETO===
-(Un TÍTULO breve, formal e institucional basado EXCLUSIVAMENTE en el tema real tratado, en una sola frase nominal sin empezar con "La reunión tuvo como objetivo...".)
-
-===DESARROLLO===
-(Redacción ejecutiva ordenada por temas/casos y al final la sección "Conclusiones de la reunión" con viñetas "- " concretas)
-
-===COMPROMISOS===
-(Lista ÚNICAMENTE los compromisos concretos acordados, uno por línea, usando EXACTAMENTE el formato:
-Descripción del compromiso | Responsable (si se mencionó, si no "Equipo de trabajo") | Plazo (si se mencionó, si no "Pendiente")
-Si no hubo compromisos concretos, escribe NINGUNO)
-
-TRANSCRIPCIÓN:
-${cleanTranscript}`;
-                            const content = await llamarOllamaChat(firstModel, prompt);
-                            const parsed = parsearRespuestaActaOllama(content);
-                            if (parsed && (parsed.objeto_reunion || parsed.desarrollo_conclusiones)) {
-                                parsed.usado_ollama = true;
-                                return parsed;
-                            }
-                        } else {
-                            // Reunión larga (3-4 horas): redactar cada bloque en estilo ejecutivo y luego consolidar
-                            const partesDesarrollo = [];
-                            const estadoEl = document.getElementById('rv-transcripcion-estado');
-                            for (let idx = 0; idx < bloques.length; idx++) {
-                                if (estadoEl) {
-                                    estadoEl.textContent = `Redactando bloque ${idx + 1} de ${bloques.length} de la reunión...`;
+                // 3. Respaldo local (Ollama o formateador básico)
+                try {
+                    const tagsRes = await fetch('http://127.0.0.1:11434/api/tags');
+                    if (tagsRes.ok) {
+                        const tagsJson = await tagsRes.json();
+                        const models = tagsJson?.models || [];
+                        const preferred = models.find(m => /qwen2\.5/i.test(m.name)) || models[0];
+                        const firstModel = preferred?.name;
+                        if (firstModel) {
+                            const bloques = dividirTextoEnBloques(cleanTranscript, 3000);
+                            if (bloques.length === 1) {
+                                const content = await llamarOllamaChat(firstModel, `Eres un profesional de gestión documental de la Alcaldía Local de Sumapaz. Transforma la siguiente transcripción en un acta institucional formal en español de Colombia y tercera persona, sin muletillas ni repeticiones. Responde con:\n===OBJETO===\n...\n===DESARROLLO===\n...\n===COMPROMISOS===\n...\n\nTRANSCRIPCIÓN:\n${cleanTranscript}`);
+                                const parsed = parsearRespuestaActaOllama(content);
+                                if (parsed && (parsed.objeto_reunion || parsed.desarrollo_conclusiones)) {
+                                    parsed.usado_ollama = true;
+                                    registrarVersionActa('Redacción Ollama local', parsed);
+                                    return parsed;
                                 }
-                                const promptBloque = `Eres una secretaria ejecutiva de la Alcaldía Local de Sumapaz. Redacta en español, en TERCERA PERSONA y tono institucional ejecutivo el desarrollo de este fragmento (parte ${idx + 1} de ${bloques.length}) de una reunión extensa.
-
-REGLAS ESTRICTAS:
-- PROHIBIDO copiar diálogos literales, saludos ("hola", "buenas tardes"), preguntas informales ("¿están viendo la pantalla?") o frases repetidas en bucle.
-- PROHIBIDO iniciar con "Siendo las..." o escribir conclusiones finales todavía.
-- Sintetiza con redacción ejecutiva ordenada por temas o casos revisados (usando párrafos claros y viñetas "- " cuando se enumeren beneficiarios, insumos, cantidades o decisiones), conservando nombres propios, veredas, cifras, aprobaciones y descartes reales.
-- Devuelve únicamente los párrafos redactados en texto limpio (sin encabezados como "Parte 1" ni bloques markdown).
-
-FRAGMENTO ${idx + 1}:
-${bloques[idx]}`;
-                                const parteTxt = await llamarOllamaChat(firstModel, promptBloque);
-                                if (parteTxt) partesDesarrollo.push(parteTxt);
-                            }
-
-                            const desarrolloUnido = partesDesarrollo.join('\n\n').trim();
-                            if (desarrolloUnido) {
-                                if (estadoEl) {
-                                    estadoEl.textContent = 'Consolidando título, conclusiones y compromisos de toda la reunión...';
-                                }
-                                const promptFinal = `A partir del siguiente desarrollo completo de una reunión extensa, genera ÚNICAMENTE el título (Objeto), las Conclusiones globales y los Compromisos concretos usando estas tres etiquetas exactas:
-
-===OBJETO===
-(Un TÍTULO breve, formal e institucional basado EXCLUSIVAMENTE en los temas reales de esta reunión, en una sola frase nominal sin empezar con "La reunión tuvo como objetivo...".)
-
-===CONCLUSIONES===
-Conclusiones de la reunión
-(Viñetas "- ..." ejecutivas, claras y concretas que recojan todos los resultados, decisiones y lineamientos clave de toda la jornada.)
-
-===COMPROMISOS===
-(Lista ÚNICAMENTE los compromisos o entregables concretos acordados, uno por línea, usando EXACTAMENTE el formato:
-Descripción del compromiso | Responsable (si se mencionó, si no "Equipo de trabajo") | Plazo (si se mencionó, si no "Pendiente")
-Si no hubo compromisos concretos, escribe NINGUNO)
-
-DESARROLLO DE LA REUNIÓN:
-${desarrolloUnido.slice(0, 32000)}`;
-                                const cierreRaw = await llamarOllamaChat(firstModel, promptFinal);
-                                const mObj = cierreRaw.match(/===OBJETO===\s*([\s\S]*?)(?====CONCLUSIONES===|$)/i);
-                                const mConc = cierreRaw.match(/===CONCLUSIONES===\s*([\s\S]*?)(?====COMPROMISOS===|$)/i);
-                                const mComp = cierreRaw.match(/===COMPROMISOS===\s*([\s\S]*)$/i);
-
-                                const objeto = mObj ? mObj[1].trim() : '';
-                                const conclusiones = mConc ? mConc[1].trim() : '';
-                                const parsedComp = parsearRespuestaActaOllama(mComp ? `===COMPROMISOS===\n${mComp[1]}` : '');
-
-                                return {
-                                    objeto_reunion: objeto,
-                                    desarrollo_conclusiones: conclusiones ? `${desarrolloUnido}\n\n${conclusiones}` : desarrolloUnido,
-                                    compromisos: parsedComp?.compromisos || [],
-                                    usado_ollama: true
-                                };
                             }
                         }
                     }
+                } catch (e) {
+                    // Ollama no activo
                 }
-            } catch (e) {
-                // Ollama no está activo; usar formateador local en formato de acta
-            }
 
-            // 2. Si está en otro computador o en producción (Hostinger), usar el puente por Cloudflare Tunnel
-            try {
-                const res = await fetch('api/redactar_acta_ia.php', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ transcript: cleanTranscript })
-                });
-                if (res.ok) {
-                    const json = await res.json();
-                    if (json && json.success && json.data) {
-                        json.data.usado_ollama = true;
-                        return json.data;
-                    }
-                }
-            } catch (e) {
-                // Puente remoto no disponible; usar formateador local
+                const localRes = estructurarActaLocalmente(cleanTranscript);
+                registrarVersionActa('Respaldo local básico', localRes);
+                return localRes;
+            } finally {
+                clearInterval(etapaTimer);
+                rvGeneracionEnCurso = false;
             }
-
-            // 3. Formateador local automático (100% en el navegador, sin APIs externas)
-            return estructurarActaLocalmente(cleanTranscript);
         }
 
         function parsearRespuestaActaOllama(raw) {
@@ -2747,6 +3141,171 @@ ${desarrolloUnido.slice(0, 32000)}`;
             const rendered = await offlineCtx.startRendering();
             return recortarSilencios16kHz(rendered.getChannelData(0), targetRate);
         }
+
+        /* ===== PROGRAMACION DE BOT AUTONOMO Y PANEL DE AUDITOR ===== */
+        function toggleProgramarBot() {
+            const panel = document.getElementById('rv-panel-programar');
+            if (!panel) return;
+            const visible = panel.style.display !== 'none';
+            panel.style.display = visible ? 'none' : 'block';
+            if (!visible) {
+                cargarReunionesProgramadas();
+            }
+        }
+
+        async function programarBotReunion() {
+            const link = (document.getElementById('bot-link').value || '').trim();
+            const fecha = (document.getElementById('bot-fecha-hora').value || '').trim();
+            const duracion = parseInt(document.getElementById('bot-duracion').value || '120', 10);
+            const objeto = (document.getElementById('bot-objeto').value || '').trim();
+            const cedula = (document.getElementById('cedula')?.value || '').trim();
+            const nombre = (document.getElementById('nombre_completo')?.value || '').trim();
+            const msg = document.getElementById('bot-prog-msg');
+
+            if (!link || !fecha) {
+                msg.textContent = 'Ingrese el enlace y la fecha/hora de la reunión.';
+                msg.style.color = '#991B1B';
+                return;
+            }
+            msg.textContent = 'Programando...';
+            msg.style.color = 'var(--text-muted)';
+
+            try {
+                const res = await fetch('api/reuniones_programadas_api.php?action=programar', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        link_reunion: link,
+                        fecha_hora_inicio: fecha,
+                        duracion_max_min: duracion,
+                        objeto_reunion: objeto || 'Reunión virtual programada',
+                        responsable_cedula: cedula,
+                        responsable_nombre: nombre
+                    })
+                });
+                const json = await res.json();
+                if (!json.success) {
+                    msg.textContent = json.error || 'No se pudo programar.';
+                    msg.style.color = '#991B1B';
+                    return;
+                }
+                msg.textContent = 'Reunión programada. El bot entrará automáticamente.';
+                msg.style.color = '#065F46';
+                document.getElementById('bot-link').value = '';
+                document.getElementById('bot-objeto').value = '';
+                cargarReunionesProgramadas();
+            } catch (err) {
+                msg.textContent = 'Error de conexión al programar.';
+                msg.style.color = '#991B1B';
+            }
+        }
+
+        async function cargarReunionesProgramadas() {
+            const host = document.getElementById('bot-lista-programadas');
+            if (!host) return;
+            try {
+                const res = await fetch('api/reuniones_programadas_api.php?action=listar');
+                const json = await res.json();
+                if (!json.success || !Array.isArray(json.data) || !json.data.length) {
+                    host.innerHTML = '<span class="muted">No hay reuniones programadas todavía.</span>';
+                    return;
+                }
+                host.innerHTML = json.data.slice(0, 6).map(r => {
+                    const finBtn = r.estado === 'en_curso'
+                        ? `<button type="button" class="btn btn-primary btn-sm" style="padding:2px 8px; font-size:0.72rem;" onclick="finalizarReunionProgramada(${r.id})">Finalizar y sacar acta</button>`
+                        : '';
+                    const cancelBtn = !['completada', 'cancelada', 'finalizando'].includes(r.estado)
+                        ? `<button type="button" class="btn btn-outline btn-sm" style="padding:2px 8px; font-size:0.72rem; color:#991B1B; border-color:#FCA5A5;" onclick="cancelarReunionProgramada(${r.id})">Cancelar</button>`
+                        : '';
+                    const cargarBtn = r.estado === 'completada'
+                        ? `<a class="btn btn-primary btn-sm" style="padding:2px 8px; font-size:0.72rem; text-decoration:none;" href="?reunion_bot_id=${r.id}">Cargar borrador</a>`
+                        : '';
+                    return `<div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; padding:0.45rem 0; border-top:1px solid var(--border); flex-wrap:wrap;">
+                        <div>
+                            <strong>${r.objeto_reunion}</strong>
+                            <span class="muted"> · ${r.fecha_hora_inicio} · Estado: ${r.estado}</span>
+                        </div>
+                        <div style="display:flex; gap:0.4rem;">
+                            <a class="btn btn-outline btn-sm" style="padding:2px 8px; font-size:0.72rem; text-decoration:none;" href="panel_auditor.html">Auditor</a>
+                            ${finBtn}
+                            ${cargarBtn}
+                            ${cancelBtn}
+                        </div>
+                    </div>`;
+                }).join('');
+            } catch (e) {}
+        }
+
+        async function finalizarReunionProgramada(id) {
+            await fetch('api/reuniones_programadas_api.php?action=finalizar_manual', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ id })
+            });
+            cargarReunionesProgramadas();
+        }
+
+        async function cancelarReunionProgramada(id) {
+            await fetch('api/reuniones_programadas_api.php?action=cancelar', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ id })
+            });
+            cargarReunionesProgramadas();
+        }
+
+        (async function cargarBorradorBotDesdeUrl() {
+            const params = new URLSearchParams(window.location.search);
+            const botId = params.get('reunion_bot_id');
+            if (!botId) return;
+            try {
+                const res = await fetch(`api/reuniones_programadas_api.php?action=detalle_auditor&id=${encodeURIComponent(botId)}`);
+                const json = await res.json();
+                if (!json.success || !json.reunion) return;
+                const r = json.reunion;
+
+                // Marcar modalidad Virtual y sin transporte
+                if (typeof setModalidad === 'function') setModalidad('Virtual');
+                const chkTrans = document.getElementById('requirio_transporte');
+                if (chkTrans) {
+                    chkTrans.checked = false;
+                    if (typeof toggleTransporte === 'function') toggleTransporte(false);
+                }
+
+                // Fecha y hora de inicio/fin
+                if (r.fecha_hora_inicio) {
+                    const partes = String(r.fecha_hora_inicio).split(' ');
+                    if (partes[0] && document.getElementById('fecha')) {
+                        document.getElementById('fecha').value = partes[0];
+                    }
+                    if (partes[1] && document.getElementById('hora_inicio')) {
+                        document.getElementById('hora_inicio').value = partes[1].slice(0, 5);
+                    }
+                }
+                if (r.actualizado_en && document.getElementById('hora_fin')) {
+                    const pFin = String(r.actualizado_en).split(' ');
+                    if (pFin[1]) document.getElementById('hora_fin').value = pFin[1].slice(0, 5);
+                }
+
+                const elLink = document.getElementById('link_reunion');
+                if (elLink && r.link_reunion) elLink.value = r.link_reunion;
+
+                if (r.acta_borrador_json) {
+                    const acta = JSON.parse(r.acta_borrador_json);
+                    if (acta.objeto_reunion && document.getElementById('objeto_reunion')) {
+                        document.getElementById('objeto_reunion').value = acta.objeto_reunion;
+                    }
+                    if (acta.desarrollo_conclusiones && document.getElementById('desarrollo_conclusiones')) {
+                        document.getElementById('desarrollo_conclusiones').value = acta.desarrollo_conclusiones;
+                    }
+                    if (Array.isArray(acta.compromisos) && acta.compromisos.length > 0 && typeof aplicarCompromisosIA === 'function') {
+                        aplicarCompromisosIA(acta.compromisos);
+                    }
+                } else if (r.objeto_reunion && document.getElementById('objeto_reunion')) {
+                    document.getElementById('objeto_reunion').value = r.objeto_reunion;
+                }
+            } catch (e) {}
+        })();
     </script>
 </body>
 
